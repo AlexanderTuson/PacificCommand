@@ -1,0 +1,717 @@
+﻿==============================================================================
+CAMPAIGN  seed 1   20 days   43m40s
+==============================================================================
+
+  the powers, as dealt
+  realm       isl  navy          army         hulls  divs     men
+  Malay         8  Flotilla      Mechanised      15    14   36900
+  Tayabas       7  Cruiser navy  Mechanised      14    12   31200
+  Blue          5  Flotilla      Gunnery         12     9   24300
+  Red           5  Expeditionary Line            12    11   30300
+  Marudu        5  Battle fleet  Mechanised      13    11   29700
+  Benguet       4  Flotilla      Gunnery         10     8   21300
+  Kelabit       3  Battle fleet  Mechanised      10     7   19800
+  Calayan       3  Battle fleet  Gunnery         11     6   16500
+  Kelantan      2  Expeditionary Line             8     5   14700
+  Kenyah        1  Flotilla      Line             9     4   12000
+  Ponorogo      1  Flotilla      Amphibious       9     5   14700
+  Abra          1  Flotilla      Amphibious       9     4   11700
+  Banyumas      1  Expeditionary Mechanised       8     4   11100
+
+  wars: 5
+    day   0.7  Calayan v Malay      7.6 days        -> no ground changed hands
+    day   0.7  Benguet v Kelabit    5.1 days        -> 2 settlements changed hands
+    day   1.4  Calayan v Red        17.9 days       -> 3 settlements changed hands
+    day   1.8  Malay v Marudu     6.4 days        -> 7 settlements changed hands
+    day   3.2  Benguet v Tayabas    2.6 days        -> 2 settlements changed hands
+
+  ground that changed hands
+    Dumaguete          Malay -> Marudu
+    Cebu               Calayan -> Red
+    Bima               Malay -> Marudu
+    Ketapang           Malay -> Marudu
+    Sumbawa            Calayan -> Red
+    Sangkulirang       Benguet -> Tayabas
+    Maba               Calayan -> Red
+    Biak               Benguet -> Kelabit
+    Ransiki            Malay -> Marudu
+    Bobong             Malay -> Marudu
+    Kabau              Benguet -> Kelabit
+    Poso               Malay -> Marudu
+    Masamba            Malay -> Marudu
+    Takalar            Benguet -> Tayabas
+
+  endings
+    day   5.8  struck_off    Benguet to Tayabas
+    day   8.3  capitulation  Malay to Marudu
+    day  19.2  struck_off    Calayan to Red
+
+  treaties signed: 19
+     14  A trade pact.
+      2  A cargo of rubber.
+      1  Common cause against a common enemy.
+      1  A cargo of wheat.
+      1  A cargo of rice.
+  offers put to the player: 13
+
+  how it finished
+  realm        isl  +/-  hulls  +/-  divs  +/-  credits  wars / pacts
+  Marudu        12   +7      9   -4    35  +24      115  0 / 3
+  Tayabas        9   +2     13   -1    21   +9     1485  0 / 2
+  Red            8   +3      7   -5    31  +20     2097  1 / 3
+  Blue           5   +0     11   -1     9   +0     8197  1 / 0
+  Kelabit        5   +2      8   -2    25  +18      649  0 / 2
+  Kelantan       2   +0      8   +0    16  +11     1385  0 / 1
+  Malay          1   -7      7   -8     8   -6      441  0 / 3
+  Kenyah         1   +0      9   +0     8   +4       88  0 / 1
+  Ponorogo       1   +0      9   +0    16  +11      256  0 / 1
+  Abra           1   +0      9   +0    15  +11      210  0 / 1
+  Banyumas       1   +0      8   +0     8   +4       88  0 / 1
+  Benguet        -   -4                                  struck off
+  Calayan        -   -3                                  struck off
+  losses: 95 ships, 54 divisions
+
+==============================================================================
+CAMPAIGN  seed 2   20 days   204m58s
+==============================================================================
+
+  the powers, as dealt
+  realm       isl  navy          army         hulls  divs     men
+  Malay         8  Expeditionary Mechanised      15    14   36900
+  Tayabas       7  Flotilla      Line            14    12   32400
+  Blue          5  Flotilla      Mechanised      13    10   26700
+  Red           5  Cruiser navy  Mechanised      12    11   29100
+  Marudu        5  Expeditionary Mechanised      11    12   32100
+  Benguet       4  Flotilla      Mechanised      10     8   21600
+  Kelabit       3  Cruiser navy  Line            11     7   20700
+  Calayan       3  Flotilla      Line            11     7   19500
+  Kelantan      2  Cruiser navy  Line             9     6   17700
+  Kenyah        1  Expeditionary Mechanised       8     4   11100
+  Ponorogo      1  Expeditionary Gunnery          9     4   10800
+  Abra          1  Flotilla      Line             9     6   17700
+  Banyumas      1  Battle fleet  Line             7     5   13800
+
+  wars: 6
+    day   0.7  Benguet v Kelabit    2.6 days        -> no ground changed hands
+    day   0.9  Benguet v Tayabas    2.4 days        -> 3 settlements changed hands
+    day   1.1  Malay v Marudu     11.9 days       -> 5 settlements changed hands
+    day   1.4  Calayan v Red        still running   -> no ground changed hands
+    day   3.7  Kelabit v Tayabas    still running   -> no ground changed hands
+    day  16.5  Calayan v Kelabit    still running   -> no ground changed hands
+
+  ground that changed hands
+    Bima               Marudu -> Malay
+    Fakfak             Marudu -> Malay
+    Weda               Benguet -> Tayabas
+    Biak               Benguet -> Tayabas
+    Galela             Marudu -> Malay
+    Poso               Marudu -> Malay
+    Siargao Bar        Benguet -> Tayabas
+    Takalar            Marudu -> Malay
+
+  endings
+    day   3.3  capitulation  Benguet to Tayabas
+    day  13.0  struck_off    Marudu to Malay
+
+  treaties signed: 14
+     13  A trade pact.
+      1  A cargo of rubber.
+  offers put to the player: 15
+
+  how it finished
+  realm        isl  +/-  hulls  +/-  divs  +/-  credits  wars / pacts
+  Malay         13   +5      7   -8    13   -1     3558  0 / 5
+  Tayabas       10   +3      6   -8    16   +4       38  1 / 2
+  Blue           5   +0     13   +0    10   +0     8793  1 / 0
+  Red            5   +0      5   -7    11   +0     1750  2 / 2
+  Kelabit        3   +0     10   -1    13   +6     1706  2 / 1
+  Calayan        3   +0      5   -6    25  +18       84  2 / 1
+  Kelantan       2   +0      9   +0    18  +12     1097  0 / 1
+  Benguet        1   -3      5   -5     9   +1      108  0 / 2
+  Kenyah         1   +0      8   +0    15  +11        8  0 / 1
+  Ponorogo       1   +0      9   +0    15  +11      512  0 / 1
+  Abra           1   +0      9   +0    17  +11      466  0 / 1
+  Banyumas       1   +0      7   +0     9   +4       19  0 / 1
+  Marudu         -   -5                                  struck off
+  losses: 95 ships, 79 divisions
+
+==============================================================================
+CAMPAIGN  seed 3   20 days   51m18s
+==============================================================================
+
+  the powers, as dealt
+  realm       isl  navy          army         hulls  divs     men
+  Malay         8  Battle fleet  Line            14    16   43200
+  Tayabas       7  Battle fleet  Gunnery         13    11   29100
+  Blue          5  Expeditionary Mechanised      11     9   24600
+  Red           5  Cruiser navy  Line            14    12   33300
+  Marudu        5  Cruiser navy  Line            12    12   32100
+  Benguet       4  Expeditionary Line            11     9   25200
+  Kelabit       3  Flotilla      Mechanised      11     6   16800
+  Calayan       3  Battle fleet  Line            10     8   22500
+  Kelantan      2  Battle fleet  Amphibious       9     5   14400
+  Kenyah        1  Battle fleet  Mechanised       8     4   11100
+  Ponorogo      1  Cruiser navy  Amphibious       9     4   11700
+  Abra          1  Expeditionary Mechanised       7     5   14100
+  Banyumas      1  Flotilla      Amphibious      10     4   11700
+
+  wars: 7
+    day   0.6  Calayan v Malay      still running   -> no ground changed hands
+    day   0.7  Benguet v Kelabit    5.4 days        -> no ground changed hands
+    day   0.9  Calayan v Red        still running   -> no ground changed hands
+    day   1.3  Malay v Marudu     still running   -> 2 settlements changed hands
+    day   3.8  Benguet v Tayabas    2.2 days        -> 2 settlements changed hands
+    day   8.2  Kelabit v Malay      still running   -> 2 settlements changed hands
+    day  10.7  Red v Tayabas    still running   -> no ground changed hands
+
+  ground that changed hands
+    Bima               Malay -> Marudu
+    Ketapang           Malay -> Marudu
+    Sangkulirang       Benguet -> Tayabas
+    Bobong             Malay -> Kelabit
+    Poso               Malay -> Kelabit
+    Takalar            Benguet -> Tayabas
+
+  endings
+    day   6.1  capitulation  Benguet to Tayabas
+
+  treaties signed: 16
+     10  A trade pact.
+      3  Common cause against a common enemy.
+      2  A cargo of wheat.
+      1  A cargo of rubber.
+  offers put to the player: 16
+
+  how it finished
+  realm        isl  +/-  hulls  +/-  divs  +/-  credits  wars / pacts
+  Tayabas        9   +2     13   +0    20   +9     1990  1 / 2
+  Marudu         7   +2      6   -6    13   +1      106  1 / 3
+  Blue           5   +0     11   +0     9   +0     8001  1 / 0
+  Red            5   +0      3  -11    22  +10        1  3 / 2
+  Kelabit        5   +2      7   -4    24  +18     2052  1 / 3
+  Malay          4   -4      5   -9     5  -11       47  3 / 3
+  Calayan        3   +0      0  -10     6   -2      461  2 / 2
+  Benguet        2   -2      2   -9     6   -3      436  0 / 1
+  Kelantan       2   +0     10   +1    17  +12      509  0 / 1
+  Kenyah         1   +0      8   +0     8   +4       88  0 / 0
+  Ponorogo       1   +0      9   +0    18  +14      581  0 / 1
+  Abra           1   +0      7   +0    17  +12      511  0 / 1
+  Banyumas       1   +0     10   +0     9   +5       65  0 / 1
+  losses: 109 ships, 94 divisions
+
+==============================================================================
+CAMPAIGN  seed 4   20 days   182m32s
+==============================================================================
+
+  the powers, as dealt
+  realm       isl  navy          army         hulls  divs     men
+  Malay         8  Expeditionary Mechanised      13    14   36900
+  Tayabas       7  Cruiser navy  Amphibious      14    12   31800
+  Blue          5  Battle fleet  Amphibious      11    10   27000
+  Red           5  Battle fleet  Mechanised      13    11   30300
+  Marudu        5  Expeditionary Gunnery         11    10   27000
+  Benguet       4  Flotilla      Gunnery         11     8   21300
+  Kelabit       3  Cruiser navy  Line             9     7   19500
+  Calayan       3  Flotilla      Line            11     6   17700
+  Kelantan      2  Flotilla      Line            10     6   16500
+  Kenyah        1  Cruiser navy  Line            10     5   15000
+  Ponorogo      1  Battle fleet  Amphibious       9     5   14700
+  Abra          1  Cruiser navy  Line            10     5   13800
+  Banyumas      1  Cruiser navy  Amphibious      10     5   13500
+
+  wars: 7
+    day   0.6  Benguet v Kelabit    2.2 days        -> no ground changed hands
+    day   0.8  Benguet v Tayabas    2.0 days        -> 4 settlements changed hands
+    day   0.9  Calayan v Malay      9.4 days        -> 3 settlements changed hands
+    day   0.9  Calayan v Red        9.4 days        -> no ground changed hands
+    day   1.1  Malay v Marudu     6.8 days        -> 5 settlements changed hands
+    day   3.0  Kelabit v Tayabas    still running   -> no ground changed hands
+    day   9.5  Malay v Red        still running   -> no ground changed hands
+
+  ground that changed hands
+    Cebu               Calayan -> Malay
+    Bima               Marudu -> Malay
+    Sumbawa            Calayan -> Malay
+    Maba               Calayan -> Malay
+    Fakfak             Marudu -> Malay
+    Weda               Benguet -> Tayabas
+    Biak               Benguet -> Tayabas
+    Kabau              Benguet -> Tayabas
+    Galela             Marudu -> Malay
+    Poso               Marudu -> Malay
+    Siargao Bar        Benguet -> Tayabas
+    Takalar            Marudu -> Malay
+
+  endings
+    day   2.8  struck_off    Benguet to Tayabas
+    day   7.9  struck_off    Marudu to Malay
+    day  10.3  struck_off    Calayan to Malay
+
+  treaties signed: 14
+     14  A trade pact.
+  offers put to the player: 10
+
+  how it finished
+  realm        isl  +/-  hulls  +/-  divs  +/-  credits  wars / pacts
+  Malay         16   +8      4   -9    17   +3      425  1 / 2
+  Tayabas       11   +4     11   -3    30  +18     2081  1 / 4
+  Blue           5   +0     11   +0    10   +0     8450  1 / 0
+  Red            5   +0      3  -10    39  +28      991  2 / 2
+  Kelabit        3   +0      2   -7    13   +6     2774  1 / 1
+  Kelantan       2   +0     10   +0    17  +11     4008  0 / 1
+  Kenyah         1   +0     10   +0    16  +11      132  0 / 1
+  Ponorogo       1   +0      9   +0    16  +11      270  0 / 1
+  Abra           1   +0     10   +0    16  +11      364  0 / 1
+  Banyumas       1   +0     10   +0     9   +4      138  0 / 1
+  Marudu         -   -5                                  struck off
+  Benguet        -   -4                                  struck off
+  Calayan        -   -3                                  struck off
+  losses: 99 ships, 51 divisions
+
+==============================================================================
+CAMPAIGN  seed 5   20 days   53m05s
+==============================================================================
+
+  the powers, as dealt
+  realm       isl  navy          army         hulls  divs     men
+  Malay         8  Expeditionary Line            15    15   40800
+  Tayabas       7  Expeditionary Gunnery         14    12   32100
+  Blue          5  Expeditionary Amphibious      12    10   26100
+  Red           5  Expeditionary Amphibious      13    10   27300
+  Marudu        5  Expeditionary Mechanised      12     8   21600
+  Benguet       4  Flotilla      Mechanised      12     8   21600
+  Kelabit       3  Expeditionary Amphibious       9     8   22200
+  Calayan       3  Expeditionary Mechanised      11     6   16800
+  Kelantan      2  Cruiser navy  Amphibious      10     5   14700
+  Kenyah        1  Battle fleet  Mechanised       9     5   13800
+  Ponorogo      1  Expeditionary Mechanised       9     5   13800
+  Abra          1  Battle fleet  Mechanised       8     4   11100
+  Banyumas      1  Battle fleet  Gunnery          9     4   10800
+
+  wars: 8
+    day   0.7  Benguet v Kelabit    4.7 days        -> no ground changed hands
+    day   1.1  Calayan v Malay      8.9 days        -> no ground changed hands
+    day   1.2  Calayan v Red        still running   -> no ground changed hands
+    day   1.6  Malay v Marudu     8.4 days        -> 8 settlements changed hands
+    day   2.1  Benguet v Tayabas    3.3 days        -> 2 settlements changed hands
+    day   6.0  Kelabit v Kelantan   still running   -> no ground changed hands
+    day   8.0  Red v Tayabas    still running   -> no ground changed hands
+    day  14.0  Kelantan v Red        still running   -> no ground changed hands
+
+  ground that changed hands
+    Dumaguete          Malay -> Marudu
+    Bima               Malay -> Marudu
+    Ketapang           Malay -> Marudu
+    Sangkulirang       Benguet -> Tayabas
+    Korido             Malay -> Marudu
+    Ransiki            Malay -> Marudu
+    Bobong             Malay -> Marudu
+    Poso               Malay -> Marudu
+    Masamba            Malay -> Marudu
+    Takalar            Benguet -> Tayabas
+
+  endings
+    day   5.4  capitulation  Benguet to Tayabas
+    day  10.0  struck_off    Malay to Marudu
+
+  treaties signed: 19
+     14  A trade pact.
+      4  Common cause against a common enemy.
+      1  A cargo of rubber.
+  offers put to the player: 14
+
+  how it finished
+  realm        isl  +/-  hulls  +/-  divs  +/-  credits  wars / pacts
+  Marudu        13   +8      6   -6    29  +21      282  0 / 5
+  Tayabas        9   +2     11   -3    21   +9     1576  1 / 3
+  Blue           5   +0     12   +0    10   +0     8205  1 / 0
+  Red            5   +0      4   -9    19   +9     -651  4 / 2
+  Kelabit        3   +0      3   -6    22  +14      992  1 / 3
+  Calayan        3   +0      1  -10     3   -3      236  1 / 3
+  Benguet        2   -2      9   -3    12   +4      254  0 / 1
+  Kelantan       2   +0      3   -7    13   +8      599  2 / 1
+  Kenyah         1   +0      9   +0     9   +4       88  0 / 1
+  Ponorogo       1   +0      9   +0    19  +14      643  0 / 1
+  Abra           1   +0      8   +0    16  +12      837  0 / 1
+  Banyumas       1   +0      9   +0     8   +4      150  0 / 1
+  Malay          -   -8                                  struck off
+  losses: 136 ships, 75 divisions
+
+==============================================================================
+CAMPAIGN  seed 6   20 days   201m34s
+==============================================================================
+
+  the powers, as dealt
+  realm       isl  navy          army         hulls  divs     men
+  Malay         8  Battle fleet  Gunnery         15    15   38700
+  Tayabas       7  Expeditionary Gunnery         14    13   33900
+  Blue          5  Flotilla      Line            12    10   27300
+  Red           5  Expeditionary Amphibious      13     9   24900
+  Marudu        5  Battle fleet  Line            10    10   28500
+  Benguet       4  Flotilla      Mechanised      11    10   26400
+  Kelabit       3  Cruiser navy  Amphibious      11     6   17400
+  Calayan       3  Cruiser navy  Gunnery         12     9   24000
+  Kelantan      2  Cruiser navy  Gunnery          9     4   10800
+  Kenyah        1  Battle fleet  Line             9     4   12000
+  Ponorogo      1  Expeditionary Line             8     4   12000
+  Abra          1  Flotilla      Mechanised       9     6   16800
+  Banyumas      1  Expeditionary Gunnery          9     4   10800
+
+  wars: 6
+    day   0.9  Benguet v Kelabit    still running   -> 1 settlements changed hands
+    day   0.9  Benguet v Tayabas    still running   -> 1 settlements changed hands
+    day   1.1  Malay v Marudu     7.0 days        -> 3 settlements changed hands
+    day   1.1  Calayan v Red        still running   -> no ground changed hands
+    day   1.4  Calayan v Kelabit    still running   -> no ground changed hands
+    day  16.8  Calayan v Malay      still running   -> no ground changed hands
+
+  ground that changed hands
+    Bima               Marudu -> Malay
+    Kabau              Benguet -> Kelabit
+    Poso               Marudu -> Malay
+    Siargao Bar        Benguet -> Tayabas
+    Takalar            Marudu -> Malay
+
+  endings
+    day   8.1  capitulation  Marudu to Malay
+
+  treaties signed: 16
+     13  A trade pact.
+      1  Common cause against a common enemy.
+      1  A cargo of rubber.
+      1  A cargo of rice.
+  offers put to the player: 9
+
+  how it finished
+  realm        isl  +/-  hulls  +/-  divs  +/-  credits  wars / pacts
+  Malay         11   +3     16   +1    18   +3     1256  1 / 3
+  Tayabas        8   +1     12   -2    33  +20      468  1 / 3
+  Blue           5   +0     12   +0    10   +0     8165  1 / 0
+  Red            5   +0      9   -4    22  +13     1594  2 / 3
+  Kelabit        4   +1     11   +0    17  +11     1176  2 / 2
+  Calayan        3   +0      5   -7    14   +5      102  3 / 0
+  Marudu         2   -3      1   -9     1   -9      480  0 / 2
+  Benguet        2   -2      0  -11     0  -10    -1190  2 / 2
+  Kelantan       2   +0      9   +0    15  +11      956  0 / 1
+  Kenyah         1   +0      9   +0    15  +11      173  0 / 1
+  Ponorogo       1   +0      8   +0    16  +12      437  0 / 1
+  Abra           1   +0      9   +0    13   +7       98  0 / 1
+  Banyumas       1   +0      9   +0     9   +5       76  0 / 1
+  losses: 112 ships, 55 divisions
+
+==============================================================================
+CAMPAIGN  seed 7   20 days   59m56s
+==============================================================================
+
+  the powers, as dealt
+  realm       isl  navy          army         hulls  divs     men
+  Malay         8  Battle fleet  Amphibious      13    14   36600
+  Tayabas       7  Expeditionary Gunnery         13    11   29400
+  Blue          5  Flotilla      Line            14    11   29100
+  Red           5  Flotilla      Line            13     9   25200
+  Marudu        5  Flotilla      Gunnery         12    11   29100
+  Benguet       4  Flotilla      Mechanised      10     8   21600
+  Kelabit       3  Expeditionary Line            10     8   22500
+  Calayan       3  Expeditionary Mechanised      11     6   16800
+  Kelantan      2  Battle fleet  Amphibious       8     6   17400
+  Kenyah        1  Flotilla      Amphibious       9     5   14700
+  Ponorogo      1  Battle fleet  Line             9     4   12000
+  Abra          1  Flotilla      Amphibious       9     4   11700
+  Banyumas      1  Battle fleet  Line             9     4   12000
+
+  wars: 9
+    day   0.7  Benguet v Kelabit    4.3 days        -> no ground changed hands
+    day   1.2  Calayan v Red        still running   -> no ground changed hands
+    day   1.3  Calayan v Malay      5.4 days        -> no ground changed hands
+    day   1.4  Malay v Marudu     5.3 days        -> 6 settlements changed hands
+    day   1.4  Benguet v Tayabas    3.6 days        -> 2 settlements changed hands
+    day   7.0  Kelabit v Malay      still running   -> no ground changed hands
+    day   9.2  Kelantan v Malay      still running   -> no ground changed hands
+    day  11.8  Calayan v Kelabit    still running   -> no ground changed hands
+    day  12.0  Kelabit v Marudu     still running   -> no ground changed hands
+
+  ground that changed hands
+    Dumaguete          Malay -> Marudu
+    Bima               Malay -> Marudu
+    Ketapang           Malay -> Marudu
+    Sangkulirang       Benguet -> Tayabas
+    Bobong             Malay -> Marudu
+    Poso               Malay -> Marudu
+    Masamba            Malay -> Marudu
+    Takalar            Benguet -> Tayabas
+
+  endings
+    day   5.0  capitulation  Benguet to Tayabas
+    day   6.7  capitulation  Malay to Marudu
+
+  treaties signed: 15
+     13  A trade pact.
+      1  Common cause against a common enemy.
+      1  A cargo of wheat.
+  offers put to the player: 9
+
+  how it finished
+  realm        isl  +/-  hulls  +/-  divs  +/-  credits  wars / pacts
+  Marudu        11   +6      8   -4    35  +24       84  1 / 3
+  Tayabas        9   +2     14   +1    17   +6     4733  0 / 3
+  Blue           5   +0     14   +0    11   +0     7763  1 / 0
+  Red            5   +0      6   -7    21  +12     1349  2 / 2
+  Kelabit        3   +0      4   -6    18  +10     2803  3 / 2
+  Calayan        3   +0      7   -4     4   -2     1727  2 / 2
+  Malay          2   -6      4   -9     4  -10      612  2 / 3
+  Benguet        2   -2      9   -1    12   +4      578  0 / 2
+  Kelantan       2   +0      9   +1    17  +11      325  1 / 1
+  Kenyah         1   +0      9   +0    10   +5       57  0 / 1
+  Ponorogo       1   +0      9   +0    17  +13      718  0 / 1
+  Abra           1   +0      9   +0    16  +12      858  0 / 1
+  Banyumas       1   +0      9   +0     9   +5      122  0 / 1
+  losses: 89 ships, 73 divisions
+
+==============================================================================
+CAMPAIGN  seed 8   20 days   196m56s
+==============================================================================
+
+  the powers, as dealt
+  realm       isl  navy          army         hulls  divs     men
+  Malay         8  Expeditionary Mechanised      13    16   42000
+  Tayabas       7  Cruiser navy  Line            15    12   33300
+  Blue          5  Cruiser navy  Gunnery         12     9   24300
+  Red           5  Battle fleet  Line            10     9   25200
+  Marudu        5  Cruiser navy  Line            12    11   30000
+  Benguet       4  Expeditionary Amphibious      11     7   19200
+  Kelabit       3  Cruiser navy  Amphibious       9     8   22200
+  Calayan       3  Expeditionary Line            10     6   17700
+  Kelantan      2  Cruiser navy  Line             9     7   19500
+  Kenyah        1  Cruiser navy  Line            10     5   13800
+  Ponorogo      1  Battle fleet  Mechanised       7     4   11100
+  Abra          1  Expeditionary Mechanised       7     4   11100
+  Banyumas      1  Expeditionary Mechanised       9     4   11100
+
+  wars: 10
+    day   0.6  Benguet v Kelabit    3.7 days        -> no ground changed hands
+    day   0.9  Calayan v Malay      5.5 days        -> no ground changed hands
+    day   0.9  Benguet v Tayabas    3.4 days        -> 3 settlements changed hands
+    day   1.0  Malay v Marudu     7.5 days        -> 5 settlements changed hands
+    day   1.4  Calayan v Red        5.1 days        -> 3 settlements changed hands
+    day   1.4  Calayan v Kelabit    5.0 days        -> no ground changed hands
+    day   5.5  Kelabit v Tayabas    still running   -> no ground changed hands
+    day   7.8  Kelabit v Red        still running   -> no ground changed hands
+    day  12.7  Marudu v Red        still running   -> no ground changed hands
+    day  17.5  Red v Tayabas    still running   -> no ground changed hands
+
+  ground that changed hands
+    Cebu               Calayan -> Red
+    Ketapang           Malay -> Marudu
+    Sumbawa            Calayan -> Red
+    Maba               Calayan -> Red
+    Aranday            Malay -> Marudu
+    Weda               Benguet -> Tayabas
+    Biak               Benguet -> Tayabas
+    Ransiki            Malay -> Marudu
+    Siargao Bar        Benguet -> Tayabas
+    Masamba            Malay -> Marudu
+    Bantaeng           Malay -> Marudu
+
+  endings
+    day   4.4  capitulation  Benguet to Tayabas
+    day   6.4  struck_off    Calayan to Red
+    day   8.5  capitulation  Malay to Marudu
+
+  treaties signed: 17
+     12  A trade pact.
+      4  Common cause against a common enemy.
+      1  A cargo of rubber.
+  offers put to the player: 14
+
+  how it finished
+  realm        isl  +/-  hulls  +/-  divs  +/-  credits  wars / pacts
+  Marudu        10   +5     10   -2    24  +13     1459  1 / 2
+  Tayabas       10   +3      9   -6    21   +9      287  2 / 3
+  Red            8   +3      9   -1    19  +10      997  4 / 2
+  Blue           5   +0     11   -1     9   +0     8893  1 / 0
+  Malay          3   -5      1  -12     3  -13      470  0 / 4
+  Kelabit        3   +0      4   -5     8   +0     1014  2 / 2
+  Kelantan       2   +0     10   +1    19  +12      429  0 / 1
+  Benguet        1   -3      6   -5     9   +2       40  0 / 2
+  Kenyah         1   +0     10   +0    16  +11      136  0 / 1
+  Ponorogo       1   +0      7   +0    16  +12      507  0 / 1
+  Abra           1   +0      7   +0    15  +11      524  0 / 1
+  Banyumas       1   +0      9   +0     8   +4       88  0 / 1
+  Calayan        -   -3                                  struck off
+  losses: 100 ships, 93 divisions
+
+==============================================================================
+CAMPAIGN  seed 9   20 days   57m44s
+==============================================================================
+
+  the powers, as dealt
+  realm       isl  navy          army         hulls  divs     men
+  Malay         8  Battle fleet  Gunnery         15    15   39900
+  Tayabas       7  Flotilla      Gunnery         14    11   28200
+  Blue          5  Cruiser navy  Gunnery         13    11   29400
+  Red           5  Expeditionary Amphibious      11    10   27900
+  Marudu        5  Battle fleet  Amphibious      11    11   30000
+  Benguet       4  Flotilla      Amphibious      11     8   21000
+  Kelabit       3  Battle fleet  Gunnery          9     7   18300
+  Calayan       3  Cruiser navy  Amphibious      11     7   19200
+  Kelantan      2  Flotilla      Gunnery          8     5   13500
+  Kenyah        1  Battle fleet  Line             9     6   17700
+  Ponorogo      1  Cruiser navy  Line             9     5   15000
+  Abra          1  Battle fleet  Amphibious       8     5   14700
+  Banyumas      1  Flotilla      Gunnery          9     4   10800
+
+  wars: 8
+    day   1.1  Calayan v Malay      3.0 days        -> 1 settlements changed hands
+    day   1.3  Malay v Marudu     2.8 days        -> 4 settlements changed hands
+    day   1.3  Calayan v Red        still running   -> no ground changed hands
+    day   1.3  Benguet v Tayabas    still running   -> no ground changed hands
+    day   1.5  Benguet v Kelabit    still running   -> 2 settlements changed hands
+    day   6.0  Kelantan v Malay      still running   -> no ground changed hands
+    day   9.7  Kelantan v Marudu     still running   -> no ground changed hands
+    day  10.0  Kelabit v Marudu     still running   -> no ground changed hands
+
+  ground that changed hands
+    Dumaguete          Malay -> Marudu
+    Bima               Malay -> Marudu
+    Ketapang           Malay -> Marudu
+    Biak               Benguet -> Kelabit
+    Kabau              Benguet -> Kelabit
+    Poso               Malay -> Calayan
+    Masamba            Malay -> Marudu
+
+  endings
+    day   4.0  capitulation  Malay to Marudu
+
+  treaties signed: 15
+     11  A trade pact.
+      4  Common cause against a common enemy.
+  offers put to the player: 13
+
+  how it finished
+  realm        isl  +/-  hulls  +/-  divs  +/-  credits  wars / pacts
+  Marudu         9   +4      4   -7    41  +30      180  2 / 3
+  Tayabas        7   +0     20   +6    19   +8     2416  1 / 3
+  Blue           5   +0     13   +0    11   +0     8383  1 / 0
+  Red            5   +0      5   -6    29  +19      286  2 / 2
+  Kelabit        5   +2     10   +1    28  +21     1196  2 / 3
+  Calayan        4   +1      8   -3    17  +10     1371  1 / 2
+  Malay          3   -5      4  -11    22   +7      -90  1 / 3
+  Benguet        2   -2      0  -11     0   -8       30  2 / 1
+  Kelantan       2   +0      3   -5     6   +1      119  2 / 2
+  Kenyah         1   +0      9   +0    10   +4      134  0 / 1
+  Ponorogo       1   +0      9   +0    16  +11      589  0 / 1
+  Abra           1   +0      8   +0    16  +11      500  0 / 0
+  Banyumas       1   +0      9   +0     8   +4      150  0 / 1
+  losses: 98 ships, 38 divisions
+
+==============================================================================
+CAMPAIGN  seed 10   20 days   200m26s
+==============================================================================
+
+  the powers, as dealt
+  realm       isl  navy          army         hulls  divs     men
+  Malay         8  Expeditionary Gunnery         14    16   41700
+  Tayabas       7  Flotilla      Gunnery         14    11   29400
+  Blue          5  Battle fleet  Amphibious      12    10   27300
+  Red           5  Cruiser navy  Mechanised      13     9   23400
+  Marudu        5  Battle fleet  Amphibious      12    11   30000
+  Benguet       4  Cruiser navy  Line            12     9   24300
+  Kelabit       3  Flotilla      Gunnery         11     7   19500
+  Calayan       3  Expeditionary Gunnery         10     8   21300
+  Kelantan      2  Flotilla      Mechanised       8     5   12900
+  Kenyah        1  Cruiser navy  Amphibious       8     4   11700
+  Ponorogo      1  Expeditionary Mechanised       8     5   12900
+  Abra          1  Expeditionary Gunnery          9     5   13800
+  Banyumas      1  Cruiser navy  Gunnery          8     4   10800
+
+  wars: 9
+    day   0.6  Benguet v Kelabit    1.9 days        -> no ground changed hands
+    day   0.9  Benguet v Tayabas    1.6 days        -> 3 settlements changed hands
+    day   1.0  Calayan v Red        still running   -> 1 settlements changed hands
+    day   1.0  Malay v Marudu     10.9 days       -> 8 settlements changed hands
+    day   1.1  Calayan v Kelabit    12.2 days       -> no ground changed hands
+    day   4.2  Kelabit v Tayabas    9.1 days        -> 1 settlements changed hands
+    day  12.7  Calayan v Marudu     still running   -> 1 settlements changed hands
+    day  13.9  Marudu v Tayabas    still running   -> no ground changed hands
+    day  13.9  Marudu v Red        still running   -> no ground changed hands
+
+  ground that changed hands
+    Dumaguete          Malay -> Marudu
+    Miri               Kelabit -> Tayabas
+    Cebu               Calayan -> Red
+    Ketapang           Malay -> Marudu
+    Maba               Calayan -> Marudu
+    Aranday            Malay -> Marudu
+    Weda               Benguet -> Tayabas
+    Biak               Benguet -> Tayabas
+    Korido             Malay -> Marudu
+    Ransiki            Malay -> Marudu
+    Wasile             Malay -> Marudu
+    Siargao Bar        Benguet -> Tayabas
+    Masamba            Malay -> Marudu
+    Bantaeng           Malay -> Marudu
+
+  endings
+    day   2.5  capitulation  Benguet to Tayabas
+    day  12.0  struck_off    Malay to Marudu
+    day  13.3  capitulation  Kelabit to Tayabas
+
+  treaties signed: 16
+     13  A trade pact.
+      2  A cargo of rubber.
+      1  Common cause against a common enemy.
+  offers put to the player: 15
+
+  how it finished
+  realm        isl  +/-  hulls  +/-  divs  +/-  credits  wars / pacts
+  Marudu        14   +9      7   -5    24  +13      674  3 / 1
+  Tayabas       11   +4     13   -1    44  +33     1324  1 / 2
+  Red            6   +1      7   -6    28  +19       88  3 / 2
+  Blue           5   +0     12   +0    10   +0     8355  1 / 0
+  Kelantan       2   +0      8   +0    16  +11     1504  0 / 1
+  Kelabit        2   -1      0  -11     3   -4      371  0 / 1
+  Benguet        1   -3      5   -7    15   +6       15  0 / 1
+  Calayan        1   -2      0  -10     0   -8     1938  2 / 0
+  Kenyah         1   +0      8   +0    16  +12      151  0 / 1
+  Ponorogo       1   +0      8   +0    17  +12      347  0 / 1
+  Abra           1   +0      9   +0    16  +11      558  0 / 1
+  Banyumas       1   +0      8   +0     9   +5       95  0 / 1
+  Malay          -   -8                                  struck off
+  losses: 102 ships, 77 divisions
+
+==============================================================================
+ACROSS ALL CAMPAIGNS
+==============================================================================
+  wars declared          75 (7.5 a campaign)
+  wars that took ground  30 of 75 (40%)
+  settlements taken      95 (9.5 a campaign)
+  campaigns with any conquest at all   10/10
+  realms struck off      9
+
+  who takes ground
+    Marudu      took  41   lost  13   (opens on 5)
+    Tayabas     took  23   lost   0   (opens on 7)
+    Malay       took  16   lost  43   (opens on 8)
+    Red         took   7   lost   0   (opens on 5)
+    Kelabit     took   7   lost   1   (opens on 3)
+    Calayan     took   1   lost  11   (opens on 3)
+    Benguet     took   0   lost  27   (opens on 4)
+
+  the small powers
+    Kelantan    survived 10/10, grew in 0, lost ground in 0
+    Kenyah      survived 10/10, grew in 0, lost ground in 0
+    Ponorogo    survived 10/10, grew in 0, lost ground in 0
+    Abra        survived 10/10, grew in 0, lost ground in 0
+    Banyumas    survived 10/10, grew in 0, lost ground in 0
+
+  does character tell?
+    Battle fleet    31 realms, average ground +0.35
+    Cruiser navy    29 realms, average ground +0.55
+    Expeditionary   37 realms, average ground -0.32
+    Flotilla        33 realms, average ground -0.45
+
+  growth, with no establishment to stop it
+    warships  134 -> 97
+    divisions 103 -> 187
+    merchants 28 -> 44
+    campaign  125.2 minutes
