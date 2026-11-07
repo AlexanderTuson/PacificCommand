@@ -180,6 +180,8 @@
 
 **New-map positional fact only:** This **Brazil / Mongolia-labeled** realm borders the **northern strait** across from the Vietnamese–Mexican realm, while a separate **southern strait** separates Vietnamese–Mexican from Cham–Melanesian. The Cham kings have historically sought influence or military positions farther north to keep ships from simply avoiding their southern tolls, but **no actual modern Cham possession or concrete prior conquest on the Brazilian–Mongolian shore is established**. The nation's larger identity remains to be discussed.
 
+**Northern incursions (from the Viet–Mayan description):** The user now specifies that **Brazilian–Mongolian powers have made incursions across the northern strait into the extremely flat, densely forested Vietnamese–Mexican realm**. The purpose, frequency, military success and whether those incursions were made by the current kingdom or predecessor regimes are not yet decided. Do not assume this defines Brazilian–Mongolian national character until its own dedicated discussion.
+
 **Overall cultural influence:** Not specified.
 
 **Domain-specific influences:** Not specified.
@@ -808,6 +810,8 @@ National name; state name versus ancestral homeland name; **name and lineage of 
 - **Mexican–Vietnamese / Balinese–Vietnamese–Mexican (Ponorogo C):** Cham's **main multigenerational historical enemy** across the southern strait; many wars, repeated Cham control of the far shore and past colonies there, **all lost in the present period**. The neighbor is tentatively imagined as a sparsely settled, thick-jungle and hard-to-govern territory. The northern strait on its other coast creates an alternative potential trade route. Full detail is deferred.
 - **Ternate–Thai (Apayao B):** The user envisions this nearby kingdom as a **somewhat isolated survivor**, a relatively small distinctive country whose historical survival has **not yet been explained**. It is not automatically a Cham vassal or former province.
 
+**Southern rival's environment (further established):** Cham's Viet–Mexican neighbor is **dead flat, extraordinarily densely jungled, sparsely settled, predominantly rural yet has towns, roads, a contemporary navy and a unifying monarchy with rebellious minor lords**. This makes cross-strait colonial occupations and ventures into the inland forest a different kind of strategic challenge from taxing merchant shipping. Its northern coast has also experienced Brazilian–Mongolian incursions. No specific Cham campaign is implied.
+
 #### Politics and dynastic story potential — assistant proposals
 
 - **Hereditary strait monarchy:** The crown could trace its legitimacy to the **chiefly dynasty that first unified the two or three key harbors and made toll collection systematic**. This gives the kingdom a different kind of royal prestige from a vast agricultural empire or a voyaging ancestral homeland.
@@ -940,31 +944,52 @@ Proper realm name; title and ruling house; balance between coastal and inland el
 
 **User's description:** Not yet provided.
 
-### 10C — The Mandarin Court
+### 10C — Vietnamese–Mexican Jungle Kingdom (formerly The Mandarin Court)
 
-**Reference inspirations (not weighted):** Balinese; Vietnamese; Mexican
+**Development status:** The country marked **Viet / Mexico** on the hand-drawn map; legacy reference **Ponorogo C**, whose source set is **Balinese / Vietnamese / Mexican**. **No final country name or monarch is chosen.** The older \`PERSONAS.md\` scholarly-prince/examination-court biography and title *The Mandarin Court* are legacy drafts, not binding on the user's new concept. The user does **not** wish to develop the court or detailed politics further yet; preserve the major identity and geography without inventing a complete national history.
 
-**Important new-map geography:** The **Vietnamese–Mexican**-labeled realm lies **across a narrow, commercially critical strait** from the **Cham–Melanesian (Banyumas C) kingdom** at the tip of the continent. The Cham monarchy has historically enriched itself by taxing and enforcing passage through the waterway. The opposing state's responses to tolls, its own right to tax, the precise coast and islands, and its economic strength have not been established. Its older Balinese reference remains part of the original triple inspiration; do not make the country's entire character from this single strait relationship.
+#### Cultural and environmental character — user's vision
 
-**Limited further geography/history (for later dedicated discussion):** The Vietnamese–Mexican realm occupies land **between two straits**: a **southern strait facing Cham–Melanesian** and a **northern strait facing the Brazilian–Mongolian (Tayabas C) realm**. Its territory is tentatively imagined as **very densely jungled, sparsely settled, remote, extremely difficult to conquer/hold, and less politically coordinated/centralized than Cham**. The user invoked Vietnamese and Maya jungle imagery as environmental inspiration. Cham has fought this realm **fiercely across many generations**, formerly **occupied and colonized the southern opposite shore**, and **has since lost those possessions**. Cham nevertheless continues to enforce commercial tolls from its own bank and has tried to influence the northern route. **Do not invent Vietnamese–Mexican dynastic history, government, social hierarchy or historical victories yet; the user intends a later dedicated realm discussion.**
+- **Dominant visual and cultural inspiration:** **Rural Vietnam combined with a Maya / Yucatán Peninsula-like tropical landscape and cultural atmosphere**. The user described it as feeling distinctly **"Viet-Mayan"**: a **strange, singularly evocative** country unlike any other on the map. The legacy **Mexican** cultural label is being expressed here specifically through a **Maya-like inspiration**, rather than an assumption that the country must adopt modern Mexico's urban or political institutions. Exact language, religion, clothing and architecture remain unchosen.
+- **Balinese component:** Present in the original roster as the third reference (**Balinese–Vietnamese–Mexican**); the user has not assigned a definite visible role to it in this particular description. Do not give it equal weight without discussion.
+- **Jungle:** The territory is **extraordinarily, overwhelmingly densely forested**—a tropical jungle of exceptional thickness. The user repeated that even visitors who can travel between cities generally **avoid going deep into the vegetation or wandering far from roads and settlements**.
+- **Relief:** **Extremely flat, almost completely level**, explicitly compared with the **Yucatán Peninsula**. This is important: the kingdom should not be depicted as high mountains and jungle cliffs. Its flatness, immensity of vegetation, and difficult surface movement should be clear visual and geographic anchors.
+- **Plausible geological explanation (assistant suggestion, not fixed):** An ancient **low-elevation carbonate/limestone platform**, perhaps formed in former shallow marine conditions, could account for the flat topography while supporting tropical forests, karst cavities, sinkholes and unusual drainage. This is only one explanation and **must not be treated as established geology** before the map's rivers and lithology are planned.
 
-**Overall cultural influence:** Not specified.
+#### Settlement and a modern civilization with inaccessible interiors
 
-**Domain-specific influences:** Not specified.
+- **Predominantly rural and thinly settled:** The user imagines **scattered villages, small towns, farming communities and limited urban centers**, with substantial jungle between them. Compared with the concentrated maritime-commercial or agricultural institutions of neighboring states, much of the territory has **low settlement density** and patchy state administration.
+- **Real modern infrastructure:** This is **not an ancient lost world, a civilization frozen in time, or a technologically backward people**. It has **modern functioning cities, roads, organized military forces and a navy** within the game's normal setting. Ships connect it to the neighboring seas and its government exists in the same modern political environment as the other realms.
+- **Very uneven accessibility:** Travelers can enter recognized towns, cities and ports and follow established roads, but **large stretches of jungle remain rarely visited by outsiders**. Even people from other parts of the same kingdom may not know the remote interior well. **Communities do live deep in the forest**; it is not an empty or uninhabited jungle.
+- **Regional obscurity:** People in neighboring states know the kingdom exists and can reach its political centers, but details of some remote communities, local territorial authorities and woodland routes may be **poorly understood by external observers**. It is **geographically and politically mysterious in places**, without violating the world premise that the kingdoms know one another and have maritime contact.
 
-**Government and succession:** Not specified.
+#### Monarchy and complicated authority
 
-**Language, religion, and social customs:** Not specified.
+- **A nominally or substantially unified crown:** The user envisions **one powerful kingdom or monarchy that has brought much of the territory together**. Yet its ability to exercise direct, consistent authority through the enormous forest is **uneven**. The crown is not a mere rumor, but it does not necessarily govern every village through a tightly standardized bureaucracy.
+- **Lesser lords and divided local power:** **Regional or minor lords, scattered local royal houses and rebellious communities** remain important. There are places and lesser polities that seem to **"disappear off into the jungle"**—they may evade supervision, preserve very old customary authority, or resist the central monarch. The user wants **politically complicated ties between the king and minor lords**.
+- **Not fully defined:** Whether the lesser territories are **vassal states, hereditary chiefdoms, formerly independent microkingdoms, provincial noble estates, or rebellious frontier lords** has not been decided. Likewise, the king's legal supremacy, tax collection, army recruitment, local inheritance, and council structure should not yet be over-specified.
+- **Distinctive political problem:** A single ruler may formally possess an extensive territory but have **irregular knowledge and practical control** over its interior. The difference between **claimed sovereignty and actual day-to-day enforcement** is a useful way to develop this country later.
+- **Assistant possibility, not established:** Seasonal roads, waterlogged ground, concealed forest paths, local guides and competing hereditary land claims could make military occupation harder than in the region's open lowlands. The jungle is a **social and logistical obstacle**, not evidence the inhabitants are intrinsically less capable.
 
-**Geography and economy:** Not specified.
+#### Maritime position and hostile neighbors
 
-**Shared ancestry and relations to other realms:** Not specified.
+- **Two straits:** The realm is bordered by **two strategically important waterways**. The **southern strait** separates it from **Cham–Melanesian (Banyumas C)**. The **northern strait** separates it from the **Brazilian–Mongolian-labeled kingdom (Tayabas C, Filipino–Brazilian–Mongolian)**. These alternative passages generate a complicated network of trade access, maritime pressure and territorial rivalry.
+- **Cham in the south:** The kingdom has experienced **repeated incursions, wars and past colonial occupations by the Cham monarchs**. In earlier periods, Cham controlled the far shore of the southern strait and established colonies on this territory; **those possessions have since been lost by Cham**. The history is a **multi-century struggle**, not a single war or automatic perpetual Cham superiority.
+- **Brazilian–Mongolian pressure in the north:** The user now confirms that this kingdom has also experienced **incursions from Brazilian–Mongolian powers** across its **northern strait**. The dates, nature, motives and success of those raids/invasions remain unspecified. Do **not** simply extend the Cham story northward: this is a different frontier and neighbor.
+- **An unusually defensible country:** Invaders may take coastal positions but still find deep interior control difficult because of vast jungles, limited accessible settlements and decentralized lords. This is plausible thematic logic, not a claim that the country can never be conquered.
+- **Navy and state power:** Despite its sparsely populated rural character and administrative fragmentation, the realm **does have a navy and contemporary institutions**. Its naval sophistication, coastal forts, trade, and relation to the two strait-toll regimes remain unassigned.
 
-**Ruler and individual inspirations:** Not specified.
+#### Provisional narrative possibilities — deliberately restrained
 
-**Explicit exclusions / do-not-infer:** None specified.
+- **Central authority versus forest lords:** A monarch might have to secure recognition and military contributions from minor hereditary rulers who possess more local legitimacy and navigational knowledge than officials sent from the capital. This would make court diplomacy with lesser nobles essential even without a formally independent patchwork of states.
+- **The roads are political:** The roads and accessible navigable channels could become visible symbols of royal influence; once off-road, a traveler is entering spaces governed largely through kinship, local custom and the cooperation of nearby communities. This adds flavor while preserving a genuinely modern state.
+- **Layers of old kingdoms:** The jungle may hold traces of former capitals, shrines or abandoned seats of lesser lords. The user likes the Maya-like atmosphere but has **not yet established lost cities, civilizations, temples or ruins**; add only if later approved.
 
-**User's description:** Not yet provided.
+#### Open questions
+
+Final kingdom name, royal house and person; exact Vietnamese/Maya/Balinese cultural balance; actual geological origin of the dead-flat terrain; roads, rivers, soil and drainage; extent of settlement; capital and key ports; how many lesser lords and what their feudal status is; whether rebellious houses are actively at war with the crown; how much of the interior is poorly charted; detailed Cham and Brazilian–Mongolian incursions; relative naval/army size; constitutional relationship between crown and minor kingdoms; ancient monuments or lack thereof.
+
+**Core characterization:** A **modern but extraordinarily rural, flat, dense-jungle Viet–Mayan-inspired kingdom**, occupying a land between **two straits**, with recognized cities, roads and a navy but great stretches of hard-to-access forest inhabited by scattered communities. A **unifying monarchy rules imperfectly over rebellious lesser lords and locally powerful houses**. **Repeated Cham incursions from the south and Brazilian–Mongolian incursions from the north** have made its borders and political geography complicated. Unlike any other nearby realm, it is **familiar at its cities and roads, but often little known once outsiders enter the interior**.
 
 ## 11. The Kenyah League
 
