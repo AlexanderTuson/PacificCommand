@@ -460,23 +460,27 @@ motor lorries parked in the shade.
 
 ## 7. The Abran Empire (root: French)
 
+**Updated Abran A canon notice:** The old 'middle power' group description below is a *legacy draft* and must **not** be applied to Natalia Sen's country. **Abran A is now an exceptionally populous, wealthy, militarily formidable and modern world great power ruled by a capable but highly sheltered empress.** Her realm is strong, but faces difficult social-class and merchant factional tensions that affect its ability to achieve even greater national power. The statuses of Abran B/C have not yet been revised.
+
 *Middle power. An empire of middling size with an agricultural base and a grand
 title it earned once. Dignity, not farce. Inland capital Bulukumba, 84,000
 people. Ships coffee, sugar, sago, rice, rattan, rubber and oil. Steel blue.*
 
-### A. The Exile Empire (+ Russian, Bengali)
-**Empress Natalia Sen**, 39. *A woman.* She was a poet's daughter and a
-well-known literary hostess before she married the emperor, and when he died
-in 1940 without an heir the Household Guard regiments acclaimed her. Their
-action is a Russian one: a guard that makes and unmakes rulers. A French-rooted
-empire has ministries, prefects and a civil code, and they have all stayed in
-place under her. Russian influence is the aristocratic circles that toast a
-lost greater empire, the samovar and the guard. Bengali influence is the
-poets and a court literature of lament, and an argumentative, well-read
-intelligentsia that visits her salon every week. The empress is witty, tragic
-and brave exactly when it matters, and governs a plantation empire that
-remembers being grander. Setting: a pillared hall at Bulukumba, a samovar and a
-poet reading, with the Guard's officers standing by the doors.
+### A. Natalia Sen — the Great Empress (+ Russian, Bengali)
+
+**Empress Natalia Sen** — **39 in the original character roster**, age still provisional. She is **ethnically Bengali-inspired**, and rules one of the world's **largest, wealthiest, most modern, industrially productive and militarily powerful hereditary monarchies**. Its institutions and aristocratic high culture are predominantly **French and Russian** in inspiration. It is **not** a failing or nostalgic minor empire; it is already a formidable great power with the capacity to become an even greater global superpower.
+
+**Character identity, user established:** Think of a synthesis between **Catherine the Great** (political ability, command of court, statecraft, supreme monarchic authority) and **the lavish dynastic isolation popularly associated with Marie Antoinette** (little intuitive understanding of peasants and other ordinary people). Natalia is **genuinely skilled at statecraft**, not an incompetent, naive or foolish sovereign. But she comes from—or has spent her life surrounded by—**one of the richest and most lavish royal dynasties in the world**, leaving her **very sheltered from everyday economic realities and the lives of commoners**. She is extremely capable in elite politics but can misunderstand how government decisions are experienced outside the palace. The famous "let them eat cake" quotation is popularly attributed to Marie Antoinette but is not authenticated; it is only an informal analogy here, not part of Natalia's dialogue or conduct.
+
+**National challenge:** The empire's foundations are **strong and stable**. Its potential difficulty is **sheer scale and competing interests**, not perpetual breakdown or a rotten state apparatus. Hereditary nobles, peasants, merchants, institutions and other powerful political actors have clashing interests. The user imagines **peasant revolts or unrest, merchant agitation and all kinds of factional political problems**, although no specific named revolt, party, coup or present-day civil war is established. Natalia must use **exceptional statecraft to keep the country together and seek deeper national cohesion**. If she succeeds, the monarchy's vast population, economy and military could make it a **world superpower**; if she fails badly, major internal conflicts could endanger that potential. Neither is inevitable, and the challenge would be formidable for any ruler.
+
+**Personal contradiction / story engine:** Natalia may know how to discipline ministers, negotiate with nobles, command generals and conduct foreign policy, yet be sincerely baffled when rural subjects reject a decree she sees as sensible. She might be tactically brilliant in an aristocratic court while her distance from everyday material life creates blind spots. Her greatest story is **whether a capable, powerful, privileged empress can hold an immensely complex and prosperous modern monarchy together well enough for it to achieve its possible destiny**. Do not portray her as automatically cruel or fundamentally unsuited to rule.
+
+**Cultural and ancestral context:** The wider population is mainly Bengali-inspired in ancestry, while French and Russian models influence governance, court ceremony, nobility and political culture. The modern realm has historical links to **older northern Greek/Punjabi- and Italian/Gujarati-associated societies** (exact source states not confirmed); it has **surpassed them** in power. Older Cossack-inspired peoples still inhabit portions of the southern plains. These connections should appear in background detail without making Natalia simply French or Russian by ethnicity.
+
+**Accession and superseded draft:** The earlier persona paragraph described Natalia as a poet's daughter, literary hostess and widow whose husband's Guard acclaimed her, governing a much smaller declining plantation empire. **Those are old, unconfirmed draft alternatives and are not active canon**. The user has **not settled whether Natalia was born into the dynasty or married into it, how she came to the throne, or her exact reign length**. A Catherine-inspired accession remains possible, but is not decided.
+
+**Suggested artistic scene (not yet selected):** Natalia in an enormous, richly appointed French–Russian-inspired imperial court with Bengali local visual identity, flanked by ministers, noble ladies and military officers. She radiates real authority and sophistication, but a nearby report of high food prices or peasant unrest hints at the distance between her palace and the lives of her subjects. The image should show the **scale and richness of the empire without caricaturing her as a frivolous incompetent**.
 
 ### B. The Tea-and-Tattoo Court (+ Indian, Samoan)
 **Emperor Auguste Rao**, 49. He inherited the throne in 1921 and has made
