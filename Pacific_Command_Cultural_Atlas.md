@@ -1,6 +1,6 @@
 # Pacific Command — Realm Cultural Atlas
 
-**Status:** Developing 39 independent realms. Tayabas A, Calayan A, Greater Marudu B and Calayan C have user-specified foundations; 3 Malay Sultanate variants deferred at user request.
+**Status:** Developing 39 independent realms. Tayabas A, Calayan A, Calayan C, Greater Marudu B and Banyumas B (the Ainu–Tongan homeland) have user-specified foundations; 3 Malay Sultanate variants deferred at user request.
 
 **Provenance:** Imported from the earlier `Pacific_Command_Cultural_Atlas_v3.md` in the ChatGPT file library; new Calayan C decisions added 2026-11-06. This is the working, GitHub-tracked cultural atlas. No numerical cultural ratings have been assigned unless explicitly recorded.
 
@@ -206,7 +206,7 @@
 
 **Sources of inspiration:** Meiji-era Japan (state-directed industrial transformation, selective foreign learning and rapid modernization), Ottoman court traditions (dynastic and ceremonial court culture), Javanese foundations (local civilization, long-lived political and court practices). The precise weighting and domain assignments have not been set.
 
-**Dynastic history, user-proposed direction:** The Kurozade ruling house originated **outside Calayan**, perhaps in an ancient kingdom in the Marudu cultural sphere. Approximately **700 years before the game's opening**, an ancestor conquered Calayan or established dynastic rule there; William the Conqueror and the fictional Targaryen dynasty are narrative inspirations. The family has now ruled for centuries and holds firmly established legitimacy. The house retains a distinct ancestral appearance/identity while governing a long-established Calayan realm, with its own combination of Javanese and Ottoman-inspired ruling traditions. Treat this as original fictional history; do not project real-world conflicts, hierarchies or migration narratives.
+**Dynastic history — updated:** The royal **Kurozade dynasty is Japanese-inspired in its ancestral/ethnic identity**, while the **general population of Calayan is principally Ottoman–Javanese inspired**, with some cultural/ancestral similarities to the German–Egyptian–Javanese mainland society. Around **700 years before the game's opening**, Japanese-inspired founders **arrived across the sea** and established a lasting hereditary dynasty, in an event inspired by William the Conqueror and Aegon Targaryen. The Kurozades are now long-established rulers, **not recent outsiders**. The user's newer Japanese-origin description supersedes the earlier tentative Marudu-origin placement; **exact point of departure remains unchosen**. The Japanese-associated people of the northern archipelago have a **much older, deep ancestral link** to the central Ainu–Tongan homeland, whose seafarers settled various islands. That prehistoric diaspora and the later **700-year-old dynastic takeover** are distinct events. **No automatic ethnic hostility, caste restrictions, or claims about biological appearance should be inferred.**
 
 **Government:** Hereditary principality under House Kurozade; strong dynastic legitimacy and court protocols. Exact sovereign title, succession law, and division of institutional power are not yet finalized.
 
@@ -218,7 +218,7 @@
 
 **Geographic reconciliation needed:** An earlier atlas entry positioned Calayan A primarily in relation to Greater Marudu B and the Malay/Bruneian/Acehnese realms. The **new map discussion additionally places it opposite the German–Egyptian heartland**. These relationships may both be valid in the compact, interconnected maritime world; check the latest map instead of assuming old relative locations or overwriting its existing cultural links.
 
-**Open design questions:** What was the Kurozades' original homeland and its relationship to early Marudu? What was the basis and nature of the conquest ~700 years ago? Which Calayan institutions predate the dynasty? Did the dynasty arrive with a distinct retinue or eventually adopt local culture? What dynastic rituals survived, and which were developed after conquest? What makes Akihiro's industrial program feasible at 25?
+**Open design questions:** Exact Japanese-inspired homeland and departure island of the founding Kurozades; how this relates to the early Ainu–Tongan diaspora; the nature of their takeover 700 years ago; which Ottoman–Javanese institutions predated the dynasty; integration between rulers and subjects; royal rituals and elite culture; Akihiro's modernization program.
 
 **Explicit exclusions / do-not-infer:** No automatic import of real-world Japanese, Ottoman, Javanese, or Bruneian events or ethnic tensions; do not treat the dynasty as politically foreign after seven centuries or infer that phenotype determines culture. Do not depict Akihiro as naive or foolish simply because he is young.
 
@@ -391,6 +391,8 @@ There is an important difference between **declining relative power** and **outr
 ### 05A — The Longhouse Canoes
 
 **Reference inspirations (not weighted):** Maori; Ryukyuan; Basque
+
+**Ancestral geography from the new map:** The **Ryukyuan-inspired population** of the southern archipelago is imagined by the user to descend in deep antiquity from **Ainu–Tongan ancestral homeland** seafarers, alongside a separate northward diaspora that produced Japanese-associated cultures. How directly this historical connection applies to the territory and mixed Maori–Ryukyuan–Basque identity of this specific modern realm requires verification on the new map. No present political subordination or common modern ethnicity is implied.
 
 **Overall cultural influence:** Not specified.
 
@@ -614,27 +616,56 @@ There is an important difference between **declining relative power** and **outr
 
 **User's description:** Not yet provided.
 
-### 08B — The Elders' Assembly
+### 08B — Ainu–Tongan Ancestral Homeland (formerly The Elders' Assembly)
 
-**Reference inspirations (not weighted):** Dutch; Ainu; Tongan
+**Status and name:** An independent hereditary monarchy occupying the **Ainu / Tonga** territory on the user's newly drawn map. Its proper national name, royal house and royal title have **not yet been chosen**. The older **Banyumas B / The Elders' Assembly** is a legacy persona identifier, not its finalized government.
 
-**Overall cultural influence:** Not specified.
+#### National identity — user's vision
 
-**Domain-specific influences:** Not specified.
+- **Ethnic / ancestral inspiration:** The user describes the people as **predominantly Ainu-inspired in ancestry and ethnic identity** within this original fictional world, calling the country an **ancestral Ainu homeland**. This is invented worldbuilding, not a claim about real-world Ainu ancestry.
+- **Primary cultural personality:** **Ainu and Tongan** cultural influences, including a very old **seafaring and wayfinding tradition**. The user's summary was **"ethnically Ainu, culturally Tongan and Ainu."** The maritime element is not a superficial nautical aesthetic; it is fundamental to the nation's sense of origin and history.
+- **Third original source: Dutch.** The original Banyumas B persona is **Dutch / Ainu / Tongan**. The user forgot the Dutch component and has not given it a dominant role in the redesigned country. Treat it as **secondary/unassigned**, or potentially useful later for port records, commerce and practical bureaucracy. Those uses are **suggestions**, not established features.
+- **Character:** A **very ancient**, relatively modest and traditional country, **not a major military, industrial, philosophical or monumental-art/architecture power**, and not an exceptional innovator by the standards of the most prestigious continental states. The user also insists it is **not a backwater** or an uninteresting country. Its apparent simplicity should mean less grandiose urban and court life, **not** a lack of history, intricate community life, seamanship, ecological knowledge or specialized expertise.
+- **Historical comparison:** Unlike the German–Egyptian–Javanese kingdom, whose antiquity is expressed through **empire, an enormous bureaucracy and a mighty river civilization**, this country's importance lies in **ancestral dispersal across the seas**. Its history can be ancient and consequential without being a vast conquering imperial state.
 
-**Government and succession:** Not specified.
+#### Geography, environment and economic profile
 
-**Language, religion, and social customs:** Not specified.
+- **Location:** On a **central continent**, "kind of in the middle of everything" in the user's new map. Its position is **strategically important**, even if the country itself is relatively modest in power. There are numerous archipelagos surrounding its region.
+- **Landscape:** **Equatorial/tropical and jungly**, with lush forests and an environment naturally tied to rivers, coasts and the sea. Do **not** infer snowy northern Ainu landscapes from the real-world cultural label.
+- **Nearby archipelagos:** A **Japanese-associated island group to the north**, a **Ryukyuan-associated archipelago to the south**, and other island groups all around. The exact coastline, navigational corridors, country-to-island mapping, and river courses still require checking against the latest map photographs.
+- **Economic possibilities (assistant suggestions, provisional):** Coastal fishing, modest maritime commerce, forest products, humid-climate agriculture, boatbuilding, protected harbors and local navigators would all fit. This does **not** establish a specific export commodity, capital, port, route, industrial base or population figure.
+- **Central position versus great-power strength:** Its land could be a meeting and transit region without giving the kingdom a globe-spanning navy or outsized military. Its significance arises from **geographic centrality and history**, not an assertion that it rivals the great powers in military capacity.
 
-**Geography and economy:** Not specified.
+#### Ancestral voyages and the formation of other peoples
 
-**Shared ancestry and relations to other realms:** Not specified.
+- **Cradle of an oceanic diaspora:** In very early history, Ainu-associated people of this homeland became **skilled wayfinders**, undertaking voyages that spread their descendants throughout the nearby seas and islands. The user explicitly analogized the process to the **ancient Austronesian diaspora**—an ancestral source population expanding to separate archipelagos over time.
+- **Northern migration:** The fictional **Japanese-inspired people** living on the archipelago to the **north** ultimately descend from these early outward migrations. Their culture later developed into something distinct from the ancestral homeland.
+- **Southern migration:** The fictional **Ryukyuan-inspired people** living in the archipelago to the **south** similarly trace ancient origins to the voyagers of this homeland, again developing a distinct identity.
+- **Other islands:** Some surrounding island peoples may share this remote maritime ancestry, but the user **has not specified all recipients of the diaspora**. Do not assign every archipelago to a single source without discussion.
+- **Ancestry is not sovereignty:** Descendant kingdoms are **not automatically vassals, colonies or cultural copies** of their ancestral homeland. Millennia of independent development can produce different languages, political systems, military capacities and cultural identities. No precise migration chronology or genealogy has been fixed.
+- **Real-world distinction:** The user recognizes that actual Ainu, Japanese and Ryukyuan populations have their own distinct historical and ethnic relationships. The ancestor–daughter relationship here is **deliberately fictional** and must never be presented as a factual real-world origin.
 
-**Ruler and individual inspirations:** Not specified.
+#### Government, political power and possible dynasty
 
-**Explicit exclusions / do-not-infer:** None specified.
+- **Modern state:** The user's overall project uses **hereditary monarchies**. The original PERSONAS.md draft called this an **Elders' Assembly** led by **Chairman Jan Kamui, 58**, with Dutch-style republican administration. That ruler/government concept is **not current canon**; retain it only as a possible source of elder-council customs and as a record of the original design.
+- **Military and economy:** **Not a formidable great power**, not a leading industrial or monumental civilization. The user has not set specific military, naval, economic or demographic numbers. Its value is nonetheless significant because ships and people can circulate through its centrally placed region.
+- **Assistant proposal — hereditary navigator kingship:** A royal house could claim descent from the **first voyage leaders** or hereditary custodians of routes and coastlines rather than from conquerors. The king or queen could be an ancestral custodian among powerful coastal houses instead of an all-powerful imperial administrator.
+- **Assistant proposal — elder council:** An assembly of hereditary chiefs, elders and recognized navigators might advise, constrain, or ceremonially select among legitimate royal heirs while **keeping the sovereign hereditary**. This retains the interesting elders theme without reverting to a republic. The specific succession rule and power-sharing arrangement are undecided.
+- **Assistant proposal — maritime ceremony:** Annual commemorations of the first departures, oral recitation of ancestral routes, heirloom boats and gatherings of coastal chiefs could provide powerful symbols without imposing immense palaces or lavish monuments. These traditions are **ideas to discuss**, not approved religious or court practices.
+- **Assistant proposal — Dutch influence kept small:** Practical shipping registries, port contracts or chart archives could furnish a plausible Dutch-inspired institutional strand alongside ancestral oral navigation knowledge, if the user wants it. Do not make Dutch the dominant elite/ethnic identity by default.
+- **Assistant proposal — political tension:** The kingdom's dynasty might have to negotiate harbor privileges or protection with distant, more industrialized nations descended from its earliest emigrants. In such a story, maintaining autonomy and the dignity of ancient customs matters more than building the world's largest fleet. No specific protection treaty or foreign interference has been decided.
 
-**User's description:** Not yet provided.
+#### Ties to named neighboring and related realms
+
+- **Calayan A (Japanese–Ottoman–Javanese / Kurozade principality):** The **Japanese-inspired royal dynasty** belongs to an identity ultimately connected, through much older migrations, to the northern diaspora from the Ainu–Tongan homeland. Its **founding arrival across the sea about 700 years ago** is an entirely **later event** from the primordial migrations. Calayan's general population is envisioned as mainly **Ottoman–Javanese inspired**, historically/culturally similar in part to the German–Egyptian–Javanese mainland people; **the royal house, not the entire Calayan population, is Japanese-inspired in ancestry**. The founder's exact originating island remains open.
+- **Kelabit A (Maori–Ryukyuan–Basque, originally The Longhouse Canoes):** The **Ryukyuan-inspired people** are linked to the **southern archipelago** of the wider ancient diaspora. Check the exact modern state-to-archipelago mapping against the new map before treating that entire realm as the same ancestral group.
+- **Other archipelagos:** Potential relatives via very early wayfinding migrations; none of their precise connections are finalized.
+
+#### Open decisions
+
+National name; state name versus ancestral homeland name; dynasty and ruler; exact monarch–elder relations; ethnic diversity within the homeland; languages and belief systems; how voyages and routes are remembered; whether northern/southern daughter states acknowledge the connection; dates and route of migration; economy and industry; exact territory and capital; degree of Dutch influence; regional threats and diplomatic alliances.
+
+**Core characterization:** A relatively modest but ancient **Ainu-ancestry, Ainu-and-Tongan-culture, tropical navigators' homeland**, centrally situated and historically crucial as the **source of Japanese- and Ryukyuan-associated maritime diasporas**, without itself being a major industrial or military hegemon.
 
 ### 08C — The Highland Republic
 
