@@ -420,27 +420,62 @@ There is an important difference between **declining relative power** and **outr
 
 **User's description:** Not yet provided.
 
-### 05B — The Dreaming Confederacy
+### 05B — Māori–Inuit–Tuareg Desert-to-Polar Kingdom (formerly The Dreaming Confederacy)
 
-**Reference inspirations (not weighted):** Maori; Inuit; Tuareg
+**Status and identifiers:** Kelabit B in the original 39-persona catalog; Māori / Inuit / Tuareg cultural inspirations. **National name, royal dynasty, ruler, capital and exact state borders not yet chosen.** The user's new vision is a **hereditary kingdom descended from a union of independent clans**, rather than the older "Dreaming Confederacy" republic/elective council. The old persona **Speaker Tu Anuk, 54**, a dream-seeing council leader, is *legacy draft material*, not an automatically established sovereign.
 
-**Overall cultural influence:** Not specified.
+#### Vast geographical scale and contrasting biomes
 
-**Domain-specific influences:** Not specified.
+- **Probably the geographically largest country in the entire setting**, based on the hand-drawn map, occupying the **southern portion of the same continent as Empress Natalia Sen's French–Russian–Bengali great empire**. This is a *land-area* distinction: it is nowhere near as populous or developed as the compact but gigantic Natalian industrial/population power.
+- **Enormous deserts across much of the country**, continuing farther south into **colder lands, persistent snow, and polar regions**. This is not one uniform sandy wasteland or one uniform snowfield; climate and land use change greatly across the territory. Exact positions of dunes, stony plateaus, tundra, plains, permanent ice and coastal basins have not been specified.
+- **Extremely sparse settlement** over long distances; the user nevertheless envisions **some cities and a couple of substantial cities**, and organized communities in many regions. The vast distances make travel, communication, transport and maintenance of central authority difficult.
+- **Modernity:** Despite its relative lack of development, the kingdom participates in the world's contemporary technological period, has **a modern military**, and possesses modern urban life and government institutions. Do not treat it as prehistoric, a forgotten civilization or an empty frontier.
 
-**Government and succession:** Not specified.
+#### Shared ethnic identity and cultural synthesis
 
-**Language, religion, and social customs:** Not specified.
+- **All three original inspirations are important, approximately equal**: the user suggested about **30 percent Māori, 30 percent Inuit and 30 percent Tuareg** as an intuitive way to avoid any one influence swallowing the others. This is an approximate *cultural blend*, not an exact demographic calculation or a literal 90% total.
+- **One blended civilization, not three separate nations or mutually exclusive ethnic enclaves.** The user is specifically **not** imagining desert Tuareg communities with no Inuit heritage and cold Inuit communities with no Tuareg heritage. These are **related regional adaptations of the same Māori–Inuit–Tuareg-inspired people**.
+- **Desert communities** may look more Tuareg in daily material practices yet **preserve Inuit-inspired customs, Māori chiefdom traditions and other shared cultural symbols**. **Polar communities** develop obvious Inuit-inspired ways of surviving cold climates but continue to show **Tuareg-like ceremonies, rank symbols, textiles or other traditions** alongside Māori cultural inheritance. Regional variation is expected because these places have radically different climates; **it should not become a rigid map of separate cultural populations**.
+- **Early Polynesian maritime settlement — user hypothesis:** The original population of this southern land may have arrived through the ancient expansion of **Māori/Polynesian-inspired sea-going peoples**, akin to early settlement of distant oceanic lands elsewhere on the map. This deep ancestry is plausible in the user's conception but **the precise ancestral archipelago, migration routes, centuries, and relationship to Ainu–Tongan or other wayfinding societies are undecided**. Avoid asserting real-world Māori, Inuit and Tuareg migrations happened in the same way.
+- **Living customs and aesthetics remain to be specified**: languages, religion, clan ranks, clothing, cooking, art, navigation, oral history, ceremonies, burial practices and family structure are open. Cultural balance refers to *aesthetic and narrative inspirations*, not to interchangeable real ethnic stereotypes.
 
-**Geography and economy:** Not specified.
+#### Clans united under a hereditary crown
 
-**Shared ancestry and relations to other realms:** Not specified.
+- **Origin as chiefdoms and clans:** Numerous independent or semi-independent chiefly lineages existed across these territories. **One powerful clan rose to primacy**, gradually unified or confederated the others and created a **sovereign hereditary kingdom**. This is a native political achievement: **the inhabitants united themselves and were not completely colonized or annexed by an outside great power**.
+- **Current state:** A proper kingdom with an established royal line, a handful of substantial settlements and a **modern national military**, though the full administrative and military apparatus is less extensive than in the world-leading industrial monarchies. Exactly how many hereditary chiefs retain autonomy, and how much control the crown has over distant desert/polar districts, remains undecided.
+- **Long political independence:** Historically most great powers **left this vast, sparsely populated desert and cold region alone** because conquest was **not worth the extreme costs of occupying, supplying and governing it** relative to the apparent taxable resources. The user invoked Bedouin and Arabia-like difficult-to-administer lands as a structural analogy, **not** literal history or an assertion that the inhabitants lacked their own political order.
+- **A small royal court in an enormous state?** The contrast between physical size and concentrated governmental capacity could be important, but the exact form and location of the royal court have not been set. The title "king" or its local equivalent and hereditary succession are more settled than the degree of centralization.
+- **Possible coexistence of mobile and settled life (assistant proposal):** Clans might operate caravans across the interior, while more settled communities inhabit protected valleys and coastal towns, and polar peoples have seasonal hunting/fishing and permanent port settlements. None of these specific economies should be assumed canonical until discussed.
 
-**Ruler and individual inspirations:** Not specified.
+#### Resource discovery as the potential geopolitical turning point
 
-**Explicit exclusions / do-not-infer:** None specified.
+- **User's leading proposed plot development:** **A very recent discovery of huge quantities of a strategically important resource, most attractively petroleum/oil**, which suddenly makes the country's previously disregarded lands economically and strategically valuable to external states. The user particularly likes the idea of a **far-southern, polar-region find**, perhaps near or offshore from the coast. The idea is strongly favored but **the discovery's exact geology, location, extraction stage and confirmed size remain provisional**.
+- **Period-realistic assistant recommendation:** Place the discovery **onshore on a southern polar coastal plain**, perhaps from oil seeps, surveys and an exploratory well, with geologists suspecting larger offshore extensions. This resembles **historical 1940s Arctic exploration** and avoids depending upon much later deep, icy offshore production technology. There were offshore platforms by 1938 in temperate waters, but remote open-water polar production is a much higher technical barrier. A major petroleum deposit could be found in **ancient sedimentary rocks**, irrespective of the present cold climate.
+- **Discovery does not instantly equal wealth:** A confirmed reservoir or oil-rich geological province can attract diplomats and financiers **years before pipelines, ice-resilient rigs, tanker access, refining, roads, and export systems are built**. That preserves the current relatively underdeveloped state and creates a politically interesting interval between news of wealth and actual revenue.
+- **New strategic stakes:** For most of its history, the land was left largely alone because it did not seem worth ruling; **once strategic oil is discovered, that old calculation changes**. The kingdom's sovereign institutions predate the oil and cannot be treated as the invention of foreign extractive companies. Industrial great powers—including Natalia's on the same continent—may be keenly interested, but **no invasion, foreign concessions, royal petroleum company, diplomatic ultimatum or resource pact has been established**.
+- **Assistant drama to explore:** The crown might want royalties for roads, defense and city growth; hereditary clan chiefs might defend ancestral land rights and oppose uncontrolled leases; outside companies might seek exclusive access; military commanders might fear becoming dependent on foreign security. These are *proposed tensions*, not claims that the realm is already embroiled in them.
+- **Possible alternate deposits:** If the user later dislikes oil, comparable stakes might be created by another strategic resource, but the **oil concept** is the favored and most developed proposal.
 
-**User's description:** Not yet provided.
+#### Architecture and common visual language — proposed, not decided
+
+The user explicitly said he doesn't yet know the architecture and asked for help making the culture tangible. The most coherent design is **a national architectural language that changes building materials with climate while retaining shared motifs**.
+
+- **Shared imagery proposal:** Clan meeting halls, ancestor or genealogy carvings, distinctive woven patterns, royal/clan banners and ritual gathering spaces might evoke **Māori chiefly and communal traditions**; insulation, compact wind-resistant forms, and earth-sheltered buildings evoke **Inuit engineering**; shaded courtyards, elegant textiles, portable canopies and protected desert lanes evoke **Tuareg environments**. Avoid three unrelated styles pasted together.
+- **Desert settlements:** Stone/earth-built low compounds, wind-shielding walls, inward-facing courtyards, textile awnings and a chiefly assembly building with repeated ancestral motifs. Some families might remain mobile without making all inhabitants nomadic.
+- **Polar settlements:** Insulated low buildings, perhaps turf/earth-sheltered or timber/stone where available, featuring the **same symbolic clan patterns and ceremonial layout** as desert meeting halls; modern warehouses, harbors and workshops coexist with traditional buildings. Do not characterize snow igloos as universal permanent urban housing.
+- **Royal architecture:** A distinctive **court or great clan-hall complex**, not necessarily a lavish European palace; its construction could be locally adapted and still project long-established sovereign authority. The nature of its ceremonial rank, sacred objects and royal art is open.
+- **Proposed new oil town:** A polar community with hereditary clan traditions existing alongside drilling crews, machinery, fuel depots and surveying teams is visually compelling, but this specific town has not been canonized.
+
+#### Relation to Natalia's empire and wider origins
+
+- **Same continent, contrasting powers:** **Natalia's Abran A empire** is a **smaller-by-area, enormously populous and modern military/production giant**; Kelabit B has **much greater geographic breadth, far lower population and less infrastructure**. This contrast is the heart of their possible geopolitical relationship, especially if oil becomes valuable. Their exact border, previous relations, military encounters and trade are unknown. Do not assume Natalian aggression or established political control.
+- **Polynesian ancestry elsewhere:** The user's intuition connects the early settlers to other **Māori/Polynesian-inspired voyagers**, but there is no settled direct relationship yet with **Kelabit A (Māori–Ryukyuan–Basque)**, **Kelabit C (Māori–Nepali–Cossack)**, or the **Ainu–Tongan ancestral homeland**. Leave those connections possible, not compulsory.
+
+#### Unresolved questions
+
+Country and dynasty names; ruling monarch; chronology and means of clan unification; relationship between regional chiefs and crown; chiefdom borders; original Polynesian migration source; exact population and urban geography; southern climate sequence and geological basis of desert and oil; royal court and architecture; modern military structure; whether the oil discovery is definitively accepted as canon and whether it is onshore/coastal/offshore; oil reserve and extraction timeline; financing, export route, native land and mining rights; future foreign relationships including Natalia's empire.
+
+**Core characterization:** **The greatest realm by land area but sparsely inhabited**, a desert-to-polar kingdom in the **south of Natalia's continent**, with **one integrated Māori–Inuit–Tuareg-inspired population**, all three influences important in both desert and cold regions despite climate-specific differences. The clans **unified themselves beneath one dominant hereditary chiefly dynasty**. There are **some significant cities and a functioning modern military**, but it has less infrastructure and economic development than densely populated great powers. Historical sovereignty was protected partly because outsiders found such huge difficult territory unrewarding to govern. A **recent oil discovery near the polar coast** is the favored possible catalyst for a radical transformation of the country's international significance; **a newly drilled onshore coastal oil deposit is the most technically plausible starting scenario**.
 
 ### 05C — The Contract League
 
@@ -614,6 +649,8 @@ Final realm name; exact dynastic history; capital; shape and political division 
 - **Northern older Greek–Punjabi and Italian–Gujarati-associated kingdoms:** Tentative **ancestral and philosophical sources** for the Bengali-related founders/migrants of Abran A; exact genealogy and map-to-roster matching not yet confirmed. The dynamic is **the energetic, newer descendant state exceeding the capacities of its prestigious older homelands**, with the Italian-influenced kingdom especially possibly declining. Do not assert specific conquests, dynastic claims, or protectorate status.
 - **Southern Cossack-inspired plains communities:** Existing populations connected to the country's pre-migration history and still present under the modern empire. Their current legal and military role remains open; don't accidentally equate them with **Kelabit C (Maori–Nepali–Cossack)** without geographic verification.
 - **Other great powers:** Natalia's realm belongs among the **global top-rank military, demographic and production powers**. It could be contrasted with the **Khmer–Malagasy continental hegemon** (immensely rich and culturally prestigious in its own region) and the **German–Egyptian–Javanese river empire** (older and relatively institutionally stagnant), but **no fixed alliance, enmity or hierarchy between those specific states has been established**.
+
+**Important southern-continent relationship established during Kelabit B discussion:** The **Māori–Inuit–Tuareg kingdom (Kelabit B)** occupies a vast arid-to-polar stretch of **the same continent** as Natalia's empire and is **probably the largest kingdom geographically**, though sparsely populated and much less industrialized. Its own hereditary chiefly monarchy arose through unification of local clans, not through conquest by Natalia's state. The user's compelling **provisional oil discovery in the polar south** could change its strategic position dramatically. **No established war, mining concession, territorial claim, or expansionist Natalian policy** follows from geographical proximity; those questions remain for later discussions.
 
 #### Questions to develop next
 
