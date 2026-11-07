@@ -458,27 +458,52 @@ There is an important difference between **declining relative power** and **outr
 
 ## 06. The Kingdom of Benguet
 
-### 06A — The Terrace-and-Flood Kingdom
+### 06A — The Khmer–Portuguese–Malagasy Great Kingdom (formerly The Terrace-and-Flood Kingdom)
 
-**Reference inspirations (not weighted):** Portuguese; Khmer; Malagasy
+**Development status and naming:** **Benguet A** in the older 39-persona roster, but now located and described primarily as the **Malagasy / Khmer** territory on the new continent-wide map. The final **country name has not been chosen**. Its historical personage and regional status have been substantially reimagined by the user; the old roster's smaller-scale "Terrace-and-Flood Kingdom" concept and its former ruler **Queen Dona Isabel Rasoa, 32** are **superseded as active canon**, although their underlying Khmer irrigation motif remains appropriate.
 
-**Overall cultural influence:** Not specified.
+#### Realm identity and position — established direction
 
-**Domain-specific influences:** Not specified.
+- **Dominant power on its continent:** The user specifically envisages this as the **dominant state, major military power and cultural powerhouse of the central/equatorial continent**. It is a **large, wealthy, ancient and formidable traditional kingdom**, not a marginal agrarian dependency or a decaying former empire. Its national character should feel confident, prestigious, and able to exert strong influence on surrounding states.
+- **Cultural weighting, qualitative:** **Overwhelmingly Khmer in its actual civilizational and everyday cultural identity**; the user briefly considered it "almost really just Khmer." **Malagasy** influence is secondary and best expressed in **some attire, dress and court clothing**, rather than the kingdom's principal architecture or state identity. **Portuguese** influence is particularly visible in **architecture, ornate details, decorative arts, and blue-and-white palettes**, and may appear in court aesthetics. No numeric percentages or detailed religious synthesis are established.
+- **A regional high culture:** A major center of prestigious Khmer-inspired temples, monumental design, courtly life and long-established institutions. It exerts **cultural influence across nearby kingdoms**, without necessarily making them its subjects. Its distinct regional prestige is associated with **wealth, grand construction and agricultural organization**.
+- **Continental surroundings:** The user grouped this realm with **Cham–Melanesian (Banyumas C), Srivijaya–Micronesian (Banyumas A), Ternate–Thai (Apayao B), Ainu–Tongan (Banyumas B)** and other neighboring oceanic/Asian-inspired states. These societies belong to a broad interconnected regional and maritime cultural environment; they are **not interchangeable** and their exact political relationships require individual treatment.
 
-**Government and succession:** Not specified.
+#### Landscape, wealth and monumental architecture
 
-**Language, religion, and social customs:** Not specified.
+- **Environment:** **Equatorial/tropical** and **agriculturally powerful**, with productive fields and an old water-management civilization. Water is not simply decorative: **canals, reservoirs, irrigation works, moats and engineered waterways** are central to the landscape and to the kingdom's wealth, longevity and institutional competence.
+- **Architectural core:** **Great Khmer/Angkor Wat-style temple-palace and wat architecture**, carried to an unusually **grand scale**—the user pictures "huge Angkor Wat-style palace, but way bigger and more grand." Portuguese-inspired design and ornament infuse, rather than replace, this principal Khmer architecture. Materials, exact engineering technology and city plan remain open.
+- **Blue and white:** A conspicuous **blue-and-white aesthetic**, including **blue-and-white porcelain**, water features and Portuguese-inflected details amid huge Khmer-style complexes. The exact architectural motifs do not require a literal transplanted Portuguese city.
+- **Moated complexes:** Large **wats, palace complexes, wat-castles, extensive moats, canals and even crocodiles in some of the moats**. These images are part of the user-described architectural world. Ancient buildings can remain in active use rather than being only ruins.
+- **National Military Academy — user-established visual reference:** The user has **already created an image of Queen Isabela on a state visit to this academy**. The academy itself is an **exceptionally beautiful, monumental, Angkor-like palace-academy** with water features, canals, magnificent architecture and blue-and-white porcelain. It communicates the state's **wealth, military seriousness, national pride and aesthetic identity**. It should be treated as a real site in this world, not merely an unrelated illustration. Exact name and location are unchosen.
+- **Economic and military capacity:** Long-effective **hydraulic engineering and irrigation** underpin extensive agricultural production and enduring wealth. The kingdom has a **formidable military** and is a genuine political heavyweight. Precise army strength, naval tonnage, industrial production and comparative rankings have not yet been quantified.
 
-**Geography and economy:** Not specified.
+#### Maritime power and limitations on dominance
 
-**Shared ancestry and relations to other realms:** Not specified.
+- **Dominates its continental heartland, not necessarily the overseas islands:** The user specifically distinguishes this realm's **continental cultural, economic and military predominance** from its relatively **limited overseas possessions**. Its naval or continental historical power does **not** mean it directly controls the many archipelagos around the continent.
+- **Other maritime kingdoms are more expansionary overseas:** The **Cham–Melanesian** and **Srivijaya–Micronesian** realms, and to a different degree the **Ainu–Tongan** navigators, are major dispersers of voyagers and peoples into surrounding islands. The Cham and Srivijaya states have **possessions in an eastern offshore archipelago and/or southern island groups**, whereas this Khmer realm is **not the principal overseas colonial holder**.
+- **Possible historical naval distinction:** The user suggested that the Khmer–Malagasy power **might have possessed a much more dominant navy in earlier eras**. This is **tentative**; its present navy, historical fleet reach and precise military relations with island states are not yet decided. Do **not** infer that it is presently the largest naval empire because it is the principal continental kingdom.
 
-**Ruler and individual inspirations:** Not specified.
+#### Monarchy, succession and Queen Isabela Varman
 
-**Explicit exclusions / do-not-infer:** None specified.
+- **Ruler:** **Queen Isabela Varman, age 21** (previously established character canon). In conversation the user also said "Isabella" and "Isabel"; **retain the established Isabela Varman form provisionally** until the exact spelling is expressly settled. This character **supersedes the older roster's Queen Dona Isabel Rasoa, 32**.
+- **Succession:** **Male-preference hereditary succession**: sons would ordinarily precede daughters, but a daughter is a legitimate heir where there is **no male child**. Isabela is the **only child of her late father, the king**; she inherited the throne herself on his death. It does **not** default to an uncle or another male relative merely because she is a woman.
+- **Personal character:** **Polite, kind, good-hearted**, and fundamentally **capable/not incompetent**, but **young, comparatively inexperienced and not yet an exceptional political schemer**. She must learn court politics and hard statecraft while governing a real great power, not a weak kingdom.
+- **Current political situation:** A **21-year-old ruler atop a huge, prosperous, prestigious and militarily formidable state** in a politically hungry, competitive world. Her relative inexperience is an **opportunity for interested nobles, ministers, generals or foreign rivals to test or influence her**; however, no particular coup, betrayal, manipulative minister, military revolt or fatal weakness is established.
+- **Visual characterization:** The existing royal portrait/state-visit image depicts her at the **National Military Academy** in a monumental water-filled, blue-and-white, Khmer/Portuguese architectural setting. This is an anchor for future art direction. The actual picture has not been reconstructed or modified in this file.
 
-**User's description:** Not yet provided.
+#### Plausible additions — suggestions, not finalized canon
+
+- The crown could derive unusually deep legitimacy from its responsibility for **maintaining the agricultural water system**, with engineers, aristocratic irrigation districts and temple estates politically significant. An ineffective flood season could be as politically consequential as an external raid.
+- Isabela's challenge need not be a simplistic "young woman versus an openly hostile court." More interesting may be **well-intentioned but competing senior counselors**, ambitious foreign courts and powerful but loyal generals whose judgment she cannot simply borrow forever.
+- A regional tension may arise from the fact that **the principal continental kingdom does not control every important maritime toll and island passage**: a smaller Cham–Melanesian state can exert strategic pressure at the strait without challenging the main Khmer army in a set-piece war.
+- The powerful kingdom's interest in overseas routes could be **trade security**, not necessarily maritime colonization; any past campaigns or treaties with Cham/Srivijaya remain to be invented.
+
+#### Open questions
+
+Final realm name; exact dynastic history; capital; shape and political division of the agricultural basin; temples, faiths and festival institutions; court hierarchy; military composition; precise Portuguese architectural and Malagasy attire details; maritime doctrine and former fleet; whether Isabela has senior advisors, siblings by marriage, or a surviving mother; precise date of succession; present alliances and rivalries.
+
+**Core characterization:** An **ancient, predominantly Khmer, equatorial agricultural and architectural great kingdom**, immensely wealthy in water-engineered farmland and monumental blue-and-white Khmer/Portuguese temple-palaces. **Continentally dominant, militarily formidable, culturally prestigious, but not the main holder of overseas islands.** Its new queen, **21-year-old Isabela Varman**, is kind and capable yet politically inexperienced after inheriting from her father as his only child.
 
 ### 06B — The Relic Kingdom
 
@@ -598,6 +623,8 @@ There is an important difference between **declining relative power** and **outr
 
 **Reference inspirations (not weighted):** Dutch; Srivijaya; Micronesian
 
+**Map-specific character established by neighboring realm discussions:** The **Srivijaya–Micronesian** realm is one of the regional **oceanic wayfinding, merchant and overseas-settlement societies**. It has **multiple possessions in the distant eastern archipelago**, and some holdings **to the south**; exact island borders, autonomy and colonial institutions are not set. Along with **Cham–Melanesian (Banyumas C)** and **Ainu–Tongan (Banyumas B)** it is a particularly notable participant in the shared oceanic diaspora, though its present society has its own distinctive development. It is **not the same as** the larger **Khmer–Malagasy continental hegemon**, which does not dominate those overseas possessions. This paragraph establishes regional activity, not a specific rivalry, war or naval ranking.
+
 **Overall cultural influence:** Not specified.
 
 **Domain-specific influences:** Not specified.
@@ -656,6 +683,8 @@ There is an important difference between **declining relative power** and **outr
 - **Assistant proposal — Dutch influence kept small:** Practical shipping registries, port contracts or chart archives could furnish a plausible Dutch-inspired institutional strand alongside ancestral oral navigation knowledge, if the user wants it. Do not make Dutch the dominant elite/ethnic identity by default.
 - **Assistant proposal — political tension:** The kingdom's dynasty might have to negotiate harbor privileges or protection with distant, more industrialized nations descended from its earliest emigrants. In such a story, maintaining autonomy and the dignity of ancient customs matters more than building the world's largest fleet. No specific protection treaty or foreign interference has been decided.
 
+**Wider oceanic cultural context from later discussions:** Ainu–Tongan is one of three particularly important **wayfinding and people-dispersal societies** in the middle continent and surrounding seas, alongside **Cham–Melanesian** and **Srivijaya–Micronesian**. Shared ancient seafaring traditions do not imply identical ethnic lineages or modern institutions. The Cham realm specializes in a toll-collecting strait and overseas holdings; Srivijaya–Micronesian has a substantial archipelagic sphere. This contrast helps distinguish Ainu–Tongan's chiefly homeland character.
+
 #### Ties to named neighboring and related realms
 
 - **Calayan A (Japanese–Ottoman–Javanese / Kurozade principality):** The **Japanese-inspired royal dynasty** belongs to an identity ultimately connected, through much older migrations, to the northern diaspora from the Ainu–Tongan homeland. Its **founding arrival across the sea about 700 years ago** is an entirely **later event** from the primordial migrations. Calayan's general population is envisioned as mainly **Ottoman–Javanese inspired**, historically/culturally similar in part to the German–Egyptian–Javanese mainland people; **the royal house, not the entire Calayan population, is Japanese-inspired in ancestry**. The founder's exact originating island remains open.
@@ -668,27 +697,54 @@ National name; state name versus ancestral homeland name; **name and lineage of 
 
 **Core characterization:** A relatively modest but ancient **Ainu-ancestry, Ainu-and-Tongan-culture, tropical wayfinders' homeland**, **ruled by a hereditary dynasty of chiefs**, centrally situated and historically crucial as the **source of Japanese- and Ryukyuan-associated maritime diasporas**, without itself being a major industrial or military hegemon. **The wayfinding tradition belongs to the people; chiefly lineage anchors the monarchy.**
 
-### 08C — The Highland Republic
+### 08C — Cham–Melanesian Strait Kingdom (formerly The Highland Republic)
 
-**Reference inspirations (not weighted):** Dutch; Cham; Melanesian
+**Development status / identification:** **Banyumas C** is its roster identifier; the **Cham / Melanesia** realm appears at the **tip of the continent** on the user's new map. It is now to be developed as a **hereditary monarchy**, not the old \`PERSONAS.md\` Dutch-rooted republic. No proper realm name, king/queen or dynasty has been chosen. The old draft "Highland Republic" and Chairman Pieter Kila are **not fixed current canon**.
 
-**Overall cultural influence:** Not specified.
+#### Cultural identity and historical roots
 
-**Domain-specific influences:** Not specified.
+- **Present-day cultural core:** **Predominantly Cham**. The user explicitly said "this is mainly a Cham kingdom." Its public institutions, everyday life and recognizable national character should be **primarily Southeast Asian/Cham inspired**, rather than a generic mixed, equal-parts Cham–Melanesian society.
+- **Wayfinding layer:** **Melanesian** is especially relevant to a **very deep seafaring and oceanic migration heritage**, sharing something of the underlying Austronesian-like cultural roots of surrounding kingdoms. **Ancient wayfinding is the background foundation; the modern, visible culture is predominantly Cham.** Do not infer that an ancient diaspora makes all these nations politically or ethnically identical.
+- **Third original reference — Dutch:** The earlier Banyumas C slot is **Dutch / Cham / Melanesian**. The user did **not** assign a particular Dutch role in this discussion. Keep it an **unallocated/secondary inspiration**, with possible later applications to customs law, toll ledgers, port regulation, merchant courts or shipping administration as **proposals**, not as a dominant state culture.
+- **Related seafaring societies:** This realm, **Srivijaya–Micronesian (Banyumas A)** and **Ainu–Tongan (Banyumas B)** have especially significant wayfinding histories and have spread peoples/cultural practices into the wider ocean system. The user thinks a **broad Southeast Asian–Austronesian-like inheritance** runs through the continent and nearby archipelagos, but that its modern successor societies have culturally diverged.
 
-**Government and succession:** Not specified.
+#### Geography — a highly valuable strait
 
-**Language, religion, and social customs:** Not specified.
+- **Position:** At the **tip of the same continent** whose interior/heartland is dominated by the **Portuguese–Khmer–Malagasy kingdom (Benguet A)**. Its tip occupies a **striking maritime choke point** on the new map.
+- **Crucial waterway:** A **strait separates Cham–Melanesian territory from the Mexican–Vietnamese-influenced country** across the water (the **Balinese–Vietnamese–Mexican / Ponorogo C** reference in the roster). The user's map makes this a **major route for trade between adjoining seas**.
+- **Why the terrain matters:** Geographic control and familiarity with difficult local passages help explain why a kingdom that is **smaller than the Khmer great power** can still be **hard to conquer, administer or dislodge**. The precise distribution of islands, reefs, safe channels, batteries and ports still requires working directly from the drawn map.
+- **Possible secondary holdings:** The user mentions a **far-off eastern archipelago** and additional **southern island groups**. Exact islands, overseas borders, garrison arrangements and locations are not yet fixed.
 
-**Geography and economy:** Not specified.
+#### Historical source of power and present economy
 
-**Shared ancestry and relations to other realms:** Not specified.
+- **Rise to regional significance:** The Cham kingdom **came to power in antiquity through monopolizing or tightly controlling trade routes** along this critical passage. Its great historic advantage was **position and maritime organization**, **not necessarily overwhelming fleet tonnage or the ability to defeat the continent's largest kingdom in open war**.
+- **Tolls are its defining strength:** The country is particularly effective at **imposing and actually enforcing passage tolls**, port dues or equivalent trade controls on shipping using its strait. This is its main distinct source of international leverage and likely a major source of crown revenue. The user emphasizes the **ability to enforce tolls**, not simply announcing them.
+- **Tradition of overseas dispersal:** This is also an active **wayfinding and maritime-settlement kingdom** whose sailors, traders and migrants have spread culture and people through surrounding islands. It does not need to have been the homeland of all local ethnicities to be a significant participant in the maritime diaspora.
+- **Overseas sphere:** It **contends for island possessions in the distant eastern archipelago**; it also **has holdings in the south**. These are existing elements of the user's outline, though the precise form of each possession (royal colony, dependent chiefdom, port, garrison, settlement or protectorate) remains undecided.
+- **Not a minor pushover:** It is **not** the regional hegemon and **cannot defeat Khmer–Malagasy in a straightforward one-on-one contest**, but is emphatically **not weak or irrelevant**. Its specialized geographic leverage and possessions allow it to exercise its will and resist political domination despite its smaller scale.
+- **Naval strength in perspective:** The kingdom may have capable local forces, traders, navigators and guards, but the user does **not** picture it as an unmatched giant fleet power. The distinction is between a **maritime toll/route power** and a **fleet-dominating thalassocracy**.
 
-**Ruler and individual inspirations:** Not specified.
+#### Relative regional strength and neighbors
 
-**Explicit exclusions / do-not-infer:** None specified.
+- **Portuguese–Khmer–Malagasy (Benguet A):** The **major military and cultural power of the continent**, with deep agricultural wealth, monumental architecture and a formidable state. Cham–Melanesian **cannot go head-to-head against that power** in a conventional major contest; the smaller Cham kingdom endures because its strait, coastal geography and maritime expertise give it **a hard-to-subdue niche**. No war, tributary status or alliance is established.
+- **Srivijaya–Micronesian (Banyumas A):** A notable **maritime diaspora, island possession and trading power**. Together with Cham–Melanesian, it has **overseas interests in the far eastern archipelago**; some holdings to the south are also associated with this maritime sphere. These realms could be trade partners, rivals, or both, but specific disputes and colonial borders have not been decided.
+- **Ainu–Tongan (Banyumas B):** Another ancient **wayfinding society**, much more an ancestral homeland than a major toll-collecting power. Their ocean-going roots form part of the wider seafaring cultural backdrop without requiring shared monarchs or identical contemporary identity.
+- **Mexican–Vietnamese / Balinese–Vietnamese–Mexican (Ponorogo C):** The **other shoreline of the critical strait**. The adjacent realm's sovereignty, competing toll claims, treaties and possible alternative harbors could strongly affect how the Cham crown enforces fees, but the user's description does **not** yet establish Ponorogo C's stance or the exact mid-channel border.
+- **Ternate–Thai (Apayao B):** The user envisions this nearby kingdom as a **somewhat isolated survivor**, a relatively small distinctive country whose historical survival has **not yet been explained**. It is not automatically a Cham vassal or former province.
 
-**User's description:** Not yet provided.
+#### Politics and dynastic story potential — assistant proposals
+
+- **Hereditary strait monarchy:** The crown could trace its legitimacy to the **chiefly dynasty that first unified the two or three key harbors and made toll collection systematic**. This gives the kingdom a different kind of royal prestige from a vast agricultural empire or a voyaging ancestral homeland.
+- **Toll enforcement institutions:** The economic mechanism might combine **customs houses, fortified narrows, local channel pilots, patrol craft and selective shore batteries**, avoiding a need for a massive capital fleet. The crown could sell safe passage or licenses, tax cargo by category, or keep pilotage compulsory. These are concrete **options**, not yet finalized policy.
+- **A unique source of tension:** If one dangerous alternative channel becomes navigable, if a neighboring ruler builds a competing port, or if a great power refuses the toll, the kingdom's entire fiscal position can be threatened. Maintaining credible enforcement without provoking the Khmer great power would be a recurring political balancing act.
+- **Court politics:** Port chiefs, maritime merchants, hereditary navigators, toll collectors and inland nobles could compete for influence at a fairly practical, commercially oriented court. The original *Highland Republic* idea may furnish local upland factions if the geography supports them, but its old republican leader is **not** canon.
+- **Overseas possessions as bargaining chips:** Some small southern or eastern ports might be more commercially valuable than large mainland tracts. Dynastic marriages or treaties over such islands could tell stories without automatically escalating to conquest of whole continents.
+
+#### Open decisions
+
+Proper realm name; title and ruling house; balance between coastal and inland elites; ownership of both shores of the strait and exact authority to levy tolls; specific shipping rates, exemptions and treaty regime; route topology and realistic alternate passages; precise eastern and southern possessions; whether this is a tributary past, independent island-colonial empire or compact peninsula monarchy; size and organization of fleet; diplomatic relationship with the Khmer monarchy and Vietnamese–Mexican realm; how Dutch influence manifests.
+
+**Core characterization:** A **predominantly Cham** kingdom at a **major strait at the tip of the continent**, with **deep Melanesian/oceanic wayfinding roots** and a legacy of overseas settlement. It grew powerful by **controlling and enforcing trade tolls** through the channel separating it from the **Mexican–Vietnamese** realm; it possesses southern islands and competes for far-eastern archipelago holdings. **Smaller than and militarily outmatched by the great Khmer–Malagasy kingdom, but resourceful, hard to conquer and capable of exerting significant maritime leverage**.
 
 ## 09. The Kelantan Sultanate
 
@@ -810,6 +866,8 @@ National name; state name versus ancestral homeland name; **name and lineage of 
 
 **Reference inspirations (not weighted):** Balinese; Vietnamese; Mexican
 
+**Important new-map geography:** The **Vietnamese–Mexican**-labeled realm lies **across a narrow, commercially critical strait** from the **Cham–Melanesian (Banyumas C) kingdom** at the tip of the continent. The Cham monarchy has historically enriched itself by taxing and enforcing passage through the waterway. The opposing state's responses to tolls, its own right to tax, the precise coast and islands, and its economic strength have not been established. Its older Balinese reference remains part of the original triple inspiration; do not make the country's entire character from this single strait relationship.
+
 **Overall cultural influence:** Not specified.
 
 **Domain-specific influences:** Not specified.
@@ -923,6 +981,8 @@ National name; state name versus ancestral homeland name; **name and lineage of 
 ### 12B — The Spice Jetty
 
 **Reference inspirations (not weighted):** British; Ternate; Thai
+
+**New geographic characterization, tentative:** The user imagines the **Ternate–Thai**-labeled kingdom in the broader Cham / Srivijaya / Khmer maritime region as **a small or relatively isolated state that somehow survived**, with the explanation and its exact neighbors not yet developed. Do not assume subordination to the major Khmer realm or infer an isolationist policy: the remark concerns the state's distinct historical position.
 
 **Overall cultural influence:** Not specified.
 
