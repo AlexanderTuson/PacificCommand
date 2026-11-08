@@ -384,22 +384,13 @@ evening and rarely says more than a sentence. People travel across the
 Confederacy to hear him say it. Setting: an open ring of seated elders on high
 grass, with a secretary kneeling at his side and a hurricane lamp.
 
-### C. The Contract League (+ Nepali, Cossack)
-**War-Speaker Tamati Gurung**, 52. He led the Confederacy's hill regiments in
-contract service abroad for twenty years, came home with a pension, a limp and
-a reputation, and was elected war-speaker by the host in 1936. The Maori root
-is the council, the iwi and the habit of deciding things in a circle. Nepali
-influence is the disciplined hill regiment, hired out by contract, and a code
-of honour that treats a contract as sacred. Cossack influence is the elected
-ataman, the open ring in which the host votes and the host itself as a
-political body, with its own officers and its own treasury. The war-speaker
-signs every contract, never breaks one and bores everyone by reading the terms
-aloud. The Confederacy earns a good share of its revenue from hiring out
-regiments and from the harbour, and he regards a war as a long contract with
-penalty clauses, which is how he writes his orders. He is a short, grey, exact
-man in a regimental sweater, with the manners of a village schoolmaster.
-Setting: a field of tents in front of the harbour, a trestle table and a stack
-of printed agreements weighed down with stones.
+### C. Māori–Nepali–Cossack Highland Kingdom (formerly The Contract League)
+
+**Current nation concept:** An **independent hereditary kingdom** across a **great Himalayan-like mountain chain and adjoining Cossack-style steppe foothills**, populated by a people with **old Māori/Polynesian-inspired continental ancestry**, strongly **Nepali/Gurkha-inflected mountain culture** and **Cossack-like traditions in the open steppe**. Their ancestors may be related to people of a homeland the user called **"Battalia Sands"** (exact spelling/identification uncertain). Do not present ancient seafaring ancestry as the central modern national activity. The kingdom has **resisted imperial control from the much larger French–Russian–Bengali realm ruled by Empress Natalia Naporov**. It has a distinct martial identity, famous highland soldiers as a user preference, and a large defensive mountain range. Exact war chronology, military structure and lineage connections are unsettled.
+
+**Ruler not yet chosen:** The older `PERSONAS.md` character **War-Speaker Tamati Gurung, 52**, was an elected commander of a soldier-for-hire confederacy. This is **legacy material**, not the current monarch or a binding biography. Gurkha-like military professionalism remains useful as a creative reference; contracted foreign regiments are **possible, not established**. No throne name, royal genealogy, or individual portrait is yet agreed.
+
+**Possible portrait direction (proposal):** A **hereditary mountain king or queen** in a stone-and-timber highland palace overlooking a broad valley that falls toward steppe grasslands, with disciplined mountain infantry, clan standards and mounted frontier officers. Incorporate all three influences as a single native culture without separating the population into three transplanted ethnic groups. The precise clothing, court building materials and personal appearance need further user choices.
 
 ---
 
@@ -460,15 +451,17 @@ motor lorries parked in the shade.
 
 ## 7. The Abran Empire (root: French)
 
-**Updated Abran A canon notice:** The old 'middle power' group description below is a *legacy draft* and must **not** be applied to Natalia Sen's country. **Abran A is now an exceptionally populous, wealthy, militarily formidable and modern world great power ruled by a capable but highly sheltered empress.** Her realm is strong, but faces difficult social-class and merchant factional tensions that affect its ability to achieve even greater national power. The statuses of Abran B/C have not yet been revised.
+**Updated Abran A canon notice:** The old 'middle power' group description below is a *legacy draft* and must **not** be applied to Natalia Naporov's country. **Abran A is now an exceptionally populous, wealthy, militarily formidable and modern world great power ruled by a capable but highly sheltered empress.** Her realm is strong, but faces difficult social-class and merchant factional tensions that affect its ability to achieve even greater national power. The statuses of Abran B/C have not yet been revised.
 
 *Middle power. An empire of middling size with an agricultural base and a grand
 title it earned once. Dignity, not farce. Inland capital Bulukumba, 84,000
 people. Ships coffee, sugar, sago, rice, rattan, rubber and oil. Steel blue.*
 
-### A. Natalia Sen — the Great Empress (+ Russian, Bengali)
+### A. Natalia Naporov — the Great Empress (+ Russian, Bengali)
 
-**Empress Natalia Sen** — **39 in the original character roster**, age still provisional. She is **ethnically Bengali-inspired**, and rules one of the world's **largest, wealthiest, most modern, industrially productive and militarily powerful hereditary monarchies**. Its institutions and aristocratic high culture are predominantly **French and Russian** in inspiration. It is **not** a failing or nostalgic minor empire; it is already a formidable great power with the capacity to become an even greater global superpower.
+**Dynastic correction:** Natalia belongs to the **legitimate, longstanding House of Naporov**. **Naporov** is her family's dynastic name, not a recent pretender title. The exact spelling **Natalia Naporov** supersedes legacy **Sen** and voice-transcribed **Naprav**. Her precise accession route remains undecided.
+
+**Empress Natalia Naporov** — **39 in the original character roster**, age still provisional. She is **ethnically Bengali-inspired**, and rules one of the world's **largest, wealthiest, most modern, industrially productive and militarily powerful hereditary monarchies**. Its institutions and aristocratic high culture are predominantly **French and Russian** in inspiration. It is **not** a failing or nostalgic minor empire; it is already a formidable great power with the capacity to become an even greater global superpower.
 
 **Character identity, user established:** Think of a synthesis between **Catherine the Great** (political ability, command of court, statecraft, supreme monarchic authority) and **the lavish dynastic isolation popularly associated with Marie Antoinette** (little intuitive understanding of peasants and other ordinary people). Natalia is **genuinely skilled at statecraft**, not an incompetent, naive or foolish sovereign. But she comes from—or has spent her life surrounded by—**one of the richest and most lavish royal dynasties in the world**, leaving her **very sheltered from everyday economic realities and the lives of commoners**. She is extremely capable in elite politics but can misunderstand how government decisions are experienced outside the palace. The famous "let them eat cake" quotation is popularly attributed to Marie Antoinette but is not authenticated; it is only an informal analogy here, not part of Natalia's dialogue or conduct.
 
