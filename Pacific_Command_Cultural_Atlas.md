@@ -150,6 +150,10 @@ Its most useful dramatic foundation is **a sophisticated state that remembers ho
 
 **Country name — selected by the user:** **Naviraya**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
+#### Latest ruler direction — user revision
+
+**Working ruler name:** Sultan Vijaya Farrokhzad. Sinhala-inspired personal name Vijaya; Persian dynastic name Farrokhzad. New naming proposal. User-established direction replaces the astronomer-sultan with a Syngman Rhee-inspired hereditary security ruler. Full revised character, political tensions and illustrative scene appear in [REALM_RULERS.md](REALM_RULERS.md). The latest user direction supersedes incompatible earlier persona suggestions; new exact names and opening ages remain revisable proposals. National cultural foundations remain in force.
+
 **Canonical map anchor — matched:** The **Persian / Sinhala / Malay island off the northwestern continent**. The user describes it as the island south of the central mainland sultanate; use the original drawing for exact position, shoreline and sea distances. It has a highly strategic maritime location, but no particular channel or monopoly is specified. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Development status:** The prior deferral is superseded by the user's dedicated description. This realm is developed jointly with mainland **01C**, from which Persian-associated forces and political elites fled **about eighty years before the game opening**.
@@ -280,6 +284,10 @@ VII wishes to govern well and is not a terrible ruler, but is indulgent, insuffi
 
 **Country name — selected by the user:** **Dunseol**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
+#### Latest ruler direction — user revision
+
+**Working ruler name:** King Kang Seong-jun. Renamed from Esteban Kang-Villar at the user's request for a predominantly Korean-sounding name. Kang is the proposed dynastic family name; Seong-jun the personal name, presented family-first. Established character retained. Full revised character, political tensions and illustrative scene appear in [REALM_RULERS.md](REALM_RULERS.md). The latest user direction supersedes incompatible earlier persona suggestions; new exact names and opening ages remain revisable proposals. National cultural foundations remain in force.
+
 **Canonical map anchor — matched:** Eastern side of the northeastern continent, below **Manchu–Bone (06C)** and east of **Brazilian–Mongolian (02C)**. Reference sources: **Filipino / Korean / Scottish**. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Development authority:** The user delegated national culture, history, institutions and relationships. The following specific institutional and historical designs are **assistant-authored working canon**, subject to revision. **No individual rulers, named dynasties, personal biographies or succession candidates are created.** Proper sovereign names remain open.
@@ -300,6 +308,10 @@ VII wishes to govern well and is not a terrible ruler, but is indulgent, insuffi
 ### 02C — Oravento — Brazilian–Mongolian Frontier Crown (formerly The Frontier Captaincy)
 
 **Country name — selected by the user:** **Oravento**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
+
+#### Latest ruler direction — user revision
+
+**Working ruler name:** King Sonny Batbold-Alcantara. User-directed Robert Baratheon-style development of the existing royal character. He remains a hereditary ruler; no usurpation, borrowed romance or copied succession plot is established. Full revised character, political tensions and illustrative scene appear in [REALM_RULERS.md](REALM_RULERS.md). The latest user direction supersedes incompatible earlier persona suggestions; new exact names and opening ages remain revisable proposals. National cultural foundations remain in force.
 
 **Canonical map anchor — matched:** Northeastern continent, below Timurid–Armenian country and between Tibetan–Ethiopian and Korean–Scottish regions, bordering the **northern strait opposite the Viet–Mexican peninsula**. References: **Filipino / Brazilian / Mongolian**.
 
@@ -355,6 +367,10 @@ Akihiro is a secretive, shadow-like sovereign and industrial modernizer. **Moder
 ### 03B — Doramet — Tibetan–Ethiopian Highland River Crown (formerly The Temple-Mountain Court)
 
 **Country name — selected by the user:** **Doramet**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
+
+#### Latest ruler direction — user revision
+
+**Working ruler name:** Queen Tenzin Sekar. User clarification makes Sekar incredibly pious. Her previous composed, attentive manner is retained; the religion's doctrines and institutional organization remain open. Full revised character, political tensions and illustrative scene appear in [REALM_RULERS.md](REALM_RULERS.md). The latest user direction supersedes incompatible earlier persona suggestions; new exact names and opening ages remain revisable proposals. National cultural foundations remain in force.
 
 **Canonical map anchor — matched:** Northeastern continent, below German–Egyptian and Timurid–Armenian country and above Hungarian–Yoruba. References: **Javanese / Tibetan / Ethiopian**.
 
@@ -450,6 +466,10 @@ There is an important difference between **declining relative power** and **outr
 **Country name — selected by the user:** **Farvik**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Sultanate governance and court identity — user clarification:** This state is a **hereditary sultanate**, governed through a **sultanic court, royal household, ministers/viziers and associated officials**, within the region's **Indonesian Muslim / Malay–Bruneian–Acehnese court tradition**. The sovereign is a **sultan or sultanah**, with regency where established. Formal audiences, dynastic patronage, court etiquette and the relationship between the sovereign and senior officeholders should express that sultanate identity. Other cultural references shape a distinctive local version of this court; they do not replace it with a European royal court, Norse kingship or a separate warlord regime. Exact institutions may differ among the nine, and unchosen ruler identities remain open.
+
+#### Latest ruler direction — user revision
+
+**Working ruler name:** Sultan Hamzah Keita. User-established revision replaces dominant wounded-prestige politics with a governing-focused ruler who has largely relinquished his youthful great-power ambitions. Full revised character, political tensions and illustrative scene appear in [REALM_RULERS.md](REALM_RULERS.md). The latest user direction supersedes incompatible earlier persona suggestions; new exact names and opening ages remain revisable proposals. National cultural foundations remain in force.
 
 **Canonical map anchor — matched:** Northwestern continent, **top-center territory identified as Iceland**, with a northern plain sheltered behind enormous **Himalayan-like mountains**. The user establishes a history of voyaging and colonies in the islands farther north; exact island holdings and boundaries remain to be identified against the original drawing. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -547,6 +567,10 @@ A **nineteen-year-old dowager regent with limited personal respect** sits at the
 **Country name — selected by the user:** **Ner**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Sultanate governance and court identity — user clarification:** This state is a **hereditary sultanate**, governed through a **sultanic court, royal household, ministers/viziers and associated officials**, within the region's **Indonesian Muslim / Malay–Bruneian–Acehnese court tradition**. The sovereign is a **sultan or sultanah**, with regency where established. Formal audiences, dynastic patronage, court etiquette and the relationship between the sovereign and senior officeholders should express that sultanate identity. Other cultural references shape a distinctive local version of this court; they do not replace it with a European royal court, Norse kingship or a separate warlord regime. Exact institutions may differ among the nine, and unchosen ruler identities remain open.
+
+#### Latest ruler direction — user revision
+
+**Working ruler name:** Sultan Hassan Kyriakos. User-directed fiery nationalist development supersedes the primarily charming conference-table poet. Full revised character, political tensions and illustrative scene appear in [REALM_RULERS.md](REALM_RULERS.md). The latest user direction supersedes incompatible earlier persona suggestions; new exact names and opening ages remain revisable proposals. National cultural foundations remain in force.
 
 **Canonical map anchor — matched:** Northwestern continent, **immediately south of the Chinese sultanate (04B) and north of the Italian–Gujarati realm (01A)**. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -1225,6 +1249,10 @@ National name; state name versus ancestral homeland name; **name and lineage of 
 
 **Country name — selected by the user:** **Chavaran**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
+#### Latest ruler direction — user revision
+
+**Working ruler name:** King Pieter Kila. User retains his character and proposes a recent more hospitable strait policy contrasted with Pieter's desire to return to older maritime leverage. The resulting political design is provisional. The user tentatively proposes that recent policy has reduced high tolls and encouraged a hospitable role in global trade, while Pieter favors returning to stronger historical passage leverage. This is a provisional recent-policy layer, not a deletion of Chavaran's long toll-enforcement history. Full revised character, political tensions and illustrative scene appear in [REALM_RULERS.md](REALM_RULERS.md). The latest user direction supersedes incompatible earlier persona suggestions; new exact names and opening ages remain revisable proposals. National cultural foundations remain in force.
+
 **Canonical map anchor — matched:** Central-eastern LOWER continent, far EAST coast/tip: 'Cham / Melanesian' territory east of 'Srivijaya / Micronesian', directly across water from the south-projecting Viet/Mexican peninsula of the upper-right continent. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Development status / identification:** **Banyumas C** is its roster identifier; the **Cham / Melanesia** realm appears at the **tip of the continent** on the user's new map. It is now to be developed as a **hereditary monarchy**, not the old \`PERSONAS.md\` Dutch-rooted republic. No proper realm name, king/queen or dynasty has been chosen. The old draft "Highland Republic" and Chairman Pieter Kila are **not fixed current canon**.
@@ -1299,6 +1327,10 @@ Proper realm name; title and ruling house; balance between coastal and inland el
 **Country name — selected by the user:** **Ndalek**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Sultanate governance and court identity — user clarification:** This state is a **hereditary sultanate**, governed through a **sultanic court, royal household, ministers/viziers and associated officials**, within the region's **Indonesian Muslim / Malay–Bruneian–Acehnese court tradition**. The sovereign is a **sultan or sultanah**, with regency where established. Formal audiences, dynastic patronage, court etiquette and the relationship between the sovereign and senior officeholders should express that sultanate identity. Other cultural references shape a distinctive local version of this court; they do not replace it with a European royal court, Norse kingship or a separate warlord regime. Exact institutions may differ among the nine, and unchosen ruler identities remain open.
+
+#### Latest ruler direction — user revision
+
+**Working ruler name:** Sultan Iskandar Dlamini. User-directed Shaka Zulu-inspired military sovereign educated at a Swiss-style aristocratic court. The previous predominantly gentle protector characterization is superseded. Full revised character, political tensions and illustrative scene appear in [REALM_RULERS.md](REALM_RULERS.md). The latest user direction supersedes incompatible earlier persona suggestions; new exact names and opening ages remain revisable proposals. National cultural foundations remain in force.
 
 **Canonical map anchor — matched:** Northwestern continent, **landlocked interior territory identified as Swiss**. The user establishes that this is **the only landlocked sovereign realm in the entire 39-realm world**, not merely the only one on this continent. It reaches from **southern shrublands to very high mountains**; original borders remain authoritative. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -1467,6 +1499,10 @@ A **hereditary sultanate** with a substantial maritime capability, coastal defen
 
 **Country name — selected by the user:** **Yaxara**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
+#### Latest ruler direction — user revision
+
+**Working ruler name:** King Itzam Kaan Tran. User changes the ruler to a secretive, religious, severe king inspired by the Maya Snake Kings. The full name is a new fictional proposal, not a claimed historical title or translated authentic Maya construction. Full revised character, political tensions and illustrative scene appear in [REALM_RULERS.md](REALM_RULERS.md). The latest user direction supersedes incompatible earlier persona suggestions; new exact names and opening ages remain revisable proposals. National cultural foundations remain in force.
+
 **Canonical map anchor — matched:** Upper-right continent's SOUTH-PROJECTING PENINSULA immediately above the 'Cham / Melanesian' strait; tiny faint label 'Mex / Viet' (read as Mexican/Vietnamese). NOT on the bottom-right island cluster. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Development status:** The country marked **Viet / Mexico** on the hand-drawn map; legacy reference **Ponorogo C**, whose source set is **Balinese / Vietnamese / Mexican**. **No final country name or monarch is chosen.** The older \`PERSONAS.md\` scholarly-prince/examination-court biography and title *The Mandarin Court* are legacy drafts, not binding on the user's new concept. The user does **not** wish to develop the court or detailed politics further yet; preserve the major identity and geography without inventing a complete national history.
@@ -1528,6 +1564,10 @@ Final kingdom name, royal house and person; exact Vietnamese/Maya/Balinese cultu
 
 **Country name — selected by the user:** **Savarene**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
+#### Latest ruler direction — user revision
+
+**Working ruler name:** Queen Marisol Mwana. User-directed Isabella of Spain/Civilization V visual and sovereign inspiration: a great beauty with a Swahili/African identity. Age remains a revisable working choice. Full revised character, political tensions and illustrative scene appear in [REALM_RULERS.md](REALM_RULERS.md). The latest user direction supersedes incompatible earlier persona suggestions; new exact names and opening ages remain revisable proposals. National cultural foundations remain in force.
+
 **Canonical map anchor — matched:** Far SOUTHEAST island cluster, southwestern/southern part of the eastern large island/continent, labeled **Spain / Swahili**. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Identity and atmosphere:** **Savarene** is the user-selected country name. A populous **African, predominantly Swahili-inspired society**, with Spanish influence in royal ceremony, civic institutions, architectural composition and public performance. Its character is **ocean-facing royal cities, crowded markets, grand civic squares, shipyards and a proud, argumentative public life**. No Spanish settler caste or imported colonial conquest explains these cultural references. The monarchy is the largest aggregate economic and military power of these three, but its neighbors are consequential states.
@@ -1552,6 +1592,10 @@ Final kingdom name, royal house and person; exact Vietnamese/Maya/Balinese cultu
 ### 11B — Daromir — Kingdom (Somali–Polish; formerly The Clan Diet)
 
 **Country name — selected by the user:** **Daromir**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
+
+#### Latest ruler direction — user revision
+
+**Working ruler name:** King Jan Warsame. User changes the ruler to a king. The original Jan Warsame name is restored as a proposal; the patient poet-negotiator character is retained. Full revised character, political tensions and illustrative scene appear in [REALM_RULERS.md](REALM_RULERS.md). The latest user direction supersedes incompatible earlier persona suggestions; new exact names and opening ages remain revisable proposals. National cultural foundations remain in force.
 
 **Canonical map anchor — matched:** Far SOUTHEAST island cluster, eastern/northeastern large sector of the eastern island/continent, labeled **Somali / Polish**. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -1611,6 +1655,10 @@ Final kingdom name, royal house and person; exact Vietnamese/Maya/Balinese cultu
 ### 12A — Aravela — Burmese Island Kingdom (British–Tausug–Burmese; formerly The Raider Coast-Watch)
 
 **Country name — selected by the user:** **Aravela**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
+
+#### Latest ruler direction — user revision
+
+**Working ruler name:** King Edward Thiridhamma. New regal naming proposal: Edward as a British-inflected regnal name and House Thiridhamma as the Burmese-inspired dynasty. This replaces Thiri Min; it does not imply British ancestry, colonization or a foreign-installed crown. Full revised character, political tensions and illustrative scene appear in [REALM_RULERS.md](REALM_RULERS.md). The latest user direction supersedes incompatible earlier persona suggestions; new exact names and opening ages remain revisable proposals. National cultural foundations remain in force.
 
 **Canonical map anchor — matched:** Far southeastern island cluster: **Burma** is the **main large home island** plus **the small archipelago directly to its NORTH** within the user's hand-drawn red outline. Both are existing sovereign territory of the **British–Tausug–Burmese (Apayao A)** kingdom. The user is interested in possibly adding **an overseas colonial possession in the future**, but has **not selected or designated any colonial location**. Source: the original full-world pencil map and authoritative detail photo saved in Library as `/PacificCommand/Maps/Annotated_Burma_Territory.jpeg`. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
