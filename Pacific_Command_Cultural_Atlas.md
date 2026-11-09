@@ -374,37 +374,63 @@ There is an important difference between **declining relative power** and **outr
 
 **User's description:** Not yet provided.
 
-### 04B — Greater Marudu B: The Gold-Stool Court
+### 04B — Northern Chinese–Bruneian Sultanate (Greater Marudu B; formerly The Gold-Stool Court)
 
-**Canonical map anchor — matched:** Northwestern continent: **Chinese–Ashanti–Bruneian**, the NORTHEASTERNMOST territory; user confirmed by 'China'. The Greek realm (04C) lies immediately south. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Canonical map anchor — matched:** Northwestern continent, **northeasternmost territory identified by the user as China**. The **Greek–Punjabi–Bruneian realm (04C)** lies immediately south. The old roster identifier is **Bruneian / Chinese / Ashanti**; the user's latest description instead specifies **selective Yoruba cultural elements**. Preserve the old triad as a historical identifier, not as a competing demographic instruction. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
-**Status:** In development — cultural hierarchy and political foundation confirmed; percentages unassigned.
+**Status and nomenclature:** A substantial, powerful **hereditary sultanate**, with a predominantly **Han-Chinese-inspired population**, an isolationist orientation and a sophisticated royal bureaucracy. Proper national and dynasty names remain unchosen. *The Gold-Stool Court* is a legacy label, not a requirement to preserve Ashanti-inspired institutions after the user's new Yoruba direction.
 
-**Ruler:** Dowager Sultanah Ya Weitian, age 19. Regent for her infant son, the hereditary Sultan, following her husband's death.
+#### Ethnicity, culture and built environment — user's direction
 
-**Cultural reference hierarchy (not numeric):** Chinese **primary**; Bruneian **secondary**; Ashanti **selective**, primarily specific material-cultural and ceremonial practices.
+- **Chinese foundation:** The people are **principally Han-Chinese-inspired ethnically and culturally**, more than Bruneian or Yoruba. This makes the kingdom somewhat distinctive within its northwestern continent. No percentages are assigned.
+- **Bruneian architecture and institutional influence:** Bruneian inspiration is prominent in **architecture**, the **hereditary sultanate**, courtly atmosphere and governmental vocabulary. This exists alongside Chinese bureaucratic and cultural foundations; it does not establish a Bruneian ethnic majority.
+- **Selective Yoruba traditions:** The user now identifies **Yoruba traditions and cultural elements**, explicitly **not a Yoruba-majority population**. Exact practices and domains remain unchosen. This updates the previous selective Ashanti reference; do not silently treat Ashanti and Yoruba as interchangeable or import the former entry's material-cultural details as Yoruba customs.
+- **Unspecified cultural domains:** Languages, religion, everyday food and clothing, specific Yoruba practices and detailed architectural synthesis remain open. Sultanate titles alone do not establish a fully specified religious system.
 
-**Cultural domains specified:**
-- **Political structure:** A sophisticated, Chinese-inspired centralized bureaucracy, with ministers, scholars and appointed governors; no assumption that noble families replace the central administration.
-- **Dynastic form:** A hereditary sultanate. Bruneian influence informs the title, dynastic institutions, and some Arab-influenced cultural features via the Bruneian reference.
-- **Court dynamics:** Royal household and palace factions are politically important *within* the bureaucratic system. Rival political schemers compete for influence and access to government.
-- **Ashanti:** Selected ceremonial, artistic and cultural elements. Do **not** infer Ashanti religion, spirituality, general moral philosophy, or comprehensive social organization from this label.
-- **Other domains (language, religion, military, everyday life):** Not specified.
+#### Prehistoric migration and the wrapping world map
 
-**Ruler's political character and ambition:**
-- Weitian begins as a young dowager sultanah and lawful regent, **not** an empress.
-- She seeks to concentrate power in her own hands and aspires to an empress-like stature and authority, with Wu Zetian as the **primary** character inspiration and Empress Dowager Cixi as **secondary** inspiration.
-- Her struggle is not simply against one rival: she must outmaneuver competing court schemers and the established ministerial hierarchy, while keeping the government functioning.
-- Foreign rulers perceive Greater Marudu as vulnerable and weak after the Sultan's death; this external pressure makes her consolidation of authority urgent.
-- A potential conflict with the Malay Sultanate is part of the geopolitical backdrop, but conquest or survival is **not predetermined**.
+**User-established ancestry:** The population's distant ancestors migrated **across the vast ocean from the northeastern continent in prehistory**, long before the present dynasty or political system. The user associates the source region with the **Mongolian-, Uyghur-, Manchu- and Korean-inspired peoples** toward that continent's eastern side. These correspond broadly to the **Brazil–Mongolia (02C), Uyghur–Irish (10A), Manchu–Bone (06C) and Korean–Scottish (02B)** roster regions; the association does not select a single exclusive parent population or settle their own national histories.
 
-**Unspecified:** Formal path from regency to possible empress-like sovereign status; whether she claims an imperial title; names and objectives of specific court factions; her late husband's circumstances of death; exact cultural percentages; formal constitutional powers of the regent; court religion and everyday social life.
+**World wrap matters:** The map **wraps horizontally**, so the eastern side of the northeastern continent and the northern Chinese realm of the northwestern continent connect across the map edge and ocean. This is a user-established global geographic relationship, not an inferred land bridge. Exact migration routes, intermediary islands, dates and navigation methods remain unchosen.
 
-**Historical relationships and geography:** Not specified beyond the existing Greater Marudu setting and external vulnerability.
+**Deep ancestry versus modern sovereignty:** The migration was **prehistoric**, not a recent foreign conquest, royal invasion or modern colonization. The present sultanate has developed a distinct society over a very long period. Its current royal family's precise ancestry and the formation date of the state are not established by this population history.
 
-**Do not infer:** Real-world ethnic migration or ethnic conflict; imported historical events involving Wu Zetian or Cixi; automatic assumptions about Chinese or Ashanti spiritual systems; an inevitable Malay conquest.
+#### Northern geography and strategic approaches
 
-**User description:** “I think A, but Weitian tries to seize more of the power ... A with elements of C. She is at first just a sultanah, but she wants to be more of an empress, like wu zetian. she has competing political schemers in her court and she has to manage it, espescially since other realms view her's as weak and vulnerable after the sultan dies.”
+**User-established landscape:** The kingdom lies **far north** and has a **mountainous northern-Chinese atmosphere**. There are **mountains to its north** and a major **Himalayan-like mountain range to its east**. The user considers the northern mountains less strategically important than the eastern barrier; do not assume every mountain range functions as an impassable defensive wall.
+
+**Southern front:** An **open plain** connects it toward its direct southern neighbor, **04C Greek–Punjabi–Bruneian**, but the actual **frontage is comparatively narrow**. The kingdom therefore has an important, limited southern land approach despite the openness of the terrain. No precise pass, fortress, river or border length has been selected.
+
+**Desert opening:** A **large opening toward desert country** exists, but that direction has few inhabitants and does not currently present an equivalent concentration of rival power. Its compass bearing, ownership, supply routes and exact population remain unspecified. Sparse settlement does not mean no one lives there.
+
+**Geographic advantage:** The combination gives the sultanate a relatively favorable defensive position, with one principal inhabited land front and other approaches constrained by mountains or sparse country. This does not make invasion impossible or erase maritime vulnerability. The original coastlines and borders remain authoritative; verbally specified mountains may add detail not drawn on the map.
+
+#### Government, succession and court politics
+
+**Hereditary crown:** The reigning **sultan is a one-year-old infant**, inheriting after his father's recent death. His mother, **Dowager Sultanah Yao Weitian, age 19**, governs as **regent**. The user's current spelling **Yao Weitian** supersedes the earlier **Ya Weitian**. Neither the infant's name nor the late sultan's name, age, circumstances of death or dynasty name is established.
+
+**Complex vizier system and strong bureaucracy:** Multiple viziers, senior advisers, ministers, scholars and appointed officials compete within a sophisticated Chinese-inspired administrative state. Palace access, household connections and court maneuvering matter, but hereditary nobles do not automatically replace the central bureaucracy. Exact offices, chains of authority, examinations, provincial arrangements and legal powers remain open.
+
+**Contested personal authority:** Weitian holds the regency but is **not broadly respected as the actual ruler of government**. Established officeholders and court schemers expect to dominate or constrain a nineteen-year-old widow. This is a problem of practical authority and recognition; it does not remove her lawful position or establish that every official opposes her.
+
+**Her ambition:** Weitian intends to become the **effective ruler in her own right**, concentrating authority rather than serving as a ceremonial guardian of the infant sovereign. **Wu Zetian and Empress Dowager Cixi** are character inspirations; the earlier emphasis on Wu Zetian remains compatible with this description. She begins as a dowager sultanah and regent, not an already enthroned empress. Whether she later claims an imperial title, replaces her son's sovereignty, or instead governs through the regency remains undecided.
+
+**No imported biography:** The historical inspirations do not impose actual coups, romances, assassinations, religious policies, particular court factions or the outcome of her reign. Her infant son's eventual relationship with her is open.
+
+#### Power, isolation and foreign perceptions
+
+**A formidable state whose strength is underestimated:** The kingdom has **ports, a navy and a large martial army**, together with considerable underlying national capacity. It is relatively **isolationist**, but not disconnected from the known world or devoid of external commerce and diplomacy.
+
+**The “sleeping power” analogy:** The user's intended impression is of a country with substantial latent strength that outsiders discount in its present political condition. The recent sultan's death and disputed regent's authority make other courts perceive unusual weakness. This is **a gap between real capacity and perceived political vulnerability**, not proof that its army or society is inherently ineffective.
+
+**Relationship to existing threats:** The previously recorded possibility of conflict with a **Malay sultanate** remains a potential backdrop; no specific aggressor, invasion or conquest is predetermined. The identified direct southern neighbor is Greek–Punjabi–Bruneian, not automatically one of the Malay-roster kingdoms. Exact foreign alliances, trade partners, fleet size, industrial resources and military rankings remain unchosen.
+
+#### Established dramatic foundation
+
+A **nineteen-year-old dowager regent with limited personal respect** sits at the center of **a highly capable state**. Ministers may believe they can govern around her; foreign courts may mistake a succession crisis for an absence of national power. Her challenge is to turn legal office into practical command while keeping the bureaucracy and armed forces functioning. Whether she succeeds, how ruthless she becomes and what that means for her son remain for later development.
+
+**Decisions still open:** National and dynasty names; infant sultan's name; late husband's biography and death; detailed institutions and faction leaders; concrete methods of Weitian's consolidation; exact Yoruba traditions; religion and language; economic structure; precise migration route; desert ownership; mapped mountains and approaches; foreign adversaries; and any eventual change from regency to personal sovereignty.
+
 
 ### 04C — The Orators' Court
 
