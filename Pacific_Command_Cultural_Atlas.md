@@ -4,6 +4,14 @@
 
 **Provenance:** Imported from the earlier `Pacific_Command_Cultural_Atlas_v3.md` in the ChatGPT file library; new Calayan C decisions added 2026-11-06. This is the working, GitHub-tracked cultural atlas. No numerical cultural ratings have been assigned unless explicitly recorded.
 
+## Canonical geographic source — original user drawing (8 November 2026)
+
+**Use this source, not an AI-remade map:** The true geographic reference is the user's **unaltered original pencil-and-ink political world map**, uploaded in the conversation and stored in the ChatGPT Library at `/PacificCommand/Maps/Canonical_Original_Handdrawn_World_Map.png`. The old `borderless_hand_drawn_fantasy_world_map.png` file was **an AI recreation with errors** and is **not** authoritative.
+
+**[Geographical index for all 39 realms](Pacific_Command_Geography_Map_Index.md)** records each realm's visible handwritten anchor or unresolved status. **27** have clear direct map labels, **2** have likely labels requiring confirmation, and **10** cannot yet be fixed to an individual border: nine unlabeled northwestern sultanates and the ambiguous Abran C mapping between the **separately bordered "Maguindanao" and "Bedouin" territories**. This status is a best-effort reading of the handwritten map, not a substitute for the user's clarification.
+
+**Precedence rule:** The actual drawn coastlines, borders, mountain symbols and relative positions override assistant-invented map interpretations, earlier generative renditions and unwarranted transit-route or neighboring-country guesses. **Do not delete valid user-authored national/cultural histories simply because a geographical aspect requires clarification**. Geography from voice notes can add features not explicitly sketched (such as mountains); only actual conflicts need follow-up. When a realm's identity is unresolved, retain its broad regional connection and ask the user for the precise polygon.
+
 ## Editing rules
 
 - The original persona names and cultural source labels are identifiers, not assertions about a realm's history.
@@ -53,6 +61,8 @@
 
 ### 01A — The Contract Empire
 
+**Canonical map anchor — unresolved:** Northwestern nine-realm continent (top-left); this uploaded drawing contains borders and mountain symbols but NO internal labels. One of nine candidate sultanate positions; individual polygon NOT YET ASSIGNED. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+
 **Review status:** Deferred at user request; revisit later.
 
 **Tentative future cross-reference (do not prematurely develop this realm):** The user describes Abran A, a powerful modern French–Russian–Bengali empire, as partly descended from **older northern Italian/Gujarati-like and Greek/Punjabi-like civilizations**, now less powerful than their southern successor. **Malay Sultanate A / Italian–Gujarati–Malay** is a plausible original-roster candidate for the Italian/Gujarati civilization, and the user tentatively considers that older Italian-inspired realm **to be in decline**. The match, cultural geography, direction of migrations and current political situation **are still unconfirmed**. Keep Malay A deferred until dedicated discussion.
@@ -79,6 +89,8 @@
 
 ### 01B — The Astronomers' Court
 
+**Canonical map anchor — unresolved:** Northwestern nine-realm continent (top-left); this uploaded drawing contains borders and mountain symbols but NO internal labels. One of nine candidate sultanate positions; individual polygon NOT YET ASSIGNED. Existing lore suggests an island-related Persian–Sinhala realm, but do not assign it to a particular island without confirmation. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+
 **Review status:** Deferred at user request; revisit later.
 
 **Reference inspirations (not weighted):** Malay; Persian; Sinhala
@@ -102,6 +114,8 @@
 **User's description:** Not yet provided.
 
 ### 01C — The Mint-Tea Sultanate
+
+**Canonical map anchor — unresolved:** Northwestern nine-realm continent (top-left); this uploaded drawing contains borders and mountain symbols but NO internal labels. One of nine candidate sultanate positions; individual polygon NOT YET ASSIGNED. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Review status:** Deferred at user request; revisit later.
 
@@ -128,6 +142,8 @@
 ## 02. Tayabas
 
 ### 02A — Tayabas A (formerly The Fiddle-and-Drum Commonwealth)
+
+**Canonical map anchor — matched:** Upper-right continental complex, southwest/southern edge: clearly written 'Hungary / Yoruba'; west of 'Sundan / Chamorro' and south of 'Tibet / Ethiopia'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Status:** In development — foundations established, percentages not assigned.
 
@@ -156,6 +172,8 @@
 
 ### 02B — The Clan Federation
 
+**Canonical map anchor — matched:** Upper-right continental complex, eastern side: 'Korea / Scottish' territory below 'Manchu / Bone' and east of 'Brazil / Mongolia'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+
 **Reference inspirations (not weighted):** Filipino; Korean; Scottish
 
 **Overall cultural influence:** Not specified.
@@ -177,6 +195,8 @@
 **User's description:** Not yet provided.
 
 ### 02C — The Frontier Captaincy
+
+**Canonical map anchor — matched:** Upper-right continental complex, central/eastern territory: 'Brazil / Mongolia', below 'Timurid / Armenian' and between 'Tibet / Ethiopia' and 'Korea / Scottish'. Its maritime strait relationship to Viet/Mexico should be checked from the drawn coastlines. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Reference inspirations (not weighted):** Filipino; Brazilian; Mongolian
 
@@ -206,6 +226,8 @@
 
 ### 03A — Calayan A: The Shadow Shogunate
 
+**Canonical map anchor — matched:** Upper-right world quadrant, western offshore island/peninsula chain just west of 'Germany / Egypt': label 'Japan / Ottoman'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+
 **Status:** In development — new dynastic origin and aesthetic direction recorded. Specific history, percentages, names and events remain unconfirmed.
 
 **Current ruler:** Prince Akihiro Kurozade, age 25. The ruler is exceptionally wise and oversees a major industrial transformation that is turning Calayan into a powerhouse.
@@ -230,6 +252,8 @@
 
 ### 03B — The Temple-Mountain Court
 
+**Canonical map anchor — matched:** Upper-right continent, south-central interior: 'Tibet / Ethiopia', below 'Germany / Egypt' and 'Timurid / Armenian', above 'Hungary / Yoruba'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+
 **Reference inspirations (not weighted):** Javanese; Tibetan; Ethiopian
 
 **Map and regional role (new discussion):** This is one of the **mountain kingdoms** near the Javanese–German–Egyptian realm's fertile river basin. The user connects **Ethiopian** uplands, along with **Sudanese** regions elsewhere, to the drainage system feeding the great northern, Nile-like lowland valley. This country's exact watershed contribution and border geometry need tracing. The user contrasted such mountain kingdoms' historical development with the wealthy and long-established lowland imperial center, suggesting they did not historically attain the same level of centralized lowland power but are changing in modern times. This is not a determination of the sophistication of the people's culture, nor a settled timeline of state formation.
@@ -253,6 +277,8 @@
 **User's description:** Not yet provided.
 
 ### 03C — German–Egyptian–Javanese Realm (formerly The Staff-College Principality)
+
+**Canonical map anchor — matched:** Upper-right continent, western/northwestern edge of the mainland: 'Germany / Egypt', east of the 'Japan / Ottoman' islands and northwest of 'Tibet / Ethiopia'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Status / naming:** This country's name is **not yet chosen**. "Germany / Egypt" is the convenient identifying label on the newly photographed map, and the three cultural inspirations identify its legacy PERSONAS.md slot (Calayan C); neither is the final national name. It is among the first realms developed in the new geography-first worldbuilding discussion. The older "Staff-College Principality" outline is a **draft**, not a constraint on the new vision.
 
@@ -320,6 +346,8 @@ There is an important difference between **declining relative power** and **outr
 
 ### 04A — The Ancestor Claim
 
+**Canonical map anchor — unresolved:** Northwestern nine-realm continent (top-left); this uploaded drawing contains borders and mountain symbols but NO internal labels. One of nine candidate sultanate positions; individual polygon NOT YET ASSIGNED. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+
 **Reference inspirations (not weighted):** Bruneian; Mandinka; Icelandic
 
 **Overall cultural influence:** Not specified.
@@ -341,6 +369,8 @@ There is an important difference between **declining relative power** and **outr
 **User's description:** Not yet provided.
 
 ### 04B — Greater Marudu B: The Gold-Stool Court
+
+**Canonical map anchor — unresolved:** Northwestern nine-realm continent (top-left); this uploaded drawing contains borders and mountain symbols but NO internal labels. One of nine candidate sultanate positions; individual polygon NOT YET ASSIGNED. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Status:** In development — cultural hierarchy and political foundation confirmed; percentages unassigned.
 
@@ -372,6 +402,8 @@ There is an important difference between **declining relative power** and **outr
 
 ### 04C — The Orators' Court
 
+**Canonical map anchor — unresolved:** Northwestern nine-realm continent (top-left); this uploaded drawing contains borders and mountain symbols but NO internal labels. One of nine candidate sultanate positions; individual polygon NOT YET ASSIGNED. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+
 **Reference inspirations (not weighted):** Bruneian; Greek; Punjabi
 
 **Tentative ancestral cross-reference (from Abran A discussion):** The user imagines the **Bengali-majority French–Russian–Bengali Abran empire** as descended in part from older **northern Greek/Punjabi and Italian/Gujarati-like civilizations**, with a major southward migration sometime in the past. This **Bruneian–Greek–Punjabi (Greater Marudu C)** realm is a plausible match for the vaguely recalled Greek/Punjabi ancestor civilization, but the user has **not confirmed the precise modern realm or ethnicity match**. Abran A has surpassed its ancestral sources in population, economic output and military power; no exact relationship, former sovereignty or established migration date should be assumed. Develop this kingdom separately later.
@@ -397,6 +429,8 @@ There is an important difference between **declining relative power** and **outr
 ## 05. The Kelabit Confederacy
 
 ### 05A — Ainu-Ancestry Māori–Ryukyuan–Basque Maritime Crossroads Kingdom (formerly The Longhouse Canoes)
+
+**Canonical map anchor — matched:** Southwest quadrant, offshore island group to the EAST of the Natalia/India-Samoa/southern-continent landmass: hand label 'Ryukyu / Basque'. This is the Māori–Ryukyuan–Basque kingdom in the roster, despite its separately established Ainu ancestry. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Identity, geography and dynastic status:** **Kelabit A** in the original 39-realm roster; its reference-cultural triad is **Māori / Ryukyuan / Basque**, but the user now makes an important distinction: **the actual population is predominantly Ainu-inspired ethnically**, with particularly close ties to the ancient Ainu–Tongan wayfinding ancestral homeland. It is an **independent hereditary monarchy** under the setting's current all-kingdoms world model; the **proper name, royal dynasty and reigning monarch remain undecided**. The old elective Speaker persona and *The Longhouse Canoes* title are draft motifs only, not current constitutional canon.
 
@@ -466,6 +500,8 @@ Proper kingdom/dynasty/ruler; exact location and structure of central maritime c
 
 ### 05B — Māori–Inuit–Tuareg Desert-to-Polar Kingdom (formerly The Dreaming Confederacy)
 
+**Canonical map anchor — matched:** Southwest continent, immense SOUTHERN territory marked 'Tuareg / Inuit', below 'Nepal / Cossack' and the separate 'Bedouin' label; includes the far-southern coastline. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+
 **Status and identifiers:** Kelabit B in the original 39-persona catalog; Māori / Inuit / Tuareg cultural inspirations. **National name, royal dynasty, ruler, capital and exact state borders not yet chosen.** The user's new vision is a **hereditary kingdom descended from a union of independent clans**, rather than the older "Dreaming Confederacy" republic/elective council. The old persona **Speaker Tu Anuk, 54**, a dream-seeing council leader, is *legacy draft material*, not an automatically established sovereign.
 
 #### Vast geographical scale and contrasting biomes
@@ -523,6 +559,8 @@ Country and dynasty names; ruling monarch; chronology and means of clan unificat
 
 ### 05C — Māori–Nepali–Cossack Highland Warrior Kingdom (formerly The Contract League)
 
+**Canonical map anchor — matched:** Southwest continent, WESTERN/SOUTHWESTERN mountain-and-steppe territory labeled 'Nepal / Cossack'; directly south of Natalia's land and west/northwest of the southern 'Tuareg / Inuit' territory. The hand-drawn mountains cluster along its eastern and northeastern margins. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+
 **Identity and status:** **Kelabit C** in the original 39-realm catalog, with **Māori / Nepali / Cossack** cultural influences. A **sovereign hereditary mountain kingdom** is the new direction, replacing the legacy persona's elective "Contract League" as the defining government. The kingdom's final **national name, dynasty and reigning monarch are not selected**. The former draft character **War-Speaker Tamati Gurung, 52**, may offer inspiration for a seasoned commander but **is not established as the new hereditary monarch**.
 
 #### Distinctive geography — mountain and steppe
@@ -564,6 +602,8 @@ Whether "Battalia Sands" names Kelabit B or a separate ancestral homeland; true 
 ## 06. The Kingdom of Benguet
 
 ### 06A — The Khmer–Portuguese–Malagasy Great Kingdom (formerly The Terrace-and-Flood Kingdom)
+
+**Canonical map anchor — matched:** Central-eastern, LOWER mainland (under the upper-right continent): large middle territory labeled 'Malagasy / Khmer'; southeast of 'Ainu / Tonga', west of 'Srivijaya / Micronesian', north of 'Ternate / Thai'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Development status and naming:** **Benguet A** in the older 39-persona roster, but now located and described primarily as the **Malagasy / Khmer** territory on the new continent-wide map. The final **country name has not been chosen**. Its historical personage and regional status have been substantially reimagined by the user; the old roster's smaller-scale "Terrace-and-Flood Kingdom" concept and its former ruler **Queen Dona Isabel Rasoa, 32** are **superseded as active canon**, although their underlying Khmer irrigation motif remains appropriate.
 
@@ -616,6 +656,8 @@ Final realm name; exact dynastic history; capital; shape and political division 
 
 ### 06B — The Relic Kingdom
 
+**Canonical map anchor — matched:** Far-west island group LEFT OF THE UNLABELED NORTHWESTERN CONTINENT: label 'Hawaii / Levantine'. This is the Portuguese–Levantine–Hawaiian roster realm; do not identify it with the unrelated Hawaiian homeland unless confirmed. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+
 **Reference inspirations (not weighted):** Portuguese; Levantine; Hawaiian
 
 **Overall cultural influence:** Not specified.
@@ -637,6 +679,8 @@ Final realm name; exact dynastic history; capital; shape and political division 
 **User's description:** Not yet provided.
 
 ### 06C — The Banner Kingdom
+
+**Canonical map anchor — matched:** Upper-right continental complex, far northeastern mainland: large 'Manchu / Bone' coastal territory, above 'Korea / Scottish'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Reference inspirations (not weighted):** Portuguese; Manchu; Bone
 
@@ -661,6 +705,8 @@ Final realm name; exact dynastic history; capital; shape and political division 
 ## 07. The Abran Empire
 
 ### 07A — Natalia Naporov's French–Russian–Bengali Great Empire (formerly The Exile Empire)
+
+**Canonical map anchor — matched:** Southwest continent, NORTHERN-WESTERN region marked 'Russia / France / Bengal', immediately west of 'India / Samoa' and north of the mountain belt and the narrow 'Maguindanao' label. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Status, identification and current ruler:** **Abran A** in the old 39-persona system; the French–Russian–Bengali realm on the newer map. The **actual national name** and exact royal styles remain open; *The Exile Empire* is a legacy draft title, **not** its present national narrative. **Empress Natalia Naporov**, **age 39** in the existing persona reference, is retained as the intended ruler and reimagined by the user as a **strong, very Catherine-the-Great-like imperial monarch**, rather than a tragic minor-state widow at a decaying court. The user has **not newly reconfirmed her precise age, path to accession, or original persona backstory**; preserve them as provisional rather than treating old draft events as unavoidable history.
 
@@ -726,6 +772,8 @@ How did Natalia come to the throne and how securely does she sit on it? What are
 
 ### 07B — French–Indian–Samoan Maritime Great Kingdom (formerly The Tea-and-Tattoo Court)
 
+**Canonical map anchor — matched:** Southwest continent, NORTHERN-EASTERN region marked 'India / Samoa', directly east of Natalia's country, north of the narrow 'Maguindanao' label, and on the east-facing ocean coast. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+
 **Identity and position:** **Abran B**, a substantial hereditary kingdom in the **northern portion of the southern supercontinent**. On the original detailed hand-drawn map, it corresponds to the **India / Samoa** territory immediately **east of Empress Natalia Naporov's Russia / France / Bengal country**, opening to a vast ocean associated with early Ainu-speaking and Polynesian expansions. It is an **independently powerful, culturally rich, internationally important monarchy**, smaller in demographic/economic/military scale than Natalia's giant but **far from a minor, dependent or weak state**. The final name, reigning ruler, dynasty, and relative military ranking are undecided; **Emperor Auguste Rao, 49** is only a legacy PERSONAS.md proposal, not newly established.
 
 #### Ancestry, settlement history and living culture
@@ -753,12 +801,14 @@ The exact Indian–Samoan cultural balance; detailed history and relations betwe
 
 ### 07C — French–Bedouin–Maguindanao Kingdom: proposed Two-Routes Commercial Monarchy (formerly The Duelling Empire)
 
+**Canonical map anchor — unresolved:** IMPORTANT: Southwest continent contains TWO DIFFERENT visibly outlined regions: (1) a narrow middle east–west strip labeled 'Maguindanao' below Natalia and India/Samoa and by the mountains, and (2) a larger southeast interior/coastal region labeled 'Bedouin', east of 'Nepal / Cossack' and north of 'Tuareg / Inuit'. Their physical division on the drawing is real; do NOT automatically merge them as the single French–Bedouin–Maguindanao Abran C kingdom or choose just one. Ask which is 07C and whether the other is a separate state or province. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+
 **Development status and names:** **Abran C** in the 39-realm roster, inspired by **French, Bedouin and Maguindanao** cultures. The historic draft ruler was **Emperor Hippolyte Lacoste, 54**, a horseman, duelist and punctilious sovereign whose kingdom codified affairs of honor. That figure and the *Duelling Empire* title remain **legacy source material**; no current monarch or definitive national name has been approved. The user asks for an **interesting proposed history and economic basis inferred from the map and its known neighbors** rather than providing a fixed new identity for this country. **All concrete geography, dynasty origins, trade specialization and institutional inventions below are assistant proposals, not user-established canon.**
 
 #### Read the existing map carefully — grounded limits
 
 - **Known continent-wide geography:** On the hand-drawn world map, **Natalia Naporov's Russia/France/Bengal realm** occupies the more northwestern portion of the southern great continent, beside **Abran B's India/Samoa country** on the northeastern/ocean-facing side. A **central/southern mountain belt** separates parts of the more densely settled northern area from the large, less densely developed southern territories; nearby are the **Māori–Nepali–Cossack mountain kingdom (Kelabit C)** and the huge **Māori–Inuit–Tuareg desert-to-polar kingdom (Kelabit B)**, though exact borders vary with the developing map.
-- **Unverified Abran C placement:** The surviving *borderless* hand-drawn world map includes old informal cultural labels including "Mali" and "Madagascar," but **does not explicitly designate which territory or outline belongs to Abran C**. Thus **its own coastline, neighbors, river basin, mountains and transit chokepoints are NOT yet established**, and the original 39-roster grouping must not be confused with proof of geographical adjacency.
+- **Actual original political map (rechecked):** The user's actual hand-drawn map DOES clearly label a **narrow central "Maguindanao" band/region below Natalia and India/Samoa**, alongside a **separate bounded "Bedouin" region farther south/east, north of Tuareg/Inuit and east of Nepali/Cossack**. These are **not the same visible political polygon**. Since the roster gives Abran C both labels (French–Bedouin–Maguindanao), the sovereign identity of the two polygons is **unresolved**: they might be distinct kingdoms, a crown with multiple territories, or an older naming scheme. **Do not place Abran C on both, or decide which it occupies, until the user clarifies.** The previously used AI-recreated *borderless* map concealed this crucial distinction and must not be used again.
 - **Geographically coherent placement (assistant proposal):** Give Abran C a **productive frontier-zone or corridor** somewhere between the northern wealthy monarchies, the mountain approaches and an **accessible river estuary or useful seaport**. This allows it to mediate between northern urban production, maritime trade and inland caravan/mountain routes. On the new map, check actual passes and navigable waters before drawing borders or claiming it controls them.
 - **Drylands are optional:** The Bedouin-inspired cultural layer could come from steppe, semi-arid inland basins, seasonal pastoralism and overland trade; it **does not require** the entire country to be a hot sandy desert. The Maguindanao inspiration favors **riverine lowlands, fertile valleys, ports and courtly maritime networks**. There can be real ecological contrasts within one kingdom.
 
@@ -806,6 +856,8 @@ The **real Maguindanao** developed around the **Pulangi River**: rich interior a
 ## 08. The Banyumas Republic
 
 ### 08A — Srivijaya–Micronesian Mercantile Kingdom (formerly The Guild-and-Stone Republic)
+
+**Canonical map anchor — matched:** Central-eastern LOWER continent: coastal territory 'Srivijaya / Micronesian' east of 'Malagasy / Khmer', west of 'Cham / Melanesian', north of 'Ternate / Thai'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Status, identifier and succession:** The realm labeled **Srivijaya / Micronesia** on the latest drawn map, formerly **Banyumas A** in the 39-persona roster, is now firmly imagined as an **independent, longstanding hereditary kingdom**. The final national name, ruling family and royal title are **not decided**. The older *Guild-and-Stone Republic* and Chairman Willem Sailendra of PERSONAS.md are superseded as active government/character canon; motifs of canals, engineering, guilds and trade may be reused where they fit. The user is clear that the kingdom has **always been a kingdom** in its own history, **not** a republic that recently became monarchical.
 
@@ -885,6 +937,8 @@ Final country name, reigning king and dynasty; precise succession and origins of
 
 ### 08B — Ainu–Tongan Ancestral Homeland (formerly The Elders' Assembly)
 
+**Canonical map anchor — matched:** Central-eastern LOWER continent, northwest: compact 'Ainu / Tonga' territory, west/northwest of 'Malagasy / Khmer'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+
 **Status and name:** An independent hereditary monarchy occupying the **Ainu / Tonga** territory on the user's newly drawn map. Its proper national name, royal house and royal title have **not yet been chosen**. The older **Banyumas B / The Elders' Assembly** is a legacy persona identifier, not its finalized government.
 
 **Ancestral-link update from Kelabit A:** The **Māori–Ryukyuan–Basque realm (Kelabit A)** at the global maritime crossroads is now explicitly imagined as **predominantly Ainu-inspired in present population ancestry**, with a particularly close connection to this ancestral wayfinding homeland. Unlike many ancient voyaging diaspora societies that have adopted primarily inland livelihoods, **Kelabit A is still a modern "water people" naval kingdom**, with a sophisticated navy/admiralty and moko-inspired facial tattoos among elders. This is a **cultural and genealogical link**, not confirmation of shared royal sovereignty, an identical modern language or a specific migration date.
@@ -942,6 +996,8 @@ National name; state name versus ancestral homeland name; **name and lineage of 
 **Core characterization:** A relatively modest but ancient **Ainu-ancestry, Ainu-and-Tongan-culture, tropical wayfinders' homeland**, **ruled by a hereditary dynasty of chiefs**, centrally situated and historically crucial as the **source of Japanese- and Ryukyuan-associated maritime diasporas**, without itself being a major industrial or military hegemon. **The wayfinding tradition belongs to the people; chiefly lineage anchors the monarchy.**
 
 ### 08C — Cham–Melanesian Strait Kingdom (formerly The Highland Republic)
+
+**Canonical map anchor — matched:** Central-eastern LOWER continent, far EAST coast/tip: 'Cham / Melanesian' territory east of 'Srivijaya / Micronesian', directly across water from the south-projecting Viet/Mexican peninsula of the upper-right continent. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Development status / identification:** **Banyumas C** is its roster identifier; the **Cham / Melanesia** realm appears at the **tip of the continent** on the user's new map. It is now to be developed as a **hereditary monarchy**, not the old \`PERSONAS.md\` Dutch-rooted republic. No proper realm name, king/queen or dynasty has been chosen. The old draft "Highland Republic" and Chairman Pieter Kila are **not fixed current canon**.
 
@@ -1012,6 +1068,8 @@ Proper realm name; title and ruling house; balance between coastal and inland el
 
 ### 09A — The Chiefs' Sultanate
 
+**Canonical map anchor — unresolved:** Northwestern nine-realm continent (top-left); this uploaded drawing contains borders and mountain symbols but NO internal labels. One of nine candidate sultanate positions; individual polygon NOT YET ASSIGNED. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+
 **Reference inspirations (not weighted):** Acehnese; Zulu; Swiss
 
 **Overall cultural influence:** Not specified.
@@ -1034,6 +1092,8 @@ Proper realm name; title and ruling house; balance between coastal and inland el
 
 ### 09B — The Wayfinder Sultanate
 
+**Canonical map anchor — unresolved:** Northwestern nine-realm continent (top-left); this uploaded drawing contains borders and mountain symbols but NO internal labels. One of nine candidate sultanate positions; individual polygon NOT YET ASSIGNED. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+
 **Reference inspirations (not weighted):** Acehnese; Maldivian; Norwegian
 
 **Overall cultural influence:** Not specified.
@@ -1055,6 +1115,8 @@ Proper realm name; title and ruling house; balance between coastal and inland el
 **User's description:** Not yet provided.
 
 ### 09C — The Sea-Law Sultanate
+
+**Canonical map anchor — unresolved:** Northwestern nine-realm continent (top-left); this uploaded drawing contains borders and mountain symbols but NO internal labels. One of nine candidate sultanate positions; individual polygon NOT YET ASSIGNED. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Reference inspirations (not weighted):** Acehnese; Omani; Danish
 
@@ -1080,6 +1142,8 @@ Proper realm name; title and ruling house; balance between coastal and inland el
 
 ### 10A — The Caravan Court
 
+**Canonical map anchor — matched:** Upper-right continent at its FAR NORTHERN crest: slender/vertical 'Uyghur / Irish' territory, north/east of 'Timurid / Armenian' and west of 'Manchu / Bone'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+
 **Reference inspirations (not weighted):** Balinese; Uyghur; Irish
 
 **Overall cultural influence:** Not specified.
@@ -1101,6 +1165,8 @@ Proper realm name; title and ruling house; balance between coastal and inland el
 **User's description:** Not yet provided.
 
 ### 10B — The Illuminators' Court
+
+**Canonical map anchor — matched:** Upper-right continent, LONG NORTH-CENTRAL territory 'Timurid / Armenian', between 'Germany / Egypt' and 'Uyghur / Irish', north of 'Tibet / Ethiopia' and 'Brazil / Mongolia'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Reference inspirations (not weighted):** Balinese; Timurid; Armenian
 
@@ -1125,6 +1191,8 @@ Proper realm name; title and ruling house; balance between coastal and inland el
 **User's description:** Not yet provided.
 
 ### 10C — Vietnamese–Mexican Jungle Kingdom (formerly The Mandarin Court)
+
+**Canonical map anchor — matched:** Upper-right continent's SOUTH-PROJECTING PENINSULA immediately above the 'Cham / Melanesian' strait; tiny faint label 'Mex / Viet' (read as Mexican/Vietnamese). NOT on the bottom-right island cluster. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Development status:** The country marked **Viet / Mexico** on the hand-drawn map; legacy reference **Ponorogo C**, whose source set is **Balinese / Vietnamese / Mexican**. **No final country name or monarch is chosen.** The older \`PERSONAS.md\` scholarly-prince/examination-court biography and title *The Mandarin Court* are legacy drafts, not binding on the user's new concept. The user does **not** wish to develop the court or detailed politics further yet; preserve the major identity and geography without inventing a complete national history.
 
@@ -1175,6 +1243,8 @@ Final kingdom name, royal house and person; exact Vietnamese/Maya/Balinese cultu
 
 ### 11A — The Convoy League
 
+**Canonical map anchor — matched:** Far SOUTHEAST (bottom-right) island cluster, southwestern/southern part of the eastern big island: 'Spain / Swahili'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+
 **Reference inspirations (not weighted):** Fijian; Swahili; Spanish
 
 **Overall cultural influence:** Not specified.
@@ -1197,6 +1267,8 @@ Final kingdom name, royal house and person; exact Vietnamese/Maya/Balinese cultu
 
 ### 11B — The Clan Diet
 
+**Canonical map anchor — matched:** Far SOUTHEAST (bottom-right) island cluster, eastern/northeastern large sector: 'Somali / Polish'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+
 **Reference inspirations (not weighted):** Fijian; Somali; Polish
 
 **Overall cultural influence:** Not specified.
@@ -1218,6 +1290,8 @@ Final kingdom name, royal house and person; exact Vietnamese/Maya/Balinese cultu
 **User's description:** Not yet provided.
 
 ### 11C — The Ridge-Drum Highlands
+
+**Canonical map anchor — matched:** Far SOUTHEAST (bottom-right) island cluster, small central/southeast strip between 'Spain / Swahili' and 'Somali / Polish': 'Andean / Yemeni' (hand lettering faint, but both cultural labels distinguish it). The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Reference inspirations (not weighted):** Fijian; Andean; Yemeni
 
@@ -1243,6 +1317,8 @@ Final kingdom name, royal house and person; exact Vietnamese/Maya/Balinese cultu
 
 ### 12A — The Raider Coast-Watch
 
+**Canonical map anchor — probable:** Far SOUTHEAST island cluster: centrally positioned large island labeled simply 'Burma', east of 'Formosan / Caribbean' and west of the 'Spain / Swahili' island. Likely British–Tausug–Burmese (Apayao A), but 'Tausug' not written; please confirm. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+
 **Reference inspirations (not weighted):** British; Tausug; Burmese
 
 **Overall cultural influence:** Not specified.
@@ -1264,6 +1340,8 @@ Final kingdom name, royal house and person; exact Vietnamese/Maya/Balinese cultu
 **User's description:** Not yet provided.
 
 ### 12B — Ternate–Thai Independent Peninsula Kingdom (formerly The Spice Jetty)
+
+**Canonical map anchor — matched:** Central-eastern LOWER continent: southern small peninsula/cape labeled 'Ternate / Thai', below the 'Malagasy / Khmer' and 'Srivijaya / Micronesian' territories. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Status, identification, nomenclature:** Corresponds to **Apayao B** in the original 39-realm roster, and the **Ternate / Thai**-labeled territory on the user’s new map. It is an **independent hereditary kingdom**, long established, but its **proper name, specific monarch, dynasty, succession tradition and title remain unchosen**. The old title *The Spice Jetty* and its original British-rooted persona are drafts, not a constraint on the new national identity.
 
@@ -1317,6 +1395,8 @@ Proper kingdom and dynasty names; monarch's identity; exact peninsula/islet outl
 
 ### 12C — The Penal Settlement
 
+**Canonical map anchor — matched:** Far SOUTHEAST island cluster, western small island labeled 'Formosan / Caribbean', immediately west/southwest of 'Burma'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+
 **Reference inspirations (not weighted):** British; Formosan; Caribbean
 
 **Overall cultural influence:** Not specified.
@@ -1341,6 +1421,8 @@ Proper kingdom and dynasty names; monarch's identity; exact peninsula/islet outl
 
 ### 13A — The Clove-and-Frangipani Station
 
+**Canonical map anchor — matched:** Central-eastern region, western offshore island group SW of 'Ainu / Tonga' and 'Malagasy / Khmer', labeled 'Tidore / Tahitian'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+
 **Reference inspirations (not weighted):** Dutch; Tidore; Tahitian
 
 **Overall cultural influence:** Not specified.
@@ -1363,6 +1445,8 @@ Proper kingdom and dynasty names; monarch's identity; exact peninsula/islet outl
 
 ### 13B — The Reef Station
 
+**Canonical map anchor — matched:** FAR WEST lone islands at the latitude of the southwest continent, west of Natalia's continental coast: 'Gowa / Torres St'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+
 **Reference inspirations (not weighted):** Dutch; Gowa; Torres Strait
 
 **Overall cultural influence:** Not specified.
@@ -1384,6 +1468,8 @@ Proper kingdom and dynasty names; monarch's identity; exact peninsula/islet outl
 **User's description:** Not yet provided.
 
 ### 13C — The Boat-Builders' Station
+
+**Canonical map anchor — probable:** Upper-right continent, small SOUTHERN region labeled approximately 'Sundan / Chamorro' (could also be read 'Sudan / Chamorro'), directly east of 'Hungary / Yoruba' and near 'Brazil / Mongolia'. The roster's Dutch–Sundanese–Chamorro (Besuki C) is a strong candidate; confirm intended label. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Reference inspirations (not weighted):** Dutch; Sundanese; Chamorro
 
