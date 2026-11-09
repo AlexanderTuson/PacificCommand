@@ -1,6 +1,6 @@
 # Pacific Command — Country Names and National Adjectives
 
-All common country names below were selected by the user. Preserve these spellings, including Merekhet, Varamoa, Indravai, Walim, Malvik, Samarvan, Savarene and Rakhthai. Suralem is capitalized from the user's lowercase entry. Legacy cultural labels and realm IDs remain identifiers. None of these choices finalizes a demonym, pronunciation, dynasty or unchosen sovereign title. The nine northwestern realms remain sultanates.
+All common country names below were selected by the user. Preserve these spellings, including Merekhet, Varmeya, Indravai, Walim, Malvik, Samarvan, Savarene and Rakhthai. Suralem is capitalized from the user's lowercase entry. Legacy cultural labels and realm IDs remain identifiers. None of these choices finalizes a demonym, pronunciation, dynasty or unchosen sovereign title. The nine northwestern realms remain sultanates.
 
 | Realm ID | Approved common name | National adjective | Previous identifying label |
 |---|---|---|---|
@@ -19,7 +19,7 @@ All common country names below were selected by the user. Preserve these spellin
 | 05A | **Orunaka** | **Orunakan** | Ainu-Ancestry Māori–Ryukyuan–Basque Maritime Crossroads Kingdom (formerly The Longhouse Canoes) |
 | 05B | **Tamaruq** | **Tamaruqi** | Māori–Inuit–Tuareg Desert-to-Polar Kingdom (formerly The Dreaming Confederacy) |
 | 05C | **Koralen** | **Koraleni** | Māori–Nepali–Cossack Highland Warrior Kingdom (formerly The Contract League) |
-| 06A | **Varamoa** | **Varamoan** | The Khmer–Portuguese–Malagasy Great Kingdom (formerly The Terrace-and-Flood Kingdom) |
+| 06A | **Varmeya** | **Varmeyen** | The Khmer–Portuguese–Malagasy Great Kingdom (formerly The Terrace-and-Flood Kingdom) |
 | 06B | **Levanua** | **Levanuan** | Portuguese–Levantine–Hawaiian Ocean Crown (formerly The Relic Kingdom) |
 | 06C | **Nurakai** | **Nurakai** | Manchu–Bone Great Maritime Crown (formerly The Banner Kingdom) |
 | 07A | **Navarisse** | **Navarissian** | Natalia Naporov's French–Russian–Bengali Great Empire (formerly The Exile Empire) |
