@@ -1462,29 +1462,47 @@ Proper kingdom and dynasty names; monarch's identity; exact peninsula/islet outl
 
 **Core characterization:** A **small, long-independent, refined Ternate–Thai hereditary palace kingdom**, occupying a **peninsula/islet-like territory with a southern range of moderate mountains and valuable rice fields**. It has a **distinguished Thai-style monarch and sophisticated traditional court**, a **stout, genuinely effective defensive military** that has repelled incursions across its traversable mountain approaches, and a **historically skilled diplomatic tradition** that together have preserved the kingdom's **centuries of independence**. It maintains a relatively reserved foreign policy, is **not a backwater**, and does not need great continental size or an enormous overseas empire to be militarily respected. Particular past victories, monarchs, treaties and dynastic names remain open.
 
-### 12C — The Penal Settlement
+### 12C — Taiwanese–Caribbean Island Kingdom (formerly The Penal Settlement)
 
-**Canonical map anchor — matched:** Far SOUTHEAST island cluster, western small island labeled 'Formosan / Caribbean', immediately west/southwest of 'Burma'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Canonical map anchor — matched:** Far SOUTHEAST island cluster, western island labeled **Formosan / Caribbean**, immediately west/southwest of **Burma (Apayao A / 12A)**. The user additionally establishes **outlying islands** belonging to this kingdom; their exact locations and boundaries remain to be identified on the original drawing. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
-**Reference inspirations (not weighted):** British; Formosan; Caribbean
+**Status and identifiers:** **Apayao C / 12C**, an **older, independent hereditary kingdom**. The proper national name, dynasty, ruler and succession details remain unchosen. The legacy title *The Penal Settlement* is not its established national identity and does not imply a penal colony or a history of transported prisoners.
 
-**Overall cultural influence:** Not specified.
+#### Cultural identity — user's direction
 
-**Domain-specific influences:** Not specified.
+- **Taiwanese foundation:** The people are **Taiwanese-inspired ethnically, culturally and in their broad historical character**. The older **Formosan** label remains a roster/map identifier. The user has not specified which Taiwanese communities, historical periods, languages or traditions supply the detailed inspiration; do not automatically narrow this to exclusively Indigenous Formosan or exclusively Han Taiwanese ancestry.
+- **Caribbean elements:** **Caribbean cultural influences** are a recognizable part of national life alongside the Taiwanese foundation. Particular islands or traditions, food, music, clothing, festivals, architectural forms and their relative prominence have not yet been selected.
+- **Cold Caribbean atmosphere:** The country lies **far south in a cold Southern Hemisphere setting**, giving its Caribbean elements an unusual climatic context. This cold climate is explicitly user-established. Exact temperatures, rainfall, seasonal conditions and cold-weather adaptations remain open; tropical crops and beach scenery should not be presumed from the cultural label.
+- **Relative state character:** It is **less martial and less institutionally oriented than the Burmese–British kingdom** to its east. This is a relative contrast, not a decision that it lacks functioning government, armed forces, towns or sophisticated culture.
+- **Legacy British inspiration:** The old source triad was **British / Formosan / Caribbean**. The newly described British connection is principally the analogy for relations with Burma. No separate British population, specific British domestic institutions or colonial origin is established.
 
-**Government and succession:** Not specified.
+#### Geography and society
 
-**Language, religion, and social customs:** Not specified.
+**Territorial character:** A principal western island with **some outlying islands**, plus **remote communities in the interior/backcountry**. Their identities, relationship to the crown and degree of integration are undecided. Remoteness does not establish a separate ethnicity, political rebellion or a particular mountain/jungle landscape.
 
-**Geography and economy:** Not specified.
+**Older kingdom:** The monarchy has a long-standing historical identity of its own. Its politics and society cannot be reduced to a recently created refuge from Burma. No founding date, named royal house, capital, population, economic specialization or military scale has yet been assigned.
 
-**Shared ancestry and relations to other realms:** Not specified.
+#### Independence and the Burmese relationship — central political foundation
 
-**Ruler and individual inspirations:** Not specified.
+**National unity as a condition of survival:** The kingdom **holds together because unity is necessary to maintain independence from the more martial, more institutionally organized Burmese kingdom to the east**. This external pressure is a central reason for political cohesion beneath the hereditary crown. It does not mean all communities agree on domestic policy or that unity requires a particular constitution.
 
-**Explicit exclusions / do-not-infer:** None specified.
+**Two relationship analogies:** The user combines **Ireland in relation to Britain** with **Taiwan in relation to China** to express a nearby island society whose distinct identity, independence and political choices are deeply affected by a stronger neighboring power. These are structural and atmospheric references. They do not import real-world parties, legal claims, ethnic relationships, religious divisions, civil-war origins or current international recognition disputes.
 
-**User's description:** Not yet provided.
+**Long, complicated history:** The kingdoms have had a **long and consequential relationship involving pressure on the western kingdom's autonomy**. The user considered **conquest and reconquest on several occasions**, then qualified that description. **Repeated occupation is therefore a tentative historical possibility, not a settled sequence of invasions.** Particular conquests, periods of subordination, restorations, treaties, border changes and dates remain open.
+
+**Present political focus:** The relationship with Burma **dominates the western kingdom's politics**. Preserving independence is a major organizing concern for the monarchy and national community. Particular factions, degrees of Burmese influence, commercial dependence, alliances and military guarantees have not been defined. The kingdom remains a distinct sovereign realm in the current world framework.
+
+#### Development possibilities — assistant interpretation, not canon
+
+This foundation could support a monarchy whose strongest claim to loyalty is its ability to keep island communities together under external pressure. Local interests might differ over how much accommodation with Burma preserves peace and how much compromises autonomy. Such disagreements could create court and provincial politics without inventing named factions or a current constitutional crisis.
+
+The cold Taiwanese–Caribbean cultural combination offers a distinctive everyday atmosphere. Food, festivities, waterfront settlements and clothing can be developed around the user's cultural direction once particular traditions and local climate are chosen. These are opportunities for later design, not fixed customs.
+
+#### Decisions still open
+
+Kingdom and dynasty names; ruler and accession; detailed Taiwanese and Caribbean inspirations; language and religion; particular customs and architecture; climate and economy; outlying-island locations; interior communities; governing institutions and defenses; actual past occupations or other forms of Burmese influence; and current political divisions or diplomatic arrangements.
+
+**Core characterization:** An **older, cold southern Taiwanese-inspired hereditary island kingdom with Caribbean cultural elements**, outlying islands and remote interior communities. **Less martial and institutionally oriented than Burma**, it depends on internal unity to preserve independence from its powerful eastern neighbor. Their long and complicated relationship dominates national politics; a history of repeated conquest remains tentative.
 
 ## 13. Besuki
 
