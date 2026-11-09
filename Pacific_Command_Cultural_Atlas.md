@@ -724,27 +724,32 @@ How did Natalia come to the throne and how securely does she sit on it? What are
 
 **Core characterization:** One of the **world's largest, richest, most modern and militarily formidable monarchies**, with a predominantly Bengali-inspired population, French–Russian court traditions and older Cossack-inspired southern plains populations. Its **foundation is strong**; its true challenge is managing **the immense social and political complexity** of a country whose aristocrats, merchants and commoners have competing interests. **National cohesion could make it a superpower**, while unmanaged divisions could squander or fracture its potential—but neither outcome is inevitable. **Empress Natalia Naporov** is genuinely Catherine-the-Great-like in **statecraft and power**, yet **deeply sheltered by one of history's most lavish dynastic courts**, with limited insight into ordinary people's lives. Keeping the empire unified is a great task even for an exceptional ruler. Her exact accession remains unsettled.
 
-### 07B — The Tea-and-Tattoo Court
+### 07B — French–Indian–Samoan Maritime Great Kingdom (formerly The Tea-and-Tattoo Court)
 
-**Reference inspirations (not weighted):** French; Indian; Samoan
+**Identity and position:** **Abran B**, a substantial hereditary kingdom in the **northern portion of the southern supercontinent**. On the original detailed hand-drawn map, it corresponds to the **India / Samoa** territory immediately **east of Empress Natalia Naporov's Russia / France / Bengal country**, opening to a vast ocean associated with early Ainu-speaking and Polynesian expansions. It is an **independently powerful, culturally rich, internationally important monarchy**, smaller in demographic/economic/military scale than Natalia's giant but **far from a minor, dependent or weak state**. The final name, reigning ruler, dynasty, and relative military ranking are undecided; **Emperor Auguste Rao, 49** is only a legacy PERSONAS.md proposal, not newly established.
 
-**Overall cultural influence:** Not specified.
+#### Ancestry, settlement history and living culture
 
-**Domain-specific influences:** Not specified.
+- **First great population layer:** The user imagines this as a likely **early continental landing place of ancient Polynesian/Samoan-inspired seafaring migrants**, who subsequently helped populate parts of the farther southern continent. They formed an enduring ancestral basis of the kingdom; do not treat them as an erased or extinct population. Exact routes, ports, dates and links to separate Ainu expansion are unspecified.
+- **Later northern migration:** A **second major wave arriving from the northern continent** brought **Indian-inspired peoples, ancestry and cultural practices**. The two population histories fused into **one distinct national society** over time, with Indian-derived traditions probably **more prominent in modern everyday culture**, but a substantial continuing **Samoan/Polynesian ancestral and ceremonial character**. The user invoked the Columbian Exchange as a loose analogy for transformative contact and cultural diffusion, **not** a prescribed history of European conquest, epidemics or colonization.
+- **French influence:** The original triad is **French / Indian / Samoan** (the user often states French–Samoan–Indian). French inspiration appears naturally in the **institutional, high-court, administrative, military and aristocratic aspects of this major monarchy**. This assignment is a useful provisional interpretation; the user has not yet fixed a particular civil code, government ministry system or constitutional structure.
+- **Strong culture and rich traditions:** A proud, culturally important kingdom with a distinctive synthesis of ancient Polynesian and later Indian traditions within a French-influenced royal state. **Do not reduce Samoan culture to merely a forgotten migration** or the modern kingdom to a weaker copy of Natalia's country. The proportion and expression of each influence remain to be defined.
+- **Siva Afi / fire-knife dancing:** The user particularly likes **Samoan fire-knife dance, Siva Afi**, as a **distinctive national cultural tradition** potentially unique to this realm within Pacific Command, performed in public celebrations or royal events (specific uses not fixed). Period note: real-world modern flaming fire-knife dance developed around **1946**, building on earlier knife-dance traditions; with a 1940s fictional setting one can either introduce it as a fresh innovation or construct an original longer-standing fictional equivalent. This creative direction is **favored, but exact local invention date, symbolism and ceremony are not yet decided**.
+- **Ancient migration geography:** The neighboring ocean includes **Ainu-speaking diaspora territories** and a **separate Polynesian ancestral homeland**. These are distinguishable migration traditions in the world, not automatically the same ethnicity or one identical migration wave.
 
-**Government and succession:** Not specified.
+#### Continental geopolitical identity
 
-**Language, religion, and social customs:** Not specified.
+- **Natalia's 'little brother' in scale, not a client:** Empress Natalia Naporov's French–Russian–Bengali country is **exceptionally concentrated in manpower, industry, national wealth and military capacity**. Abran B is **less massive** but a serious state in its own right, with substantial independent military power, political relevance and prosperity. Natalia has no established supremacy or suzerainty over its throne.
+- **Comparisons used by the user:** **Pre-Napoleonic France versus Spain** represents a more dominant neighboring great power alongside another major, consequential monarchy. **United States versus Canada** represents their adjacency and relative concentration of national capability, but the user pictures Abran B as even more important than Canada's secondary status in that shorthand. These are **scale/power analogies only**, not imported Spanish or Canadian culture or foreign policies.
+- **One of the stronger global powers:** The user calls it a **major great power** and sometimes broadly another **superpower**, but still less dominating than Natalia's empire. It should not be lumped among the minor peripheral realms. Hard global ranks and whether it literally meets superpower criteria remain unassigned.
+- **Coastal and maritime orientation:** Its position facing a great ocean and early diaspora routes is central to its cultural history, but there is **no established far-flung overseas empire, colonial possession, or huge navy**. The user explicitly did **not** mean the historical Spanish overseas empire as an analogue.
+- **Landscape:** Relatively **geographically ordinary by the setting's standards**, without an exotic or strongly defining mountain/desert/jungle biome yet described. No fixed agricultural staple, industrial center, population estimate, harbors or capital.
 
-**Geography and economy:** Not specified.
+#### Unresolved and suggested development
 
-**Shared ancestry and relations to other realms:** Not specified.
+The exact Indian–Samoan cultural balance; detailed history and relations between the two waves; interaction with nearby Ainu-influenced voyagers; name of dynasty and monarch; whether to retain, revise or discard the original Auguste Rao persona and its orator/tattoo court motifs; unique dance ceremonial significance and date; trade and naval activity; political relationship with Natalia; geographic microregions, population and economic foundations.
 
-**Ruler and individual inspirations:** Not specified.
-
-**Explicit exclusions / do-not-infer:** None specified.
-
-**User's description:** Not yet provided.
+**Core characterization:** A **wealthy, powerful and culturally sophisticated French–Indian–Samoan hereditary monarchy** beside Natalia Naporov's continental demographic giant, on the **ocean-facing eastern part of the northern southern-continent coast**. **Ancient Polynesian/Samoan-like settlers** probably landed here first and intermingled with **later Indian-inspired migration**, with Indian influence prominent in modern culture and Samoan/Polynesian practices enduring strongly. **Siva Afi / fire-knife dancing** is a favored distinguishing cultural tradition. A **major power in its own right, not Natalia's vassal**, it is reminiscent of **Spain beside France** in continental importance, without inheriting Spanish colonial history.
 
 ### 07C — The Duelling Empire
 
