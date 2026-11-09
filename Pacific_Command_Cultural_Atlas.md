@@ -52,6 +52,10 @@
 - **Important distinction:** Calayan A is *not* automatically a sultanate; proximity and cultural connections do not require identical governments.
 - **Not decided:** Exact ancestry and linguistic similarity; route of cultural exchange; boundaries, island count, continental configuration, religious commonalities, alliances, and rivalries.
 
+### Northern and interior northwestern powers — user-established geographic relationships
+
+**04A Mandinka–Icelandic** is a smaller sheltered northern sultanate with old northern-island settlements; **09C Omani–Danish** is somewhat larger, with an important strait and a Northern Passage role. They have skirmished over northern islands. **09B Norwegian–Maldivian**, directly south of 09C, stretches from fjord and temperate forests into tropical forests and southern jungle islands and has significant naval/strait access. **09A Zulu–Swiss** is the **only landlocked realm in the entire world**, spanning shrublands and high mountains, with long crown continuity and shifting defensive frontiers. Ethnic and cultural directions differ among all four; these connections do not establish precise island titles, strait rights or unchosen neighboring-state identities.
+
 ### Northwest sultanate civilization and classical Indian inheritance — user clarification
 
 **All nine northwestern realms are hereditary sultanates**, including the offshore Sinhala-associated kingdom. The wider region has **Arab/Indonesian, Muslim-Indonesian and Indian cultural influences**; this does not make all nine populations ethnically identical or impose identical government institutions. The Chinese realm's Han-inspired majority and prehistoric northeastern origins remain a distinctive exception within this setting.
@@ -361,29 +365,36 @@ There is an important difference between **declining relative power** and **outr
 
 ## 04. Greater Marudu
 
-### 04A — The Ancestor Claim
+### 04A — Mandinka–Icelandic Northern Sultanate (formerly The Ancestor Claim)
 
-**Canonical map anchor — matched:** Northwestern continent: **Mandinka–Icelandic–Bruneian**, the TOP-CENTER territory; user confirmed by 'Iceland'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Canonical map anchor — matched:** Northwestern continent, **top-center territory identified as Iceland**, with a northern plain sheltered behind enormous **Himalayan-like mountains**. The user establishes a history of voyaging and colonies in the islands farther north; exact island holdings and boundaries remain to be identified against the original drawing. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
-**Reference inspirations (not weighted):** Bruneian; Mandinka; Icelandic
+**User-established foundation:** **Bruneian / Mandinka / Icelandic** references. A **respected, modern hereditary sultanate**, among the smaller regional powers but with substantial national institutions and the ability to defend itself. It is neither a tiny dependent polity nor an undifferentiated tribal society. The user explicitly rejects making its culture look frozen in an ancient or “primitive” period.
 
-**Overall cultural influence:** Not specified.
+#### People, culture and national atmosphere
 
-**Domain-specific influences:** Not specified.
+**Ethnicity:** The population is **African, specifically Mandinka-inspired**, including **some Black people with blond hair and blue eyes** as part of the user's fictional population design. These traits do not establish a separate European settler population, caste or prescribed biological explanation. Frequency, migration history and genetic mechanisms are unassigned.
 
-**Government and succession:** Not specified.
+**Cultural synthesis:** **Mandinka-inspired warrior/highland traditions** combine with **Icelandic/Norse cold-weather life, sagas, turf barns and northern seafaring traditions**. This is one modern national society, not a division between supposedly modern Icelanders and supposedly ancient Mandinka communities. Oral or written saga traditions and inherited martial prestige coexist with contemporary education, administration, transport and armed forces.
 
-**Language, religion, and social customs:** Not specified.
+**Court and public life:** The **Indonesian Muslim sultanate tradition**, with the original Bruneian reference, remains part of the same wider northwestern civilization. Relative geographical isolation creates a distinctive regional version of that tradition. The country is not defined by enormous palaces or the monumental grandeur of the classical powers. Exact court ceremonies, religious institutions, titles below the sovereign and clothing remain open.
 
-**Geography and economy:** Not specified.
+#### Geography and historical trajectory
 
-**Shared ancestry and relations to other realms:** Not specified.
+**A sheltered northern kingdom:** Its plain lies behind major mountains that have helped it remain **on the margins of the continent's central political contests**. This is relative insulation, not a guarantee that passes cannot be crossed or that it has no diplomatic contact. Exact mountain alignments, routes and capital site remain unchosen.
 
-**Ruler and individual inspirations:** Not specified.
+**Old maritime history:** The kingdom has a history of **raiding, voyaging, seafaring and colonial settlements in the northern islands**. These are historical strands, not proof that its present economy rests on piracy. Dates, campaigns, particular islands, legal relationships with island communities and which historic colonies remain under the crown are open.
 
-**Explicit exclusions / do-not-infer:** None specified.
+**Northern rivalry:** It has **skirmished with the Omani–Danish kingdom (09C)** over northern islands. No particular island ownership, current war, conquest sequence or permanent alliance is established.
 
-**User's description:** Not yet provided.
+#### Government, capacity and limits
+
+A **hereditary sultanate**, with exact ministries, councils, succession arrangements and monarch unchosen. It possesses functioning modern institutions and credible defenses without needing continental-hegemon scale. Highland martial traditions and northern maritime experience inform its identity; specific units, military equipment, industries, fleet composition and economic ranking remain unassigned.
+
+**Core characterization:** A **smaller but respected Mandinka-ethnic, Icelandic/Norse-influenced northern sultanate**, sheltered by great mountains, living in the cold and remembering both warrior highlanders and distant seafaring settlements. Its modest royal scale and geographical insulation coexist with modern statehood and a consequential regional presence.
+
+**Still open:** Proper name; ruler and dynasty; exact northern colonies; prehistoric ancestry and hair/eye trait distribution; detailed economy and institutions; scale of modern naval forces; architecture beyond the specified turf barns; and the history and settlement of island disputes.
+
 
 ### 04B — Northern Chinese–Bruneian Sultanate (Greater Marudu B; formerly The Gold-Stool Court)
 
@@ -1161,77 +1172,114 @@ Proper realm name; title and ruling house; balance between coastal and inland el
 
 ## 09. The Kelantan Sultanate
 
-### 09A — The Chiefs' Sultanate
+### 09A — Zulu–Swiss Highland Sultanate (formerly The Chiefs' Sultanate)
 
-**Canonical map anchor — matched:** Northwestern continent: **Swiss–Zulu–Acehnese**, the LANDLOCKED interior territory; user confirmed by 'Swiss'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Canonical map anchor — matched:** Northwestern continent, **landlocked interior territory identified as Swiss**. The user establishes that this is **the only landlocked sovereign realm in the entire 39-realm world**, not merely the only one on this continent. It reaches from **southern shrublands to very high mountains**; original borders remain authoritative. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
-**Reference inspirations (not weighted):** Acehnese; Zulu; Swiss
+**User-established foundation:** **Acehnese / Zulu / Swiss** references. An **African, Zulu-inspired population**, a **long-established hereditary martial monarchy**, and **Swiss-influenced highland aristocratic culture**, within the northwestern system of sultanates. It is comparatively small and respected, with strong defensive advantages.
 
-**Overall cultural influence:** Not specified.
+#### Society, monarchy and cultural atmosphere
 
-**Domain-specific influences:** Not specified.
+**Zulu ethnic foundation:** The people are **Zulu-inspired ethnically**, with their own long-developed national identity. The description does not prescribe imported Zulu history, a society frozen before industrialization, or uniform racial/cultural traits across the continent.
 
-**Government and succession:** Not specified.
+**Martial sovereign:** The user's **“warlord-style monarchy”** means a crown strongly associated with military authority, martial leadership and the ability to defend its people. It remains a **durable hereditary kingdom**, not a temporary militia fief or a failed state. Specific royal titles, command institutions and succession rules are open.
 
-**Language, religion, and social customs:** Not specified.
+**Swiss aristocratic influence:** The user emphasizes **high European-style aristocratic traditions**, formal prestige and a refined highland royal/noble atmosphere. This does not establish a Swiss republic, mandatory neutrality, a banking economy, cantonal federalism or imported European noble families. Those institutional and economic details remain unchosen.
 
-**Geography and economy:** Not specified.
+**Sultanate context:** The continent-wide **Acehnese/Indonesian Muslim sultanate tradition** also applies here. Its combination with martial kingship and aristocratic life should be developed through specific local institutions later. No named ruler or dynasty is assigned.
 
-**Shared ancestry and relations to other realms:** Not specified.
+#### Geography, security and historical continuity
 
-**Ruler and individual inspirations:** Not specified.
+**Two environmental extremes:** The country extends from **southern shrublands into tall mountain country**. The exact altitudes, passes, cities and balance of population between regions remain unchosen.
 
-**Explicit exclusions / do-not-infer:** None specified.
+**Difficult to conquer:** High elevations, difficult approaches and a **strong martial tradition** have helped preserve the kingdom's security. It is considered relatively safe and defensible. This is a historical advantage, not invulnerability; supply, competence and political cohesion still matter.
 
-**User's description:** Not yet provided.
+**Long crown, changing frontiers:** The kingdom has existed for a **very long time**, while its borders have repeatedly shifted. Continuity belongs to the kingdom and its political identity, not to an unchanging line on the map. Exact founding date and territorial episodes remain open.
 
-### 09B — The Wayfinder Sultanate
+**Frequent skirmishing:** It has fought **the Chinese realm to the north**, **Nordic-associated powers**, and **Persian-associated desert powers** attempting encroachment. Exact counterpart states, routes and campaigns remain unassigned except for the identified Chinese connection. The Persian reference does not establish direct adjacency to the offshore Persian–Sinhala kingdom (01B), move that island inland or invent another sovereign realm.
 
-**Canonical map anchor — matched:** Northwestern continent: **Norwegian–Maldivian–Acehnese**, territory BELOW the Oman–Danish kingdom (09C); user confirmed by 'Norway'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+#### Modern capability and strategic limits
 
-**Reference inspirations (not weighted):** Acehnese; Maldivian; Norwegian
+Its army can be **especially formidable in some historical periods**, particularly on defense. It is **rarely an offensive great power**, though not without military initiative or border conflict. No particular troop types, equipment, manpower figures or fixed military ranking are established. Its martial traditions operate within the modern circa-1940/1942 technological setting.
 
-**Overall cultural influence:** Not specified.
+As the world's only landlocked sovereign power, it has no sovereign coastline or indigenous oceanic naval base. **Assistant implication, not a settled treaty:** access to overseas goods would require transit through another crown or other negotiated arrangements. No existing transit agreement, foreign dependency, overseas port concession or resource specialization is presumed.
 
-**Domain-specific influences:** Not specified.
+**Core characterization:** A **Zulu-ethnic, Swiss-aristocratic highland sultanate**, extending between shrublands and extreme mountains, whose enduring hereditary crown is closely tied to military leadership. It is a comparatively small but difficult opponent with long institutional continuity, shifting frontiers and an exceptional place as the world's **sole landlocked realm**.
 
-**Government and succession:** Not specified.
+**Still open:** Proper name; ruler and dynasty; administrative and aristocratic institutions; economic base; transit arrangements; specific border wars; exact Persian/Nordic counterparts; and the military's relationship to civilian government.
 
-**Language, religion, and social customs:** Not specified.
 
-**Geography and economy:** Not specified.
+### 09B — Norwegian–Maldivian Forest-and-Fjord Sultanate (formerly The Wayfinder Sultanate)
 
-**Shared ancestry and relations to other realms:** Not specified.
+**Canonical map anchor — matched:** Northwestern continent, **below the Omani–Danish kingdom (09C)**. The country extends from **northern fjords and enormous temperate forests through milder latitudes to tropical southern forests and a jungle island archipelago**. The user establishes important access through **large southern straits**; exact channels and territorial outlines follow the original drawing. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
-**Ruler and individual inspirations:** Not specified.
+**User-established foundation:** **Acehnese / Maldivian / Norwegian** references. A **hereditary sultanate and substantial naval power**, culturally Norwegian-inflected within the wider Indonesian Muslim sultanate region, with Maldivian influence still to be expressed in detail.
 
-**Explicit exclusions / do-not-infer:** None specified.
+#### People and cultural direction
 
-**User's description:** Not yet provided.
+**Fictional ancestry:** The user imagines **a dark-skinned population combining Indian/South Asian-inspired and African-inspired ancestry**, related broadly to the other northern Black populations without a precise migration history. This records an original fictional design, not a racial classification or claim about the real population of the Maldives. Exact ancestral sources, proportions and physical traits remain unchosen.
 
-### 09C — The Sea-Law Sultanate
+**Norwegian architectural and maritime strand:** **Wooden construction, stave-church-like forms, northern seafaring and great forest landscapes** are central images. Stave-inspired rooflines, joinery and carved timber can inform this sultanate's buildings; the architectural reference does not automatically establish Christian state religion or actual churches. Specific sacred and civic building functions remain to be designed.
 
-**Canonical map anchor — matched:** Northwestern continent: **Omani–Danish–Acehnese**, the TOP-RIGHT territory; user confirmed by 'Oman'. Norwegian–Maldivian (09B) lies immediately below. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Maldivian strand:** The user wants a recognizable Maldivian component but has not selected its domains. **Assistant possibilities, not established customs:** island boatbuilding, fishing knowledge, local navigation, coastal settlement patterns and southern island craft traditions could provide a substantial living contribution alongside Norwegian forest/fjord culture. Do not automatically prescribe atolls, coral construction or particular crops without local geography.
 
-**Reference inspirations (not weighted):** Acehnese; Omani; Danish
+**Sailing tradition and modernity:** The country shares the user's **lateen/northern sail aesthetic** and historical seafaring character. Modern naval power remains compatible with working sailing craft and inherited boat traditions. No sail-only military fleet or exclusion of modern technology is established.
 
-**Overall cultural influence:** Not specified.
+#### A long climatic and ecological range
 
-**Domain-specific influences:** Not specified.
+**Northern country:** Deep, dramatic **inland-reaching fjords**, enormous forests and abundant timber architecture. Exact fjord depths, navigability, mountain ranges and harbor sites remain unchosen.
 
-**Government and succession:** Not specified.
+**Middle latitudes:** **Temperate rainforest and milder California-like conditions**, conceived loosely through a **United States West Coast-style north-to-south environmental progression**. This is a landscape/climate analogy, not imported American culture, precise real-world latitudes or a settled atmospheric model.
 
-**Language, religion, and social customs:** Not specified.
+**Southern country and islands:** The forests transition into **tropical jungle**, including the user's desired image of **exceptionally tall trees** and a southern **jungle archipelago**. Some communities **may live in treehouse-style settlements**; this is a tentative possibility, not a fixed separate ethnicity or an assumption of technological primitiveness. Those communities would belong to the same modern world and need their own concrete design.
 
-**Geography and economy:** Not specified.
+#### Power, history and royal government
 
-**Shared ancestry and relations to other realms:** Not specified.
+**Regional high-water mark analogy:** The user invokes **Sweden under Gustavus Adolphus** as an analogy for **a period of unusually strong regional influence that did not become permanent dominance**. The kingdom remains Norwegian/Maldivian-inspired rather than Swedish. No historical battles, rulers or campaigns are imported, and the exact chronology of its own ascent and loss of predominance remains open.
 
-**Ruler and individual inspirations:** Not specified.
+**Naval position:** A serious maritime power with important access through **giant straits in the south**, alongside the shelter and complexity of its northern fjords. Which waterways it holds, whether it controls both banks, formal access rights and how much traffic it can influence require map-level design. It does not automatically control every southern passage.
 
-**Explicit exclusions / do-not-infer:** None specified.
+**Hereditary sultanate:** Part of the continent's **Indonesian Muslim royal tradition**, with exact succession, councils, ministries, provincial arrangements and ruler unchosen. Regional cultural variety does not yet establish separatism or a constitutional federation.
 
-**User's description:** Not yet provided.
+**Core characterization:** A **dark-skinned South Asian/African-inspired Norwegian–Maldivian naval sultanate**, spanning enormous fjord forests, temperate rainforest and tall tropical jungle islands. It has experienced consequential regional influence without securing lasting supremacy. Its architectural and seafaring identity should remain unmistakable across its environmental diversity.
+
+**Still open:** Proper name; ruler and dynasty; precise Maldivian cultural contribution; ancestry and migrations; economic structure; north–south political integration; detailed naval history; southern strait geography; and whether treehouse communities are adopted.
+
+
+### 09C — Omani–Danish Strait Sultanate (formerly The Sea-Law Sultanate)
+
+**Canonical map anchor — matched:** Northwestern continent, **top-right Omani–Danish territory**, with the **Norwegian–Maldivian kingdom (09B) immediately below**. The user establishes an **important strait** and influence on trade around the **Northern Passage**; exact channels, islands and shoreline ownership require later tracing on the canonical drawing. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+
+**User-established foundation:** **Acehnese / Omani / Danish** references. A **maritime hereditary sultanate**, somewhat larger than the Mandinka–Icelandic kingdom, with a respected regional role. It is not the largest northwestern power, but its navy, position and diplomatic reach make it a country others must reckon with.
+
+#### Population, culture and royal character
+
+**Ethnicity:** An **African-inspired, Black population**, with **some blond-haired, blue-eyed people**, similar to the user's northern Mandinka kingdom in this aspect of fictional appearance. The exact African ancestral source is not assigned; do not automatically make it specifically Mandinka, ethnically Danish or a European settler society.
+
+**Omani maritime influence:** **Coastal fortresses, longstanding ocean voyaging, port life, trade-route management and seafaring prestige** are prominent. The user's visual motif of **lateen sails** combines with northern maritime traditions. This can remain a living sailing and heritage tradition within the modern world; it does not specify that the battle fleet uses sailing warships.
+
+**Danish royal influence:** The desired political atmosphere is **the Kingdom of Denmark at a high point of regional royal influence**: occasionally central to major regional events, enduringly consequential, but rarely the dominant power. This is a scale and historical-role analogy, not a requirement to import actual Danish kings, wars or territories.
+
+**Shared sultanate setting:** **Acehnese/Indonesian Muslim sultanate forms** coexist with Omani and Danish inspiration. The country has its own hereditary crown and court. Detailed ceremonies, legal schools, domestic architecture and everyday customs are not yet assigned.
+
+#### Strategic geography, trade and history
+
+**Strait power:** The kingdom holds an **important strait** and manages trade connected with the **Northern Passage**. Coastal fortresses and naval capacity support its position. Exact tolls, treaty rights, whether it controls both banks, alternative passages and the military enforceability of access remain open. An important strait is not automatically an unbreakable world-trade monopoly.
+
+**Long voyaging tradition:** Its people have crossed seas for a long time and developed a durable maritime power. Specific voyages, founding migrations, overseas dependencies and dates remain unchosen.
+
+**Northern island conflict:** There is a history of **skirmishing with the Mandinka–Icelandic kingdom (04A) over northern islands**. The dispute may be developed without changing established mainland borders or assigning unselected island ownership.
+
+**Regional relationships:** The Norwegian–Maldivian kingdom shares a northern seafaring atmosphere and is directly south. Cultural resemblance does not yet establish an alliance, a shared royal house or a specific bilateral war.
+
+#### Government and international weight
+
+A **hereditary sultanate** with a substantial maritime capability, coastal defenses and an economy in which trade-route access matters. It holds its own without dominating the continent. Specific councils, ministries, taxation, army organization, fleet numbers and current monarch remain unchosen.
+
+**Core characterization:** A **Black African-inspired Omani–Danish maritime sultanate**, with northern sail traditions, coastal fortresses and an important strait position. It has the durable regional relevance of an influential Danish-style crown and the seafaring orientation of the Omani reference, within the continent's Indonesian Muslim royal tradition.
+
+**Still open:** Proper name; dynasty and ruler; exact ancestry; strait location and access rules; extent of northern holdings; economic sectors beyond maritime trade; and specific institutions and historical campaigns.
+
 
 ## 10. Ponorogo City
 
