@@ -1,21 +1,21 @@
 # Pacific Command — Country Names and National Adjectives
 
-All common country names below were selected by the user. Preserve these spellings, including Merekhet, Varamoa, Indravai, Walim, Malvik, Samarvan, Savarene and Rakthai. Suralem is capitalized from the user's lowercase entry. Legacy cultural labels and realm IDs remain identifiers. None of these choices finalizes a demonym, pronunciation, dynasty or unchosen sovereign title. The nine northwestern realms remain sultanates.
+All common country names below were selected by the user. Preserve these spellings, including Merekhet, Varamoa, Indravai, Walim, Malvik, Samarvan, Savarene and Rakhthai. Suralem is capitalized from the user's lowercase entry. Legacy cultural labels and realm IDs remain identifiers. None of these choices finalizes a demonym, pronunciation, dynasty or unchosen sovereign title. The nine northwestern realms remain sultanates.
 
 | Realm ID | Approved common name | National adjective | Previous identifying label |
 |---|---|---|---|
 | 01A | **Suravena** | **Suravenan** | Italian–Gujarati–Malay Classical Successor Sultanate (formerly The Contract Empire) |
 | 01B | **Naviraya** | **Navirayan** | Persian–Sinhala Island Sultanate (formerly The Astronomers' Court) |
 | 01C | **Mazheran** | **Mazherani** | Finnish–Moroccan Twin-River Sultanate (formerly The Mint-Tea Sultanate) |
-| 02A | **Banilao** | **Banilan** | Tayabas A (formerly The Fiddle-and-Drum Commonwealth) |
+| 02A | **Vardburg** | **Vardish** | Tayabas A (formerly The Fiddle-and-Drum Commonwealth) |
 | 02B | **Dunseol** | **Dunseoli** | Korean–Scottish Highland Crown (formerly The Clan Federation) |
 | 02C | **Oravento** | **Oraventine** | Brazilian–Mongolian Frontier Crown (formerly The Frontier Captaincy) |
 | 03A | **Seyakara** | **Seyakaran** | Calayan A: The Shadow Shogunate |
 | 03B | **Doramet** | **Dorameti** | Tibetan–Ethiopian Highland River Crown (formerly The Temple-Mountain Court) |
 | 03C | **Merekhet** | **Merekheti** | German–Egyptian–Javanese Realm (formerly The Staff-College Principality) |
-| 04A | **Sambrek** | **Sambreki** | Mandinka–Icelandic Northern Sultanate (formerly The Ancestor Claim) |
+| 04A | **Farvik** | **Farvikan** | Mandinka–Icelandic Northern Sultanate (formerly The Ancestor Claim) |
 | 04B | **Zhaoren** | **Zhaoreni** | Northern Chinese–Bruneian Sultanate (Greater Marudu B; formerly The Gold-Stool Court) |
-| 04C | **Neravon** | **Neravonian** | Greek–Punjabi–Bruneian Classical Sultanate (formerly The Orators' Court) |
+| 04C | **Ner** | **Neri** | Greek–Punjabi–Bruneian Classical Sultanate (formerly The Orators' Court) |
 | 05A | **Orunaka** | **Orunakan** | Ainu-Ancestry Māori–Ryukyuan–Basque Maritime Crossroads Kingdom (formerly The Longhouse Canoes) |
 | 05B | **Tamaruq** | **Tamaruqi** | Māori–Inuit–Tuareg Desert-to-Polar Kingdom (formerly The Dreaming Confederacy) |
 | 05C | **Koralen** | **Koraleni** | Māori–Nepali–Cossack Highland Warrior Kingdom (formerly The Contract League) |
@@ -37,9 +37,9 @@ All common country names below were selected by the user. Preserve these spellin
 | 11A | **Savarene** | **Savareni** | Kingdom of Kisiwa (Spanish–Swahili; formerly The Convoy League) |
 | 11B | **Daromir** | **Daromiri** | Kingdom of Sereh (Somali–Polish; formerly The Clan Diet) |
 | 11C | **Suralem** | **Suralemi** | Kingdom of Marazi (African-rooted, Andean–Yemeni culture; formerly The Ridge-Drum Highlands) |
-| 12A | **Tharawa** | **Tharawan** | Burmese Island Kingdom (British–Tausug–Burmese; formerly The Raider Coast-Watch) |
-| 12B | **Rakthai** | **Rakthai** | Ternate–Thai Independent Peninsula Kingdom (formerly The Spice Jetty) |
-| 12C | **Aravela** | **Aravelan** | Taiwanese–Caribbean Island Kingdom (formerly The Penal Settlement) |
+| 12A | **Aravela** | **Aravelan** | Burmese Island Kingdom (British–Tausug–Burmese; formerly The Raider Coast-Watch) |
+| 12B | **Rakhthai** | **Rakhthai** | Ternate–Thai Independent Peninsula Kingdom (formerly The Spice Jetty) |
+| 12C | **Tharawa** | **Tharawan** | Taiwanese–Caribbean Island Kingdom (formerly The Penal Settlement) |
 | 13A | **Vairao** | **Vairan** | Kingdom of Vairao (Tidore–Tahitian; formerly The Clove-and-Frangipani Station) |
 | 13B | **Walaroa** | **Walaroan** | Gowa–Torres Strait Ocean Crown (formerly The Reef Station) |
 | 13C | **Nalaru** | **Nalaruan** | Sudanese–Chamorro River-and-Archipelago Crown (formerly The Boat-Builders' Station) |
@@ -50,10 +50,21 @@ These forms are established for standard narration, maps and institutional descr
 
 Use them attributively: **Suravenan Navy**, **Navarissian diplomacy**, **Ndaleki Army**, **Dorameti engineers**. They do not change for number: a **Dunseoli ship**, two **Dunseoli ships**. Capitalize national adjectives.
 
-**Nurakai** and **Rakthai** are unchanged from their country names. Shorter adjectival stems are intentional in **Banilan, Oraventine, Indravan, Chavari** and **Vairan**. These are fictional English-language naming conventions, not verified real-language derivations.
+**Nurakai** and **Rakhthai** are unchanged from their country names. Distinct adjectival stems are intentional in **Vardish, Oraventine, Indravan, Chavari** and **Vairan**. These are fictional English-language naming conventions, not verified real-language derivations.
 
 Adjectives do not automatically establish singular or plural nouns for inhabitants; those remain a separate demonym decision. They do not determine official service titles such as Royal or Imperial. Ndalek's landlocked status remains intact; naval examples do not grant it a navy. The names and adjectives are recorded in documentation only, pending game integration.
 
 ## Superseded country-name drafts
 
 Savarene replaces Kisiwa (11A); Daromir replaces Sereh (11B); Suralem replaces Marazi (11C). Vairao (13A) is now confirmed. All alternative naming-prototype candidates remain unselected. These country choices do not approve unplaced settlement or landform candidates, or alter established personal names.
+
+## Latest naming decisions
+
+- **02A Vardburg — Vardish** (supersedes Banilao/Banilan; Vardburgian was proposed but the user chose Vardish).
+- **04A Farvik — Farvikan** (supersedes Sambrek/Sambreki).
+- **04C Ner — Neri**, pronounced **nair**, one syllable (supersedes Neravon/Neravonian).
+- **12B Rakhthai — Rakhthai**, with the added h.
+- **12A Aravela — Aravelan** is the Burmese–British realm.
+- **12C Tharawa — Tharawan** is the Taiwanese–Caribbean realm.
+
+The last two names were exchanged between existing realm IDs; their populations, histories, borders and governments did not exchange. Former usage of either name must be resolved by realm ID and document version, not treated as an unambiguous alias.
