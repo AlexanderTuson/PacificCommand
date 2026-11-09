@@ -2,7 +2,7 @@
 
 **Source of truth:** Original user-uploaded photograph of the hand-drawn, bordered world map (2048 × 1482 px); user specifically rejected the AI-reconstructed, borderless copy as geographically incorrect.
 
-**Stored original image in ChatGPT Library:** `/PacificCommand/Maps/Canonical_Original_Handdrawn_World_Map.png`. This is the **unaltered user upload**, not an AI regeneration. This GitHub text index records its labels/positions; the image itself is stored in Library, not silently substituted with the old generated PNG.
+**Stored original image in ChatGPT Library:** `/PacificCommand/Maps/Canonical_Original_Handdrawn_World_Map.png`. Supplementary, user-drawn red boundary close-ups are stored at `/PacificCommand/Maps/Annotated_Sudan_Chamorro_Territory.jpeg` and `/PacificCommand/Maps/Annotated_Burma_Territory.jpeg`. This is the **unaltered user upload**, not an AI regeneration. This GitHub text index records its labels/positions; the image itself is stored in Library, not silently substituted with the old generated PNG.
 
 **Precedence:** Hand-drawn **coastlines and political borders** from this original photo outrank the AI-recreated map, inferred modern geography, previous assistant guesses and any old notes about physical adjacency. Previous **user-established historical and cultural descriptions** remain canon, but must be re-evaluated when they appear geographically inconsistent. Labels on the photo are often *cultural shorthand*, not final sovereign country names. **An absent mountain symbol does not automatically invalidate mountain lore the user stated verbally**; map may omit details.
 
@@ -47,12 +47,12 @@
 | **11A** | matched | Far SOUTHEAST (bottom-right) island cluster, southwestern/southern part of the eastern big island: 'Spain / Swahili'. |
 | **11B** | matched | Far SOUTHEAST (bottom-right) island cluster, eastern/northeastern large sector: 'Somali / Polish'. |
 | **11C** | matched | Far SOUTHEAST (bottom-right) island cluster, small central/southeast strip between 'Spain / Swahili' and 'Somali / Polish': 'Andean / Yemeni' (hand lettering faint, but both cultural labels distinguish it). |
-| **12A** | probable | Far SOUTHEAST island cluster: centrally positioned large island labeled simply 'Burma', east of 'Formosan / Caribbean' and west of the 'Spain / Swahili' island. Likely British–Tausug–Burmese (Apayao A), but 'Tausug' not written; please confirm. |
+| **12A** | matched | Far SOUTHEAST island cluster: **Burma (British–Tausug–Burmese, Apayao A)** consists primarily of its **large home island PLUS the small northern offshore archipelago** inside the user-drawn red territorial outline. These northern islands are existing territory. Burma might receive an ADDITIONAL colonial possession someday, but **no colonial location or territory has yet been selected**. Annotated source: `/PacificCommand/Maps/Annotated_Burma_Territory.jpeg`. |
 | **12B** | matched | Central-eastern LOWER continent: southern small peninsula/cape labeled 'Ternate / Thai', below the 'Malagasy / Khmer' and 'Srivijaya / Micronesian' territories. |
 | **12C** | matched | Far SOUTHEAST island cluster, western small island labeled 'Formosan / Caribbean', immediately west/southwest of 'Burma'. |
 | **13A** | matched | Central-eastern region, western offshore island group SW of 'Ainu / Tonga' and 'Malagasy / Khmer', labeled 'Tidore / Tahitian'. |
 | **13B** | matched | FAR WEST lone islands at the latitude of the southwest continent, west of Natalia's continental coast: 'Gowa / Torres St'. |
-| **13C** | probable | Upper-right continent, small SOUTHERN region labeled approximately 'Sundan / Chamorro' (could also be read 'Sudan / Chamorro'), directly east of 'Hungary / Yoruba' and near 'Brazil / Mongolia'. The roster's Dutch–Sundanese–Chamorro (Besuki C) is a strong candidate; confirm intended label. |
+| **13C** | matched | Upper-right continent: **Sudan / Chamorro** is a long, narrow mainland coastal region east of Hungarian/Yoruba and south/southwest of Brazil/Mongolia, and **owns the archipelago directly SOUTH of its mainland**, including the islands inside the user's red territorial outline. Original roster ID Besuki C, cultural sources Dutch–Sundanese–Chamorro. User calls it 'Sudan' but has not explicitly changed the original Sundanese cultural inspiration to real-world Sudanese. Annotated source: `/PacificCommand/Maps/Annotated_Sudan_Chamorro_Territory.jpeg`. |
 
 ## Areas requiring user clarification
 
@@ -80,19 +80,23 @@
 
 The original coastal outline and the curved/connected region on the photograph govern its geometry. **The economic story proposed earlier (river trade, caravan and railway corridors) is still not approved**, and must be reconciled with the real peninsula before becoming national lore.
 
-### 3. Two partial labels
+### 3. Burma and Sudan–Chamorro — confirmed island holdings
 
-- **12A**: The southeastern island is simply labeled **Burma**, potentially representing the British–Tausug–Burmese (Apayao A) kingdom. Confirm.
-- **13C**: The small southern territory on the upper-right continent is labeled something like **Sundan/Sudan + Chamorro**. Likely Dutch–Sundanese–Chamorro, but confirm whether the first word really means Sundanese.
-- **04A–C / 09A–C / 01A–C**: resolved by the user's nine direct spatial identifications; see the Northwest continent table above.
+**Both formerly probable map identifications are now confirmed by the user through red-outlined detail photographs.** These photographs supplement, rather than replace, the canonical original full-world map.
+
+- **12A Burma (British–Tausug–Burmese):** The large main/home island, plus the **small archipelago of islets to its north**, are a single sovereign kingdom. The user is contemplating **another colonial possession**, but its location is entirely unchosen. Do not mark a colony on the current map.
+- **13C Sudan–Chamorro (roster Dutch–Sundanese–Chamorro):** The slender upper-right mainland region and the **chain of offshore islands extending directly south from that mainland** belong to the same kingdom. The user's label **Sudan** should not yet be equated with a decision to replace the original **Sundanese** culture with real-world Sudanese inspiration.
+- **Nine northwest kingdoms:** All resolved previously by the user's nine positional assignments.
+
+**Annotated images:** `/PacificCommand/Maps/Annotated_Burma_Territory.jpeg` and `/PacificCommand/Maps/Annotated_Sudan_Chamorro_Territory.jpeg`.
 
 ## Regional map reading, independent of culture names
 
 1. **Northwest (nine realms):** A large continental group with mountain ranges, sheltered inlets and coastal islands. All nine regions are **now assigned by direct user confirmation**, though names remain unwritten on the photographed paper: northeast China; Greece below; Italy below Greece; top right Oman; Norway below Oman; offshore Sinhala; central Finland; landlocked Swiss; top-center Iceland.
-2. **Northeast (upper-right developed landmass):** High-density political grid with the Japan/Ottoman western islands; Germany/Egypt, Timurid/Armenian, Uyghur/Irish, Manchu/Bone, Tibet/Ethiopia, Brazil/Mongolia, Korea/Scottish, Hungary/Yoruba, Sundan/Chamorro mainland states; the long, south-projecting **Mex/Viet** peninsula is important for the two-strait system.
+2. **Northeast (upper-right developed landmass):** High-density political grid with the Japan/Ottoman western islands; Germany/Egypt, Timurid/Armenian, Uyghur/Irish, Manchu/Bone, Tibet/Ethiopia, Brazil/Mongolia, Korea/Scottish, Hungary/Yoruba, Sudan–Chamorro mainland-plus-southern-island territory; the long, south-projecting **Mex/Viet** peninsula is important for the two-strait system.
 3. **Southwest (Natalia's and the southern realms):** The **Russia/France/Bengal** and **India/Samoa** kingdoms occupy the northern edge; a **single continuous coastal peninsular state, French–Bedouin–Maguindanao (07C)**, curves from the narrow Maguindanao-labeled northern section around/into the larger Bedouin-labeled southern/eastern portion. **Nepal/Cossack** occupies western highlands, and the huge **Tuareg/Inuit** kingdom is farther south. **Ryukyu/Basque** islands lie off the east and **Gowa/Torres St** islands far west.
 4. **Central-eastern (Khmer/Cham/Srivijaya block):** Northwest **Ainu/Tonga**, central **Malagasy/Khmer**, eastern/southeastern **Srivijaya/Micronesian**, far-eastern **Cham/Melanesian**, southern **Ternate/Thai** peninsula, western offshore **Tidore/Tahitian**. Mainland and island outlines matter for trade and defensibility.
-5. **Far southeast (southern island cluster):** Western **Formosan/Caribbean** island, centrally located **Burma** island, southwest of easternmost island **Spain/Swahili**, a small middle **Andean/Yemeni** strip, and far-eastern **Somali/Polish**. The political map's divisions rather than the country's cultural family names determine adjacency.
+5. **Far southeast (southern island cluster):** Western **Formosan/Caribbean** island, centrally located **Burma** main island **and its northern small archipelago**, southwest of easternmost island **Spain/Swahili**, a small middle **Andean/Yemeni** strip, and far-eastern **Somali/Polish**. The political map's divisions rather than the country's cultural family names determine adjacency. Burma's possible additional overseas colony is not yet located.
 6. **Far west separate island:** **Hawaii/Levantine** islands west of the northwestern sultanate continent.
 
 ## Corrections to earlier assumptions
@@ -100,6 +104,7 @@ The original coastal outline and the curved/connected region on the photograph g
 - The map previously surfaced as `borderless_hand_drawn_fantasy_world_map.png` was **an assistant-created borderless remake**. It is **not** the canonical map and **must never be used to determine borders**.
 - The assistant wrongly claimed Abran C's **Maguindanao and Bedouin** labels were in distinct political parcels. The user confirms they are **a single connected coastal peninsular kingdom, 07C**. The river-to-caravan economic narrative remains a proposal rather than established geography or history.
 - Although the original drawing leaves nine northwestern territories **unlabeled**, the **user has now explicitly identified all nine by spatial position and cultural shorthand**. Use those user-provided assignments, never a pastel AI reconstruction.
+- The user explicitly clarified the northern islands belonging to Burma and southern islands belonging to Sudan–Chamorro in red-outlined uploaded photos. Both geographic matches are now confirmed.
 - The old roster family grouping (e.g. three realm variants called "Kelabit") does **not** itself imply that those three are neighbors. For example Kelabit A is offshore Ryukyu/Basque, Kelabit B is on the far south continental landmass, and Kelabit C is a western mountain region.
 - Don't infer global cardinal directions, distances, real-world latitude, ocean currents or tectonics from a hand-drawn unprojected photo alone.
 
