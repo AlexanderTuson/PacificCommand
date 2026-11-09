@@ -8,7 +8,7 @@
 
 **Use this source, not an AI-remade map:** The true geographic reference is the user's **unaltered original pencil-and-ink political world map**, uploaded in the conversation and stored in the ChatGPT Library at `/PacificCommand/Maps/Canonical_Original_Handdrawn_World_Map.png`. The old `borderless_hand_drawn_fantasy_world_map.png` file was **an AI recreation with errors** and is **not** authoritative.
 
-**[Geographical index for all 39 realms](Pacific_Command_Geography_Map_Index.md)** records each realm's visible handwritten anchor or unresolved status. **27** have clear direct map labels, **2** have likely labels requiring confirmation, and **10** cannot yet be fixed to an individual border: nine unlabeled northwestern sultanates and the ambiguous Abran C mapping between the **separately bordered "Maguindanao" and "Bedouin" territories**. This status is a best-effort reading of the handwritten map, not a substitute for the user's clarification.
+**[Geographical index for all 39 realms](Pacific_Command_Geography_Map_Index.md)** records each realm's visible handwritten anchor or unresolved status. **37** now have identified map locations (including **nine confirmed verbally** on the otherwise unlabeled northwestern continent, and the **one connected Abran C coastal peninsula** formerly misread as two states). **2** have highly likely shorthand-label matches that could be confirmed later. There are **no remaining wholly unassigned realms**. Confirmed user corrections outrank earlier assistant geography assumptions.
 
 **Precedence rule:** The actual drawn coastlines, borders, mountain symbols and relative positions override assistant-invented map interpretations, earlier generative renditions and unwarranted transit-route or neighboring-country guesses. **Do not delete valid user-authored national/cultural histories simply because a geographical aspect requires clarification**. Geography from voice notes can add features not explicitly sketched (such as mountains); only actual conflicts need follow-up. When a realm's identity is unresolved, retain its broad regional connection and ask the user for the precise polygon.
 
@@ -61,7 +61,7 @@
 
 ### 01A — The Contract Empire
 
-**Canonical map anchor — unresolved:** Northwestern nine-realm continent (top-left); this uploaded drawing contains borders and mountain symbols but NO internal labels. One of nine candidate sultanate positions; individual polygon NOT YET ASSIGNED. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Canonical map anchor — matched:** Northwestern continent: **Italian–Gujarati–Malay**, region directly SOUTH of the Greek–Punjabi realm (04C); user confirmed by the shorthand 'Italy'. Its exact coastline shape is preserved from the drawing. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Review status:** Deferred at user request; revisit later.
 
@@ -89,7 +89,7 @@
 
 ### 01B — The Astronomers' Court
 
-**Canonical map anchor — unresolved:** Northwestern nine-realm continent (top-left); this uploaded drawing contains borders and mountain symbols but NO internal labels. One of nine candidate sultanate positions; individual polygon NOT YET ASSIGNED. Existing lore suggests an island-related Persian–Sinhala realm, but do not assign it to a particular island without confirmation. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Canonical map anchor — matched:** Northwestern continent: **Persian–Sinhala–Malay**, the ISLAND off the continent's coast; user confirmed by 'Sinhala'. Which specific offshore island is intended follows the original drawing and user's stated coastal-island anchor. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Review status:** Deferred at user request; revisit later.
 
@@ -115,7 +115,7 @@
 
 ### 01C — The Mint-Tea Sultanate
 
-**Canonical map anchor — unresolved:** Northwestern nine-realm continent (top-left); this uploaded drawing contains borders and mountain symbols but NO internal labels. One of nine candidate sultanate positions; individual polygon NOT YET ASSIGNED. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Canonical map anchor — matched:** Northwestern continent: **Finnish–Moroccan–Malay**, the LARGE CENTRAL CONTINENTAL territory; user confirmed by 'Finland'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Review status:** Deferred at user request; revisit later.
 
@@ -346,7 +346,7 @@ There is an important difference between **declining relative power** and **outr
 
 ### 04A — The Ancestor Claim
 
-**Canonical map anchor — unresolved:** Northwestern nine-realm continent (top-left); this uploaded drawing contains borders and mountain symbols but NO internal labels. One of nine candidate sultanate positions; individual polygon NOT YET ASSIGNED. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Canonical map anchor — matched:** Northwestern continent: **Mandinka–Icelandic–Bruneian**, the TOP-CENTER territory; user confirmed by 'Iceland'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Reference inspirations (not weighted):** Bruneian; Mandinka; Icelandic
 
@@ -370,7 +370,7 @@ There is an important difference between **declining relative power** and **outr
 
 ### 04B — Greater Marudu B: The Gold-Stool Court
 
-**Canonical map anchor — unresolved:** Northwestern nine-realm continent (top-left); this uploaded drawing contains borders and mountain symbols but NO internal labels. One of nine candidate sultanate positions; individual polygon NOT YET ASSIGNED. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Canonical map anchor — matched:** Northwestern continent: **Chinese–Ashanti–Bruneian**, the NORTHEASTERNMOST territory; user confirmed by 'China'. The Greek realm (04C) lies immediately south. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Status:** In development — cultural hierarchy and political foundation confirmed; percentages unassigned.
 
@@ -402,7 +402,7 @@ There is an important difference between **declining relative power** and **outr
 
 ### 04C — The Orators' Court
 
-**Canonical map anchor — unresolved:** Northwestern nine-realm continent (top-left); this uploaded drawing contains borders and mountain symbols but NO internal labels. One of nine candidate sultanate positions; individual polygon NOT YET ASSIGNED. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Canonical map anchor — matched:** Northwestern continent: **Greek–Punjabi–Bruneian**, immediately SOUTH of China (04B) and NORTH of Italy (01A); user confirmed by 'Greece'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Reference inspirations (not weighted):** Bruneian; Greek; Punjabi
 
@@ -801,15 +801,15 @@ The exact Indian–Samoan cultural balance; detailed history and relations betwe
 
 ### 07C — French–Bedouin–Maguindanao Kingdom: proposed Two-Routes Commercial Monarchy (formerly The Duelling Empire)
 
-**Canonical map anchor — unresolved:** IMPORTANT: Southwest continent contains TWO DIFFERENT visibly outlined regions: (1) a narrow middle east–west strip labeled 'Maguindanao' below Natalia and India/Samoa and by the mountains, and (2) a larger southeast interior/coastal region labeled 'Bedouin', east of 'Nepal / Cossack' and north of 'Tuareg / Inuit'. Their physical division on the drawing is real; do NOT automatically merge them as the single French–Bedouin–Maguindanao Abran C kingdom or choose just one. Ask which is 07C and whether the other is a separate state or province. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Canonical map anchor — matched:** Southwestern continent: **French–Bedouin–Maguindanao (Abran C)** is ONE CONNECTED COASTAL PENINSULAR KINGDOM. What earlier appeared to be a narrow 'Maguindanao' band near the mountains and a farther southeast 'Bedouin' region is, according to the user, part of one continuous landmass and the SAME sovereign realm, not two kingdoms. It borders/approaches Natalia's and India–Samoa's northern territories and extends south/east toward the Tuareg–Inuit country. Its river system, rail routes and commercial economy are unconfirmed. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Development status and names:** **Abran C** in the 39-realm roster, inspired by **French, Bedouin and Maguindanao** cultures. The historic draft ruler was **Emperor Hippolyte Lacoste, 54**, a horseman, duelist and punctilious sovereign whose kingdom codified affairs of honor. That figure and the *Duelling Empire* title remain **legacy source material**; no current monarch or definitive national name has been approved. The user asks for an **interesting proposed history and economic basis inferred from the map and its known neighbors** rather than providing a fixed new identity for this country. **All concrete geography, dynasty origins, trade specialization and institutional inventions below are assistant proposals, not user-established canon.**
 
 #### Read the existing map carefully — grounded limits
 
 - **Known continent-wide geography:** On the hand-drawn world map, **Natalia Naporov's Russia/France/Bengal realm** occupies the more northwestern portion of the southern great continent, beside **Abran B's India/Samoa country** on the northeastern/ocean-facing side. A **central/southern mountain belt** separates parts of the more densely settled northern area from the large, less densely developed southern territories; nearby are the **Māori–Nepali–Cossack mountain kingdom (Kelabit C)** and the huge **Māori–Inuit–Tuareg desert-to-polar kingdom (Kelabit B)**, though exact borders vary with the developing map.
-- **Actual original political map (rechecked):** The user's actual hand-drawn map DOES clearly label a **narrow central "Maguindanao" band/region below Natalia and India/Samoa**, alongside a **separate bounded "Bedouin" region farther south/east, north of Tuareg/Inuit and east of Nepali/Cossack**. These are **not the same visible political polygon**. Since the roster gives Abran C both labels (French–Bedouin–Maguindanao), the sovereign identity of the two polygons is **unresolved**: they might be distinct kingdoms, a crown with multiple territories, or an older naming scheme. **Do not place Abran C on both, or decide which it occupies, until the user clarifies.** The previously used AI-recreated *borderless* map concealed this crucial distinction and must not be used again.
-- **Geographically coherent placement (assistant proposal):** Give Abran C a **productive frontier-zone or corridor** somewhere between the northern wealthy monarchies, the mountain approaches and an **accessible river estuary or useful seaport**. This allows it to mediate between northern urban production, maritime trade and inland caravan/mountain routes. On the new map, check actual passes and navigable waters before drawing borders or claiming it controls them.
+- **User-confirmed original political map: ONE coastal peninsular kingdom:** The user's original drawing identifies **one connected French–Bedouin–Maguindanao realm**, whose narrow **Maguindanao-labeled** northern portion joins the larger **Bedouin-labeled** southeastern peninsular/coastal portion. Both refer to **Abran C (07C), one sovereign kingdom, not two separate territories or monarchies**. The assistant had misread the coast and border lines and was explicitly corrected. **This single connected peninsular geography is user-established canon**; use the contours of the actual original map, not the previously inaccurate borderless AI reconstruction. There is still **no confirmed river route, port, railway, climatic border or trade chokepoint** within it.
+- **Economic corridors (assistant proposal, not a geographical placement):** Its **coastal peninsula is established**. If the actual drawn territory has defensible bays and cultivable land, the court could connect **northern inland markets** with **its peninsular ports** and any passable southern routes. The existence of navigable rivers, estuaries, railways and a uniquely valuable transit chokepoint **has not been confirmed**; the earlier "Two Routes" story must be fitted to the real shape rather than reverse-engineering a fictional map.
 - **Drylands are optional:** The Bedouin-inspired cultural layer could come from steppe, semi-arid inland basins, seasonal pastoralism and overland trade; it **does not require** the entire country to be a hot sandy desert. The Maguindanao inspiration favors **riverine lowlands, fertile valleys, ports and courtly maritime networks**. There can be real ecological contrasts within one kingdom.
 
 #### Recommended wealth model — commercial intermediary, not another demographic giant
@@ -849,9 +849,9 @@ The **real Maguindanao** developed around the **Pulangi River**: rich interior a
 
 #### Open decisions
 
-**First and most necessary:** Identify **Abran C's actual borders and map label**; confirm whether it owns river-to-sea access and fertile valleys or passes. Then decide whether the **Two Routes** commercial-monarchy proposal matches the user's geography; choose primary ethnic/cultural expression and approximate wealth/industrial standing; resolve political relations with Natalia, Abran B and southern kingdoms; decide whether to retain Hippolyte Lacoste or any legal-honor traditions; specify royal house, religion, architecture, ports, trade and rail corridors.
+**Geography now established:** One continuous **Maguindanao + Bedouin** coastal peninsular kingdom, confirmed directly by the user. Still to determine: **actual internal river routes, harbor locations, arable lands, mountain pass connections, trade arteries** and whether those support the proposed transit economy. Then decide whether the **Two Routes** commercial-monarchy proposal matches the user's geography; choose primary ethnic/cultural expression and approximate wealth/industrial standing; resolve political relations with Natalia, Abran B and southern kingdoms; decide whether to retain Hippolyte Lacoste or any legal-honor traditions; specify royal house, religion, architecture, ports, trade and rail corridors.
 
-**Core proposal, not canon:** **A prosperous French–Bedouin–Maguindanao royal trading-and-arbitration kingdom**, founded where **inland caravan/clan networks met Maguindanao-like river/coastal commercial societies**, whose sovereign made transport safe, standardized commercial law and cultivated wealthy port and agricultural regions. **Land caravans, a navigable river and modern rail/port services** bring in revenue from northern industrial markets and productive domestic valleys, while **French-inspired legal and administrative sophistication** gives it a distinctive high culture. Historically bridging two economies, it now faces the social changes of modernization. This is an **assistant-generated candidate story based on continental geography, not an approved national history**, and requires the user to confirm precise map placement.
+**Core proposal, not canon:** Within the **user-confirmed single coastal peninsular French–Bedouin–Maguindanao realm**, a **prosperous royal trading-and-arbitration kingdom** might have developed where **inland caravan/clan networks met Maguindanao-like river/coastal commercial societies**, whose sovereign made transport safe, standardized commercial law and cultivated wealthy port and agricultural regions. **Land caravans, a navigable river and modern rail/port services** bring in revenue from northern industrial markets and productive domestic valleys, while **French-inspired legal and administrative sophistication** gives it a distinctive high culture. Historically bridging two economies, it now faces the social changes of modernization. This is an **assistant-generated candidate story based on continental geography, not an approved national history**, and requires the user to confirm precise map placement.
 
 ## 08. The Banyumas Republic
 
@@ -1068,7 +1068,7 @@ Proper realm name; title and ruling house; balance between coastal and inland el
 
 ### 09A — The Chiefs' Sultanate
 
-**Canonical map anchor — unresolved:** Northwestern nine-realm continent (top-left); this uploaded drawing contains borders and mountain symbols but NO internal labels. One of nine candidate sultanate positions; individual polygon NOT YET ASSIGNED. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Canonical map anchor — matched:** Northwestern continent: **Swiss–Zulu–Acehnese**, the LANDLOCKED interior territory; user confirmed by 'Swiss'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Reference inspirations (not weighted):** Acehnese; Zulu; Swiss
 
@@ -1092,7 +1092,7 @@ Proper realm name; title and ruling house; balance between coastal and inland el
 
 ### 09B — The Wayfinder Sultanate
 
-**Canonical map anchor — unresolved:** Northwestern nine-realm continent (top-left); this uploaded drawing contains borders and mountain symbols but NO internal labels. One of nine candidate sultanate positions; individual polygon NOT YET ASSIGNED. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Canonical map anchor — matched:** Northwestern continent: **Norwegian–Maldivian–Acehnese**, territory BELOW the Oman–Danish kingdom (09C); user confirmed by 'Norway'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Reference inspirations (not weighted):** Acehnese; Maldivian; Norwegian
 
@@ -1116,7 +1116,7 @@ Proper realm name; title and ruling house; balance between coastal and inland el
 
 ### 09C — The Sea-Law Sultanate
 
-**Canonical map anchor — unresolved:** Northwestern nine-realm continent (top-left); this uploaded drawing contains borders and mountain symbols but NO internal labels. One of nine candidate sultanate positions; individual polygon NOT YET ASSIGNED. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Canonical map anchor — matched:** Northwestern continent: **Omani–Danish–Acehnese**, the TOP-RIGHT territory; user confirmed by 'Oman'. Norwegian–Maldivian (09B) lies immediately below. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Reference inspirations (not weighted):** Acehnese; Omani; Danish
 
