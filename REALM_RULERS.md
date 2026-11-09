@@ -10,15 +10,18 @@ This roster replaces the old PERSONAS.md government assumptions for these curren
 
 The existing Cultural Atlas governs national foundations. The roster's proposed personal relationships build on those foundations without fixing alliances or future outcomes. Previous atlas statements that a ruler was deliberately undeveloped describe the earlier stage of work; this document now supplies working proposals under the user's new instruction. Existing country names and national adjectives remain as selected in COUNTRY_NAMES.md.
 
+
+**Latest user revisions:** Naviraya's ruler is now a Sinhala-named, Persian-dynasty security monarch under fear of the stronger Mazheran; Dunseol's ruler receives a Korean-sounding name; Sonny becomes a Robert Baratheon-like figure; Sekar is intensely pious; Keita is a governing-focused former great-power dreamer; Hassan is a fiery nationalist; Pieter favors recovering older strait leverage after a proposed accommodating policy turn; Dlamini combines Shaka-like martial ambition with Swiss-court education; Yaxara and Daromir have kings; Marisol's presence follows the user's Swahili Isabella reference; Aravela receives a grander British-inflected royal name. New full names remain working proposals.
+
 ## Roster
 
 | ID | Realm | Ruler | Status / proposed age |
 |---|---|---|---|
 | 01A | Suravena | Sultan Zainal Abidin Hang Rakai | Working design; 51 |
-| 01B | Naviraya | Sultan Raja Ahmad Vikrama | Working design; 43 |
+| 01B | Naviraya | Sultan Vijaya Farrokhzad | Working design; 67 |
 | 01C | Mazheran | Sultan Rashid Makinen VII | Retained; see profile |
 | 02A | Vardburg | Kaiser Lorenzo ban Magdangal | Retained; see profile |
-| 02B | Dunseol | King Esteban Kang-Villar | Working design; 53 |
+| 02B | Dunseol | King Kang Seong-jun | Working design; 53 |
 | 02C | Oravento | King Sonny Batbold-Alcantara | Working design; 40 |
 | 03A | Seyakara | Prince Akihiro Kurozade | Retained; see profile |
 | 03B | Doramet | Queen Tenzin Sekar | Working design; 34 |
@@ -43,11 +46,11 @@ The existing Cultural Atlas governs national foundations. The roster's proposed 
 | 09C | Omarvik | Sultan Mansur Syah | Working design; 62 |
 | 10A | Taluyr | King Yusuf O'Raden | Working design; 47 |
 | 10B | Samarvan | King Timur Hakobian | Working design; 41 |
-| 10C | Yaxara | Queen Lan Mateo Tran | Working design; 38 |
+| 10C | Yaxara | King Itzam Kaan Tran | Working design; 38 |
 | 11A | Savarene | Queen Marisol Mwana | Working design; 48 |
-| 11B | Daromir | Queen Amina Warsame | Working design; 49 |
+| 11B | Daromir | King Jan Warsame | Working design; 49 |
 | 11C | Suralem | King Seru Inti | Working design; 43 |
-| 12A | Aravela | King Thiri Min | Working design; 44 |
+| 12A | Aravela | King Edward Thiridhamma | Working design; 44 |
 | 12B | Rakhthai | Queen Nuku Siraya | Working design; 57 |
 | 12C | Tharawa | King Jian Pan | Working design; 46 |
 | 13A | Vairao | Queen Mareva Nuku | Working design; 54 |
@@ -68,17 +71,17 @@ His strength is patient institutional repair. His weakness is offering one more 
 
 **A scene that reveals the character:** At an audience, he places two contradictory decrees before a minister and pleasantly asks which one the crown should obey.
 
-### 01B — Naviraya: Sultan Raja Ahmad Vikrama
+### 01B — Naviraya: Sultan Vijaya Farrokhzad
 
-**Opening age:** 43 (proposed). **Provenance:** Adapted from the old astronomer-sultan; hereditary accession retained in broad outline, old dates discarded.
+**Opening age:** 67 (proposed). **Provenance:** Sinhala-inspired personal name Vijaya; Persian dynastic name Farrokhzad. New naming proposal. User-established direction replaces the astronomer-sultan with a Syngman Rhee-inspired hereditary security ruler.
 
-An inquisitive, nocturnal scholar with an unexpectedly playful private manner, Ahmad loves prediction: weather, harvests, tides and the endurance of machines. He listens closely to technicians and enjoys being corrected when the correction can be demonstrated. His ambition is to make his island so capable that no mainland ruler can dictate its future.
+Vijaya is an aging, formidable nationalist who regards survival as the first duty of government. Alert, argumentative and tireless in bargaining with foreign powers, he has little patience for elegant distractions while a more powerful Mazheran stands across the sea. The court's dominant concerns are readiness, supplies, military loyalty and securing external support. Scientific work is valued for practical defense and production; astronomy is no longer his defining interest or royal project.
 
-He has helped make defensive readiness a serious national undertaking. But protective caution has become habitual: requests for more certainty postpone ordinary investment, and an ambiguous mainland maneuver can dominate his attention for weeks. His competence is real; so is the cost of living perpetually prepared.
+His resolve has helped sustain the island's independence. He increasingly equates loyalty to Naviraya with loyalty to his own leadership, however, and can treat domestic opposition as a security vulnerability. Fear of invasion is justified; using it to excuse every restriction is his dangerous choice. The Rhee analogy informs hardline nationalist, personalist and security politics, without importing a republic, communism, particular atrocities or a literal Korean biography.
 
-**Political pressure and relationships:** Rashid VII's geniality unsettles him more than a straightforward threat would. He must decide whether it creates room for accommodation or merely disguises the enduring mainland danger.
+**Political pressure and relationships:** Rashid VII's limitations offer no reassurance: Mazheran's larger underlying strength remains a real danger despite an unimposing sultan. Vijaya seeks arms and guarantees abroad, while resisting any patron's attempt to restrain him.
 
-**A scene that reveals the character:** After midnight, he shows a visiting schoolchild a telescope while three ministers wait downstairs with competing naval estimates.
+**A scene that reveals the character:** He interrupts an argument about palace expenditure to ask how long the island's fuel reserves would last under blockade, then demands to know why a minister publicly questioned the mobilization plan.
 
 ### 01C — Mazheran: Sultan Rashid Makinen VII
 
@@ -88,13 +91,13 @@ Confirmed current ruler. Father Rashid Makinen VI was the naval veteran. VII mea
 
 Confirmed hereditary sovereign of House Magdangal; ban is the established fictional nobiliary particle. His core is formidable statesmanship within a Filipino-founded state with Austro-Hungarian aristocratic structures. Further personal and succession details from the previous discussion remain proposals unless expressly adopted.
 
-### 02B — Dunseol: King Esteban Kang-Villar
+### 02B — Dunseol: King Kang Seong-jun
 
-**Opening age:** 53 (proposed). **Provenance:** Adapted from the old clan governor; elected rotation replaced by direct hereditary succession.
+**Opening age:** 53 (proposed). **Provenance:** Renamed from Esteban Kang-Villar at the user's request for a predominantly Korean-sounding name. Kang is the proposed dynastic family name; Seong-jun the personal name, presented family-first. Established character retained.
 
-Impeccably courteous, socially attentive and difficult to embarrass, Esteban knows how every great household is connected to every other. He is an affectionate father and an exhausting host: leaving his table early requires a convincing explanation. He wants a crown respected by powerful families without making the state their private property.
+Impeccably courteous, socially attentive and difficult to embarrass, Seong-jun knows how every great household is connected to every other. He is an affectionate father and an exhausting host: leaving his table early requires a convincing explanation. He wants a crown respected by powerful families without making the state their private property.
 
-He can bring feuding houses into a common undertaking and protect constitutional custom under pressure. Yet he habitually treats organized families as the country's natural spokespeople. A tenant, officer or merchant without the right relatives can be perfectly correct and still struggle to reach him.
+He can bring feuding houses into a common undertaking and protect constitutional custom under pressure. Yet he habitually treats organized families as the country's natural spokespeople. A tenant, officer or merchant without the right relatives can be perfectly correct and still struggle to reach him. His Korean-sounding name does not remove Dunseol's Scottish and Filipino cultural layers.
 
 **Political pressure and relationships:** He values Lorenzo's authority but distrusts the prospect of Vardburg setting the terms of regional order. He finds Sonny's informality both enjoyable and politically unnerving.
 
@@ -102,15 +105,15 @@ He can bring feuding houses into a common undertaking and protect constitutional
 
 ### 02C — Oravento: King Sonny Batbold-Alcantara
 
-**Opening age:** 40 (proposed). **Provenance:** Adapted from the old frontier captain; he is a born royal heir, not an emergency military appointee.
+**Opening age:** 40 (proposed). **Provenance:** User-directed Robert Baratheon-style development of the existing royal character. He remains a hereditary ruler; no usurpation, borrowed romance or copied succession plot is established.
 
-Sonny is exuberant, competitive and readily affectionate. He remembers fellow players, cavalry officers and expedition companions more easily than courtiers. He genuinely enjoys his country and wants its river towns, ranching districts and frontier communities to feel part of one national adventure.
+Sonny is boisterous, physically courageous and magnetic in company. He loves hunting, sport, drinking and the comradeship of campaigning. In his youth people expected enormous things from him, and there was good reason: he could inspire loyalty, endure hardship and face danger without hesitation. Governing has proved far less enjoyable than winning admiration.
 
-His personal courage and ability to kindle enthusiasm are formidable. He also confuses confidence with consent: people laugh at his jokes and he assumes they support his policy. Friendship buys access, which allows opportunists to prosper beside genuinely capable comrades.
+He increasingly delegates the exhausting work, rewards old companions and escapes into pleasures he can still understand. Ministers compete to manage his absences; the public sometimes sees flashes of the magnificent king he might have become. His warmth and courage remain real, but they no longer compensate for neglected decisions. This makes him distinct from Rashid: Sonny can be imposing and dangerous, even while failing at sustained government.
 
-**Political pressure and relationships:** He wants safer borders with Yaxara but is impatient with the unresolved claims and local loyalties that make a clean settlement difficult. A decisive-looking frontier operation may undo months of negotiation.
+**Political pressure and relationships:** He finds distant frontier campaigns more emotionally attractive than a difficult settlement with Yaxara. Competent advisers struggle to keep the desire for one more glorious undertaking from becoming national policy.
 
-**A scene that reveals the character:** He joins a regimental football match, then learns that the officer he publicly embraced is being investigated for requisitioning village land.
+**A scene that reveals the character:** He tells an uproarious story about an old campaign, then snaps at the treasurer whose report reminds him how badly the country's finances have deteriorated during the festivities.
 
 ### 03A — Seyakara: Prince Akihiro Kurozade
 
@@ -118,15 +121,15 @@ Established age 25, secretive industrial modernizer completing an inherited mode
 
 ### 03B — Doramet: Queen Tenzin Sekar
 
-**Opening age:** 34 (proposed). **Provenance:** Adapted from the old still, observant princess; automatic monastic control and assigned religion discarded.
+**Opening age:** 34 (proposed). **Provenance:** User clarification makes Sekar incredibly pious. Her previous composed, attentive manner is retained; the religion's doctrines and institutional organization remain open.
 
-Tenzin is composed in public, wry in private and unusually comfortable letting a room fall silent. She dislikes speaking before she understands an issue. She wants the distant valleys of her realm to receive the same seriousness as the palace, its courtly traditions and its most accessible towns.
+Sekar's devotion structures her private life and public understanding of monarchy. Prayer, observance, charitable duties and consultation with learned religious figures are central commitments. She believes her office places her under a higher judgment, and takes her own failures of conscience more seriously than a hostile foreign editorial. Her stillness expresses concentrated faith as well as temperament.
 
-She is a careful listener with genuine moral courage: when convinced, she will refuse a convenient injustice despite strong advice. Her limitation is the time she takes to decide and her reluctance to explain an unfinished judgment. Supporters can wait so long for a signal that they lose the opportunity to act.
+She can show remarkable courage when convinced a policy is morally wrong, and takes suffering seriously even when relief brings no political advantage. Her vulnerability is difficulty compromising on something she regards as sacred duty. Spiritual counselors disagree, political actors can exploit sincere faith, and piety does not automatically supply an answer to a budget or engineering dispute.
 
-**Political pressure and relationships:** River works require negotiation with Merekhet and Nalaru. She resists being treated as a picturesque highland ruler whose consent can be obtained after engineers have made the real decisions.
+**Political pressure and relationships:** River negotiations with Merekhet and Nalaru test how she reconciles religious obligations, stewardship and practical needs. Her faith is genuinely hers, not a disguise for statecraft or proof that clergy control the throne.
 
-**A scene that reveals the character:** She lets an eloquent official finish describing a relocated village, then asks to hear the village's own petition in full.
+**A scene that reveals the character:** Before authorizing a necessary but disruptive water project, she asks both engineers and religious counselors what obligations the crown owes the people who must leave their homes.
 
 ### 03C — Merekhet: King Arya Daniel Hassan-Sukarta
 
@@ -142,15 +145,15 @@ He can understand a military or administrative failure with painful clarity. Imp
 
 ### 04A — Farvik: Sultan Hamzah Keita
 
-**Opening age:** 48 (proposed). **Provenance:** Adapted from the old genealogical sultan; former geography and claims discarded.
+**Opening age:** 48 (proposed). **Provenance:** User-established revision replaces dominant wounded-prestige politics with a governing-focused ruler who has largely relinquished his youthful great-power ambitions.
 
-Hamzah is proud, sharp, fond of recitation and capable of great generosity when nobody makes it feel like an obligation. He knows which families kept their promises in hard winters and which communities believe the court forgot them. He wants his smaller northern sultanate treated as a sovereign equal.
+Hamzah once imagined Farvik commanding the northern seas and taking its place among the foremost powers. Obstacle followed obstacle: constrained resources, difficult geography, stronger rivals and projects that never delivered what he hoped. He now spends his days governing seriously, attending to provincial needs, budgets and the practical survival of his people.
 
-He is a tenacious defender of lawful claims and provincial dignity. His vulnerability is that he experiences public concessions as personal humiliation. A dispute over a few islands can become a referendum on the worth of his ancestors and subjects.
+He is experienced, conscientious and capable of quiet generosity. Yet he fears that prudence has become resignation. He can explain every abandoned ambition reasonably and still lie awake wondering whether he has allowed his country, and himself, to become a footnote. His central conflict is between valuable stewardship and the temptation to seize one last opportunity to matter on a larger stage.
 
-**Political pressure and relationships:** He distrusts Mansur of Omarvik, whose practical language of shipping access sounds to him like a refusal to acknowledge history. Their advisers can agree on a workable arrangement before the two sovereigns agree on how to describe it.
+**Political pressure and relationships:** He usually negotiates pragmatically with Omarvik. A genuinely promising opening could unsettle that restraint precisely because it awakens the young man he has almost put away.
 
-**A scene that reveals the character:** He can settle an impoverished household's petition generously, then spend an hour correcting a foreign envoy's form of address.
+**A scene that reveals the character:** He approves a necessary winter-supply allocation, then opens an old portfolio of plans for a northern naval expansion he has repeatedly deferred.
 
 ### 04B — Zhaoren: Dowager Sultanah Yao Weitian, regent for her infant son
 
@@ -158,15 +161,15 @@ Confirmed age 19; the hereditary sovereign is her one-year-old son. Newly widowe
 
 ### 04C — Ner: Sultan Hassan Kyriakos
 
-**Opening age:** 42 (proposed). **Provenance:** Adapted from the old orator-poet sultan; old conquest boasts discarded.
+**Opening age:** 42 (proposed). **Provenance:** User-directed fiery nationalist development supersedes the primarily charming conference-table poet.
 
-Hassan is charming, intellectually hungry and delighted by a worthy opponent. He writes poetry, enjoys argument and likes being watched while he thinks. He wants Ner to lead through cultural prestige, effective diplomacy and national confidence rather than merely remember its classical past.
+Hassan is an electrifying nationalist who refuses to let Ner remain content with inherited cultural prestige. He wants industry, disciplined armed forces, national infrastructure and public effort sufficient to make the country a great power. His oratory turns classical memory into an argument for present sacrifice: the ancestors are a standard to meet, not an excuse for nostalgia.
 
-He is genuinely good at creating coalitions and articulating interests other rulers have failed to notice. But he sometimes begins believing his own account of an agreement before the other parties have accepted it. A speech meant to strengthen his negotiating hand can commit him publicly to an outcome he cannot obtain.
+He is energetic, demanding and willing to confront privileged interests that obstruct mobilization. He can make people believe their work has historic consequence. His danger is impatience with limits and disagreement: criticism becomes defeatism, caution becomes cowardice, and a necessary pause can feel like national betrayal. National greatness does not automatically entail an assigned ethnic persecution or imported political ideology.
 
-**Political pressure and relationships:** He sees Zhaoren's regency as an opportunity for advantage, yet underestimating Weitian could be his first serious diplomatic mistake. Zainal is one of the few people permitted to tell him that an elegant argument is still wrong.
+**Political pressure and relationships:** He sees Zhaoren's uncertain regency as a strategic opening and risks underestimating Weitian. Zainal respects his purpose but worries that he will commit the region to a contest its finances cannot sustain.
 
-**A scene that reveals the character:** He revises the final sentence of a national address while his chief minister asks whether the threatened mobilization has actually been funded.
+**A scene that reveals the character:** He leaves a mass address to visit a foundry, praises the workers' achievement, and then demands a production target that his engineers doubt can safely be met.
 
 ### 05A — Orunaka: Rama Oyang, hereditary monarch
 
@@ -278,27 +281,27 @@ She can recognize a disastrous bargain concealed beneath flattering language. Ye
 
 ### 08C — Chavaran: King Pieter Kila
 
-**Opening age:** 46 (proposed). **Provenance:** Adapted from the old quiet, incorruptible highland chairman; born royal heir with an upland upbringing.
+**Opening age:** 46 (proposed). **Provenance:** User retains his character and proposes a recent more hospitable strait policy contrasted with Pieter's desire to return to older maritime leverage. The resulting political design is provisional.
 
-Pieter is reserved, stubborn and attentive to people who are usually hurried out of an audience. His childhood among upland relatives left him suspicious of the assumption that port prosperity represents the whole country. He wants revenues from the strait to support a national compact that inland communities can recognize.
+Pieter remains reserved, stubborn, attentive to neglected petitioners and difficult to bribe. His upland upbringing makes him skeptical that port prosperity reaches the whole kingdom. He wants the strait to finance an independent national life, rather than make Chavaran merely a convenient service station for richer powers.
 
-He is hard to bribe and good at enforcing a clear bargain. He can also become self-righteous about a bargain whose unequal terms favor his own crown. Foreign merchants see a sophisticated toll regime where he sees fair payment for security.
+The recent policy trend has lowered onerous tolls, welcomed wider commercial participation and cultivated a reputation for reliable, hospitable passage. Pieter believes accommodation has gone too far. He dreams of restoring the older crown's ability to dictate terms at its own strait. In his eyes the project is a recovery of dignity and national control; merchants fear lost traffic, retaliation and damage to newly won trust.
 
-**Political pressure and relationships:** He resists Varamoan pressure and inherited claims across the Yaxaran strait. Sympathy for disadvantaged communities at home does not erase his willingness to use leverage abroad.
+**Political pressure and relationships:** He resists Varamoan pressure and remembers the conflicts with Yaxara across the strait. He must decide how much of the older toll system can be restored without sacrificing the commercial prosperity that supports his own independence.
 
-**A scene that reveals the character:** He makes an admiral explain a customs exemption in public, then refuses an equally reasonable request from a foreign delegation.
+**A scene that reveals the character:** He rejects a personal gift from a shipping magnate, then asks his cabinet why foreign vessels should enjoy such favorable passage while inland districts lack public investment.
 
 ### 09A — Ndalek: Sultan Iskandar Dlamini
 
-**Opening age:** 45 (proposed). **Provenance:** Adapted from the old gentle, singing sultan; coastal geography and invincible-army claims removed.
+**Opening age:** 45 (proposed). **Provenance:** User-directed Shaka Zulu-inspired military sovereign educated at a Swiss-style aristocratic court. The previous predominantly gentle protector characterization is superseded.
 
-Iskandar is physically imposing, hospitable and emotionally open among people he trusts. He loves collective singing and takes pride in knowing veterans and local officers by name. He wants the crown to remain a trusted guardian of the mountain communities rather than an authority imposed above them.
+Iskandar is commanding, intensely disciplined and strategically ambitious, with polished manners acquired at a Swiss-inspired court. He can move from an exquisitely formal dinner to a searching examination of a military exercise without changing his composure. He wants to turn Ndalek's defensive strength into an instrument of national consolidation and wider diplomatic weight.
 
-He inspires durable loyalty and has little appetite for theatrical aggression. His flaw is loyalty to people who have already earned his affection: he needs strong evidence before believing a respected chief has abused his position. Victims can experience his patience as indifference.
+He insists on rigorous training, reliable logistics and commanders who earn authority through results. He can inspire formidable loyalty, but his pursuit of discipline can become coercive and severe. He expects institutions and local dignitaries to yield when he judges national strength to require it. The historical analogy supplies martial intensity and transformative ambition without copying campaigns, atrocities or assuming an invincible army.
 
-**Political pressure and relationships:** The country's landlocked position makes access agreements essential. He must negotiate firmly with neighbors while persuading proud domestic constituencies that compromise over roads and transit does not diminish sovereignty.
+**Political pressure and relationships:** He remains a sultan within the regional Acehnese/Indonesian court tradition; Swiss education adds elite polish rather than changing the state's form. Ndalek is landlocked, so transit agreements and neighbors' reactions constrain every larger military ambition.
 
-**A scene that reveals the character:** After singing with a regiment, he receives a carefully documented complaint against the commander who has been his friend since youth.
+**A scene that reveals the character:** He receives a foreign envoy with impeccable courtesy, then turns to an aristocratic commander and calmly explains why lineage will not excuse the regiment's poor performance.
 
 ### 09B — Malvik: Sultanah Safiyya Didi
 
@@ -348,41 +351,41 @@ He cultivates talented people and can envision projects beyond immediate returns
 
 **A scene that reveals the character:** He funds the restoration of an archive abroad, then asks whether the oldest documents support a present-day frontier claim.
 
-### 10C — Yaxara: Queen Lan Mateo Tran
+### 10C — Yaxara: King Itzam Kaan Tran
 
-**Opening age:** 38 (proposed). **Provenance:** Reworks the old scholar-prince's administrative interests; new female ruler, with obsolete Mexican religious assignments discarded.
+**Opening age:** 38 (proposed). **Provenance:** User changes the ruler to a secretive, religious, severe king inspired by the Maya Snake Kings. The full name is a new fictional proposal, not a claimed historical title or translated authentic Maya construction.
 
-Lan is formal in unfamiliar company, dryly funny with colleagues and sincerely devoted to learning. She likes a well-argued appeal and hates a promotion justified by family connection. She wants royal law to reach people whom local lords can currently ignore.
+Itzam rarely explains himself in public. Deeply religious and exacting in ceremony, he sees kingship as a sacred obligation binding an unruly country to an enduring order. Carefully controlled access, selective patronage and ritual recognition allow him to exercise authority beyond what his provincial bureaucracy can reliably reach.
 
-She has recruited able officials and takes evidence seriously. But she too readily confuses records with reality: a registered road may be unusable, a compliant district may merely have stopped sending honest reports. Her officials can mistake local knowledge for obstruction.
+He can be patient, observant and purposeful, but his severity makes frank counsel dangerous. Secrecy protects plans while also sheltering officials who tell him what he wants to hear. Religious conviction gives his rule meaning and can make dissent appear more profound than a disagreement over policy. No human-sacrifice system, specific theology or supernatural power is established by the analogy.
 
-**Political pressure and relationships:** Sonny's frontier confidence and Pieter's strait claims threaten her from different directions. She needs local houses to resist both, even as she tries to curtail their unchecked authority.
+**Political pressure and relationships:** He governs through difficult relationships with lesser lords whose obedience is uneven. Sonny's northern pressure and Pieter's strait ambitions threaten different parts of that order. His crown's ritual claims are much more comprehensive than its routine practical control.
 
-**A scene that reveals the character:** An apparently exemplary district sends perfect returns; a forest delegation arrives with a different account and no documents her ministry recognizes.
+**A scene that reveals the character:** At a formal audience he restores a provincial lord's ceremonial honors, then privately imposes conditions that make everyone present wonder whether the apparent reconciliation was an act of mercy or a warning.
 
 ### 11A — Savarene: Queen Marisol Mwana
 
-**Opening age:** 48 (proposed). **Provenance:** New ruler; reuses the old auctioneer persona's public energy and exact memory without his league office or ancestry.
+**Opening age:** 48 (proposed). **Provenance:** User-directed Isabella of Spain/Civilization V visual and sovereign inspiration: a great beauty with a Swahili/African identity. Age remains a revisable working choice.
 
-Marisol is exuberant, theatrical, quick to laugh and slower to forgive than people expect. She loves a crowd and can make national politics feel like a shared undertaking. She wants Savarene to act with confidence abroad while retaining the trust of its argumentative cities and provinces.
+Marisol is a celebrated beauty with a composed, unmistakably royal presence. Her elegance is disciplined rather than frivolous: she understands how dress, ceremony and a carefully granted audience express authority. Her visual reference is the user's Isabella loading-screen image, reimagined with Swahili features and Savarene's own Spanish–Swahili court culture, not a European settler identity.
 
-She is an effective persuader and can ask the wealthy for sacrifices in language they cannot easily dismiss. Her weakness is the need to be seen winning. Quiet settlements become harder when she has made the dispute a public demonstration of national resolve.
+She is purposeful, politically capable and intent on sustaining a strong crown across the country's powerful cities and provinces. She can inspire devotion and exact considerable sacrifice. Her danger is certainty: once she identifies the crown's course with the national good, she finds principled opposition difficult to distinguish from obstruction. The analogy does not automatically import Spanish religion, the Inquisition, conquests or a dynastic-marriage biography.
 
-**Political pressure and relationships:** Her rivalry with Aravela combines strategic calculation with a ready audience for royal firmness. She is capable of negotiating with Thiri Min; she must also be willing to disappoint subjects who enjoyed her last speech.
+**Political pressure and relationships:** Her longstanding rivalry with Aravela is a serious state concern. She can negotiate with its king without diminishing her own authority, but may demand costly demonstrations that Savarene will not accept a subordinate role.
 
-**A scene that reveals the character:** She improvises a brilliant answer to a heckler, then realizes she has publicly promised a naval program her finance minister had hoped to postpone.
+**A scene that reveals the character:** She hears a contentious delegation in magnificent formal dress, listens without interruption and delivers a short decision that makes clear how little the ceremony has distracted her from the substance.
 
-### 11B — Daromir: Queen Amina Warsame
+### 11B — Daromir: King Jan Warsame
 
-**Opening age:** 49 (proposed). **Provenance:** Reworks the old dry poet-negotiator Jan Warsame into a hereditary queen; unrestricted clan veto discarded.
+**Opening age:** 49 (proposed). **Provenance:** User changes the ruler to a king. The original Jan Warsame name is restored as a proposal; the patient poet-negotiator character is retained.
 
-Amina is patient, unsentimental and privately a fine poet. She seldom quotes her own work, distrusts emotional political performances and notices who has been allowed to remain silent. She wants the great houses and central state to cooperate without either being able to consume the other.
+Jan is patient, unsentimental and privately a fine poet. He seldom quotes his own work, distrusts emotional political performances and notices who has been allowed to remain silent. He wants the great houses and central state to cooperate without either being able to consume the other.
 
-She can make a difficult settlement stick because participants feel their interests were actually understood. Her weakness is letting the protection of consent excuse delay when powerful interests refuse every meaningful remedy. People outside the negotiating room can wait years for a compromise.
+He can make a difficult settlement stick because participants feel their interests were actually understood. His weakness is letting the protection of consent excuse delay when powerful interests refuse every meaningful remedy. People outside the negotiating room can wait years for a compromise.
 
-**Political pressure and relationships:** Marisol finds her frustratingly difficult to provoke. Suralem's ruler respects her seriousness but wonders how much Daromir can commit while provincial magnates retain so much leverage.
+**Political pressure and relationships:** Marisol finds him frustratingly difficult to provoke. Suralem's ruler respects his seriousness but wonders how much Daromir can commit while provincial magnates retain so much leverage.
 
-**A scene that reveals the character:** After months of bargaining, she obtains unanimous assent to a defense measure and asks, before celebrating, which essential provision was removed to obtain it.
+**A scene that reveals the character:** After months of bargaining, he obtains unanimous assent to a defense measure and asks, before celebrating, which essential provision was removed to obtain it.
 
 ### 11C — Suralem: King Seru Inti
 
@@ -396,15 +399,15 @@ He can translate a technical injustice into a grievance the whole country unders
 
 **A scene that reveals the character:** He is moved by a child's petition, then stays late with officials trying to determine what a fair remedy would mean for everyone else.
 
-### 12A — Aravela: King Thiri Min
+### 12A — Aravela: King Edward Thiridhamma
 
-**Opening age:** 44 (proposed). **Provenance:** New Burmese royal identity; preserves the old coast-watch persona's observation and restraint, discarding British colonial parentage and appointment.
+**Opening age:** 44 (proposed). **Provenance:** New regal naming proposal: Edward as a British-inflected regnal name and House Thiridhamma as the Burmese-inspired dynasty. This replaces Thiri Min; it does not imply British ancestry, colonization or a foreign-installed crown.
 
-Thiri Min is restrained, observant and punctiliously courteous. He has an understated wit and dislikes impromptu public declarations. He wants Aravela to remain secure, respected and capable of acting without requiring another power's permission.
+Edward is restrained, observant and punctiliously courteous. He has an understated wit and dislikes impromptu public declarations. He wants Aravela to remain secure, respected and capable of acting without requiring another power's permission. His proposed formal style is His Majesty King Edward of the House of Thiridhamma; a regnal number and native birth name remain open.
 
 He is good at distinguishing a real strategic danger from a passing insult. Yet he treats continuity as a moral good and sometimes defends an inherited arrangement simply because admitting its defects could weaken the crown's standing. He can sincerely promise consideration while expecting the answer never to change.
 
-**Political pressure and relationships:** Marisol's public challenges test his composure. Jian Pan's insistence on full Tharawan equality tests his assumptions more deeply: he considers himself reasonable and dislikes recognizing that his courtesy can feel patronizing.
+**Political pressure and relationships:** Marisol's firmness tests his composure. Jian Pan's insistence on full Tharawan equality tests his assumptions more deeply: he considers himself reasonable and dislikes recognizing that his courtesy can feel patronizing.
 
 **A scene that reveals the character:** During a formal audience, he correctly anticipates every demand except the visitor's refusal to accept that Aravela has a special right to be consulted.
 
@@ -428,7 +431,7 @@ Jian is laconic, funny and openly affectionate with his children. He dislikes gr
 
 He can keep an uneasy coalition together by refusing to condescend to it. Yet his sensitivity to unequal treatment can make useful cooperation feel like surrender. He must persuade his own supporters that accepting an advantageous agreement need not validate Aravela's larger assumptions.
 
-**Political pressure and relationships:** Thiri Min's immaculate courtesy irritates him, especially when it accompanies an expectation of privileged access. Marisol's friendship is welcome until her rivalry with Aravela threatens to make Tharawa someone else's strategic instrument.
+**Political pressure and relationships:** Edward's immaculate courtesy irritates him, especially when it accompanies an expectation of privileged access. Marisol's friendship is welcome until her rivalry with Aravela threatens to make Tharawa someone else's strategic instrument.
 
 **A scene that reveals the character:** He tells an entertaining story at supper, then asks an ally to explain why its proposed naval visit requires conditions Tharawa would never receive in return.
 
@@ -472,10 +475,14 @@ She can connect skilled people with money and royal attention. Her weakness is a
 
 These people do not all share the same story of concealed genius, sudden accession, threatened legitimacy or personal reform. They include gifted negotiators, scrupulous institutionalists, public performers, paternalists, an aesthete comfortable with delegation, severe authoritarians and well-intentioned rulers whose habits become dangerous under pressure. Some can be admirable and good at governing at the same time. Others can be personally appealing while causing real harm.
 
-Different characters respond differently to the same pressure. Hassan and Marisol seek public language that creates momentum; Amina and Zainal seek a settlement that survives scrutiny. Rodrigo disciplines a failing official; Iskandar first worries about betraying a trusted servant. Nuku searches for an exit through negotiation; Tamati accepts hardship to avoid dependence. Nahla starts a project; Mele asks whose authority it will displace. None of these responses automatically wins.
+Different characters respond differently to the same pressure. Hassan seeks public language that creates momentum; Jan and Zainal seek a settlement that survives scrutiny. Rodrigo and Iskandar demand discipline through different political and military traditions; Hamzah worries whether careful stewardship has replaced his youthful purpose. Nuku searches for an exit through negotiation; Tamati accepts hardship to avoid dependence. Nahla starts a project; Mele asks whose authority it will displace. None of these responses automatically wins.
 
 The inherited state remains more than its current sovereign. Ministers, officers, workers, farmers, merchants, local authorities and royal families have independent motives. A ruler's personality creates opportunities and obstacles rather than determining the outcome of every national story. Any realm's path to wider power depends on institutions, resources, choices and international circumstances as well as its monarch.
 
 ## Next development layer
 
 For each adopted character, the next useful work is a small relationship circle: an heir or close relative, a trusted adviser, and someone whose honest disagreement the ruler finds difficult to hear. These roles are not assigned here. Accession dates, dynastic trees, spouse and heir identities, portraits and detailed court offices remain open unless already established elsewhere.
+
+## Historical inspiration reference
+
+The Rhee-inspired character design draws selectively on hardline nationalism, personalized authority, dependence on external support and resistance to a stronger adversary. A contemporary assessment records Rhee's political control and objectives: [U.S. Office of the Historian, FRUS 1955–1957, volume XXIII, part 2, document 116](https://history.state.gov/historicaldocuments/frus1955-57v23p2/d116). This is a reference for characterization, not fictional national chronology or a judgment that all policies and acts transfer to Naviraya.
