@@ -236,9 +236,9 @@ Its most useful dramatic foundation is **a sophisticated state that remembers ho
 
 ## 02. Tayabas
 
-### 02A — Banilao — Tayabas A (formerly The Fiddle-and-Drum Commonwealth)
+### 02A — Vardburg — Tayabas A (formerly The Fiddle-and-Drum Commonwealth)
 
-**Country name — selected by the user:** **Banilao**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
+**Country name — selected by the user:** **Vardburg**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Upper-right continental complex, southwest/southern edge: clearly written 'Hungary / Yoruba'; west of 'Sundan / Chamorro' and south of 'Tibet / Ethiopia'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -432,9 +432,9 @@ There is an important difference between **declining relative power** and **outr
 
 ## 04. Greater Marudu
 
-### 04A — Sambrek — Mandinka–Icelandic Northern Sultanate (formerly The Ancestor Claim)
+### 04A — Farvik — Mandinka–Icelandic Northern Sultanate (formerly The Ancestor Claim)
 
-**Country name — selected by the user:** **Sambrek**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
+**Country name — selected by the user:** **Farvik**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Sultanate governance and court identity — user clarification:** This state is a **hereditary sultanate**, governed through a **sultanic court, royal household, ministers/viziers and associated officials**, within the region's **Indonesian Muslim / Malay–Bruneian–Acehnese court tradition**. The sovereign is a **sultan or sultanah**, with regency where established. Formal audiences, dynastic patronage, court etiquette and the relationship between the sovereign and senior officeholders should express that sultanate identity. Other cultural references shape a distinctive local version of this court; they do not replace it with a European royal court, Norse kingship or a separate warlord regime. Exact institutions may differ among the nine, and unchosen ruler identities remain open.
 
@@ -529,9 +529,9 @@ A **nineteen-year-old dowager regent with limited personal respect** sits at the
 **Decisions still open:** National and dynasty names; infant sultan's name; late husband's biography and death; detailed institutions and faction leaders; concrete methods of Weitian's consolidation; exact Ashanti traditions; religion and language; economic structure; precise migration route; desert ownership; mapped mountains and approaches; foreign adversaries; and any eventual change from regency to personal sovereignty.
 
 
-### 04C — Neravon — Greek–Punjabi–Bruneian Classical Sultanate (formerly The Orators' Court)
+### 04C — Ner — Greek–Punjabi–Bruneian Classical Sultanate (formerly The Orators' Court)
 
-**Country name — selected by the user:** **Neravon**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
+**Country name — selected by the user:** **Ner**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Sultanate governance and court identity — user clarification:** This state is a **hereditary sultanate**, governed through a **sultanic court, royal household, ministers/viziers and associated officials**, within the region's **Indonesian Muslim / Malay–Bruneian–Acehnese court tradition**. The sovereign is a **sultan or sultanah**, with regency where established. Formal audiences, dynastic patronage, court etiquette and the relationship between the sovereign and senior officeholders should express that sultanate identity. Other cultural references shape a distinctive local version of this court; they do not replace it with a European royal court, Norse kingship or a separate warlord regime. Exact institutions may differ among the nine, and unchosen ruler identities remain open.
 
@@ -1583,9 +1583,9 @@ Final kingdom name, royal house and person; exact Vietnamese/Maya/Balinese cultu
 
 ## 12. Apayao
 
-### 12A — Tharawa — Burmese Island Kingdom (British–Tausug–Burmese; formerly The Raider Coast-Watch)
+### 12A — Aravela — Burmese Island Kingdom (British–Tausug–Burmese; formerly The Raider Coast-Watch)
 
-**Country name — selected by the user:** **Tharawa**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
+**Country name — selected by the user:** **Aravela**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Far southeastern island cluster: **Burma** is the **main large home island** plus **the small archipelago directly to its NORTH** within the user's hand-drawn red outline. Both are existing sovereign territory of the **British–Tausug–Burmese (Apayao A)** kingdom. The user is interested in possibly adding **an overseas colonial possession in the future**, but has **not selected or designated any colonial location**. Source: the original full-world pencil map and authoritative detail photo saved in Library as `/PacificCommand/Maps/Annotated_Burma_Territory.jpeg`. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -1637,9 +1637,9 @@ Proper kingdom name; dynasty and ruler; succession details; royal powers; whethe
 
 **User's description — summary:** “Britain, but if Britain was Burmese”: Burmese people, architecture, clothing, food and core culture; a sovereign hereditary Burmese crown with British-Burma-inspired governing institutions; a colder southern island setting; eastern mainland rivalries and a Britain–Ireland-like relationship with the distinct western island. Parliament remains a possibility.
 
-### 12B — Rakthai — Ternate–Thai Independent Peninsula Kingdom (formerly The Spice Jetty)
+### 12B — Rakhthai — Ternate–Thai Independent Peninsula Kingdom (formerly The Spice Jetty)
 
-**Country name — selected by the user:** **Rakthai**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
+**Country name — selected by the user:** **Rakhthai**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Central-eastern LOWER continent: southern small peninsula/cape labeled 'Ternate / Thai', below the 'Malagasy / Khmer' and 'Srivijaya / Micronesian' territories. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -1693,9 +1693,9 @@ Proper kingdom and dynasty names; monarch's identity; exact peninsula/islet outl
 
 **Core characterization:** A **small, long-independent, refined Ternate–Thai hereditary palace kingdom**, occupying a **peninsula/islet-like territory with a southern range of moderate mountains and valuable rice fields**. It has a **distinguished Thai-style monarch and sophisticated traditional court**, a **stout, genuinely effective defensive military** that has repelled incursions across its traversable mountain approaches, and a **historically skilled diplomatic tradition** that together have preserved the kingdom's **centuries of independence**. It maintains a relatively reserved foreign policy, is **not a backwater**, and does not need great continental size or an enormous overseas empire to be militarily respected. Particular past victories, monarchs, treaties and dynastic names remain open.
 
-### 12C — Aravela — Taiwanese–Caribbean Island Kingdom (formerly The Penal Settlement)
+### 12C — Tharawa — Taiwanese–Caribbean Island Kingdom (formerly The Penal Settlement)
 
-**Country name — selected by the user:** **Aravela**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
+**Country name — selected by the user:** **Tharawa**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Far SOUTHEAST island cluster, western island labeled **Formosan / Caribbean**, immediately west/southwest of **Burma (Apayao A / 12A)**. The user additionally establishes **outlying islands** belonging to this kingdom; their exact locations and boundaries remain to be identified on the original drawing. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
