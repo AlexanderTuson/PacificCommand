@@ -1362,33 +1362,51 @@ Final kingdom name, royal house and person; exact Vietnamese/Maya/Balinese cultu
 
 ## 12. Apayao
 
-### 12A — The Raider Coast-Watch
+### 12A — Burmese Island Kingdom (British–Tausug–Burmese; formerly The Raider Coast-Watch)
 
 **Canonical map anchor — matched:** Far southeastern island cluster: **Burma** is the **main large home island** plus **the small archipelago directly to its NORTH** within the user's hand-drawn red outline. Both are existing sovereign territory of the **British–Tausug–Burmese (Apayao A)** kingdom. The user is interested in possibly adding **an overseas colonial possession in the future**, but has **not selected or designated any colonial location**. Source: the original full-world pencil map and authoritative detail photo saved in Library as `/PacificCommand/Maps/Annotated_Burma_Territory.jpeg`. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Confirmed territory and recent user addition:** This is a **hereditary kingdom of Burma** whose domain comprises a **large home island in the southeastern island cluster** and **a small cluster of islands immediately to its north**, rather than simply the home island alone. The user's red outline on `Annotated_Burma_Territory.jpeg` is the authoritative territorial reference. The user would **like to consider granting this country a further colonial possession**, but has explicitly **not decided where**, so this must remain a possible future expansion, **not a mapped existing colony**. Neither the character of a colonial administration nor a target region has been established.
 
-**Original source and cultural status:** The legacy cultural inspirations are **British / Tausug / Burmese**, with **'Burma' now confirmed as the map identification**. A hereditary monarch exists under the general 39-kingdom model; the court, national economy, history, navy, ruler and external relationships remain largely undeveloped. The original 'Raider Coast-Watch' name is a legacy persona motif, not fixed canon.
+**Status and nomenclature:** Corresponds to **Apayao A / 12A** in the original roster. **Burma** is the user's map shorthand, not a finalized sovereign name. The original **British / Tausug / Burmese** reference triad remains an identifier; the legacy *Raider Coast-Watch* persona motif does not establish national history or a raiding economy.
 
-**Reference inspirations (not weighted):** British; Tausug; Burmese
+#### Core cultural identity — user's direction (8 November 2026)
 
-**Overall cultural influence:** Not specified.
+- **Burmese people and core culture:** The population is **Burmese in ethnic inspiration**, and Burmese culture defines **architecture, clothing, fashion, food and everyday cultural life**, as well as the hereditary royal identity. This is the dominant foundation, not one equally weighted component of a three-way blend. No numerical proportions are assigned.
+- **British institutional influence:** The reference is the **governing institutional aesthetic of colonial-era British Burma**, reimagined as this kingdom's own sovereign system. British-inspired governmental forms and selected public cultural elements coexist with a Burmese society and built environment. The reference does not establish British architectural dominance or replace Burmese dress and food.
+- **Entirely self-sovereign:** This is an **independent hereditary Burmese monarchy**, with **no British people, settler ruling caste or British colonial conquerors**. The British-Burma comparison is a design reference, not a history of foreign occupation or independence from Britain.
+- **Tausug remains unassigned:** The original Tausug inspiration is retained, but the user has not defined its role. Do not invent a separate Tausug ethnic population, maritime caste, religion or raiding tradition from the old label.
 
-**Domain-specific influences:** Not specified.
+#### Government, crown and institutions
 
-**Government and succession:** Not specified.
+**Confirmed:** A **hereditary Burmese sovereign** governs a kingdom with **British-inspired governmental systems and institutional character**. The crown belongs to the society it governs; it is not a foreign dynasty installed by a colonial administration.
 
-**Language, religion, and social customs:** Not specified.
+**Parliament — possible, undecided:** The user floated a parliament without choosing it. Neither the existence of a legislature nor a parliamentary/constitutional monarchy is established. The monarch's actual powers, ministerial accountability, franchise, chambers, legal system, succession rules, dynasty and current ruler remain open. British institutional inspiration alone does not decide any of these.
 
-**Geography and economy:** Not specified.
+#### Geography, climate and territorial scope
 
-**Shared ancestry and relations to other realms:** Not specified.
+- **Existing territory:** The confirmed **large home island and small northern offshore archipelago** remain one sovereign realm, governed by the original map and red-outlined detail photograph.
+- **Colder southern setting:** The user places the kingdom at a **colder southern latitude in the Southern Hemisphere**. This is an explicit setting choice, not a climate inferred solely from the hemisphere or the drawing. Exact latitude, seasons, rainfall, vegetation and ocean currents remain unspecified.
+- **Possible additional possession:** An overseas colonial possession is still only a possibility, with **location and acquisition history TBD**. The northern isles are already national territory, not this proposed extra colony. The western Formosan–Caribbean island is not automatically the colony.
+- **Economy and armed forces:** Economic scale, industries, trade routes, fleet strength and naval standing are not yet established. The island setting and British analogy do not automatically grant it Britain's historical empire or naval supremacy.
 
-**Ruler and individual inspirations:** Not specified.
+#### Regional relationships — user's direction
 
-**Explicit exclusions / do-not-infer:** None specified.
+**Eastern rivals:** The kingdom has a **rivalry with the realms on the larger island/continental landmass to its east**, the user's “mainland” in quotation marks. The geography index identifies the eastern regional group as **11A Spain–Swahili, 11B Somali–Polish and 11C Andean–Yemeni**. This locates the intended neighborhood; it does not establish identical bilateral hostility toward every crown, a united enemy bloc, particular wars, alliances or territorial claims.
 
-**User's description:** Not yet provided.
+**Western island:** The distinct **Formosan–Caribbean island (Apayao C / 12C)** immediately west/southwest has a **complex Britain–Ireland-style relationship** with the Burmese kingdom. Apayao A occupies the Britain-like role in this analogy. Preserve 12C's distinct identity and the world's sovereign-realm framework: the comparison alone does **not** establish annexation, colonial ownership, a shared crown, partition, religious conflict, rebellion or a literal copy of Irish history. The balance of intimacy, rivalry, influence and political friction remains to be developed.
+
+#### Development possibilities — assistant interpretation, not canon
+
+The combination suggests an island crown whose familiar Burmese royal and everyday culture operates through formal, British-inspired public institutions. A professional civil service, royal ministries or ceremonial parliamentary procedures could make that distinction tangible, but their specific forms require later decisions. Parliament need not be chosen to make the institutional influence recognizable.
+
+The eastern rivalry and western relationship provide two different story pressures: competition with neighboring mainland crowns, and a more intimate, complicated relationship with a culturally distinct nearby island. Naval access, commerce and royal diplomacy could connect those pressures without assuming a vast empire. Colder-weather adaptations of Burmese clothing and buildings could give the country a distinctive visual identity while retaining its cultural foundation; particular materials and designs are not yet fixed.
+
+#### Decisions still open
+
+Proper kingdom name; dynasty and ruler; succession details; royal powers; whether parliament exists and how it operates; particular British-inspired institutions; language and religion; the role of Tausug influence; detailed climate and adaptation; economy and military/naval scale; history and individual eastern rivalries; precise western-island relationship; and whether, where and how any additional colonial possession is acquired.
+
+**User's description — summary:** “Britain, but if Britain was Burmese”: Burmese people, architecture, clothing, food and core culture; a sovereign hereditary Burmese crown with British-Burma-inspired governing institutions; a colder southern island setting; eastern mainland rivalries and a Britain–Ireland-like relationship with the distinct western island. Parliament remains a possibility.
 
 ### 12B — Ternate–Thai Independent Peninsula Kingdom (formerly The Spice Jetty)
 
