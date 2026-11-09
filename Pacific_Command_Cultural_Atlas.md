@@ -1536,29 +1536,74 @@ Kingdom and dynasty names; ruler and accession; detailed Taiwanese and Caribbean
 
 ## 13. Besuki
 
-### 13A — The Clove-and-Frangipani Station
+### 13A — Kingdom of Vairao (Tidore–Tahitian; formerly The Clove-and-Frangipani Station)
 
-**Canonical map anchor — matched:** Central-eastern region, western offshore island group SW of 'Ainu / Tonga' and 'Malagasy / Khmer', labeled 'Tidore / Tahitian'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Canonical map anchor — matched:** Central-eastern region, western offshore island group SW of **Ainu / Tonga** and **Malagasy / Khmer**, labeled **Tidore / Tahitian**. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md). Specific harbors, settlement sites and terrain below are assistant design directions to reconcile with the existing island outlines.
 
-**Reference inspirations (not weighted):** Dutch; Tidore; Tahitian
+**User-established foundation and provenance:** **Besuki A / 13A**, an independent hereditary kingdom, **one of the smallest of the 39**, with a **Tahitian-style royal court**. The user explicitly delegated further development to the assistant. The following working name, dynasty, rulers, history, institutions, customs and economy are **assistant-authored working canon under that delegation**, revisable by the user. Earlier speculation that it may have the smallest population remains a relative possibility, not a measured ranking. Small scale is relative to this world's substantial international powers.
 
-**Overall cultural influence:** Not specified.
+**Working name:** **Vairao** is a provisional fictional kingdom name using Tahitian-inspired naming; it is not a claim to reproduce the history of any actual place bearing that name. The old *Clove-and-Frangipani Station* title does not establish colonial status.
 
-**Domain-specific influences:** Not specified.
+#### National atmosphere and cultural identity
 
-**Government and succession:** Not specified.
+**A court that must continually earn the right to receive:** A sea-facing royal household with open ceremonial halls, woven screens, carved posts, layered textiles, flower and leaf ornaments, choral welcomes, formal oratory and carefully ordered gifts. The court is elegant, politically alert and conspicuously hospitable. Ceremony records obligations: who provides food, who receives royal recognition, whose petition is heard, and whether the sovereign has returned the generosity expected of the crown.
 
-**Language, religion, and social customs:** Not specified.
+**Tahitian foundation:** Tahitian-inspired chiefly genealogy, kinship, speech-making, dance, textiles and hospitality give the royal court and much of everyday society their strongest character. The royal family belongs to the island people; it is not a foreign court ruling a decorative tropical population. Designs are original fictional interpretations rather than purported reproductions of particular sacred ceremonies.
 
-**Geography and economy:** Not specified.
+**Tidore component:** Tidore-inspired maritime court traditions, relationships between principal and outlying islands, hereditary local dignitaries and the prestige of carefully managed valuable produce give the kingdom a second substantial cultural layer. Formal envoys, ceremonial boats and the negotiation of island obligations matter as much as palace spectacle. This does not automatically assign an Islamic sultanate, real Tidore's dynasties or its historical wars.
 
-**Shared ancestry and relations to other realms:** Not specified.
+**Dutch component:** Practical harbor engineering, cadastral records, municipal accounting, commercial courts and professional public works supply a restrained Dutch-inspired institutional layer. These are the kingdom's own institutions, developed within its sovereign history. No Dutch settlers or colonial administrators are required.
 
-**Ruler and individual inspirations:** Not specified.
+**Population and shared ancestry:** A predominantly Polynesian/Tahitian-inspired island population with Tidore-inspired cultural connections. Precise ancestry and language relationships with the Ainu–Tongan homeland are unassigned; proximity does not make it the same people or a dependent offshoot. No cultural percentages or ethnically segregated island castes are fixed.
 
-**Explicit exclusions / do-not-infer:** None specified.
+**Everyday culture:** Public life extends beyond royal performances: market associations, boat crews, school choirs, neighborhood kitchens and sporting clubs have their own prestige. Fish, cultivated roots, fruit, preserved produce and ceremonial shared meals sit alongside modern urban food markets. Woven garments and patterned cloth coexist with tailored workwear and officers' uniforms. Local languages, religion and exact crop varieties remain open.
 
-**User's description:** Not yet provided.
+#### A smaller kingdom with real resources
+
+The crown governs a developed archipelago with productive settled islands, substantial port towns and an educated population. It is less populous and has less heavy industry than most major continental crowns, but it has sufficient revenue, infrastructure and trained personnel to conduct independent diplomacy and military operations.
+
+Its economy combines **agriculture and fisheries, high-value aromatic produce, food processing, ship repair, merchant shipping and marine engineering**. The valuable produce evokes the Tidore spice connection; no one commodity, exclusive world monopoly or single natural resource explains national survival. Specific exports should eventually follow local ecology.
+
+Public works emphasize freshwater storage, sanitation, harbor maintenance and inter-island transport. Much of its fuel and heavy equipment is imported, so foreign relationships matter. That dependence creates choices and vulnerabilities, not automatic subordination.
+
+The working visual setting is a warm maritime archipelago. Exact latitude, rainfall, currents, volcanic origins and reef geography are not established by the cultural labels or the map shorthand.
+
+#### Historical development — assistant-authored
+
+**About 480 years ago — the Joining of the Hearths:** Several island chiefly houses recognized one hereditary royal line after repeated struggles over inheritance and landing rights. The new sovereign received regular contributions and command of joint defense. In return, the crown guaranteed local inheritance, adjudicated inter-island disputes and maintained shared food reserves. This was a negotiated unification with lasting dissent, not unanimous timeless harmony.
+
+**About 330 years ago — the Closed Granaries:** A severe harvest failure exposed a royal household that continued demanding lavish ceremonial contributions while provincial stores emptied. Local chiefs withheld tribute; some royal officers attempted seizures. The crisis ended when the heir displaced the reigning monarch with support from both chiefs and town leaders. The resulting **Covenant of Returning Gifts** required the crown to publish its island levies and maintain emergency reserves. The same dynasty survived, but its legitimacy became tied to reciprocal service.
+
+**About 210 years ago — the Company Leases:** Foreign merchants obtained long warehouse and provisioning leases. Some chiefs profited while the treasury lost control over customs. A later monarch purchased or allowed those leases to expire, replacing them with regulated contracts and a national commercial court. The kingdom remained sovereign throughout. Particular foreign crowns and exact leased sites are not assigned.
+
+**About 100 years ago — the Harbor Reforms:** The crown financed modern quays, technical schools, shipyards and scheduled inter-island services through a negotiated customs settlement. Engineers and salaried officials became an influential class alongside hereditary chiefly houses. The kingdom acquired its reputation for well-maintained maritime services rather than sheer fleet size.
+
+**About 40 years ago — the Outer Islands Dispute:** Dockworkers and outlying-island councils resisted new levies funding a grand royal waterfront. The government first suppressed protests, then accepted an inquiry after deaths in a confrontation. A settlement redirected funds to provincial transport, gave town delegates seats on the national council and limited compulsory ceremonial contributions. The memory remains painful: the present court's reputation for listening was learned through failure.
+
+#### Crown, council and current ruler
+
+**Queen Tehani II of House Vaiora**, 36, is the hereditary sovereign. She appoints ministers, directs diplomacy and commands the armed forces. A **Council of Islands and Towns** includes hereditary island chiefs and delegates chosen through differing municipal arrangements. Major taxation, long foreign leases and extraordinary royal expenditure require its consent. This is a mixed hereditary monarchy, not an elective crown or a uniform modern parliamentary democracy.
+
+Tehani succeeded her father eight years before the opening. She is an accomplished public speaker, personally attentive and unusually skilled at remembering obligations across the islands. She takes the duty to return royal gifts seriously. Her weakness is the belief that every serious disagreement can ultimately be reconciled through a personal bargain; organized movements sometimes want durable legal changes rather than a generous audience.
+
+Chiefly genealogies and ceremonial precedence remain politically important, but neither ancestry nor royal hospitality substitutes for a budget, law or professional administration.
+
+#### Military position and international relationships
+
+The kingdom maintains **a professional fleet, escorts, patrol vessels, coastal artillery and well-trained naval infantry**, supported by repair yards and a merchant marine. It can protect its approaches, contribute a useful overseas expedition or sustain an allied squadron. Its smaller industrial base makes prolonged attritional war dangerous. Capital-ship numbers and fleet composition remain unassigned. There are no aircraft under the world setting.
+
+The larger **Khmer–Malagasy crown** is a major market and an important diplomatic neighbor, but Vairao is not its tributary. The **Ainu–Tongan homeland** is a nearby royal counterpart with distinct institutions and ancestry still to be worked out. Srivijaya's commercial networks offer investment and competition; actual company concessions in Vairao remain unassigned. No automatic ethnic kinship, common religion, military alliance or maritime choke-point monopoly follows from these relationships.
+
+Its independent weight comes from the combination of national revenue, functioning institutions, fleet competence, commercial connections and the cost of attacking a defended archipelago. It is not kept alive solely by a larger power's benevolence.
+
+#### Present royal story
+
+A foreign-backed consortium proposes expanding the principal harbor and shipyards. The scheme would increase revenue, skilled employment and military repair capacity, but requires long leases and relocation of established waterfront communities. Some outlying chiefs support it in return for new transport investment; some capital merchants oppose it because they would lose favored contracts. Neither side is uniformly enlightened or corrupt.
+
+The queen's younger brother chairs the royal investment trust, which would profit from the development. Tehani has promised both that the country will remain commercially independent and that no community will carry an unfair share of modernization's cost. Fulfilling both promises will require more than a beautifully conducted council meeting.
+
+**Core characterization:** One of the smaller substantial crowns: a **Tahitian-inspired royal archipelago with Tidore maritime court traditions and Dutch-inspired practical administration**, where the hereditary monarch's legitimacy rests on **reciprocity, public provision and keeping island communities politically connected**. Its warm ceremonial life accompanies a modern state, a serious maritime economy and a capable fleet. Its defining political question is whether the crown can preserve reciprocal obligations as commercial wealth and modern institutions change who holds power.
+
 
 ### 13B — The Reef Station
 
