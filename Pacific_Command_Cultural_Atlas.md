@@ -58,7 +58,7 @@
 
 ### Northwest sultanate civilization and classical Indian inheritance — user clarification
 
-**All nine northwestern realms are hereditary sultanates**, including the offshore Sinhala-associated kingdom. The wider region has **Arab/Indonesian, Muslim-Indonesian and Indian cultural influences**; this does not make all nine populations ethnically identical or impose identical government institutions. The Chinese realm's Han-inspired majority and prehistoric northeastern origins remain a distinctive exception within this setting.
+**All nine northwestern realms are hereditary sultanates**, including the offshore Sinhala-associated sultanate. **Sultanate governance and court atmosphere are defining requirements**, not merely hereditary titles. Refer to these nine as sultanates. Their courts follow the broader Indonesian Muslim / Malay–Bruneian–Acehnese tradition, with sultans/sultanahs, dynastic households, ministerial or vizierial government and formal court life; local cultures give each a distinctive expression. The wider region has **Arab/Indonesian, Muslim-Indonesian and Indian cultural influences**; this does not make all nine populations ethnically identical or impose identical government institutions. The Chinese realm's Han-inspired majority and prehistoric northeastern origins remain a distinctive exception within this setting.
 
 **A classical Indian-rooted empire:** The Greek–Punjabi (04C) and Italian–Gujarati (01A) realms are modern heirs to an ancient **Rome-like Indian civilization/empire** on this continent, with distinct Greek and Roman strands. Both are below their ancient height; **Greece remains comparatively cohesive and culturally powerful, while Italy is a diminished successor whose imperial self-image exceeds its current performance**. Their broad civilizational links reach the Sinhala-associated offshore people and the southern Bengali- and Indian-inspired kingdoms, without settling exact migrations or ancient imperial borders.
 
@@ -77,6 +77,8 @@
 
 ### 01A — Italian–Gujarati–Malay Classical Successor Sultanate (formerly The Contract Empire)
 
+**Sultanate governance and court identity — user clarification:** This state is a **hereditary sultanate**, governed through a **sultanic court, royal household, ministers/viziers and associated officials**, within the region's **Indonesian Muslim / Malay–Bruneian–Acehnese court tradition**. The sovereign is a **sultan or sultanah**, with regency where established. Formal audiences, dynastic patronage, court etiquette and the relationship between the sovereign and senior officeholders should express that sultanate identity. Other cultural references shape a distinctive local version of this court; they do not replace it with a European royal court, Norse kingship or a separate warlord regime. Exact institutions may differ among the nine, and unchosen ruler identities remain open.
+
 **Canonical map anchor — matched:** Northwestern continent, **directly south of the Greek–Punjabi–Bruneian realm (04C)**, identified by the user's shorthand **Italy**. Existing coastlines remain authoritative. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Development status:** The earlier deferral is **superseded by the user's dedicated description**. Other deferred Malay-roster realms are not automatically developed by this change.
@@ -87,7 +89,7 @@
 
 #### Ancient greatness and the present successor — user's direction
 
-An **ancient, Rome-like Indian empire** once existed on the northwestern continent. This kingdom and the Greek-associated kingdom immediately north are modern heirs to that civilizational tradition. This realm carries the more **Roman/Italian strand**, distinct from its northern neighbor's Greek-classical inheritance.
+An **ancient, Rome-like Indian empire** once existed on the northwestern continent. This sultanate and the Greek-associated kingdom immediately north are modern heirs to that civilizational tradition. This realm carries the more **Roman/Italian strand**, distinct from its northern neighbor's Greek-classical inheritance.
 
 The present state has **long, storied histories and a genuine legacy of greatness**, but is now **a diminished successor—a shell of its former self relative to its old stature**. Its leaders repeatedly aspire to ancient imperial standards that contemporary political reality fails to match. The gap is between national claims and present performance; the user qualified the idea of moral bankruptcy, so **collective moral corruption is not established**.
 
@@ -110,6 +112,8 @@ Its most useful dramatic foundation is **a sophisticated state that remembers ho
 
 ### 01B — The Astronomers' Court
 
+**Sultanate governance and court identity — user clarification:** This state is a **hereditary sultanate**, governed through a **sultanic court, royal household, ministers/viziers and associated officials**, within the region's **Indonesian Muslim / Malay–Bruneian–Acehnese court tradition**. The sovereign is a **sultan or sultanah**, with regency where established. Formal audiences, dynastic patronage, court etiquette and the relationship between the sovereign and senior officeholders should express that sultanate identity. Other cultural references shape a distinctive local version of this court; they do not replace it with a European royal court, Norse kingship or a separate warlord regime. Exact institutions may differ among the nine, and unchosen ruler identities remain open.
+
 **Canonical map anchor — matched:** Northwestern continent: **Persian–Sinhala–Malay**, the ISLAND off the continent's coast; user confirmed by 'Sinhala'. Which specific offshore island is intended follows the original drawing and user's stated coastal-island anchor. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Review status:** Deferred at user request; revisit later.
@@ -120,7 +124,7 @@ Its most useful dramatic foundation is **a sophisticated state that remembers ho
 
 **Domain-specific influences:** Not specified.
 
-**Government and succession:** Not specified.
+**Government and succession:** Hereditary sultanate; detailed succession arrangements remain unchosen.
 
 **Language, religion, and social customs:** Not specified.
 
@@ -136,6 +140,8 @@ Its most useful dramatic foundation is **a sophisticated state that remembers ho
 
 ### 01C — The Mint-Tea Sultanate
 
+**Sultanate governance and court identity — user clarification:** This state is a **hereditary sultanate**, governed through a **sultanic court, royal household, ministers/viziers and associated officials**, within the region's **Indonesian Muslim / Malay–Bruneian–Acehnese court tradition**. The sovereign is a **sultan or sultanah**, with regency where established. Formal audiences, dynastic patronage, court etiquette and the relationship between the sovereign and senior officeholders should express that sultanate identity. Other cultural references shape a distinctive local version of this court; they do not replace it with a European royal court, Norse kingship or a separate warlord regime. Exact institutions may differ among the nine, and unchosen ruler identities remain open.
+
 **Canonical map anchor — matched:** Northwestern continent: **Finnish–Moroccan–Malay**, the LARGE CENTRAL CONTINENTAL territory; user confirmed by 'Finland'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Review status:** Deferred at user request; revisit later.
@@ -146,7 +152,7 @@ Its most useful dramatic foundation is **a sophisticated state that remembers ho
 
 **Domain-specific influences:** Not specified.
 
-**Government and succession:** Not specified.
+**Government and succession:** Hereditary sultanate; detailed succession arrangements remain unchosen.
 
 **Language, religion, and social customs:** Not specified.
 
@@ -367,6 +373,8 @@ There is an important difference between **declining relative power** and **outr
 
 ### 04A — Mandinka–Icelandic Northern Sultanate (formerly The Ancestor Claim)
 
+**Sultanate governance and court identity — user clarification:** This state is a **hereditary sultanate**, governed through a **sultanic court, royal household, ministers/viziers and associated officials**, within the region's **Indonesian Muslim / Malay–Bruneian–Acehnese court tradition**. The sovereign is a **sultan or sultanah**, with regency where established. Formal audiences, dynastic patronage, court etiquette and the relationship between the sovereign and senior officeholders should express that sultanate identity. Other cultural references shape a distinctive local version of this court; they do not replace it with a European royal court, Norse kingship or a separate warlord regime. Exact institutions may differ among the nine, and unchosen ruler identities remain open.
+
 **Canonical map anchor — matched:** Northwestern continent, **top-center territory identified as Iceland**, with a northern plain sheltered behind enormous **Himalayan-like mountains**. The user establishes a history of voyaging and colonies in the islands farther north; exact island holdings and boundaries remain to be identified against the original drawing. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **User-established foundation:** **Bruneian / Mandinka / Icelandic** references. A **respected, modern hereditary sultanate**, among the smaller regional powers but with substantial national institutions and the ability to defend itself. It is neither a tiny dependent polity nor an undifferentiated tribal society. The user explicitly rejects making its culture look frozen in an ancient or “primitive” period.
@@ -383,7 +391,7 @@ There is an important difference between **declining relative power** and **outr
 
 **A sheltered northern kingdom:** Its plain lies behind major mountains that have helped it remain **on the margins of the continent's central political contests**. This is relative insulation, not a guarantee that passes cannot be crossed or that it has no diplomatic contact. Exact mountain alignments, routes and capital site remain unchosen.
 
-**Old maritime history:** The kingdom has a history of **raiding, voyaging, seafaring and colonial settlements in the northern islands**. These are historical strands, not proof that its present economy rests on piracy. Dates, campaigns, particular islands, legal relationships with island communities and which historic colonies remain under the crown are open.
+**Old maritime history:** The sultanate has a history of **raiding, voyaging, seafaring and colonial settlements in the northern islands**. These are historical strands, not proof that its present economy rests on piracy. Dates, campaigns, particular islands, legal relationships with island communities and which historic colonies remain under the crown are open.
 
 **Northern rivalry:** It has **skirmished with the Omani–Danish kingdom (09C)** over northern islands. No particular island ownership, current war, conquest sequence or permanent alliance is established.
 
@@ -398,13 +406,15 @@ A **hereditary sultanate**, with exact ministries, councils, succession arrangem
 
 ### 04B — Northern Chinese–Bruneian Sultanate (Greater Marudu B; formerly The Gold-Stool Court)
 
+**Sultanate governance and court identity — user clarification:** This state is a **hereditary sultanate**, governed through a **sultanic court, royal household, ministers/viziers and associated officials**, within the region's **Indonesian Muslim / Malay–Bruneian–Acehnese court tradition**. The sovereign is a **sultan or sultanah**, with regency where established. Formal audiences, dynastic patronage, court etiquette and the relationship between the sovereign and senior officeholders should express that sultanate identity. Other cultural references shape a distinctive local version of this court; they do not replace it with a European royal court, Norse kingship or a separate warlord regime. Exact institutions may differ among the nine, and unchosen ruler identities remain open.
+
 **Canonical map anchor — matched:** Northwestern continent, **northeasternmost territory identified by the user as China**. The **Greek–Punjabi–Bruneian realm (04C)** lies immediately south. The cultural references are **Bruneian / Chinese / Ashanti**. The user corrected the intervening mention of Yoruba: **Ashanti is the intended selective influence**. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Status and nomenclature:** A substantial, powerful **hereditary sultanate**, with a predominantly **Han-Chinese-inspired population**, an isolationist orientation and a sophisticated royal bureaucracy. Proper national and dynasty names remain unchosen. *The Gold-Stool Court* remains a legacy label rather than a mandate for any particular institution.
 
 #### Ethnicity, culture and built environment — user's direction
 
-- **Chinese foundation:** The people are **principally Han-Chinese-inspired ethnically and culturally**, more than Bruneian or Ashanti. This makes the kingdom somewhat distinctive within its northwestern continent. No percentages are assigned.
+- **Chinese foundation:** The people are **principally Han-Chinese-inspired ethnically and culturally**, more than Bruneian or Ashanti. This makes the sultanate somewhat distinctive within its northwestern continent. No percentages are assigned.
 - **Bruneian architecture and institutional influence:** Bruneian inspiration is prominent in **architecture**, the **hereditary sultanate**, courtly atmosphere and governmental vocabulary. This exists alongside Chinese bureaucratic and cultural foundations; it does not establish a Bruneian ethnic majority.
 - **Selective Ashanti traditions:** The user explicitly corrected the previous Yoruba mention: **Ashanti is correct**. Selected ceremonial, artistic and cultural elements supplement the Chinese–Bruneian foundation, without an Ashanti-majority population. Exact practices remain open; do not infer comprehensive Ashanti social organization or religion.
 - **Unspecified cultural domains:** Languages, religion, everyday food and clothing, specific Ashanti practices and detailed architectural synthesis remain open. Sultanate titles alone do not establish a fully specified religious system.
@@ -419,9 +429,9 @@ A **hereditary sultanate**, with exact ministries, councils, succession arrangem
 
 #### Northern geography and strategic approaches
 
-**User-established landscape:** The kingdom lies **far north** and has a **mountainous northern-Chinese atmosphere**. There are **mountains to its north** and a major **Himalayan-like mountain range to its east**. The user considers the northern mountains less strategically important than the eastern barrier; do not assume every mountain range functions as an impassable defensive wall.
+**User-established landscape:** The sultanate lies **far north** and has a **mountainous northern-Chinese atmosphere**. There are **mountains to its north** and a major **Himalayan-like mountain range to its east**. The user considers the northern mountains less strategically important than the eastern barrier; do not assume every mountain range functions as an impassable defensive wall.
 
-**Southern front:** An **open plain** connects it toward its direct southern neighbor, **04C Greek–Punjabi–Bruneian**, but the actual **frontage is comparatively narrow**. The kingdom therefore has an important, limited southern land approach despite the openness of the terrain. No precise pass, fortress, river or border length has been selected.
+**Southern front:** An **open plain** connects it toward its direct southern neighbor, **04C Greek–Punjabi–Bruneian**, but the actual **frontage is comparatively narrow**. The sultanate therefore has an important, limited southern land approach despite the openness of the terrain. No precise pass, fortress, river or border length has been selected.
 
 **Desert opening:** A **large opening toward desert country** exists, but that direction has few inhabitants and does not currently present an equivalent concentration of rival power. Its compass bearing, ownership, supply routes and exact population remain unspecified. Sparse settlement does not mean no one lives there.
 
@@ -441,7 +451,7 @@ A **hereditary sultanate**, with exact ministries, councils, succession arrangem
 
 #### Power, isolation and foreign perceptions
 
-**A formidable state whose strength is underestimated:** The kingdom has **ports, a navy and a large martial army**, together with considerable underlying national capacity. It is relatively **isolationist**, but not disconnected from the known world or devoid of external commerce and diplomacy.
+**A formidable state whose strength is underestimated:** The sultanate has **ports, a navy and a large martial army**, together with considerable underlying national capacity. It is relatively **isolationist**, but not disconnected from the known world or devoid of external commerce and diplomacy.
 
 **The “sleeping power” analogy:** The user's intended impression is of a country with substantial latent strength that outsiders discount in its present political condition. The recent sultan's death and disputed regent's authority make other courts perceive unusual weakness. This is **a gap between real capacity and perceived political vulnerability**, not proof that its army or society is inherently ineffective.
 
@@ -456,6 +466,8 @@ A **nineteen-year-old dowager regent with limited personal respect** sits at the
 
 ### 04C — Greek–Punjabi–Bruneian Classical Sultanate (formerly The Orators' Court)
 
+**Sultanate governance and court identity — user clarification:** This state is a **hereditary sultanate**, governed through a **sultanic court, royal household, ministers/viziers and associated officials**, within the region's **Indonesian Muslim / Malay–Bruneian–Acehnese court tradition**. The sovereign is a **sultan or sultanah**, with regency where established. Formal audiences, dynastic patronage, court etiquette and the relationship between the sovereign and senior officeholders should express that sultanate identity. Other cultural references shape a distinctive local version of this court; they do not replace it with a European royal court, Norse kingship or a separate warlord regime. Exact institutions may differ among the nine, and unchosen ruler identities remain open.
+
 **Canonical map anchor — matched:** Northwestern continent, **immediately south of the Chinese sultanate (04B) and north of the Italian–Gujarati realm (01A)**. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **User-established identity:** An **Indian-inspired ethnic society**, retaining the original **Punjabi** reference, with a distinctive **Greek-classical cultural and historical tradition**, within the continent's broader **Arab/Indonesian, Muslim-Indonesian and Indian-influenced sultanate civilization**. Bruneian remains a particular court and institutional reference. These influences occupy different domains rather than implying an ethnically Greek settler class or numerical cultural proportions.
@@ -464,11 +476,11 @@ A **nineteen-year-old dowager regent with limited personal respect** sits at the
 
 #### Classical history and inherited prestige — user's direction
 
-Together with the southern Italian–Gujarati kingdom, this realm is a modern **inheritor of an ancient Indian-rooted, Rome-like imperial civilization** on this continent. Both have **long, storied classical histories**. Their traditions are related but distinct: this kingdom embodies the more **Greek-classical** strand, while its southern neighbor embodies the more **Roman/Italian** strand.
+Together with the southern Italian–Gujarati kingdom, this realm is a modern **inheritor of an ancient Indian-rooted, Rome-like imperial civilization** on this continent. Both have **long, storied classical histories**. Their traditions are related but distinct: this sultanate embodies the more **Greek-classical** strand, while its southern neighbor embodies the more **Roman/Italian** strand.
 
 The history should allow a recognizable Greek-versus-Roman distinction within one broad Indian-rooted civilizational inheritance. The empire's founding date, former capital, borders, dynasties, relationship to earlier Greek-style polities and eventual fragmentation remain unchosen. Do not assume either present sultanate always had its current government throughout antiquity, or that their modern borders are ancient imperial provinces.
 
-**Present condition:** Although below its ancient civilizational height, this kingdom is **cohesive, culturally strong and a consequential contemporary power**. It is doing materially and politically better than the southern Italian successor. Classical prestige remains supported by functioning modern institutions; it is not simply a collection of ruins or a state living entirely on memory.
+**Present condition:** Although below its ancient civilizational height, this sultanate is **cohesive, culturally strong and a consequential contemporary power**. It is doing materially and politically better than the southern Italian successor. Classical prestige remains supported by functioning modern institutions; it is not simply a collection of ruins or a state living entirely on memory.
 
 #### Regional position and relationships
 
@@ -1174,15 +1186,17 @@ Proper realm name; title and ruling house; balance between coastal and inland el
 
 ### 09A — Zulu–Swiss Highland Sultanate (formerly The Chiefs' Sultanate)
 
+**Sultanate governance and court identity — user clarification:** This state is a **hereditary sultanate**, governed through a **sultanic court, royal household, ministers/viziers and associated officials**, within the region's **Indonesian Muslim / Malay–Bruneian–Acehnese court tradition**. The sovereign is a **sultan or sultanah**, with regency where established. Formal audiences, dynastic patronage, court etiquette and the relationship between the sovereign and senior officeholders should express that sultanate identity. Other cultural references shape a distinctive local version of this court; they do not replace it with a European royal court, Norse kingship or a separate warlord regime. Exact institutions may differ among the nine, and unchosen ruler identities remain open.
+
 **Canonical map anchor — matched:** Northwestern continent, **landlocked interior territory identified as Swiss**. The user establishes that this is **the only landlocked sovereign realm in the entire 39-realm world**, not merely the only one on this continent. It reaches from **southern shrublands to very high mountains**; original borders remain authoritative. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
-**User-established foundation:** **Acehnese / Zulu / Swiss** references. An **African, Zulu-inspired population**, a **long-established hereditary martial monarchy**, and **Swiss-influenced highland aristocratic culture**, within the northwestern system of sultanates. It is comparatively small and respected, with strong defensive advantages.
+**User-established foundation:** **Acehnese / Zulu / Swiss** references. An **African, Zulu-inspired population**, a **long-established hereditary martial sultanate**, and **Swiss-influenced highland aristocratic culture**, within the northwestern system of sultanates. It is comparatively small and respected, with strong defensive advantages.
 
 #### Society, monarchy and cultural atmosphere
 
 **Zulu ethnic foundation:** The people are **Zulu-inspired ethnically**, with their own long-developed national identity. The description does not prescribe imported Zulu history, a society frozen before industrialization, or uniform racial/cultural traits across the continent.
 
-**Martial sovereign:** The user's **“warlord-style monarchy”** means a crown strongly associated with military authority, martial leadership and the ability to defend its people. It remains a **durable hereditary kingdom**, not a temporary militia fief or a failed state. Specific royal titles, command institutions and succession rules are open.
+**Martial sovereign:** The user's **“warlord-style monarchy”** (a martial sultanate in this regional context) means a crown strongly associated with military authority, martial leadership and the ability to defend its people. It remains a **durable hereditary kingdom**, not a temporary militia fief or a failed state. Specific royal titles, command institutions and succession rules are open.
 
 **Swiss aristocratic influence:** The user emphasizes **high European-style aristocratic traditions**, formal prestige and a refined highland royal/noble atmosphere. This does not establish a Swiss republic, mandatory neutrality, a banking economy, cantonal federalism or imported European noble families. Those institutional and economic details remain unchosen.
 
@@ -1192,9 +1206,9 @@ Proper realm name; title and ruling house; balance between coastal and inland el
 
 **Two environmental extremes:** The country extends from **southern shrublands into tall mountain country**. The exact altitudes, passes, cities and balance of population between regions remain unchosen.
 
-**Difficult to conquer:** High elevations, difficult approaches and a **strong martial tradition** have helped preserve the kingdom's security. It is considered relatively safe and defensible. This is a historical advantage, not invulnerability; supply, competence and political cohesion still matter.
+**Difficult to conquer:** High elevations, difficult approaches and a **strong martial tradition** have helped preserve the sultanate's security. It is considered relatively safe and defensible. This is a historical advantage, not invulnerability; supply, competence and political cohesion still matter.
 
-**Long crown, changing frontiers:** The kingdom has existed for a **very long time**, while its borders have repeatedly shifted. Continuity belongs to the kingdom and its political identity, not to an unchanging line on the map. Exact founding date and territorial episodes remain open.
+**Long crown, changing frontiers:** The sultanate has existed for a **very long time**, while its borders have repeatedly shifted. Continuity belongs to the sultanate and its political identity, not to an unchanging line on the map. Exact founding date and territorial episodes remain open.
 
 **Frequent skirmishing:** It has fought **the Chinese realm to the north**, **Nordic-associated powers**, and **Persian-associated desert powers** attempting encroachment. Exact counterpart states, routes and campaigns remain unassigned except for the identified Chinese connection. The Persian reference does not establish direct adjacency to the offshore Persian–Sinhala kingdom (01B), move that island inland or invent another sovereign realm.
 
@@ -1210,6 +1224,8 @@ As the world's only landlocked sovereign power, it has no sovereign coastline or
 
 
 ### 09B — Norwegian–Maldivian Forest-and-Fjord Sultanate (formerly The Wayfinder Sultanate)
+
+**Sultanate governance and court identity — user clarification:** This state is a **hereditary sultanate**, governed through a **sultanic court, royal household, ministers/viziers and associated officials**, within the region's **Indonesian Muslim / Malay–Bruneian–Acehnese court tradition**. The sovereign is a **sultan or sultanah**, with regency where established. Formal audiences, dynastic patronage, court etiquette and the relationship between the sovereign and senior officeholders should express that sultanate identity. Other cultural references shape a distinctive local version of this court; they do not replace it with a European royal court, Norse kingship or a separate warlord regime. Exact institutions may differ among the nine, and unchosen ruler identities remain open.
 
 **Canonical map anchor — matched:** Northwestern continent, **below the Omani–Danish kingdom (09C)**. The country extends from **northern fjords and enormous temperate forests through milder latitudes to tropical southern forests and a jungle island archipelago**. The user establishes important access through **large southern straits**; exact channels and territorial outlines follow the original drawing. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -1235,7 +1251,7 @@ As the world's only landlocked sovereign power, it has no sovereign coastline or
 
 #### Power, history and royal government
 
-**Regional high-water mark analogy:** The user invokes **Sweden under Gustavus Adolphus** as an analogy for **a period of unusually strong regional influence that did not become permanent dominance**. The kingdom remains Norwegian/Maldivian-inspired rather than Swedish. No historical battles, rulers or campaigns are imported, and the exact chronology of its own ascent and loss of predominance remains open.
+**Regional high-water mark analogy:** The user invokes **Sweden under Gustavus Adolphus** as an analogy for **a period of unusually strong regional influence that did not become permanent dominance**. The sultanate remains Norwegian/Maldivian-inspired rather than Swedish. No historical battles, rulers or campaigns are imported, and the exact chronology of its own ascent and loss of predominance remains open.
 
 **Naval position:** A serious maritime power with important access through **giant straits in the south**, alongside the shelter and complexity of its northern fjords. Which waterways it holds, whether it controls both banks, formal access rights and how much traffic it can influence require map-level design. It does not automatically control every southern passage.
 
@@ -1247,6 +1263,8 @@ As the world's only landlocked sovereign power, it has no sovereign coastline or
 
 
 ### 09C — Omani–Danish Strait Sultanate (formerly The Sea-Law Sultanate)
+
+**Sultanate governance and court identity — user clarification:** This state is a **hereditary sultanate**, governed through a **sultanic court, royal household, ministers/viziers and associated officials**, within the region's **Indonesian Muslim / Malay–Bruneian–Acehnese court tradition**. The sovereign is a **sultan or sultanah**, with regency where established. Formal audiences, dynastic patronage, court etiquette and the relationship between the sovereign and senior officeholders should express that sultanate identity. Other cultural references shape a distinctive local version of this court; they do not replace it with a European royal court, Norse kingship or a separate warlord regime. Exact institutions may differ among the nine, and unchosen ruler identities remain open.
 
 **Canonical map anchor — matched:** Northwestern continent, **top-right Omani–Danish territory**, with the **Norwegian–Maldivian kingdom (09B) immediately below**. The user establishes an **important strait** and influence on trade around the **Northern Passage**; exact channels, islands and shoreline ownership require later tracing on the canonical drawing. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -1264,7 +1282,7 @@ As the world's only landlocked sovereign power, it has no sovereign coastline or
 
 #### Strategic geography, trade and history
 
-**Strait power:** The kingdom holds an **important strait** and manages trade connected with the **Northern Passage**. Coastal fortresses and naval capacity support its position. Exact tolls, treaty rights, whether it controls both banks, alternative passages and the military enforceability of access remain open. An important strait is not automatically an unbreakable world-trade monopoly.
+**Strait power:** The sultanate holds an **important strait** and manages trade connected with the **Northern Passage**. Coastal fortresses and naval capacity support its position. Exact tolls, treaty rights, whether it controls both banks, alternative passages and the military enforceability of access remain open. An important strait is not automatically an unbreakable world-trade monopoly.
 
 **Long voyaging tradition:** Its people have crossed seas for a long time and developed a durable maritime power. Specific voyages, founding migrations, overseas dependencies and dates remain unchosen.
 
