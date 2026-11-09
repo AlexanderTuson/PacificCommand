@@ -1,5 +1,8 @@
 # Pacific Command — Realm Cultural Atlas
 
+> **Current ruler-development companion:** See [Rulers of the 39 Realms](REALM_RULERS.md) for the seven retained portrait characters and thirty-two developed profiles, including established Queen Isabela Varman. This user-requested roster now supplies revisable working rulers where the entries below previously left individuals unwritten. It distinguishes established facts from proposed names, ages, personalities and relationships; it does not change national boundaries, governments or cultural foundations. Older elected/colonial persona backgrounds remain superseded.
+
+
 **Status:** All **39 sovereign realms now have developed first-pass cultural atlas entries**. Depth varies; names, institutions, demographics and histories remain open where noted. Individual rulers are designed only where explicitly chosen by the user; national development does not imply completed character biographies.
 
 **Provenance:** Imported from the earlier `Pacific_Command_Cultural_Atlas_v3.md` in the ChatGPT file library; new Calayan C decisions added 2026-11-06. This is the working, GitHub-tracked cultural atlas. No numerical cultural ratings have been assigned unless explicitly recorded.
