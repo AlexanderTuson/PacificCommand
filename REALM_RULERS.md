@@ -32,7 +32,7 @@ The existing Cultural Atlas governs national foundations. The roster's proposed 
 | 05A | Orunaka | Rama Oyang, hereditary monarch | Retained; see profile |
 | 05B | Tamaruq | King Tu Anuk | Working design; 54 |
 | 05C | Koralen | King Tamati Gurung | Working design; 52 |
-| 06A | Varamoa | Queen Isabela Varman | Established, extended; 21 |
+| 06A | Varmeya | Queen Isabela Varman | Established, extended; 21 |
 | 06B | Levanua | King Sebastiao Haddad | Working design; 55 |
 | 06C | Nurakai | King Rodrigo Aisin | Working design; 47 |
 | 07A | Navarisse | Empress Natalia Naporov | Retained; see profile |
@@ -199,7 +199,7 @@ He commands respect by accepting burdens before imposing them. His difficulty is
 
 **A scene that reveals the character:** He reads letters from wounded soldiers before state papers, then struggles to tell his daughter why a university place abroad troubles him.
 
-### 06A — Varamoa: Queen Isabela Varman
+### 06A — Varmeya: Queen Isabela Varman
 
 **Opening age:** 21 (established). **Provenance:** User-established character; new details below extend her existing kind, capable but inexperienced personality.
 
@@ -287,7 +287,7 @@ Pieter remains reserved, stubborn, attentive to neglected petitioners and diffic
 
 The recent policy trend has lowered onerous tolls, welcomed wider commercial participation and cultivated a reputation for reliable, hospitable passage. Pieter believes accommodation has gone too far. He dreams of restoring the older crown's ability to dictate terms at its own strait. In his eyes the project is a recovery of dignity and national control; merchants fear lost traffic, retaliation and damage to newly won trust.
 
-**Political pressure and relationships:** He resists Varamoan pressure and remembers the conflicts with Yaxara across the strait. He must decide how much of the older toll system can be restored without sacrificing the commercial prosperity that supports his own independence.
+**Political pressure and relationships:** He resists Varmeyen pressure and remembers the conflicts with Yaxara across the strait. He must decide how much of the older toll system can be restored without sacrificing the commercial prosperity that supports his own independence.
 
 **A scene that reveals the character:** He rejects a personal gift from a shipping magnate, then asks his cabinet why foreign vessels should enjoy such favorable passage while inland districts lack public investment.
 
@@ -419,7 +419,7 @@ Nuku is dignified, perceptive and very difficult to hurry. She likes gardening a
 
 Her great ability is to recognize what a larger power needs badly enough to trade for it. Her weakness is the belief that every threat contains another bargaining opportunity. A government determined to impose its will may exploit her search for an elegant exit.
 
-**Political pressure and relationships:** She respects Isabela and knows youthful goodwill does not cancel Varamoa's interests. Her negotiations rest on prepared defenses, capable officers and a sophisticated court, not charming helplessness.
+**Political pressure and relationships:** She respects Isabela and knows youthful goodwill does not cancel Varmeya's interests. Her negotiations rest on prepared defenses, capable officers and a sophisticated court, not charming helplessness.
 
 **A scene that reveals the character:** She offers an envoy a graceful face-saving formula while her defense minister waits for authorization to complete a precautionary deployment.
 
