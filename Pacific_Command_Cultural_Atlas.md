@@ -1,6 +1,6 @@
 # Pacific Command — Realm Cultural Atlas
 
-**Status:** Developing 39 independent realms. Tayabas A, Calayan A, Calayan C, Greater Marudu B and Banyumas B (the Ainu–Tongan homeland) have user-specified foundations; 3 Malay Sultanate variants deferred at user request.
+**Status:** Developing 39 sovereign realms. **30 have developed atlas entries**, including all **nine northwestern hereditary sultanates**; nine remain primarily geographic/cultural placeholders. Individual ruler identities are established only where explicitly chosen by the user.
 
 **Provenance:** Imported from the earlier `Pacific_Command_Cultural_Atlas_v3.md` in the ChatGPT file library; new Calayan C decisions added 2026-11-06. This is the working, GitHub-tracked cultural atlas. No numerical cultural ratings have been assigned unless explicitly recorded.
 
@@ -51,6 +51,10 @@
 - **User's intent:** Make the ten culturally related or neighboring states into a coherent geographic zone in the enlarged tectonically designed world.
 - **Important distinction:** Calayan A is *not* automatically a sultanate; proximity and cultural connections do not require identical governments.
 - **Not decided:** Exact ancestry and linguistic similarity; route of cultural exchange; boundaries, island count, continental configuration, religious commonalities, alliances, and rivalries.
+
+### Central twin-river mainland and Persian–Sinhala island — user-established linked history
+
+**01C**, the central Finnish–Moroccan–Malay sultanate, is an ancient Persian-imperial successor with two great rivers, desert expanses, coastal/riverine population concentrations and eastern forests. Its present Moroccan-associated ruling family won a civil war **about eighty years before the opening**. Persian-associated forces and a small governing population fled to the **Sinhala-majority island 01B**, where they assimilated into local society while contributing government, martial and intellectual traditions. Defensive modernization made the island a substantial regional power. The states have skirmished for eight decades; the Taiwan–China analogy does not settle legal claims or import republican institutions. Both retain Indonesian-influenced hereditary sultanate governance and courts.
 
 ### Northern and interior northwestern powers — user-established geographic relationships
 
@@ -110,61 +114,92 @@ Its most useful dramatic foundation is **a sophisticated state that remembers ho
 **Still open:** Proper country name; current ruler; dynasty; succession and governing institutions; specifics of imperial history and decline; architecture, religion and everyday culture; economic and military capacity; and present diplomacy with the Greek successor and the southern descendant powers.
 
 
-### 01B — The Astronomers' Court
+### 01B — Persian–Sinhala Island Sultanate (formerly The Astronomers' Court)
 
-**Sultanate governance and court identity — user clarification:** This state is a **hereditary sultanate**, governed through a **sultanic court, royal household, ministers/viziers and associated officials**, within the region's **Indonesian Muslim / Malay–Bruneian–Acehnese court tradition**. The sovereign is a **sultan or sultanah**, with regency where established. Formal audiences, dynastic patronage, court etiquette and the relationship between the sovereign and senior officeholders should express that sultanate identity. Other cultural references shape a distinctive local version of this court; they do not replace it with a European royal court, Norse kingship or a separate warlord regime. Exact institutions may differ among the nine, and unchosen ruler identities remain open.
+**Canonical map anchor — matched:** The **Persian / Sinhala / Malay island off the northwestern continent**. The user describes it as the island south of the central mainland sultanate; use the original drawing for exact position, shoreline and sea distances. It has a highly strategic maritime location, but no particular channel or monopoly is specified. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
-**Canonical map anchor — matched:** Northwestern continent: **Persian–Sinhala–Malay**, the ISLAND off the continent's coast; user confirmed by 'Sinhala'. Which specific offshore island is intended follows the original drawing and user's stated coastal-island anchor. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Development status:** The prior deferral is superseded by the user's dedicated description. This realm is developed jointly with mainland **01C**, from which Persian-associated forces and political elites fled **about eighty years before the game opening**.
 
-**Review status:** Deferred at user request; revisit later.
+**Government and court identity:** A **hereditary sultanate** within the northwestern **Indonesian Muslim / Malay–Bruneian–Acehnese court tradition**, with a sultanic household, ministers/viziers, formal audiences, dynastic patronage and Indonesian-influenced architecture. Local influences shape this shared sultanate foundation. Exact offices, succession procedures, ruler and dynasty names remain unchosen.
 
-**Reference inspirations (not weighted):** Malay; Persian; Sinhala
+#### Population, assimilation and culture — user's direction
 
-**Overall cultural influence:** Not specified.
+**Sinhala majority:** The island's large pre-existing **Sinhala-inspired population** is connected to the world's broader Indian/South Asian-inspired peoples. Their society was not an empty stage for newcomers. Exact local founding history, ancestry and languages remain unchosen.
 
-**Domain-specific influences:** Not specified.
+**A much smaller Persian arrival:** After losing the mainland civil war, **Persian-associated military forces and a comparatively small political/governing population** relocated here. They brought **Persian governmental structures, a martial tradition and intellectual heritage**. Their arrival transformed the state's capacity and strategic importance, but did not demographically replace the Sinhala population.
 
-**Government and succession:** Hereditary sultanate; detailed succession arrangements remain unchosen.
+**Assimilation rather than a permanent ethnic hierarchy:** Over the ensuing eighty years, the newcomers have **assimilated deeply into the much larger Sinhala society**, merging their political and cultural inheritance with the island's existing traditions. The user specifically rejects treating Sinhala people as a relegated lower class. They have substantially benefited from development and national advancement. This does not require claiming that every individual agrees with the government or that all inequalities have disappeared.
 
-**Language, religion, and social customs:** Not specified.
+**The historical analogy:** The user invokes a smaller incoming elite becoming absorbed into a larger host culture. This describes the desired fictional outcome, not a mandate to reproduce a real Chinese dynasty, Mongol ancestry or a predetermined conquest. Whether the initial arrival involved conquest, an invitation, coercion or a negotiated transfer remains **qualified and unchosen**.
 
-**Geography and economy:** Not specified.
+**Distinct domains:** Persian-inspired governing, martial and scholarly traditions coexist with a strongly **Sinhala-influenced national culture**, within the island's **Malay/Indonesian sultanate** structure and court atmosphere. It should not become a perpetually foreign Persian military caste ruling a static Sinhala peasantry. Exact language use, everyday clothing, food, religious institutions and architectural synthesis remain open.
 
-**Shared ancestry and relations to other realms:** Not specified.
+#### Eight decades of defensive modernization
 
-**Ruler and individual inspirations:** Not specified.
+**Starting point:** Before the mainland refugees arrived, the island was comparatively poor and agrarian, with substantial rice-growing communities in the user's analogy. It was not previously one of the region's strongest powers. The earlier government's precise form and its relationship to the mainland empire remain unspecified.
 
-**Explicit exclusions / do-not-infer:** None specified.
+**Transformation through necessity:** Fear of mainland conflict drove **rapid development, growth and state-building over roughly eighty years**. The island has become a **substantial modern power capable of competing with mainland states for regional relevance**. No fixed industrial inventory, population figure or military ranking is established. Development benefited the Sinhala majority as well as the incoming population.
 
-**User's description:** Not yet provided.
+**Strategic location:** Its position is a significant national asset. Exact sea routes, bases, naval strength and control of adjacent waters remain open. Strategic geography alone does not make all passing trade dependent on the island.
 
-### 01C — The Mint-Tea Sultanate
+#### The mainland relationship
 
-**Sultanate governance and court identity — user clarification:** This state is a **hereditary sultanate**, governed through a **sultanic court, royal household, ministers/viziers and associated officials**, within the region's **Indonesian Muslim / Malay–Bruneian–Acehnese court tradition**. The sovereign is a **sultan or sultanah**, with regency where established. Formal audiences, dynastic patronage, court etiquette and the relationship between the sovereign and senior officeholders should express that sultanate identity. Other cultural references shape a distinctive local version of this court; they do not replace it with a European royal court, Norse kingship or a separate warlord regime. Exact institutions may differ among the nine, and unchosen ruler identities remain open.
+**Civil-war connection:** The mainland Moroccan-associated victory and Persian-associated flight are linked events in the histories of **01C and 01B**. The island and mainland have **skirmished during the ensuing eighty years**. The conflict is enduring but not necessarily uninterrupted war.
 
-**Canonical map anchor — matched:** Northwestern continent: **Finnish–Moroccan–Malay**, the LARGE CENTRAL CONTINENTAL territory; user confirmed by 'Finland'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Taiwan–China analogy:** The intended structural parallel is a defeated mainland faction establishing itself offshore and developing under threat from the victorious mainland power. This does not automatically assign real-world parties, republican government, international recognition disputes, identical sovereignty claims, or plans for reunification. Both present states are hereditary sultanates in this world's sovereign-realm system. Their legal claims, peace terms and long-term ambitions remain open.
 
-**Review status:** Deferred at user request; revisit later.
+**Core characterization:** A **Sinhala-majority island sultanate whose Persian-associated arrivals were absorbed into local society while contributing government, martial organization and intellectual traditions**. Eighty years of development under mainland pressure have made it a strategically important modern power, with a merged national identity and a continuing cross-water rivalry.
 
-**Reference inspirations (not weighted):** Malay; Finnish; Moroccan
+**Still open:** Proper country name; ruler and dynasty; precise arrival/transfer of authority; pre-arrival monarchy; institutions; economic and military detail; exact straits and bases; current territorial or dynastic claims; and specific episodes in the eighty-year confrontation.
 
-**Overall cultural influence:** Not specified.
+### 01C — Finnish–Moroccan Twin-River Sultanate (formerly The Mint-Tea Sultanate)
 
-**Domain-specific influences:** Not specified.
+**Canonical map anchor — matched:** The **large central mainland territory** on the northwestern continent, identified earlier as **Finland / Moroccan**, now developed as a vast desert-and-river sultanate. Two enormous rivers empty into a bay; exact headwaters, channels and river mouths must be traced on the original drawing. Original borders remain authoritative. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
-**Government and succession:** Hereditary sultanate; detailed succession arrangements remain unchosen.
+**Development status:** The prior deferral is superseded. The roster references remain **Malay / Finnish / Moroccan**. The user's **Persian** description adds an **ancient imperial history and cultural stratum**, not a silent reassignment of this realm to the offshore Persian–Sinhala slot.
 
-**Language, religion, and social customs:** Not specified.
+**Government and court identity:** A **hereditary sultanate** within the northwestern **Indonesian Muslim / Malay–Bruneian–Acehnese court tradition**, with a sultanic household, ministers/viziers, formal audiences, dynastic patronage and Indonesian-influenced architecture. Local influences shape this shared sultanate foundation. Exact offices, succession procedures, ruler and dynasty names remain unchosen.
 
-**Geography and economy:** Not specified.
+#### Ancient heartland, diverse environments
 
-**Shared ancestry and relations to other realms:** Not specified.
+**Twin-river civilization:** An **extremely ancient land**, with **two great rivers and immense floodplains**, evoking the Tigris–Euphrates/Iraq landscape. Population, cultivation and settled wealth are strongly concentrated along the rivers and the coast. This analogy does not import actual Mesopotamian peoples, gods or historical events.
 
-**Ruler and individual inspirations:** Not specified.
+**Desert center and ecological transitions:** Much of the interior is **vast desert**, but the entire realm is not desert. In the **north**, it transitions into **shrublands and then enormous mountains**. In the **east**, desert gives way to **shrubland, savannah, forests and exceptionally tall-canopy forests**. Exact rainfall, water sources, river engineering, species and ecological mechanisms remain to be designed.
 
-**Explicit exclusions / do-not-infer:** None specified.
+**Coastal concentration:** The reigning **sultan resides on the coast**, amid **extremely wealthy, grand cities**. Rich urban and river districts contrast with enormous sparsely inhabited areas. “Empty” desert here denotes sparse settlement rather than the literal absence of people or rights.
 
-**User's description:** Not yet provided.
+#### People and cultural layers
+
+**Moroccan predominance:** The contemporary national identity is **primarily Moroccan-inspired**, with an **Arab/desert-Arab atmosphere**. The ruling family is **ethnically Moroccan-inspired**, distinct from the Persian-associated population and governing tradition displaced in the civil war. No numerical ethnic proportions or complete demographic census is established.
+
+**Persian imperial inheritance:** The sultanate is the remnant of a **once-greater Persian-associated empire**, with centuries of cultural accumulation and former conquests. The old realm incorporated **Norse-associated and African-associated provinces and peoples**, whose descendants and traditions became integrated into the wider society without requiring all origins to become indistinguishable. Which present crowns or districts correspond to these old provinces remains unchosen.
+
+**Finnish cultural strand:** **Finnish influence is real and longstanding**, particularly visible in the **eastern forests**, but also extending **along the coast and through the broader mixed culture**. It is not confined to one isolated forest enclave. The user has not selected individual Finnish customs, political structures or an ethnic percentage; those should be developed separately rather than filled with stereotyped assumptions.
+
+**Sultanic synthesis:** Moroccan/Arab, Persian-historical and Finnish elements coexist with **Indonesian-style architectural and court influence**, as throughout the continent. The state is not recast as a European kingdom, a literal Gulf monarchy or an ethnic clone of modern Iran.
+
+#### Imperial contraction and the civil war
+
+**An old contested land:** The realm has been fought over for **many centuries**, with repeated conflicts involving surrounding **northern Norse/African powers, African-associated interior societies, Indian-related realms and the Chinese sultanate**. The user corrected cardinal directions while speaking; follow the canonical map rather than enforcing every spoken bearing. Exact belligerents, frontiers, former imperial borders and individual campaigns remain open.
+
+**Decline from former scale:** It is now **below its old imperial height**, with a more hollow or uneven national capacity despite grand cities and real wealth. This is decline relative to a powerful past, not a collapse into insignificance. It remains **massive, populous, difficult to conquer and complicated to govern**.
+
+**About eighty years before the opening — civil war:** The user first considered sixty years, then settled on **about eighty years**. A major war pitted the old **Persian-associated dominant order** against a **Moroccan uprising/faction**. The Moroccan side won, establishing the present **Moroccan-ethnic ruling family**. This defines the principal political alignment without requiring every member of either population to have supported one faction.
+
+**The island flight:** Defeated Persian-associated forces and a small governing population fled to **01B, the Sinhala-associated island**, establishing the basis of its new political/military order. Whether all old royal branches fled, whether Persian communities remained on the mainland, and the exact fate of individual dynasts are unchosen. No ruler names, atrocities, wholesale expulsions or ethnic extinction are inferred.
+
+#### Wealth and present capacity
+
+**Gulf-state-like contrast:** The user's analogy concerns **extraordinary wealth concentrated in a few coastal and riverine places**, alongside great expanses of sparsely inhabited territory and uneven power. The country as a whole does not match its former imperial stature, even though some cities are extremely wealthy.
+
+**Oil — probable, not settled:** The user suggests **oil reserves probably exist**. Deposits, discovery dates, production levels, ownership and petroleum revenues remain unconfirmed. Do not treat a fully developed oil-export economy as already established or make oil the sole explanation for present wealth.
+
+**Depth and difficulty:** Its large population, territory, complicated social history and surviving institutions make conquest and lasting occupation formidable undertakings. Specific armies, fleet composition, industrial sectors, internal constitutional arrangements and a military ranking remain unassigned.
+
+**Core characterization:** A **vast, ancient twin-river and desert sultanate with magnificent coastal cities, a predominantly Moroccan contemporary identity, a Persian imperial inheritance and a geographically widespread Finnish cultural layer**. Its Moroccan ruling house took power in a civil war eighty years ago, driving the defeated Persian-associated order offshore. Richer in some districts than its overall decline suggests, it remains a consequential and difficult-to-govern continental power.
+
+**Still open:** Proper name; ruling dynasty and sultan's identity; exact rivers and bay; ancient imperial borders; concrete Finnish customs; present ethnic distribution; oil development; institutions and economic detail; named civil-war events; and current mainland–island claims.
+
 
 ## 02. Tayabas
 
