@@ -34,6 +34,12 @@
 
 **Worldbuilding process:** Establish the geographical position, national identity, history, economic and military status, and regional relationships of individual realms **before** extensively expanding personal dynasties and character biographies. Review countries one at a time, use their three cultural labels as **references/identifiers**, and choose actual realm names through discussion. Treat comparisons to real-world countries as atmospheric or structural analogies, **not** imports of their actual ethnic history, wars, religious assumptions or social hierarchies. Record user-specified decisions in detail; label assistant proposals and unconfirmed possibilities separately.
 
+## Scale and international weight — user clarification (8 November 2026)
+
+**All 39 crowns are substantial actors:** The user wants **39 large, consequential hereditary monarchies**, each with enough population, productive capacity, institutions and military or maritime capability to be a **major player on the world stage**. Great-power war should be a major event. There are meaningful differences in strength—Natalia's French–Russian–Bengali empire remains among the most formidable—but no single state is overwhelmingly dominant over the whole system. This is a design objective for the fictional world's scale, not a literal mapping of Second World War powers or a requirement for 39 identical economies.
+
+**How to interpret earlier relative labels:** “Small,” “modest,” “less developed” and “not a hegemon” in existing entries describe **relative differences within this large-scale system**, not disposable microstates. Geographic footprint need not predict population or international significance. The user tentatively identifies **Tidore–Tahitian (13A)** as probably the **smallest by population**; no figure or hard ranking is established. Existing specific cultural, technological and geographical decisions remain in force. This clarification does not automatically assign every realm battleship fleets, vast heavy industry or identical strategic reach.
+
 ## Emerging geographic-civilizational regions
 
 ### Sultanate Crescent (provisional regional label)
@@ -1286,79 +1292,95 @@ Final kingdom name, royal house and person; exact Vietnamese/Maya/Balinese cultu
 
 **Core characterization:** A **modern but extraordinarily rural, flat, dense-jungle Viet–Mayan-inspired kingdom**, occupying a land between **two straits**, with recognized cities, roads and a navy but great stretches of hard-to-access forest inhabited by scattered communities. A **unifying monarchy rules imperfectly over rebellious lesser lords and locally powerful houses**. **Repeated Cham incursions from the south and Brazilian–Mongolian incursions from the north** have made its borders and political geography complicated. Unlike any other nearby realm, it is **familiar at its cities and roads, but often little known once outsiders enter the interior**.
 
-## 11. The Kenyah League
+## 11. Southeastern Continental Kingdoms (legacy roster family: The Kenyah League)
 
-### 11A — The Convoy League
+**Provenance and authority:** The user expressly delegated the histories, cultures and political dynamics of **11A Spanish–Swahili, 11B Somali–Polish and 11C Andean–Yemeni** to the assistant. The following names, rulers, events, institutions and economic designs are **assistant-authored working canon under that delegation**, subject to later user revision. Approximate dates are relative to the circa-1940 game opening. Existing drawn borders remain authoritative; proposed terrain and city sites require eventual reconciliation with the original map.
 
-**Canonical map anchor — matched:** Far SOUTHEAST (bottom-right) island cluster, southwestern/southern part of the eastern big island: 'Spain / Swahili'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**User-established regional foundation:** All three are **African-inspired in ethnic ancestry**, descended from the southeastern region's native peoples, with their other reference cultures expressed through their own evolving societies. They are **substantial hereditary monarchies able to stand on the global stage**, although none belongs to the very strongest tier of world powers. **11A is the larger regional power** and has a **long Britain–France-like rivalry with Burma**, a geopolitical analogy that adds no French domestic culture. All three have conflicts with one another as well as reasons to cooperate. The roster's old Fijian labels do not override the user's newer African ethnic foundation or establish a separate Fijian population.
 
-**Reference inspirations (not weighted):** Fijian; Swahili; Spanish
+**Shared regional history — assistant design:** Ancient coastal and inland societies developed related but distinct peoples before the modern crowns. Around **six centuries before the opening**, several royal houses created the **Compact of Three Seals**: mutual recognition of inheritance and reciprocal access for merchants. It was a limited diplomatic settlement, never a unified empire. Later wars repeatedly breached it, but each kingdom still invokes its original seal to defend its own version of legitimate regional order. They share kinship, commercial and literary connections without forming one ethnicity or a permanent alliance.
 
-**Overall cultural influence:** Not specified.
+### 11A — Kingdom of Kisiwa (Spanish–Swahili; formerly The Convoy League)
 
-**Domain-specific influences:** Not specified.
+**Canonical map anchor — matched:** Far SOUTHEAST island cluster, southwestern/southern part of the eastern large island/continent, labeled **Spain / Swahili**. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
-**Government and succession:** Not specified.
+**Identity and atmosphere:** **Kisiwa** is a working country name. A populous **African, predominantly Swahili-inspired society**, with Spanish influence in royal ceremony, civic institutions, architectural composition and public performance. Its character is **ocean-facing royal cities, crowded markets, grand civic squares, shipyards and a proud, argumentative public life**. No Spanish settler caste or imported colonial conquest explains these cultural references. The monarchy is the largest aggregate economic and military power of these three, but its neighbors are consequential states.
 
-**Language, religion, and social customs:** Not specified.
+**Culture — assistant design:** Coastal towns have masonry courtyard houses, carved doors, shaded galleries and painted plaster. Royal squares and arcaded administrative buildings introduce Spanish-inspired proportions within this local architectural tradition; materials vary with climate. Public dress combines long tailored tunics, wrapped cloth, embroidered jackets and substantial outer garments for the cold south. Swahili-inspired poetic contests and sung histories coexist with guitar-like string ensembles and formal court dances. Family houses sponsor libraries, burial grounds, charitable kitchens and civic festivals. Ocean fish, grain dishes, beans, spiced stews and preserved foods give city cuisine substance; no particular tropical crop is guaranteed.
 
-**Geography and economy:** Not specified.
+**Language and belief:** A Swahili-inspired national language with regional speech and court registers; exact vocabulary and names remain design work. The crown protects household and community religious establishments. A specific real-world religion, clergy or sectarian divide is not assigned.
 
-**Shared ancestry and relations to other realms:** Not specified.
+**History — assistant design:**
+- **About 500 years ago — the Harbor Inheritance:** A royal marriage joined the strongest farming crown to a dynasty with extensive coastal rights. Queen **Mwana I** retained municipal charters in exchange for customs revenues and royal naval service. This created a durable crown whose wealth rested on farms and cities together.
+- **About 320 years ago — the disputed succession:** Two royal cousins sought the crown. Burmese rulers backed one claimant with money, ships and diplomatic recognition. The other prevailed with provincial and city support. Burma did not create Kisiwa's monarchy, but its intervention made foreign influence in royal succession an enduring national grievance.
+- **The following two centuries — the Western Sea Wars:** Several separate wars with Burma concerned naval access, rival commercial partners and influence over nearby islands. Both crowns won campaigns and suffered expensive reversals. Neither permanently subdued the other. Exact overseas holdings await map design; this history creates no newly drawn colony.
+- **About 90 years ago — the Bread and Charter Settlement:** Harvest failures, war taxation and a blockade provoked city strikes and provincial tax resistance. The crown survived by accepting regular provincial tax grants and public accounting of extraordinary war expenditure. The resulting **Assembly of Estates and Cities** constrains the purse while the monarch retains executive authority.
+- **About 35 years ago — the Arsenal Settlement:** The monarchy expanded shipbuilding, rail workshops and technical education, financing them through negotiated city and estate contributions. This produced a modern state with persistent disputes over who pays for royal ambition.
 
-**Ruler and individual inspirations:** Not specified.
+**Government and current ruler:** **Queen Safiya III of House Mwana**, 46, a hereditary sovereign who appoints ministers and commands the armed forces. The Assembly represents provinces, chartered cities and established occupational bodies; it is not a fully democratic parliament. Safiya is capable and determined to prove that the royal settlement can deliver national strength. She tends to interpret compromise with Burma as a test of dignity, which can make an otherwise practical ruler needlessly inflexible.
 
-**Explicit exclusions / do-not-infer:** None specified.
+**Economy and military:** Broad agriculture, fisheries, manufacturing, major port commerce and heavy shipbuilding support a large population and sustained armed forces. The crown has a balanced army and navy, with sufficient industry to replace losses over time. Its fleet can contest its own region and undertake foreign deployments; it cannot assume global sea control. Food costs, provincial taxation and imported industrial inputs limit endurance.
 
-**User's description:** Not yet provided.
+**Current story:** Safiya wants a new fleet program. City delegates demand housing and food-price relief before granting funds. Burmese diplomacy is courting commercial interests that favor accommodation. Neither those merchants nor opponents of the queen are automatically foreign agents. The political question is whether a proud monarchy can finance security without turning every disagreement into a loyalty test.
 
-### 11B — The Clan Diet
+**Relationships:** Burma is the great historical maritime rival: the **Britain–France dynamic** describes recurring strategic competition, mutual cultural awareness and occasional cooperation, not French ethnicity or institutions. Kisiwa and Sereh compete over prestige and regional leadership; Kisiwa and Marazi dispute industrial contracts and old claims to royal precedence. Kisiwa recognizes both neighboring crowns as sovereign.
 
-**Canonical map anchor — matched:** Far SOUTHEAST (bottom-right) island cluster, eastern/northeastern large sector: 'Somali / Polish'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+### 11B — Kingdom of Sereh (Somali–Polish; formerly The Clan Diet)
 
-**Reference inspirations (not weighted):** Fijian; Somali; Polish
+**Canonical map anchor — matched:** Far SOUTHEAST island cluster, eastern/northeastern large sector of the eastern island/continent, labeled **Somali / Polish**. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
-**Overall cultural influence:** Not specified.
+**Identity and atmosphere:** **Sereh** is a working name. Its people are **African and predominantly Somali-inspired**, with Polish influence in aristocratic political culture, urban design, military ceremony and literary romanticism. The national image is **a vigorous society of trading towns, substantial provincial estates, public argument and intensely remembered obligations**. Neither pastoralism nor clan identity makes its population uniformly nomadic or its modern state incapable.
 
-**Domain-specific influences:** Not specified.
+**Culture — assistant design:** Family genealogies, negotiated compensation and oral poetry remain influential alongside mass literacy, newspapers, universities and commercial law. Poetry is political: election speeches for provincial offices, weddings and royal occasions can all become competitive performances. Layered cloth, embroidered waistcoats and long cold-weather coats appear beside modern working clothes. Buildings range from courtyard townhouses to plastered market halls and steep-roofed civic buildings. Somali-inspired seafaring and household hospitality combine with Polish-inspired literary salons, choral traditions and elaborate noble processions. Fermented dairy, breads, fish, meat and grain dishes connect town and countryside.
 
-**Government and succession:** Not specified.
+**History — assistant design:**
+- **About 450 years ago — the Oath of Nine Houses:** Powerful provincial houses accepted a hereditary royal line after a ruinous sequence of succession feuds. The crown gained a common treasury and foreign policy; the houses retained extensive local authority. Their assembly could confirm an eligible dynastic heir but could not freely elect an unrelated king.
+- **About 240 years ago — the Empty Crown Crisis:** An underage sovereign and feuding regents allowed provincial commanders to withhold troops and taxes during war with Kisiwa. Sereh lost the campaign. The experience generated two competing memories: royalists blame fragmentation; provincial nobles blame ministers who started a war without consent.
+- **About 150 years ago — the Restoration of Service:** A queen negotiated regular army service and national taxation in exchange for enforceable provincial rights. This was a reconstruction of state capacity, not a change from republic to monarchy.
+- **About 70 years ago — the Officers' Petition:** After a costly frontier campaign against Marazi, serving officers and town delegates demanded standardized supply, salaried administration and military promotion beyond the great houses. The crown adopted much of the program. Traditional family networks survived inside a more capable professional state.
+- **About 20 years ago — the Settlement of the Registers:** A national census and land-registration campaign improved revenue but exposed unequal ownership, disputed grazing rights and old debts. Its unfinished litigation still shapes domestic politics.
 
-**Language, religion, and social customs:** Not specified.
+**Government and current ruler:** **King Idris IV of House Warsan**, 38, rules with a powerful **Council of Houses and Towns**. Succession is hereditary within the royal dynasty, with confirmation procedures intended to resolve disputed eligibility. Legislation and taxation require negotiated support, but the army has a unified royal command. Idris is a decorated officer and serious reformer whose own relatives are among the greatest beneficiaries of unequal land tenure.
 
-**Geography and economy:** Not specified.
+**Economy and military:** An extensive agricultural and livestock economy, fisheries, commercial ports, textiles, metalworking and railway industry support substantial cities and a large modern army. The state is especially strong in trained reserves, mobile ground forces and logistical organization. Cavalry traditions persist ceremonially and in suitable terrain, but its army also requires artillery, trucks, rail supply and competent infantry. Its navy is credible and regionally useful, smaller than Kisiwa's. Uneven provincial investment and bargaining over revenue constrain mobilization.
 
-**Shared ancestry and relations to other realms:** Not specified.
+**Current story:** Idris wants a universal service obligation paired with land and education reform. Great houses publicly praise equal national duty while resisting the financial changes that would make it possible. Urban reformers need royal backing but fear that strengthening the crown will entrench a new central elite. The king must decide how much of his family's privilege to surrender to make his promised national solidarity credible.
 
-**Ruler and individual inspirations:** Not specified.
+**Relationships:** Sereh has fought Kisiwa over regional leadership and Marazi over border jurisdictions and access, without gaining permanent domination over either. It sometimes trades with Burma to balance Kisiwa, but remembers that accepting foreign assistance can turn commercial partners into political patrons. Its diplomacy is independent rather than membership in a fixed Burmese bloc.
 
-**Explicit exclusions / do-not-infer:** None specified.
+### 11C — Kingdom of Marazi (African-rooted, Andean–Yemeni culture; formerly The Ridge-Drum Highlands)
 
-**User's description:** Not yet provided.
+**Canonical map anchor — matched:** Far SOUTHEAST island cluster, the comparatively narrow central/southeastern territory between Spain–Swahili and Somali–Polish, labeled **Andean / Yemeni**. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md). Its smaller map footprint does not establish a tiny population or negligible power.
 
-### 11C — The Ridge-Drum Highlands
+**Identity and atmosphere:** **Marazi** is a working name. Its population descends from **the region's African native peoples**, without an invented separate Andean or Yemeni settler caste. **Andean and Yemeni inspirations shape living culture:** community labor traditions, textiles, terraced cultivation, tower-house towns, water stewardship, civic bargaining and a richly layered court. Its distinctive atmosphere is **dense, vertical towns, intensely cultivated districts and industrial valleys under an old, politically inventive crown**.
 
-**Canonical map anchor — matched:** Far SOUTHEAST (bottom-right) island cluster, small central/southeast strip between 'Spain / Swahili' and 'Somali / Polish': 'Andean / Yemeni' (hand lettering faint, but both cultural labels distinguish it). The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Terrain and culture — assistant design:** A settled upland belt and productive valleys provide a working explanation for terracing and vertical architecture; precise elevations and river courses await map verification. This is a cold southern highland interpretation, not a tropical desert state. Thick woven garments, patterned shawls, fitted jackets and silverwork complement tall masonry houses with decorated plaster surrounds. Terraces, communal storehouses and neighborhood water associations combine with schools, hospitals, rail engineering and modern municipal administration. Festivals use processional drums and pipe ensembles alongside sung verse and public recitations of local obligations. Terraced grains, hardy root crops, pulses and preserved foods underpin cuisine; exact crop species remain undecided.
 
-**Reference inspirations (not weighted):** Fijian; Andean; Yemeni
+**History — assistant design:**
+- **About 550 years ago — the Covenant of Storehouses:** A royal house gained durable recognition by coordinating food reserves and adjudicating water rights among previously independent districts. The sovereign became **Keeper of the Measures**, an office promising fair allocation rather than ownership of all water.
+- **About 300 years ago — the Two Interventions:** Kisiwa and Sereh separately intervened in Marazi's disputed succession, each supporting a royal branch. The wars ended with neither neighbor retaining control. The surviving monarch accepted a **Council of Valleys**, giving districts a binding role in taxation and infrastructure. This was a difficult political settlement, not a miraculous victory by invincible mountain defenders.
+- **About 130 years ago — the Surveyor's Reforms:** Standard measures, paid engineering services and connected roads expanded agricultural output and royal revenue. Communal labor obligations gradually became a mixture of paid public service, taxes and narrowly limited local duties.
+- **About 65 years ago — the Mines Settlement:** Industrial mining and metalworking expanded. The crown protected district water rights and required royalties and local investment, while granting long leases to private firms. The bargain helped finance technical schools and transport but left lasting conflict over pollution and company influence.
+- **About 25 years ago — the Blackwater Inquiry:** A mining accident contaminated a farming district's water supply. A public royal commission exposed both company negligence and official concealment. Compensation and inspection reforms followed. Whether the system now enforces its own laws is an active political issue.
 
-**Overall cultural influence:** Not specified.
+**Government and current ruler:** **Queen Amara II of House Suri**, 51, inherits the crown and substantial executive powers. A **Council of Valleys and Cities** approves major taxes and shared water works. Royal engineers and judges have high prestige but can be challenged through established petitions and courts. Amara is a patient negotiator who helped resolve the Blackwater dispute as crown princess; the public expects her to put that reputation ahead of dynastic commercial interests.
 
-**Domain-specific influences:** Not specified.
+**Economy and military:** Dense cultivation, textiles, mining, metallurgy, precision workshops, public engineering and technical exports sustain a substantial population and state. Its power does not rest on a single pass, an unbeatable toll or a miraculous mineral monopoly. It has modern infantry, artillery, fortifications and sophisticated military engineering; it can defend its territory, support allies and supply foreign contracts. It has the smallest navy of the three, sufficient for coastal defense and limited deployments. Imported fuel and some bulk commodities create vulnerabilities without making it helpless.
 
-**Government and succession:** Not specified.
+**Current story:** A major industrial expansion promises jobs and strategic independence but risks diverting water from established farming districts. The royal household owns a significant stake through its investment trust. Amara must either accept transparent limits that cost her dynasty money or weaken the civic compact that legitimizes her crown.
 
-**Language, religion, and social customs:** Not specified.
+**Relationships:** Marazi trades and competes with both larger neighbors and remembers their succession interventions. It refuses permanent dependence on either. Arms and engineering contracts with Burma can earn money while alarming Kisiwa; contracts with Kisiwa can alienate Sereh. Its room for maneuver comes from capable institutions, production and diplomacy, not universal affection or automatic neutrality.
 
-**Geography and economy:** Not specified.
+### The southeastern balance — assistant-authored shared political dynamic
 
-**Shared ancestry and relations to other realms:** Not specified.
+**Three overlapping contests:** Kisiwa seeks maritime security and regional leadership; Sereh wants equal standing and freedom from Kisiwa's predominance; Marazi protects its political autonomy while selling indispensable-but-replaceable industrial expertise. None can cheaply absorb another. Their populations, production, armed forces, foreign partners and resistance to occupation make conquest a serious undertaking.
 
-**Ruler and individual inspirations:** Not specified.
+**The most recent common war:** About **45 years before the opening**, a Marazi succession dispute drew competing Kisiwa and Sereh interventions. Marazi factions themselves invited help, so this was not simply innocent unity against foreigners. The resulting **Three Crowns War** exhausted the participants without extinguishing any crown. The **Peace of Three Seals** renewed mutual recognition and ended claims to impose a sovereign on a neighbor. Demobilization, compensation disputes and veterans' memories remain politically consequential. Exact territorial adjustments are unassigned.
 
-**Explicit exclusions / do-not-infer:** None specified.
+**Burma's role:** Burma has at different times supported different regional partners to prevent Kisiwa from predominating. Its long rivalry with Kisiwa can produce limited cooperation with Sereh or Marazi, but neither accepts permanent client status. Kisiwa and Burma have also cooperated when disorder threatened shipping or a third power threatened both. Historical rivalry does not require permanent war.
 
-**User's description:** Not yet provided.
+**Present opening situation:** Kisiwa's fleet proposal, Sereh's service-and-land reforms and Marazi's industrial-water dispute are simultaneous domestic problems that foreign courts can exploit. Royal marriages and cousinly ties cross national rivalries. No inevitable war, secret alliance or fixed campaign outcome is established. The western Taiwanese–Caribbean crown has its own independent interests and is not simply a pawn awarded to either side.
+
 
 ## 12. Apayao
 
@@ -1376,6 +1398,12 @@ Final kingdom name, royal house and person; exact Vietnamese/Maya/Balinese cultu
 - **British institutional influence:** The reference is the **governing institutional aesthetic of colonial-era British Burma**, reimagined as this kingdom's own sovereign system. British-inspired governmental forms and selected public cultural elements coexist with a Burmese society and built environment. The reference does not establish British architectural dominance or replace Burmese dress and food.
 - **Entirely self-sovereign:** This is an **independent hereditary Burmese monarchy**, with **no British people, settler ruling caste or British colonial conquerors**. The British-Burma comparison is a design reference, not a history of foreign occupation or independence from Britain.
 - **Tausug remains unassigned:** The original Tausug inspiration is retained, but the user has not defined its role. Do not invent a separate Tausug ethnic population, maritime caste, religion or raiding tradition from the old label.
+
+#### Ancestral origins in the southeastern region — user clarification
+
+The **Burmese-inspired population's ancestors came from the Southeast Asian/Polynesian-associated continent to the north**. This is an in-world migration connection that distinguishes Burma ethnically from the **African-rooted native peoples of the three eastern continental kingdoms**; exact parent realm, migration date, settlement process and dynastic relationship remain open. It does not require replacing the current Burmese ethnicity or inventing a recent colonial conquest.
+
+The user **tentatively** also connects the western **Taiwanese–Caribbean kingdom (12C)** to the region's native peoples. Its precise ancestral relationship is therefore open; retain its newly established Taiwanese ethnic/cultural inspiration rather than silently replacing it with an exclusively African identity. Burma is the region's conspicuous population-origin exception in the user's intended regional design.
 
 #### Government, crown and institutions
 
@@ -1479,6 +1507,8 @@ Proper kingdom and dynasty names; monarch's identity; exact peninsula/islet outl
 #### Geography and society
 
 **Territorial character:** A principal western island with **some outlying islands**, plus **remote communities in the interior/backcountry**. Their identities, relationship to the crown and degree of integration are undecided. Remoteness does not establish a separate ethnicity, political rebellion or a particular mountain/jungle landscape.
+
+**Regional ancestry — tentative user addition:** The user suggests this people may also belong to the southeastern region's older native population history, alongside the three African-rooted eastern kingdoms. How that ancestry relates to the established Taiwanese-inspired identity is unchosen. Preserve both directions pending further development; do not impose an exclusively African or exclusively northern-migrant origin.
 
 **Older kingdom:** The monarchy has a long-standing historical identity of its own. Its politics and society cannot be reduced to a recently created refuge from Burma. No founding date, named royal house, capital, population, economic specialization or military scale has yet been assigned.
 
