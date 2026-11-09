@@ -24,7 +24,7 @@
 | **03B** | matched | Upper-right continent, south-central interior: 'Tibet / Ethiopia', below 'Germany / Egypt' and 'Timurid / Armenian', above 'Hungary / Yoruba'. |
 | **03C** | matched | Upper-right continent, western/northwestern edge of the mainland: 'Germany / Egypt', east of the 'Japan / Ottoman' islands and northwest of 'Tibet / Ethiopia'. |
 | **04A** | matched | Northwestern continent: **Mandinka–Icelandic–Bruneian**, the TOP-CENTER territory; user confirmed by 'Iceland'. |
-| **04B** | matched | Northwestern continent: **Chinese–Ashanti–Bruneian**, the NORTHEASTERNMOST territory; user confirmed by 'China'. The Greek realm (04C) lies immediately south. |
+| **04B** | matched | Northwestern continent, NORTHEASTERNMOST **Chinese–Bruneian sultanate**, directly north of Greek–Punjabi (04C). **Latest cultural direction: Han-Chinese majority, Bruneian architecture/institutions, selective Yoruba traditions**; Ashanti remains a legacy roster label. Far-northern setting, northern mountains, major Himalayan-like eastern range, narrow-front southern plain and a sparsely inhabited desert approach (bearing unchosen). Prehistoric population migration crossed the ocean from the northeastern continent's East Asian-associated regions; the world map **wraps horizontally**. |
 | **04C** | matched | Northwestern continent: **Greek–Punjabi–Bruneian**, immediately SOUTH of China (04B) and NORTH of Italy (01A); user confirmed by 'Greece'. |
 | **05A** | matched | Southwest quadrant, offshore island group to the EAST of the Natalia/India-Samoa/southern-continent landmass: hand label 'Ryukyu / Basque'. This is the Māori–Ryukyuan–Basque kingdom in the roster, despite its separately established Ainu ancestry. |
 | **05B** | matched | Southwest continent, immense SOUTHERN territory marked 'Tuareg / Inuit', below 'Nepal / Cossack' and the separate 'Bedouin' label; includes the far-southern coastline. |
@@ -62,7 +62,7 @@
 
 | User's spatial description | Short label | Realm ID | Full cultural source triad |
 |---|---|---|---|
-| Northeasternmost | China | **04B** | Bruneian–Chinese–Ashanti |
+| Northeasternmost | China | **04B** | Legacy Bruneian–Chinese–Ashanti; latest direction Chinese–Bruneian with selective Yoruba elements |
 | Directly south of China | Greece | **04C** | Bruneian–Greek–Punjabi |
 | Directly south of Greece | Italy | **01A** | Malay–Italian–Gujarati |
 | Top right | Oman | **09C** | Acehnese–Omani–Danish |
@@ -89,6 +89,10 @@ The original coastal outline and the curved/connected region on the photograph g
 - **Nine northwest kingdoms:** All resolved previously by the user's nine positional assignments.
 
 **Annotated images:** `/PacificCommand/Maps/Annotated_Burma_Territory.jpeg` and `/PacificCommand/Maps/Annotated_Sudan_Chamorro_Territory.jpeg`.
+
+## World wrap and prehistoric northern connection
+
+**User-established:** The map wraps horizontally. The eastern side of the northeastern continent and the Chinese kingdom (04B) of the northwestern continent connect across the edge through a vast ocean. The Chinese-inspired population's prehistoric ancestors migrated from the northeastern East Asian-associated region, broadly linked to the Mongolia, Uyghur, Manchu and Korea cultural labels. No single source state, precise route, distance or date is fixed. This adds a global relationship without moving any drawn border or establishing a land bridge.
 
 ## Regional map reading, independent of culture names
 
