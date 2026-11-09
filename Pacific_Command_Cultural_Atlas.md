@@ -1,6 +1,6 @@
 # Pacific Command — Realm Cultural Atlas
 
-**Status:** Developing 39 sovereign realms. **30 have developed atlas entries**, including all **nine northwestern hereditary sultanates**; nine remain primarily geographic/cultural placeholders. Individual ruler identities are established only where explicitly chosen by the user.
+**Status:** All **39 sovereign realms now have developed first-pass cultural atlas entries**. Depth varies; names, institutions, demographics and histories remain open where noted. Individual rulers are designed only where explicitly chosen by the user; national development does not imply completed character biographies.
 
 **Provenance:** Imported from the earlier `Pacific_Command_Cultural_Atlas_v3.md` in the ChatGPT file library; new Calayan C decisions added 2026-11-06. This is the working, GitHub-tracked cultural atlas. No numerical cultural ratings have been assigned unless explicitly recorded.
 
@@ -8,7 +8,7 @@
 
 **Use this source, not an AI-remade map:** The true geographic reference is the user's **unaltered original pencil-and-ink political world map**, uploaded in the conversation and stored in the ChatGPT Library at `/PacificCommand/Maps/Canonical_Original_Handdrawn_World_Map.png`. The old `borderless_hand_drawn_fantasy_world_map.png` file was **an AI recreation with errors** and is **not** authoritative.
 
-**[Geographical index for all 39 realms](Pacific_Command_Geography_Map_Index.md)** records each realm's visible handwritten anchor or unresolved status. **All 39 realms have now been geographically anchored**, either through legible cultural shorthand, the user's direct explanations, or user-supplied red-outlined regional close-ups. The two last uncertain placements, **Burma (12A)** and **Sudan–Chamorro (13C)**, have been clarified with their respective NORTHERN and SOUTHERN island chains. This does **not** finalize the cultural interpretation of the handwritten 'Sudan' label, nor does it establish the possible additional overseas colony Burma may receive. Confirmed user corrections outrank earlier assistant geography assumptions.
+**[Geographical index for all 39 realms](Pacific_Command_Geography_Map_Index.md)** records each realm's visible handwritten anchor or unresolved status. **All 39 realms have now been geographically anchored**, either through legible cultural shorthand, the user's direct explanations, or user-supplied red-outlined regional close-ups. The two last uncertain placements, **Burma (12A)** and **Sudan–Chamorro (13C)**, have been clarified with their respective NORTHERN and SOUTHERN island chains. The user has confirmed **Sudanese**, replacing the old Sundanese inspiration for 13C. Burma's possible additional overseas colony remains unselected. Confirmed user corrections outrank earlier assistant geography assumptions.
 
 **Precedence rule:** The actual drawn coastlines, borders, mountain symbols and relative positions override assistant-invented map interpretations, earlier generative renditions and unwarranted transit-route or neighboring-country guesses. **Do not delete valid user-authored national/cultural histories simply because a geographical aspect requires clarification**. Geography from voice notes can add features not explicitly sketched (such as mountains); only actual conflicts need follow-up. When a realm's identity is unresolved, retain its broad regional connection and ask the user for the precise polygon.
 
@@ -65,6 +65,29 @@
 **All nine northwestern realms are hereditary sultanates**, including the offshore Sinhala-associated sultanate. **Sultanate governance and court atmosphere are defining requirements**, not merely hereditary titles. Refer to these nine as sultanates. Their courts follow the broader Indonesian Muslim / Malay–Bruneian–Acehnese tradition, with sultans/sultanahs, dynastic households, ministerial or vizierial government and formal court life; local cultures give each a distinctive expression. The wider region has **Arab/Indonesian, Muslim-Indonesian and Indian cultural influences**; this does not make all nine populations ethnically identical or impose identical government institutions. The Chinese realm's Han-inspired majority and prehistoric northeastern origins remain a distinctive exception within this setting.
 
 **A classical Indian-rooted empire:** The Greek–Punjabi (04C) and Italian–Gujarati (01A) realms are modern heirs to an ancient **Rome-like Indian civilization/empire** on this continent, with distinct Greek and Roman strands. Both are below their ancient height; **Greece remains comparatively cohesive and culturally powerful, while Italy is a diminished successor whose imperial self-image exceeds its current performance**. Their broad civilizational links reach the Sinhala-associated offshore people and the southern Bengali- and Indian-inspired kingdoms, without settling exact migrations or ancient imperial borders.
+
+### Northeastern continent — integrated civilizational design
+
+**Authority:** The user supplied the connections below and delegated coherent histories, institutions and relations. Supporting shared history is assistant-authored working canon. Preserve existing national foundations and borders. All crowns are hereditary monarchies; the all-sultanate requirement applies to the northwestern nine, not automatically to this continent.
+
+**The great river — user direction:** An enormous Nile-like system runs **Sudanese–Chamorro (13C) → Tibetan–Ethiopian (03B) → German–Egyptian (03C) → sea**, sustaining the downstream fertile heartland. **Hydrological implementation — assistant design:** a descending corridor passes through broad valleys and, where needed, upland gorges; surrounding highlands add tributaries. The river never needs to climb over a mountain crest. Sudanese coastal districts can also have separate seaward drainage. Exact sources, elevations, divides, channels and outlets await map tracing.
+
+**Northern cultural continuum — user direction:** **Uyghur–Irish (10A), Manchu–Bone (06C), Korean–Scottish (02B) and Brazilian–Mongolian (02C)** belong to a connected northern continental/highland cultural zone, combining northern East Asian-associated and Celtic/highland references in related fictional cultures with **distinct ethnic groups**. This does not claim a single real-world ethnic or linguistic family. “Northern continental/highland” is a working regional term, avoiding an imposed real-world umbrella classification.
+
+**Western Chinese ancestry:** **04B Chinese–Bruneian–Ashanti** is related through prehistoric migration across the wrapping ocean. No single modern northern crown is its exclusive ancestor or gains territorial claims from this connection. The Tibetan-associated strand in 03B supplies another old connection between highland and river populations.
+
+**Crossroads:** **Timurid–Armenian (10B)** is a distinct, powerful Caucasus/Central Asian-style civilization between the river and highland worlds, with a Samarkand-like city and an unnamed historical conqueror's imperial legacy. **Brazilian–Mongolian** intentionally bridges northern networks and tropical river/coastal cultures beside the Viet–Mayan peninsula. **Sudanese–Chamorro** connects African river society, Pacific-associated islands and a Mediterranean-like sea neighborhood linking northern and southern continents.
+
+**Shared historical sequence — assistant design:**
+1. **Settlement and exchange:** Distinct river, northern continental, crossroads and Pacific-associated populations developed sustained exchange. Migration and borrowed institutions created connections without one universal origin.
+2. **River imperial ascendancy:** German–Egyptian power spread along productive valleys and ports more readily than remote uplands. Preserve its user-proposed reach toward Hungarian–Yoruba country and the Japanese-associated archipelago without making every neighbor a former province.
+3. **Competing consolidation:** Northern crowns formed through valley alliances, frontier warfare, service houses and port integration. A distinct Timurid-associated imperial formation temporarily joined crossroads cities and uplands; its exact chronology remains open.
+4. **Contraction and successors:** Old imperial reach contracted unevenly. Modern crowns inherited local authority, administration, commercial networks and military traditions through different settlements, not one common independence war.
+5. **Industrial competition:** Ports, transport, professional armies, shipbuilding and modern revenue systems shifted relative power. Manchu–Bone is among the larger powers; Timurid–Armenian is strong; Korean–Scottish and Uyghur–Irish are consequential without assigned supremacy; Sudanese–Chamorro is comparatively smaller. The established German–Egyptian/Japanese–Ottoman rivalry remains central.
+
+**Present relationships:** Water works link upstream and downstream states; transport routes serve commerce and military security; coastal investment generates naval competition. Cooperation can coexist with rivalry. No permanent ethnic bloc or inevitable war is imposed. Hungarian–Yoruba's Filipino foundation and chosen sovereign, and Viet–Mayan's deliberately incomplete internal politics, remain intact.
+
+**Unresolved voice-note labels:** “In Lun C” and “Viryr Ivis” have no unambiguous roster match. Do not invent extra realms or attach a ranking to a guessed identity. The explicit smaller Sudanese–Chamorro/larger Manchu–Bone/strong Timurid–Armenian directions apply independently.
 
 ### Northern Imperial River Basin and Calayan rivalry (provisional regional description)
 
@@ -232,57 +255,43 @@ Its most useful dramatic foundation is **a sophisticated state that remembers ho
 
 **User description:** “I'm imagining it like the German Empire before globalization, one foot in the modern era but they still have a landed aristocracy nobles etc. I like the name Lorenzo Magdangal. I think the title should be Kaiser.”
 
-### 02B — The Clan Federation
+### 02B — Korean–Scottish Highland Crown (formerly The Clan Federation)
 
-**Canonical map anchor — matched:** Upper-right continental complex, eastern side: 'Korea / Scottish' territory below 'Manchu / Bone' and east of 'Brazil / Mongolia'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Canonical map anchor — matched:** Eastern side of the northeastern continent, below **Manchu–Bone (06C)** and east of **Brazilian–Mongolian (02C)**. Reference sources: **Filipino / Korean / Scottish**. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
-**Reference inspirations (not weighted):** Filipino; Korean; Scottish
+**Development authority:** The user delegated national culture, history, institutions and relationships. The following specific institutional and historical designs are **assistant-authored working canon**, subject to revision. **No individual rulers, named dynasties, personal biographies or succession candidates are created.** Proper sovereign names remain open.
 
-**Overall cultural influence:** Not specified.
+**User foundation:** Part of the connected northern East Asian-associated/highland cultural zone, whose societies blend northern continental traditions with **Celtic/highland cultural elements**. It remains ethnically distinct within that shared zone and is not its largest power.
 
-**Domain-specific influences:** Not specified.
+**Culture and society:** Korean-inspired town life, scholarship, household ritual and cultivated valleys coexist with Scottish-inspired highland estates, woven district patterns, public musical competitions and histories of clan service. Filipino influence contributes coastal communal institutions, boatbuilding and a court culture accustomed to inter-island visitors. This is a literate modern society with factories, ports and schools. Highland identity is not confined to clans without state institutions, and patterned textiles do not imply everyone wears literal Scottish dress.
 
-**Government and succession:** Not specified.
+**Royal government:** A **hereditary crown with a central civil administration and a Council of Provinces**. Provincial noble houses hold prestige and local property but cannot lawfully maintain independent foreign policy. The crown bargains with the council over taxation and military service. Town representatives have acquired a formal role through infrastructure funding, producing a system whose aristocratic origins remain visible inside a modern state.
 
-**Language, religion, and social customs:** Not specified.
+**History:** Earlier valley principalities and coastal towns were joined under a hereditary crown through a mixture of royal marriages, wars and negotiated local privileges. Later frontier wars with Manchu-associated predecessors strengthened national military institutions. During the industrial era, the crown standardized recruitment and public education while preserving provincial ceremonial precedence. Local elites now defend both real district interests and their inherited advantages.
 
-**Geography and economy:** Not specified.
+**Capacity and political tension:** Cultivated valleys, fisheries, textiles, machine shops and commercial ports support a substantial modern army and useful navy. It cannot match Manchu–Bone's overall resources, but its organized defenses and diplomatic options prevent easy domination. Its recurring political argument concerns how much national taxation should fund frontier security versus provincial development.
 
-**Shared ancestry and relations to other realms:** Not specified.
+**Relations:** Manchu–Bone is a powerful northern neighbor with whom trade and security rivalry coexist. Brazilian–Mongolian markets and transport links matter to its west. Uyghur-associated and other northern highland societies share translated literature, frontier family links and military customs without constituting one ethnic nation. Cooperation is possible without an automatic permanent alliance.
 
-**Ruler and individual inspirations:** Not specified.
 
-**Explicit exclusions / do-not-infer:** None specified.
+### 02C — Brazilian–Mongolian Frontier Crown (formerly The Frontier Captaincy)
 
-**User's description:** Not yet provided.
+**Canonical map anchor — matched:** Northeastern continent, below Timurid–Armenian country and between Tibetan–Ethiopian and Korean–Scottish regions, bordering the **northern strait opposite the Viet–Mexican peninsula**. References: **Filipino / Brazilian / Mongolian**.
 
-### 02C — The Frontier Captaincy
+**Development authority:** The user delegated national culture, history, institutions and relationships. The following specific institutional and historical designs are **assistant-authored working canon**, subject to revision. **No individual rulers, named dynasties, personal biographies or succession candidates are created.** Proper sovereign names remain open.
 
-**Canonical map anchor — matched:** Upper-right continental complex, central/eastern territory: 'Brazil / Mongolia', below 'Timurid / Armenian' and between 'Tibet / Ethiopia' and 'Korea / Scottish'. Its maritime strait relationship to Viet/Mexico should be checked from the drawn coastlines. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**User foundation:** Its placement deliberately connects the **northern continental/highland world** to the **Brazilian/Mexican-associated tropical borderlands**. It must make cultural sense beside both the highland powers and the Viet–Mayan jungle realm. It is a substantial crown, not the automatic regional hegemon.
 
-**Reference inspirations (not weighted):** Filipino; Brazilian; Mongolian
+**One society at an ecological crossroads:** A working landscape of upland grasslands and river valleys descends into warmer forested and coastal districts; precise gradients await map tracing. Mongolian-inspired mobile pastoral traditions, horse culture and long-distance kinship coexist with Brazilian-inspired agricultural, river-port and urban cultural forms. Filipino influences appear in littoral communal life and maritime craft. Cultural exchange runs both ways: the port cities are not foreign enclaves, and the uplands are not an untouched ancient world.
 
-**New-map positional fact only:** This **Brazil / Mongolia-labeled** realm borders the **northern strait** across from the Vietnamese–Mexican realm, while a separate **southern strait** separates Vietnamese–Mexican from Cham–Melanesian. The Cham kings have historically sought influence or military positions farther north to keep ships from simply avoiding their southern tolls, but **no actual modern Cham possession or concrete prior conquest on the Brazilian–Mongolian shore is established**. The nation's larger identity remains to be discussed.
+**Government:** A **hereditary monarchy with provincial military governorships, a treasury administration and a mixed provincial-commercial council**. Military houses were important in unification; modern governors are accountable to royal law and cannot freely wage foreign wars. The court's challenge is turning border revenues and service obligations into dependable national institutions.
 
-**Northern incursions (from the Viet–Mayan description):** The user now specifies that **Brazilian–Mongolian powers have made incursions across the northern strait into the extremely flat, densely forested Vietnamese–Mexican realm**. The purpose, frequency, military success and whether those incursions were made by the current kingdom or predecessor regimes are not yet decided. Do not assume this defines Brazilian–Mongolian national character until its own dedicated discussion.
+**History:** The crown grew by linking inland military confederations with wealthy southern trading settlements. Its predecessors crossed the northern strait into Viet–Mayan territory at several times, as already established by the user. Some expeditions sought tributary arrangements and coastal positions, while others were costly failures; exact holdings and dates are unassigned. The memory of profitable frontier expansion persists even as modern supply costs and the jungle's political complexity make renewed occupation difficult.
 
-**Overall cultural influence:** Not specified.
+**Economy and military:** Food production, livestock, timber, river transport, processing industries and coastal commerce support significant armed forces. Mobile land forces, artillery and river/coastal logistics are complementary strengths. Neither horse culture nor tropical production makes the modern army technologically primitive. Rail and river connections between interior and ports are national priorities rather than assumed complete networks.
 
-**Domain-specific influences:** Not specified.
+**Relations and central tension:** The northern strait generates conflict with Viet–Mayan lords and crown officials, but also ordinary commerce and cross-water communities. Cham seeks ways to limit bypassing its southern tolls, creating commercial pressure without an established Cham possession on this coast. Timurid–Armenian and Korean–Scottish links connect the crown to the highland world. Merchants favor predictable access; military houses prize a frontier policy that sustains their influence.
 
-**Government and succession:** Not specified.
-
-**Language, religion, and social customs:** Not specified.
-
-**Geography and economy:** Not specified.
-
-**Shared ancestry and relations to other realms:** Not specified.
-
-**Ruler and individual inspirations:** Not specified.
-
-**Explicit exclusions / do-not-infer:** None specified.
-
-**User's description:** Not yet provided.
 
 ## 03. The Principality of Calayan
 
@@ -312,31 +321,26 @@ Its most useful dramatic foundation is **a sophisticated state that remembers ho
 
 **Explicit exclusions / do-not-infer:** No automatic import of real-world Japanese, Ottoman, Javanese, or Bruneian events or ethnic tensions; do not treat the dynasty as politically foreign after seven centuries or infer that phenotype determines culture. Do not depict Akihiro as naive or foolish simply because he is young.
 
-### 03B — The Temple-Mountain Court
+### 03B — Tibetan–Ethiopian Highland River Crown (formerly The Temple-Mountain Court)
 
-**Canonical map anchor — matched:** Upper-right continent, south-central interior: 'Tibet / Ethiopia', below 'Germany / Egypt' and 'Timurid / Armenian', above 'Hungary / Yoruba'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Canonical map anchor — matched:** Northeastern continent, below German–Egyptian and Timurid–Armenian country and above Hungarian–Yoruba. References: **Javanese / Tibetan / Ethiopian**.
 
-**Reference inspirations (not weighted):** Javanese; Tibetan; Ethiopian
+**Development authority:** The user delegated national culture, history, institutions and relationships. The following specific institutional and historical designs are **assistant-authored working canon**, subject to revision. **No individual rulers, named dynasties, personal biographies or succession candidates are created.** Proper sovereign names remain open.
 
-**Map and regional role (new discussion):** This is one of the **mountain kingdoms** near the Javanese–German–Egyptian realm's fertile river basin. The user connects **Ethiopian** uplands, along with **Sudanese** regions elsewhere, to the drainage system feeding the great northern, Nile-like lowland valley. This country's exact watershed contribution and border geometry need tracing. The user contrasted such mountain kingdoms' historical development with the wealthy and long-established lowland imperial center, suggesting they did not historically attain the same level of centralized lowland power but are changing in modern times. This is not a determination of the sophistication of the people's culture, nor a settled timeline of state formation.
+**User foundation:** A **mountainous Tibetan–Ethiopian realm traversed by the great river system**, with fertile valleys and lower country as well as highlands. It links the African-associated river civilizations to the northern highland peoples; possible Tibetan-associated ancestral connections are developed as a historical bridge, not an assertion of real-world ethnic equivalence.
 
-**Overall cultural influence:** Not specified.
+**Culture:** Ethiopian-inspired highland agricultural, literary and court traditions form a strong social foundation. Tibetan-inspired elevated settlements, inward-facing courtyards, massive masonry walls, layered roof forms and scholarly institutions give the uplands their visual character. Javanese influence appears in ceremonial performance, court textiles and dynastic diplomacy along the lower river. Buildings respond to local elevation rather than imposing one mountain style on every floodplain town.
 
-**Domain-specific influences:** Not specified.
+**Ancestral bridge — working design:** Old migrations and intermarriage along highland routes contributed a Tibetan-associated strand related at great historical distance to the northern continental zone. African river/highland-associated populations and this strand developed one varied national society over centuries. No newly arrived race of foreign rulers or exact population percentages are established. Religion remains undesigned; Tibetan architecture does not automatically assign Buddhism, and Ethiopian inspiration does not automatically assign Christianity.
 
-**Government and succession:** Not specified.
+**Government:** A **hereditary crown governing through valley administrations and recognized highland provincial houses**, with a national council negotiating transport, water management and provincial taxation. Scholarly establishments have property and educational influence but do not replace the royal government. Lowland and upland districts require different infrastructure and representation.
 
-**Language, religion, and social customs:** Not specified.
+**History:** River settlements once experienced the influence and, in some periods, authority of the German–Egyptian imperial system; remote highlands retained more room for local rule. The modern crown consolidated valleys and highland houses as lowland imperial reach contracted. Successive reforms connected provincial taxation, river works and military service without eliminating local interests. Precise old borders remain open.
 
-**Geography and economy:** Not specified.
+**Economy and strategic role:** Valley farming, upland cultivation and livestock, textiles, mining and transport engineering support a modern state. Its army is especially competent in difficult terrain. It is neither landlocked—the world's sole landlocked realm remains Zulu–Swiss—nor automatically a major seaborne fleet power; existing drawn coastline is preserved.
 
-**Shared ancestry and relations to other realms:** Not specified.
+**Relations:** The great river links **Sudanese–Chamorro upstream, this realm's valleys and the German–Egyptian downstream heartland**. Water, transport and engineering agreements create interdependence without granting any crown ownership of the entire basin. Timurid–Armenian routes make it a cultural and commercial bridge. Its political tension lies between provincial autonomy and the shared works that make the state function.
 
-**Ruler and individual inspirations:** Not specified.
-
-**Explicit exclusions / do-not-infer:** None specified.
-
-**User's description:** Not yet provided.
 
 ### 03C — German–Egyptian–Javanese Realm (formerly The Staff-College Principality)
 
@@ -361,7 +365,7 @@ There is an important difference between **declining relative power** and **outr
 
 - **Position:** A coastal kingdom in the **northern portion of the large eastern continent** of the newly drawn map, immediately facing the island/archipelagic Japanese-inspired power offshore. The working label on the user's map is **Germany / Egypt**.
 - **Central landform:** A **great, very fertile lowland river valley** supporting an old center of civilization. The user specifically wants an **"awesome Nile-like river valley"**, not merely a modest stream. The river system is potentially enormous, a defining geographic and civilizational feature.
-- **Regional hydrology:** The map deliberately juxtaposes **Sudanese-, Ethiopian- and Egyptian-inspired areas** so that upstream watersheds drain into the major Egyptian-inspired valley. The **Tibetan–Ethiopian** kingdom lies in mountainous headwaters/highlands, with other southern catchments to be positioned after the map is traced. The precise river course, outlets, tributaries, dam locations and whether particular mountain areas sit within the watershed remain **unfixed**.
+- **Regional hydrology:** The user intends a giant system running from **Sudanese–Chamorro (13C), through Tibetan–Ethiopian (03B), into the German–Egyptian heartland and out to sea**. The highland realm contains descending valleys, gorges, tributaries and lower country; the river does not climb mountain crests. Exact sources, divides, channels, water works and outlets await map design.
 - **Highland neighbors:** The **Javanese–Tibetan–Ethiopian** and **Balinese–Timurid–Armenian** realms are **mountain kingdoms** adjoining the fertile core or belonging to its immediate regional setting. The user imagines them as having historically lacked the same level of powerful, highly organized lowland state development, but potentially becoming more significant in modernity. Their political history should be authored independently, not treated as simple backward borderlands.
 - **Northern peninsula:** A distinctive, narrow or projecting **northern peninsula** appears on the drawing. The German–Egyptian realm holds the mainland connection and most of its historical territory, while the **Japanese-inspired island principality controls the tip** in the current map. This is strategically prominent geography but its port facilities, fortifications and exact acquisition history are **not** yet decided.
 - **Landscape versus political borders:** The geography and drainage basin do **not** automatically coincide with today's national boundaries or the older empire's maximum extent. Both should be studied separately on the user's original drawing.
@@ -389,7 +393,7 @@ There is an important difference between **declining relative power** and **outr
 - **Tibetan–Ethiopian kingdom (Calayan B):** Mountainous neighbor and likely one of the geographic regions from which the great river receives water. Its own traditions, sovereignty, strength and past relations with the old empire remain to be detailed.
 - **Timurid–Armenian kingdom (Ponorogo B):** Another mountainous neighbor, part of the contrast with the river heartland. No specific war, feudal relationship or treaty has been established.
 - **Hungarian–Yoruba-labeled kingdom (Tayabas A):** Marks the **tentative southern limit of ancient imperial influence or rule**; the current diplomatic relationship and path to independence have not been described.
-- **Sudanese-inspired area(s):** The user explicitly positioned Sudanese, Ethiopian and Egyptian cultural labels with an integrated watershed in mind. **The exact mapping of the Sudanese label to the existing 39-persona identifiers has not yet been verified; do not assign an arbitrary realm ID.**
+- **Sudanese–Chamorro (13C):** The user confirms Sudanese rather than Sundanese inspiration. This upstream river-and-archipelago crown connects through Tibetan–Ethiopian country to the German–Egyptian basin; exact channels remain untraced.
 - **Western Malay / Bruneian / Acehnese cultural sphere:** A wider maritime and Javanese-related cultural neighborhood, connected by some customs but not identical with this ancient kingdom.
 
 #### Original draft character and compatibility
@@ -760,53 +764,47 @@ Final realm name; exact dynastic history; capital; shape and political division 
 
 **Core characterization:** An **ancient, predominantly Khmer, equatorial agricultural and architectural great kingdom**, immensely wealthy in water-engineered farmland and monumental blue-and-white Khmer/Portuguese temple-palaces. **Continentally dominant, militarily formidable, culturally prestigious, but not the main holder of overseas islands.** Its new queen, **21-year-old Isabela Varman**, is kind and capable yet politically inexperienced after inheriting from her father as his only child.
 
-### 06B — The Relic Kingdom
+### 06B — Portuguese–Levantine–Hawaiian Ocean Crown (formerly The Relic Kingdom)
 
-**Canonical map anchor — matched:** Far-west island group LEFT OF THE UNLABELED NORTHWESTERN CONTINENT: label 'Hawaii / Levantine'. This is the Portuguese–Levantine–Hawaiian roster realm; do not identify it with the unrelated Hawaiian homeland unless confirmed. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Canonical map anchor — matched:** Far-west island group off the northwestern continent, labeled **Hawaii / Levantine**. This is the Portuguese–Levantine–Hawaiian realm, not automatically a separate previously mentioned Hawaiian ancestral homeland.
 
-**Reference inspirations (not weighted):** Portuguese; Levantine; Hawaiian
+**Development authority:** The user delegated national culture, history, institutions and relationships. The following specific institutional and historical designs are **assistant-authored working canon**, subject to revision. **No individual rulers, named dynasties, personal biographies or succession candidates are created.** Proper sovereign names remain open.
 
-**Overall cultural influence:** Not specified.
+**User foundation:** The user delegates full development, suggesting **a connection between the Levantine strand and the nearby Persian-associated civilization**, alongside **ethnic links to the wider Polynesian/Pacific Islander diaspora**. The connection is developed here without assigning the island as the origin of all Pacific peoples.
 
-**Domain-specific influences:** Not specified.
+**Cultural formation:** A largely Pacific/Hawaiian-inspired island population received smaller maritime trading populations from the Persian-associated west-continent world over many centuries. Their Levantine-inspired mercantile, literary and household traditions became part of island society. Portuguese influence shapes seagoing ceremony, masonry port architecture, municipal institutions and musical performance. None of these labels establishes European colonization or a permanent foreign merchant caste.
 
-**Government and succession:** Not specified.
+**Historical link to the Persian world:** Merchant households and scholarly exchanges connected these islands to the ancient central Persian-associated empire before its civil war. Later political change on the mainland disrupted contracts and created new partners; it did not automatically transfer these islands to the Sinhala exile sultanate. Both mainland and Sinhala courts retain commercial and cultural connections with the islands.
 
-**Language, religion, and social customs:** Not specified.
+**Court and government:** A **hereditary island monarchy**, with a royal council containing chiefly landholding houses, chartered towns and professional ministers. Pacific-inspired genealogy, formal welcomes, public gifts and performance coexist with Levantine-inspired audience courtyards, archives and Portuguese-inflected naval ceremony. This is an independent crown, not one of the nine northwestern sultanates; a religious identity or sultan's title is not automatically inherited from its commercial partners.
 
-**Geography and economy:** Not specified.
+**History:** Earlier island chiefly houses unified around control of inter-island security and food provision. Overseas merchants received regulated residence and trading rights under the crown rather than independent sovereignty. Customs reforms later replaced private collection privileges with salaried administration, funding schools, harbor works and a professional fleet. That transition enriched the state while leaving old merchant-chiefly partnerships politically influential.
 
-**Shared ancestry and relations to other realms:** Not specified.
+**Capacity and national tension:** Agriculture, fisheries, food processing, ship repair, ocean commerce and long-distance services sustain a substantial modern population and maritime force. It can defend its archipelago and influence overseas affairs, although imported fuel and heavy equipment limit prolonged independent war. Its politics center on who benefits from harbor development, access to coastal land and the balance between island households and internationally connected firms. No magical control of all sea traffic is assumed.
 
-**Ruler and individual inspirations:** Not specified.
+**Relationships:** It trades with the northwestern sultanates, both Persian-associated successors and more distant Pacific-related societies. It seeks room to maneuver rather than permanent alignment in the mainland–Sinhala confrontation. Actual islands, channels and treaties remain to be specified on the canonical map.
 
-**Explicit exclusions / do-not-infer:** None specified.
 
-**User's description:** Not yet provided.
+### 06C — Manchu–Bone Great Maritime Crown (formerly The Banner Kingdom)
 
-### 06C — The Banner Kingdom
+**Canonical map anchor — matched:** Northeastern continent's large far-northeastern coastal realm, above Korean–Scottish country. References: **Portuguese / Manchu / Bone**.
 
-**Canonical map anchor — matched:** Upper-right continental complex, far northeastern mainland: large 'Manchu / Bone' coastal territory, above 'Korea / Scottish'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Development authority:** The user delegated national culture, history, institutions and relationships. The following specific institutional and historical designs are **assistant-authored working canon**, subject to revision. **No individual rulers, named dynasties, personal biographies or succession candidates are created.** Proper sovereign names remain open.
 
-**Reference inspirations (not weighted):** Portuguese; Manchu; Bone
+**User foundation:** **One of the largest and strongest of the newly developed northeastern powers**, with a distinct place inside the wider northern continental cultural zone. Its strength does not make it dominant over the entire world.
 
-**Overall cultural influence:** Not specified.
+**Culture and ethnic formation:** A predominantly Manchu-inspired continental population shares distant migration histories and exchange networks with neighboring northern peoples. Bone-inspired maritime court and noble-house traditions became deeply integrated through coastal settlement and dynastic links, giving the realm an inland-and-ocean identity. Portuguese influence contributes naval ceremonial forms, selected civic architecture and professional maritime institutions. These are cultural design strands, not imported colonial masters.
 
-**Domain-specific influences:** Not specified.
+**Court and administration:** A **hereditary crown with a powerful central administration, professional treasury and high-ranking provincial and maritime houses**. Manchu-inspired ranked service traditions distinguish historic military households, while Bone-inspired court conventions give coastal aristocrats recognized authority and ceremonial standing. Modern state service is broader than those houses; their privileges are a political question rather than a complete hereditary military caste system.
 
-**Government and succession:** Not specified.
+**History:** Continental consolidation and the joining of major coastal houses produced a durable, populous realm. Frontier conflicts and sea trade gave successive courts incentives to build roads, arsenals and dockyards together. Older service estates were gradually converted into salaries, commissions and regulated landholdings, leaving wealthy noble interests inside a modern administrative state. Its monarchy's legitimacy draws on defending land frontiers and sustaining the maritime economy, not a myth of never having lost.
 
-**Language, religion, and social customs:** Not specified.
+**Resources and force:** Extensive agricultural districts, forests, ports, processing industries, heavy manufacturing and shipbuilding support a large modern army and serious ocean-going fleet. It has more strategic depth and replacement capacity than many of the region's smaller crowns, but still faces costs, supply constraints and competing domestic priorities. No precise tonnage, industrial ranking or resource monopoly is fixed.
 
-**Geography and economy:** Not specified.
+**Relations:** Korean–Scottish country resists becoming a subordinate southern partner while trading extensively with it. Uyghur–Irish frontier routes offer northern overland connections, and Timurid–Armenian markets connect farther southwest. The Han-Chinese-inspired northwestern sultanate is a **distant relative through prehistoric population history**, not a lost province or modern possession. A shared old ancestry creates opportunities for diplomacy without enforcing solidarity.
 
-**Shared ancestry and relations to other realms:** Not specified.
+**Central tension:** The central court must balance inland security, coastal commercial demands and the inherited privileges of service houses. That balance gives the powerful state real internal politics rather than treating size as automatic unity.
 
-**Ruler and individual inspirations:** Not specified.
-
-**Explicit exclusions / do-not-infer:** None specified.
-
-**User's description:** Not yet provided.
 
 ## 07. The Abran Empire
 
@@ -1336,55 +1334,47 @@ A **hereditary sultanate** with a substantial maritime capability, coastal defen
 
 ## 10. Ponorogo City
 
-### 10A — The Caravan Court
+### 10A — Uyghur–Irish Northern Highland Crown (formerly The Caravan Court)
 
-**Canonical map anchor — matched:** Upper-right continent at its FAR NORTHERN crest: slender/vertical 'Uyghur / Irish' territory, north/east of 'Timurid / Armenian' and west of 'Manchu / Bone'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Canonical map anchor — matched:** The slender far-northern crest of the northeastern continent, north/east of Timurid–Armenian country and west of Manchu–Bone. References: **Balinese / Uyghur / Irish**.
 
-**Reference inspirations (not weighted):** Balinese; Uyghur; Irish
+**Development authority:** The user delegated national culture, history, institutions and relationships. The following specific institutional and historical designs are **assistant-authored working canon**, subject to revision. **No individual rulers, named dynasties, personal biographies or succession candidates are created.** Proper sovereign names remain open.
 
-**Overall cultural influence:** Not specified.
+**User foundation:** One distinct society within the continuous northern continental/highland cultural zone, combining Uyghur-associated and Celtic/highland inspirations. It is **not designed as the largest power** in this group.
 
-**Domain-specific influences:** Not specified.
+**Culture:** Uyghur-inspired town, garden, textile, market and musical traditions coexist with Irish-inspired literary performance, district genealogies, communal festivities and an influential oral-to-written historical tradition. Balinese references contribute ceremonial ensemble music, carved timber ornament and performance at the royal court. This is a coherent modern national culture; neither an imported religious conflict nor a literal Celtic–Uyghur ethnic relationship is assumed.
 
-**Government and succession:** Not specified.
+**Landscape and settlement:** The working geography combines highland districts, sheltered cultivated valleys and connecting market corridors. Exact climate, plateaus and mountain heights await map-level design. The narrow-looking territory can sustain substantial towns and regional influence; its map shape does not make it a tiny state or landlocked, and no canonical coastline is removed.
 
-**Language, religion, and social customs:** Not specified.
+**Government:** A **hereditary crown with a council of districts and chartered towns**. Local landholding houses and market institutions have a recognized role in tax negotiation, while royal courts oversee inter-district law, defense and major infrastructure. The court prizes formal public speech, written agreements and performance, without converting the monarchy into an elected chiefship.
 
-**Geography and economy:** Not specified.
+**History:** Highland districts and market towns united under a dynasty able to arbitrate route access and mobilize common defense. Pressure from larger neighbors later strengthened the treasury and standing forces. Modern road, communications and educational reforms reduced some hereditary intermediaries' influence while increasing dependence on the central state. Disputes over who pays for frontier defense persist.
 
-**Shared ancestry and relations to other realms:** Not specified.
+**Capacity:** Cultivated districts, livestock, textiles, food processing, transit commerce and selected mineral industries support credible modern land forces and public institutions. Difficult terrain favors prepared defense but does not confer invulnerability. Its international weight comes from organization, diplomacy and regional connections rather than demographic dominance.
 
-**Ruler and individual inspirations:** Not specified.
+**Relations:** Manchu–Bone is a major neighbor and market; Timurid–Armenian country is an important connecting power with a distinct ancestry. Korean–Scottish and other northern societies share literary and martial exchanges. The crown guards its bargaining position among larger partners without a predetermined alliance or permanent neutral status.
 
-**Explicit exclusions / do-not-infer:** None specified.
 
-**User's description:** Not yet provided.
+### 10B — Timurid–Armenian Crossroads Crown (formerly The Illuminators' Court)
 
-### 10B — The Illuminators' Court
+**Canonical map anchor — matched:** Northeastern continent's long north-central territory, between German–Egyptian and Uyghur–Irish regions, north of Tibetan–Ethiopian and Brazilian–Mongolian country. References: **Balinese / Timurid / Armenian**.
 
-**Canonical map anchor — matched:** Upper-right continent, LONG NORTH-CENTRAL territory 'Timurid / Armenian', between 'Germany / Egypt' and 'Uyghur / Irish', north of 'Tibet / Ethiopia' and 'Brazil / Mongolia'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Development authority:** The user delegated national culture, history, institutions and relationships. The following specific institutional and historical designs are **assistant-authored working canon**, subject to revision. **No individual rulers, named dynasties, personal biographies or succession candidates are created.** Proper sovereign names remain open.
 
-**Reference inspirations (not weighted):** Balinese; Timurid; Armenian
+**User foundation:** A **powerful Caucasus/Central Asian-style crossroads civilization**, culturally and ethnically distinct from both the African-associated river societies and the northern East Asian-associated populations. It has **a Samarkand-like city** and a historical **Timur-like conqueror**, whose biography is intentionally not designed.
 
-**Map and regional role (new discussion):** The user specifically places the **Timurid–Armenian** realm in **mountainous country** adjacent to or near the ancient German–Egyptian–Javanese lowland kingdom. It is part of the highland-versus-fertile-basin contrast and could have a different historical trajectory from the old river empire. The user tentatively envisages such upland countries as historically less developed as centralized regional powers, with importance growing in the modern period. No specific imperial subordination, trade relationship, political system, or exact mountain chain is yet established.
+**Culture:** Armenian-inspired urban craft, literary, household and upland traditions blend with a Timurid-inspired courtly world of tiled monumental spaces, gardens, scholarship, geometric decoration and sophisticated metropolitan patronage. Balinese influence remains meaningful in court textiles, performance and selected timber ceremonial structures rather than imposing one architectural template on every city.
 
-**Overall cultural influence:** Not specified.
+**The great city:** An inland metropolis with monumental squares, tiled halls, academies, workshops and extensive commercial neighborhoods embodies the user's Samarkand reference. It is a living industrial-era city as well as a prestigious old center. Its proper name, exact site and population remain unchosen. No imported historical religion or real city's monuments are copied wholesale.
 
-**Domain-specific influences:** Not specified.
+**Historical arc:** An unnamed conqueror brought regional cities and upland houses under a large imperial project in the distant past. That imperial reach later fragmented, leaving this crown a wealthy and institutionally durable core rather than perpetual command of its old conquests. Scholarship, skilled urban production and route networks outlasted the empire. The precise dates, borders and the conqueror's personal identity are open.
 
-**Government and succession:** Not specified.
+**Government:** A **hereditary monarchy with provincial governors, a substantial civil bureaucracy and a crown council balancing metropolitan, military and upland interests**. The crown regulates customs and major transport concessions; urban guilds and provincial nobles possess bargaining power without separate sovereign foreign policies. A common law and tax framework coexists with recognized local arrangements.
 
-**Language, religion, and social customs:** Not specified.
+**Modern power:** Agriculture in suitable basins, textiles, metallurgy, machine production, engineering and interregional commerce support a substantial army and influential diplomacy. Military routes and commercial routes overlap, giving infrastructure policy immediate strategic significance. Existing coastal access is preserved; no assumption of landlocked status is made.
 
-**Geography and economy:** Not specified.
+**Relations and tension:** It connects German–Egyptian/Tibetan–Ethiopian river politics with Uyghur–Irish, Manchu-associated and Brazilian–Mongolian networks. Its royal court resists becoming merely a corridor through which others extract wealth. The tension between restoring an imperial sphere and earning influence through stable commerce remains a national political debate, not an individual ruler's assigned ambition.
 
-**Shared ancestry and relations to other realms:** Not specified.
-
-**Ruler and individual inspirations:** Not specified.
-
-**Explicit exclusions / do-not-infer:** None specified.
-
-**User's description:** Not yet provided.
 
 ### 10C — Vietnamese–Mexican Jungle Kingdom (formerly The Mandarin Court)
 
@@ -1736,57 +1726,49 @@ Its independent weight comes from the combination of national revenue, functioni
 **Core characterization:** One of the smaller substantial crowns: a **Tahitian-inspired royal archipelago with Tidore maritime court traditions and Dutch-inspired practical administration**, where the hereditary monarch's legitimacy rests on **reciprocity, public provision and keeping island communities politically connected**. Its warm ceremonial life accompanies a modern state, a serious maritime economy and a capable fleet. Its defining political question is whether the crown can preserve reciprocal obligations as commercial wealth and modern institutions change who holds power.
 
 
-### 13B — The Reef Station
+### 13B — Gowa–Torres Strait Ocean Crown (formerly The Reef Station)
 
-**Canonical map anchor — matched:** FAR WEST lone islands at the latitude of the southwest continent, west of Natalia's continental coast: 'Gowa / Torres St'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Canonical map anchor — matched:** Far-west islands west of Natalia's continent, labeled **Gowa / Torres Strait**. References: **Dutch / Gowa / Torres Strait**. The label does not create the real Torres Strait's geography on this map.
 
-**Reference inspirations (not weighted):** Dutch; Gowa; Torres Strait
+**Development authority:** The user delegated national culture, history, institutions and relationships. The following specific institutional and historical designs are **assistant-authored working canon**, subject to revision. **No individual rulers, named dynasties, personal biographies or succession candidates are created.** Proper sovereign names remain open.
 
-**Overall cultural influence:** Not specified.
+**Culture and population:** An island society with **Torres Strait-inspired Pacific ancestry, maritime knowledge, ceremonial performance and community life**, and **Gowa-inspired royal, commercial and naval traditions**. Its ancestors belong to the broad Pacific migration world, but this state is not automatically the original homeland of every Polynesian or Ainu-associated people. Dutch influence contributes practical harbor works, written commercial law, technical education and municipal administration.
 
-**Domain-specific influences:** Not specified.
+**Court:** A **hereditary maritime crown** with a Gowa-inflected audience court, recognized island dignitaries and Pacific-inspired ceremonial welcomes and exchange. Whether the sovereign formally uses a sultanic title remains open; this is outside the nine northwest sultanates. Religion is not assigned by the Gowa reference alone.
 
-**Government and succession:** Not specified.
+**History:** Independent island communities and port houses joined under a royal line able to coordinate maritime defense and arbitrate commercial disputes. The crown later tightened customs collection and standardized port law while recognizing island land and fishing rights. Industrial-era transport and schooling increased national cohesion but also concentrated opportunity in larger harbors. It has an old history of maritime contact rather than a recent discovery by continental powers.
 
-**Language, religion, and social customs:** Not specified.
+**Government:** A **Council of Islands and Ports** brings hereditary community authorities, commercial municipalities and royal ministers into decisions on major taxation, basing rights and infrastructure. National defense and diplomacy belong to the crown. The legislature's exact composition and electoral rules remain open.
 
-**Geography and economy:** Not specified.
+**Economy and military:** Fisheries, productive settled islands, maritime processing, repair yards, shipbuilding and long-range transport support a substantial state with a capable professional fleet. Imported heavy machinery and fuel matter. It is neither a remote primitive outpost nor an implausible monopoly over every western ocean route.
 
-**Shared ancestry and relations to other realms:** Not specified.
+**Relations:** Natalia's enormous continental economy offers markets and investment, but the crown avoids becoming its auxiliary port system. Relations with the Portuguese–Levantine–Hawaiian and other Pacific-associated crowns provide additional commercial and diplomatic options; shared ancestry does not imply a common ruler or permanent alliance.
 
-**Ruler and individual inspirations:** Not specified.
+**National tension:** Communities want national security and improved connections while resisting commercial leases that restrict established access to land and sea. Royal policy must reconcile those rights with industrial investment. No personal royal scandal or named current political figure is invented.
 
-**Explicit exclusions / do-not-infer:** None specified.
 
-**User's description:** Not yet provided.
+### 13C — Sudanese–Chamorro River-and-Archipelago Crown (formerly The Boat-Builders' Station)
 
-### 13C — The Boat-Builders' Station
+**Canonical map anchor — matched:** Northeastern continent's narrow southern/southeastern mainland coastal realm, **including its archipelago directly south**, exactly as confirmed in the user's red outline. Source: `/PacificCommand/Maps/Annotated_Sudan_Chamorro_Territory.jpeg`. Its maritime neighborhood links the northern continent to the southern continental block. References now **Dutch / Sudanese / Chamorro**.
 
-**Canonical map anchor — matched:** Upper-right continent: the mainland territory which the user calls **Sudan / Chamorro** includes **its southern offshore archipelago extending directly below the mainland**, exactly as marked by the user's red territorial outline. This resolves the previously probable geographic anchor for **Besuki C (Dutch–Sundanese–Chamorro in the older cultural roster)**. **Sudan** is the user's current map shorthand; whether the fictional population's cultural inspiration is actually Sudanese instead of the older Sundanese remains **unconfirmed** and should not be silently changed. Source: `/PacificCommand/Maps/Annotated_Sudan_Chamorro_Territory.jpeg`. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Development authority:** The user delegated national culture, history, institutions and relationships. The following specific institutional and historical designs are **assistant-authored working canon**, subject to revision. **No individual rulers, named dynasties, personal biographies or succession candidates are created.** Proper sovereign names remain open.
 
-**Confirmed territory and recent user addition:** The country **called 'Sudan' in the user's voice note and labeled 'Sudan / Chamorro' on the original drawing** is a **narrow north–south mainland coastal realm on the southeastern portion of the upper-right continent**. It ALSO owns **the offshore island chain immediately SOUTH of its mainland** shown in the red outline of `Annotated_Sudan_Chamorro_Territory.jpeg`. These islands are part of the sovereign national territory, **not separate minor realms, a guessed colonial territory or islands belonging to its neighbors**.
+**User correction — Sudanese is confirmed:** The original roster said **Sundanese**, but the user explicitly intends **Sudanese**. This is no longer unresolved. Retain Sundanese only as a historical record of the old label, not the active cultural direction.
 
-**Cultural source ambiguity:** The original 39-realm list pairs **Dutch / Sundanese / Chamorro** for Besuki C, while the handwritten map label and user call the location **Sudan**. **Geographic location and island ownership are user-confirmed**. Whether 'Sudan' was intended as a new Sudanese-inspired culture or was an abbreviated/ambiguous spelling of Sundanese is **not decided**; do not automatically rewrite the country's ethnic ancestry or its whole culture. The old 'Boat-Builders' Station' political title is not binding under the all-hereditary-kingdom setting.
+**User foundation:** A **smaller substantial regional crown**, combining an **African river-country society** with a **Pacific/Chamorro-associated archipelago society**, in a **Mediterranean-like connecting-sea atmosphere**. It is not one of the region's largest continental powers. Chamorro is retained as a specific Pacific cultural inspiration, not silently equated with a single generic Polynesian ethnicity.
 
-**Reference inspirations (not weighted):** Dutch; Sundanese; Chamorro
+**Culture:** Sudanese-inspired river settlements, farming, market towns and royal traditions coexist with Chamorro-inspired island kinship, boat traditions, ceremonial exchange and village life. Long intermarriage and commerce connect these populations without erasing their distinct regional identities. Dutch influence appears in port engineering, commercial administration and shipyard organization. The connecting-sea analogy informs maritime exchange and urban atmosphere; exact local temperatures, rainfall and vegetation remain open.
 
-**Overall cultural influence:** Not specified.
+**Government:** A **hereditary crown with a River and Islands Council**, provincial administrations and recognized island authorities. Representation and taxation must account for two different geographies: river districts contribute agricultural revenues and land forces, while island towns contribute customs, sailors and maritime services. National law protects reciprocal access and limits unilateral provincial foreign agreements.
 
-**Domain-specific influences:** Not specified.
+**History:** The mainland and islands became joined through dynastic and commercial consolidation, with periods of conflict rather than an eternal voluntary union. Earlier German–Egyptian imperial influence affected river institutions and local political claims, but does not establish continuous occupation of every island. In the modern era the crown expanded port works and standardized revenue sharing to keep mainland expenditures from consuming all island customs.
 
-**Government and succession:** Not specified.
+**The great river:** This realm contains an **upstream segment/catchment of the enormous river system that runs through Tibetan–Ethiopian country into the German–Egyptian valley and out to sea**. It also has its own coastal drainage and island waters. No requirement is imposed that every drop in its territory flow inland; exact divides, headwaters and channels await geographic design.
 
-**Language, religion, and social customs:** Not specified.
+**Economy and military:** Irrigated agriculture where appropriate, fisheries, coastal commerce, food processing and ship repair sustain a consequential but comparatively smaller state. A useful navy, coastal defenses and professional land forces protect its archipelago and mainland approaches. It cannot assume control over the entire sea between continents.
 
-**Geography and economy:** Not specified.
+**Relations and tension:** It negotiates river infrastructure with Tibetan–Ethiopian and German–Egyptian courts while maintaining sea links toward the southern Khmer/Srivijaya/Cham region. Its recurring political argument is the fair division of national investment between mainland districts and island communities. It is a connecting power with its own interests, not simply a bridge other countries own.
 
-**Shared ancestry and relations to other realms:** Not specified.
-
-**Ruler and individual inspirations:** Not specified.
-
-**Explicit exclusions / do-not-infer:** None specified.
-
-**User's description:** Not yet provided.
 
 ## Future scoring methodology
 
