@@ -187,6 +187,12 @@ Its most useful dramatic foundation is **a sophisticated state that remembers ho
 
 **Country name — selected by the user:** **Mazheran**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
+#### Current ruler — user-established revision
+
+**Sultan Rashid Makinen VII** is the current hereditary sovereign. **Rashid Makinen VI, his father**, was the naval veteran; the older naval-service biography must not be assigned to VII. The user explicitly confirmed father VI / son VII. The son's age, accession date and the father's exact service chronology remain open.
+
+VII wishes to govern well and is not a terrible ruler, but is indulgent, insufficiently forceful and only moderately effective. His Gulf oil-sultan aesthetic combines personal comfort and coastal wealth with a realm whose power is dimming. Mazheran needs exceptional strength to hold together under pressure from surrounding enemies and the rival across the sea; his abilities do not meet that demand. In an easier kingdom he might govern more successfully. Do not reinterpret his indulgence as concealed brilliance, make him a formidable naval veteran, or assume cruelty or malice. His portrait is the current ruler's portrait. Exact petroleum reserves and production remain unquantified.
+
 **Canonical map anchor — matched:** The **large central mainland territory** on the northwestern continent, identified earlier as **Finland / Moroccan**, now developed as a vast desert-and-river sultanate. Two enormous rivers empty into a bay; exact headwaters, channels and river mouths must be traced on the original drawing. Original borders remain authoritative. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Development status:** The prior deferral is superseded. The roster references remain **Malay / Finnish / Moroccan**. The user's **Persian** description adds an **ancient imperial history and cultural stratum**, not a silent reassignment of this realm to the offshore Persian–Sinhala slot.
@@ -314,6 +320,10 @@ Its most useful dramatic foundation is **a sophisticated state that remembers ho
 ### 03A — Seyakara — Calayan A: The Shadow Shogunate
 
 **Country name — selected by the user:** **Seyakara**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
+
+#### Modernization and personal manner — user clarification
+
+Akihiro is a secretive, shadow-like sovereign and industrial modernizer. **Modernization was already underway before his present efforts; he is trying to complete it and bring Seyakara into its next stage.** Do not attribute the entire modernization process to him or assume that his secrecy automatically establishes a particular spy apparatus, coup or hidden policy. The latest spoken “shadow Sultan” reinforces his secretive ruling atmosphere; his established princely title and exact formal titulature require reconciliation before any wholesale title change. The user considers his broad character already developed.
 
 **Canonical map anchor — matched:** Upper-right world quadrant, western offshore island/peninsula chain just west of 'Germany / Egypt': label 'Japan / Ottoman'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -569,6 +579,12 @@ Its distinctive present character is a **living classical culture inside a moder
 ### 05A — Orunaka — Ainu-Ancestry Māori–Ryukyuan–Basque Maritime Crossroads Kingdom (formerly The Longhouse Canoes)
 
 **Country name — selected by the user:** **Orunaka**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
+
+#### Current ruler — user-established revision
+
+**Rama Oyang** is the hereditary monarch. This exact spelling supersedes legacy **Tama Oyong**, the portrait filename **Rama Oyong**, and the proposal to retain him solely as an admiral. The supplied elderly naval figure is now the sovereign's portrait; the user prefers one principal ruler portrait per realm.
+
+The user wants him to have been the designated heir, rather than another younger son who inherited unexpectedly, and to have spent substantial time in the navy. A long reign is appealing but its length and his naval chronology remain undecided. A possible reconciliation is substantial service as crown prince during his father's long reign, followed by accession in middle age and a substantial reign of his own; this is a development proposal, not an established timeline. His personal naval experience complements the existing powerful Royal Admiralty, which remains subordinate to the hereditary crown. Elected-speaker origins and common-born career details from the old persona do not establish this monarch's biography. Exact age, dynasty, royal title and dates remain open.
 
 **Canonical map anchor — matched:** Southwest quadrant, offshore island group to the EAST of the Natalia/India-Samoa/southern-continent landmass: hand label 'Ryukyu / Basque'. This is the Māori–Ryukyuan–Basque kingdom in the roster, despite its separately established Ainu ancestry. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -1055,6 +1071,12 @@ The Maguindanao inspiration can borrow the **economics of riverine port societie
 ### 08A — Talumara — Srivijaya–Micronesian Mercantile Kingdom (formerly The Guild-and-Stone Republic)
 
 **Country name — selected by the user:** **Talumara**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
+
+#### Willem and the royal portrait — user-established revision
+
+The user has retained **Willem's portrait** for the hereditary ruler and requests restrained princely/royal elements in his suit-and-tie appearance, comparable in informality to British royalty attending public events. He need not wear a crown. His tropical waterworks visit, civilian suit, patterned tie and ceremonial garlands remain appropriate to Talumara. A discreet royal order, signet ring and fine watch chain are proposed visual additions.
+
+His former presidency/elected chairmanship is superseded by the longstanding hereditary monarchy. A hydraulic-engineering education and practical public persona are compatible development suggestions; the user has not yet settled his full revised biography, accession, age, dynasty or royal title. The user's portrait spelling **Saliendra** differs from legacy **Sailendra**; use Willem pending a final spelling decision.
 
 **Canonical map anchor — matched:** Central-eastern LOWER continent: coastal territory 'Srivijaya / Micronesian' east of 'Malagasy / Khmer', west of 'Cham / Melanesian', north of 'Ternate / Thai'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
