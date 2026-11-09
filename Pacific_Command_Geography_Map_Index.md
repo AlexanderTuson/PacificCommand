@@ -15,8 +15,8 @@
 | Realm | Confidence | Current identification on the original map |
 |---|---|---|
 | **01A** | matched | Northwestern continent: **Italian–Gujarati–Malay**, region directly SOUTH of the Greek–Punjabi realm (04C); user confirmed by the shorthand 'Italy'. Its exact coastline shape is preserved from the drawing. |
-| **01B** | matched | Northwestern continent: **Persian–Sinhala–Malay**, the ISLAND off the continent's coast; user confirmed by 'Sinhala'. Which specific offshore island is intended follows the original drawing and user's stated coastal-island anchor. |
-| **01C** | matched | Northwestern continent: **Finnish–Moroccan–Malay**, the LARGE CENTRAL CONTINENTAL territory; user confirmed by 'Finland'. |
+| **01B** | matched | Northwestern continent's **Persian–Sinhala–Malay offshore island**, described by the user as south of the central mainland sultanate. Predominantly Sinhala society absorbed a small Persian-associated military/governing population fleeing 01C's civil war **about eighty years ago**. Strategically located, developed rapidly under mainland threat; exact channels and claims unchosen. Hereditary Indonesian-influenced sultanate. |
+| **01C** | matched | Northwestern continent's **LARGE CENTRAL Finnish–Moroccan–Malay sultanate**, an ancient Persian-imperial successor. **Two enormous rivers with broad floodplains empty into a bay**; population and wealth concentrate along rivers and coast. Vast desert transitions north through shrubland to huge mountains, and east through shrubland/savannah to forest and tall-canopy forest. Moroccan ruling family won a civil war about eighty years ago; defeated Persian-associated forces fled to 01B. Rivers, former imperial borders and oil reserves remain to be specified. |
 | **02A** | matched | Upper-right continental complex, southwest/southern edge: clearly written 'Hungary / Yoruba'; west of 'Sundan / Chamorro' and south of 'Tibet / Ethiopia'. |
 | **02B** | matched | Upper-right continental complex, eastern side: 'Korea / Scottish' territory below 'Manchu / Bone' and east of 'Brazil / Mongolia'. |
 | **02C** | matched | Upper-right continental complex, central/eastern territory: 'Brazil / Mongolia', below 'Timurid / Armenian' and between 'Tibet / Ethiopia' and 'Korea / Scottish'. Its maritime strait relationship to Viet/Mexico should be checked from the drawn coastlines. |
@@ -93,6 +93,10 @@ The original coastal outline and the curved/connected region on the photograph g
 ## Northwestern civilizational context
 
 **User-established:** All nine northwestern crowns, including offshore 01B, are **hereditary sultanates with sultanate-style governance and courts**, within a broadly Arab/Indonesian, Muslim-Indonesian and Indian-influenced region. Use **sultanate** as their political designation; cultural analogies do not replace their shared sultanic court identity. Greek–Punjabi **04C** lies south of China and north of Italian–Gujarati **01A**. The two are distinct modern inheritors of an ancient Indian-rooted, Rome-like empire: Greece remains cohesive and culturally strong; Italy is a diminished successor. Greece is China's direct rival. Exact imperial borders and migration routes to related Sinhala, Bengali and Indian-associated peoples remain unassigned. No modern border is altered by this historical context.
+
+## Central mainland and offshore island relationship
+
+**User-established:** The vast central 01C sultanate has a twin-river floodplain heartland emptying into a bay, coastal cities, desert interior and forested east. The 01B Sinhala-associated island received defeated Persian-associated forces and governing elites after 01C's Moroccan victory in a civil war about eighty years before the opening. Island modernization, assimilation into the Sinhala majority and continuing skirmishes link the two histories. The user's southward island description is recorded without redrawing its outline or assigning precise channels. Exact rivers, catchments, oil sites, old provinces and present sovereignty claims remain unassigned.
 
 ## World wrap and prehistoric northern connection
 
