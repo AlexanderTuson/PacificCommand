@@ -6,7 +6,7 @@
 
 **Precedence:** Hand-drawn **coastlines and political borders** from this original photo outrank the AI-recreated map, inferred modern geography, previous assistant guesses and any old notes about physical adjacency. Previous **user-established historical and cultural descriptions** remain canon, but must be re-evaluated when they appear geographically inconsistent. Labels on the photo are often *cultural shorthand*, not final sovereign country names. **An absent mountain symbol does not automatically invalidate mountain lore the user stated verbally**; map may omit details.
 
-**Confidence scale:** `matched` means visible handwriting maps to a unique roster combination; it does not mean every secondary border or ocean route is interpreted correctly. `probable` means a unique roster candidate exists but handwriting is partial/ambiguous. `unresolved` means choose no specific polygon until the user clarifies.
+**Confidence scale:** `matched` means either a unique clearly recognizable handwriting match **or direct user confirmation of a border assignment**, including territories left unlabeled in the photograph; it does not mean every secondary border or ocean route is interpreted correctly. `probable` means a unique roster candidate exists but handwriting is partial/ambiguous. `unresolved` means choose no specific polygon until the user clarifies.
 
 **Map key:** NW = top-left cluster of nine unlabeled realms; NE = top-right mainland and western island chain; SW = bottom-left giant southern continent; central-eastern = the lower mainland west of the 'Mex / Viet' peninsula; far SE = bottom-right separate archipelago.
 
@@ -14,18 +14,18 @@
 
 | Realm | Confidence | Current identification on the original map |
 |---|---|---|
-| **01A** | unresolved | Northwestern nine-realm continent (top-left); this uploaded drawing contains borders and mountain symbols but NO internal labels. One of nine candidate sultanate positions; individual polygon NOT YET ASSIGNED. |
-| **01B** | unresolved | Northwestern nine-realm continent (top-left); this uploaded drawing contains borders and mountain symbols but NO internal labels. One of nine candidate sultanate positions; individual polygon NOT YET ASSIGNED. Existing lore suggests an island-related Persian–Sinhala realm, but do not assign it to a particular island without confirmation. |
-| **01C** | unresolved | Northwestern nine-realm continent (top-left); this uploaded drawing contains borders and mountain symbols but NO internal labels. One of nine candidate sultanate positions; individual polygon NOT YET ASSIGNED. |
+| **01A** | matched | Northwestern continent: **Italian–Gujarati–Malay**, region directly SOUTH of the Greek–Punjabi realm (04C); user confirmed by the shorthand 'Italy'. Its exact coastline shape is preserved from the drawing. |
+| **01B** | matched | Northwestern continent: **Persian–Sinhala–Malay**, the ISLAND off the continent's coast; user confirmed by 'Sinhala'. Which specific offshore island is intended follows the original drawing and user's stated coastal-island anchor. |
+| **01C** | matched | Northwestern continent: **Finnish–Moroccan–Malay**, the LARGE CENTRAL CONTINENTAL territory; user confirmed by 'Finland'. |
 | **02A** | matched | Upper-right continental complex, southwest/southern edge: clearly written 'Hungary / Yoruba'; west of 'Sundan / Chamorro' and south of 'Tibet / Ethiopia'. |
 | **02B** | matched | Upper-right continental complex, eastern side: 'Korea / Scottish' territory below 'Manchu / Bone' and east of 'Brazil / Mongolia'. |
 | **02C** | matched | Upper-right continental complex, central/eastern territory: 'Brazil / Mongolia', below 'Timurid / Armenian' and between 'Tibet / Ethiopia' and 'Korea / Scottish'. Its maritime strait relationship to Viet/Mexico should be checked from the drawn coastlines. |
 | **03A** | matched | Upper-right world quadrant, western offshore island/peninsula chain just west of 'Germany / Egypt': label 'Japan / Ottoman'. |
 | **03B** | matched | Upper-right continent, south-central interior: 'Tibet / Ethiopia', below 'Germany / Egypt' and 'Timurid / Armenian', above 'Hungary / Yoruba'. |
 | **03C** | matched | Upper-right continent, western/northwestern edge of the mainland: 'Germany / Egypt', east of the 'Japan / Ottoman' islands and northwest of 'Tibet / Ethiopia'. |
-| **04A** | unresolved | Northwestern nine-realm continent (top-left); this uploaded drawing contains borders and mountain symbols but NO internal labels. One of nine candidate sultanate positions; individual polygon NOT YET ASSIGNED. |
-| **04B** | unresolved | Northwestern nine-realm continent (top-left); this uploaded drawing contains borders and mountain symbols but NO internal labels. One of nine candidate sultanate positions; individual polygon NOT YET ASSIGNED. |
-| **04C** | unresolved | Northwestern nine-realm continent (top-left); this uploaded drawing contains borders and mountain symbols but NO internal labels. One of nine candidate sultanate positions; individual polygon NOT YET ASSIGNED. |
+| **04A** | matched | Northwestern continent: **Mandinka–Icelandic–Bruneian**, the TOP-CENTER territory; user confirmed by 'Iceland'. |
+| **04B** | matched | Northwestern continent: **Chinese–Ashanti–Bruneian**, the NORTHEASTERNMOST territory; user confirmed by 'China'. The Greek realm (04C) lies immediately south. |
+| **04C** | matched | Northwestern continent: **Greek–Punjabi–Bruneian**, immediately SOUTH of China (04B) and NORTH of Italy (01A); user confirmed by 'Greece'. |
 | **05A** | matched | Southwest quadrant, offshore island group to the EAST of the Natalia/India-Samoa/southern-continent landmass: hand label 'Ryukyu / Basque'. This is the Māori–Ryukyuan–Basque kingdom in the roster, despite its separately established Ainu ancestry. |
 | **05B** | matched | Southwest continent, immense SOUTHERN territory marked 'Tuareg / Inuit', below 'Nepal / Cossack' and the separate 'Bedouin' label; includes the far-southern coastline. |
 | **05C** | matched | Southwest continent, WESTERN/SOUTHWESTERN mountain-and-steppe territory labeled 'Nepal / Cossack'; directly south of Natalia's land and west/northwest of the southern 'Tuareg / Inuit' territory. The hand-drawn mountains cluster along its eastern and northeastern margins. |
@@ -34,13 +34,13 @@
 | **06C** | matched | Upper-right continental complex, far northeastern mainland: large 'Manchu / Bone' coastal territory, above 'Korea / Scottish'. |
 | **07A** | matched | Southwest continent, NORTHERN-WESTERN region marked 'Russia / France / Bengal', immediately west of 'India / Samoa' and north of the mountain belt and the narrow 'Maguindanao' label. |
 | **07B** | matched | Southwest continent, NORTHERN-EASTERN region marked 'India / Samoa', directly east of Natalia's country, north of the narrow 'Maguindanao' label, and on the east-facing ocean coast. |
-| **07C** | unresolved | IMPORTANT: Southwest continent contains TWO DIFFERENT visibly outlined regions: (1) a narrow middle east–west strip labeled 'Maguindanao' below Natalia and India/Samoa and by the mountains, and (2) a larger southeast interior/coastal region labeled 'Bedouin', east of 'Nepal / Cossack' and north of 'Tuareg / Inuit'. Their physical division on the drawing is real; do NOT automatically merge them as the single French–Bedouin–Maguindanao Abran C kingdom or choose just one. Ask which is 07C and whether the other is a separate state or province. |
+| **07C** | matched | Southwestern continent: **French–Bedouin–Maguindanao (Abran C)** is ONE CONNECTED COASTAL PENINSULAR KINGDOM. What earlier appeared to be a narrow 'Maguindanao' band near the mountains and a farther southeast 'Bedouin' region is, according to the user, part of one continuous landmass and the SAME sovereign realm, not two kingdoms. It borders/approaches Natalia's and India–Samoa's northern territories and extends south/east toward the Tuareg–Inuit country. Its river system, rail routes and commercial economy are unconfirmed. |
 | **08A** | matched | Central-eastern LOWER continent: coastal territory 'Srivijaya / Micronesian' east of 'Malagasy / Khmer', west of 'Cham / Melanesian', north of 'Ternate / Thai'. |
 | **08B** | matched | Central-eastern LOWER continent, northwest: compact 'Ainu / Tonga' territory, west/northwest of 'Malagasy / Khmer'. |
 | **08C** | matched | Central-eastern LOWER continent, far EAST coast/tip: 'Cham / Melanesian' territory east of 'Srivijaya / Micronesian', directly across water from the south-projecting Viet/Mexican peninsula of the upper-right continent. |
-| **09A** | unresolved | Northwestern nine-realm continent (top-left); this uploaded drawing contains borders and mountain symbols but NO internal labels. One of nine candidate sultanate positions; individual polygon NOT YET ASSIGNED. |
-| **09B** | unresolved | Northwestern nine-realm continent (top-left); this uploaded drawing contains borders and mountain symbols but NO internal labels. One of nine candidate sultanate positions; individual polygon NOT YET ASSIGNED. |
-| **09C** | unresolved | Northwestern nine-realm continent (top-left); this uploaded drawing contains borders and mountain symbols but NO internal labels. One of nine candidate sultanate positions; individual polygon NOT YET ASSIGNED. |
+| **09A** | matched | Northwestern continent: **Swiss–Zulu–Acehnese**, the LANDLOCKED interior territory; user confirmed by 'Swiss'. |
+| **09B** | matched | Northwestern continent: **Norwegian–Maldivian–Acehnese**, territory BELOW the Oman–Danish kingdom (09C); user confirmed by 'Norway'. |
+| **09C** | matched | Northwestern continent: **Omani–Danish–Acehnese**, the TOP-RIGHT territory; user confirmed by 'Oman'. Norwegian–Maldivian (09B) lies immediately below. |
 | **10A** | matched | Upper-right continent at its FAR NORTHERN crest: slender/vertical 'Uyghur / Irish' territory, north/east of 'Timurid / Armenian' and west of 'Manchu / Bone'. |
 | **10B** | matched | Upper-right continent, LONG NORTH-CENTRAL territory 'Timurid / Armenian', between 'Germany / Egypt' and 'Uyghur / Irish', north of 'Tibet / Ethiopia' and 'Brazil / Mongolia'. |
 | **10C** | matched | Upper-right continent's SOUTH-PROJECTING PENINSULA immediately above the 'Cham / Melanesian' strait; tiny faint label 'Mex / Viet' (read as Mexican/Vietnamese). NOT on the bottom-right island cluster. |
@@ -56,31 +56,41 @@
 
 ## Areas requiring user clarification
 
-### 1. Northwest continent — nine unlabelled internal kingdoms
+### 1. Northwest continent — nine kingdoms now assigned by the user
 
-The top-left continent contains a cluster of bordered political territories but **no written realm names**. The old cultural roster suggests it holds these nine historically related northern monarchies: **01A Italian–Gujarati, 01B Persian–Sinhala, 01C Finnish–Moroccan; 04A Mandinka–Icelandic, 04B Chinese–Ashanti, 04C Greek–Punjabi; 09A Swiss–Zulu, 09B Norwegian–Maldivian, 09C Omani–Danish** (each also has its Malay/Bruneian/Acehnese root). Earlier *AI-colored/reconstructed* maps have different internal shapes or placements and are **not reliable identification sources**.
+**Resolved from the user's explicit identifications.** The nine regions are still **unlabeled on the actual drawing**, but the user named their positions using one cultural inspiration apiece. The cultural shorthand is mapped to these established roster IDs:
 
-To distinguish the regions visually, the original photo shows: **a wide northwestern cape crossed by mountains; a northern mountainous central region; a convoluted northeastern coastal tip; a west-facing bay/archipelago region beneath the northwest cape; an inland middle band; a large eastern mid-continent block; a broad southwest coast; a large south-central coastal area; and a southeast-pointing peninsula with an adjacent island chain**. Treat these as spatial *descriptions*, not guaranteed one-to-one polygon borders, until confirmed.
+| User's spatial description | Short label | Realm ID | Full cultural source triad |
+|---|---|---|---|
+| Northeasternmost | China | **04B** | Bruneian–Chinese–Ashanti |
+| Directly south of China | Greece | **04C** | Bruneian–Greek–Punjabi |
+| Directly south of Greece | Italy | **01A** | Malay–Italian–Gujarati |
+| Top right | Oman | **09C** | Acehnese–Omani–Danish |
+| Below Oman | Norway | **09B** | Acehnese–Norwegian–Maldivian |
+| Island off the coast | Sinhala | **01B** | Malay–Persian–Sinhala |
+| Large central country | Finland | **01C** | Malay–Finnish–Moroccan |
+| Landlocked kingdom | Swiss | **09A** | Acehnese–Swiss–Zulu |
+| Top center | Iceland | **04A** | Bruneian–Mandinka–Icelandic |
 
-**Most useful answer from user:** give the nine realm IDs or original cultural-pair names for these nine territories, starting with the broad northwest cape, and describe which is which. Do not use previous AI-produced pastel maps to fill the gaps.
+**Interpretation:** These are now **confirmed relative positions and sovereign assignments**, not guessed placements based on the discarded AI reconstruction. Continue to use the original hand-drawn coastlines and internal borders. The labels do not themselves finalize capital sites, names, alliances or demographic distribution.
 
-### 2. Abran C — separately enclosed 'Maguindanao' and 'Bedouin'
+### 2. Abran C — one connected coastal peninsular kingdom, not two
 
-The southwest continent has an unmistakable **long narrow central 'Maguindanao' region immediately below Natalia/India–Samoa**, and a **separately bounded wider southeastern 'Bedouin' region**. Both names occur in **Abran C's reference triad**, but they are drawn as **different political areas**, not two labels inside one border. What does the user mean: are these **two independent kingdoms**, is one an internal territory of the other, is one label legacy shorthand, or did Abran C change its geographical or cultural assignment? **Do not assign the single 07C crown to both areas without explicit confirmation.**
+**Resolved by user correction.** The narrow Maguindanao-labeled part of the southern continent and the larger Bedouin-labeled portion are parts of **one connected coastal peninsula and ONE French–Bedouin–Maguindanao realm, 07C**. The assistant had incorrectly read a boundary between them and invented two separate possible kingdoms. The user specifically corrected that reading. **No second kingdom should be placed between the two labels**, and neither should be treated as a separate crown.
 
-The existing Abran C 'Two Routes' trade-corridor story was **an unapproved assistant proposal**. Its physical geography must be tested against the user's answer; do not invent direct coastline, river navigability, rail route or sovereignty.
+The original coastal outline and the curved/connected region on the photograph govern its geometry. **The economic story proposed earlier (river trade, caravan and railway corridors) is still not approved**, and must be reconciled with the real peninsula before becoming national lore.
 
 ### 3. Two partial labels
 
 - **12A**: The southeastern island is simply labeled **Burma**, potentially representing the British–Tausug–Burmese (Apayao A) kingdom. Confirm.
 - **13C**: The small southern territory on the upper-right continent is labeled something like **Sundan/Sudan + Chamorro**. Likely Dutch–Sundanese–Chamorro, but confirm whether the first word really means Sundanese.
-- **04A–C / 09A–C / 01A–C**: see the entire unlabeled NW continent above.
+- **04A–C / 09A–C / 01A–C**: resolved by the user's nine direct spatial identifications; see the Northwest continent table above.
 
 ## Regional map reading, independent of culture names
 
-1. **Northwest (nine realms):** A large continental peninsula with internal mountain ranges, protected inlets and southeastern islands. No individual names readable.
+1. **Northwest (nine realms):** A large continental group with mountain ranges, sheltered inlets and coastal islands. All nine regions are **now assigned by direct user confirmation**, though names remain unwritten on the photographed paper: northeast China; Greece below; Italy below Greece; top right Oman; Norway below Oman; offshore Sinhala; central Finland; landlocked Swiss; top-center Iceland.
 2. **Northeast (upper-right developed landmass):** High-density political grid with the Japan/Ottoman western islands; Germany/Egypt, Timurid/Armenian, Uyghur/Irish, Manchu/Bone, Tibet/Ethiopia, Brazil/Mongolia, Korea/Scottish, Hungary/Yoruba, Sundan/Chamorro mainland states; the long, south-projecting **Mex/Viet** peninsula is important for the two-strait system.
-3. **Southwest (Natalia's and the southern realms):** The **Russia/France/Bengal** and **India/Samoa** kingdoms occupy the northern edge; an east–west **Maguindanao** strip lies below; **Nepal/Cossack** occupies western highlands; **Bedouin** occupies a southeastern tract; huge **Tuareg/Inuit** country occupies the far south. **Ryukyu/Basque** island group off the east; **Gowa/Torres St** islands far west.
+3. **Southwest (Natalia's and the southern realms):** The **Russia/France/Bengal** and **India/Samoa** kingdoms occupy the northern edge; a **single continuous coastal peninsular state, French–Bedouin–Maguindanao (07C)**, curves from the narrow Maguindanao-labeled northern section around/into the larger Bedouin-labeled southern/eastern portion. **Nepal/Cossack** occupies western highlands, and the huge **Tuareg/Inuit** kingdom is farther south. **Ryukyu/Basque** islands lie off the east and **Gowa/Torres St** islands far west.
 4. **Central-eastern (Khmer/Cham/Srivijaya block):** Northwest **Ainu/Tonga**, central **Malagasy/Khmer**, eastern/southeastern **Srivijaya/Micronesian**, far-eastern **Cham/Melanesian**, southern **Ternate/Thai** peninsula, western offshore **Tidore/Tahitian**. Mainland and island outlines matter for trade and defensibility.
 5. **Far southeast (southern island cluster):** Western **Formosan/Caribbean** island, centrally located **Burma** island, southwest of easternmost island **Spain/Swahili**, a small middle **Andean/Yemeni** strip, and far-eastern **Somali/Polish**. The political map's divisions rather than the country's cultural family names determine adjacency.
 6. **Far west separate island:** **Hawaii/Levantine** islands west of the northwestern sultanate continent.
@@ -88,8 +98,8 @@ The existing Abran C 'Two Routes' trade-corridor story was **an unapproved assis
 ## Corrections to earlier assumptions
 
 - The map previously surfaced as `borderless_hand_drawn_fantasy_world_map.png` was **an assistant-created borderless remake**. It is **not** the canonical map and **must never be used to determine borders**.
-- The assistant previously said Abran C's exact placement was unknown and proposed a generalized river-to-caravan corridor. The original map now **clearly shows Maguindanao and Bedouin as separate parcels**, introducing an ambiguity that must be resolved before the story can be treated as geographically grounded.
-- The **nine northwestern sultanates cannot be individually anchored by this unlabelled original**; any old AI pastel arrangement is speculative at best.
+- The assistant wrongly claimed Abran C's **Maguindanao and Bedouin** labels were in distinct political parcels. The user confirms they are **a single connected coastal peninsular kingdom, 07C**. The river-to-caravan economic narrative remains a proposal rather than established geography or history.
+- Although the original drawing leaves nine northwestern territories **unlabeled**, the **user has now explicitly identified all nine by spatial position and cultural shorthand**. Use those user-provided assignments, never a pastel AI reconstruction.
 - The old roster family grouping (e.g. three realm variants called "Kelabit") does **not** itself imply that those three are neighbors. For example Kelabit A is offshore Ryukyu/Basque, Kelabit B is on the far south continental landmass, and Kelabit C is a western mountain region.
 - Don't infer global cardinal directions, distances, real-world latitude, ocean currents or tectonics from a hand-drawn unprojected photo alone.
 
