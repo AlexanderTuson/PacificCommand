@@ -52,6 +52,12 @@
 - **Important distinction:** Calayan A is *not* automatically a sultanate; proximity and cultural connections do not require identical governments.
 - **Not decided:** Exact ancestry and linguistic similarity; route of cultural exchange; boundaries, island count, continental configuration, religious commonalities, alliances, and rivalries.
 
+### Northwest sultanate civilization and classical Indian inheritance — user clarification
+
+**All nine northwestern realms are hereditary sultanates**, including the offshore Sinhala-associated kingdom. The wider region has **Arab/Indonesian, Muslim-Indonesian and Indian cultural influences**; this does not make all nine populations ethnically identical or impose identical government institutions. The Chinese realm's Han-inspired majority and prehistoric northeastern origins remain a distinctive exception within this setting.
+
+**A classical Indian-rooted empire:** The Greek–Punjabi (04C) and Italian–Gujarati (01A) realms are modern heirs to an ancient **Rome-like Indian civilization/empire** on this continent, with distinct Greek and Roman strands. Both are below their ancient height; **Greece remains comparatively cohesive and culturally powerful, while Italy is a diminished successor whose imperial self-image exceeds its current performance**. Their broad civilizational links reach the Sinhala-associated offshore people and the southern Bengali- and Indian-inspired kingdoms, without settling exact migrations or ancient imperial borders.
+
 ### Northern Imperial River Basin and Calayan rivalry (provisional regional description)
 
 - **Geographic anchor:** The user's new map places the Javanese–German–Egyptian realm in a broad northern coastal river valley, near mountainous Javanese–Tibetan–Ethiopian and Balinese–Timurid–Armenian realms, with a Japanese–Ottoman–Javanese island principality offshore. A distinctive northern peninsula projects into the sea. The island power controls its tip.
@@ -65,33 +71,38 @@
 
 ## 01. The Malay Sultanate
 
-### 01A — The Contract Empire
+### 01A — Italian–Gujarati–Malay Classical Successor Sultanate (formerly The Contract Empire)
 
-**Canonical map anchor — matched:** Northwestern continent: **Italian–Gujarati–Malay**, region directly SOUTH of the Greek–Punjabi realm (04C); user confirmed by the shorthand 'Italy'. Its exact coastline shape is preserved from the drawing. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Canonical map anchor — matched:** Northwestern continent, **directly south of the Greek–Punjabi–Bruneian realm (04C)**, identified by the user's shorthand **Italy**. Existing coastlines remain authoritative. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
-**Review status:** Deferred at user request; revisit later.
+**Development status:** The earlier deferral is **superseded by the user's dedicated description**. Other deferred Malay-roster realms are not automatically developed by this change.
 
-**Tentative future cross-reference (do not prematurely develop this realm):** The user describes Abran A, a powerful modern French–Russian–Bengali empire, as partly descended from **older northern Italian/Gujarati-like and Greek/Punjabi-like civilizations**, now less powerful than their southern successor. **Malay Sultanate A / Italian–Gujarati–Malay** is a plausible original-roster candidate for the Italian/Gujarati civilization, and the user tentatively considers that older Italian-inspired realm **to be in decline**. The match, cultural geography, direction of migrations and current political situation **are still unconfirmed**. Keep Malay A deferred until dedicated discussion.
+**User-established identity:** An **Indian-inspired ethnic population**, retaining the original **Gujarati** reference, with an **Italian/Roman-classical tradition** and **Malay, Arab/Indonesian and Muslim-Indonesian cultural and governing influences**. This is an independently developed society, not a literal Roman population ruling an Indian colony. Exact proportions, language and specific customs remain unchosen.
 
-**Reference inspirations (not weighted):** Malay; Italian; Gujarati
+**Government:** A **hereditary sultanate** with a **complex political structure** and an inherited tradition of greatness. The constitution, noble privileges, bureaucratic offices, legislative bodies and succession procedures remain unspecified. Do not import a Roman Senate, republic or elected sovereign from the classical analogy. Current ruler and dynasty names are unchosen.
 
-**Overall cultural influence:** Not specified.
+#### Ancient greatness and the present successor — user's direction
 
-**Domain-specific influences:** Not specified.
+An **ancient, Rome-like Indian empire** once existed on the northwestern continent. This kingdom and the Greek-associated kingdom immediately north are modern heirs to that civilizational tradition. This realm carries the more **Roman/Italian strand**, distinct from its northern neighbor's Greek-classical inheritance.
 
-**Government and succession:** Not specified.
+The present state has **long, storied histories and a genuine legacy of greatness**, but is now **a diminished successor—a shell of its former self relative to its old stature**. Its leaders repeatedly aspire to ancient imperial standards that contemporary political reality fails to match. The gap is between national claims and present performance; the user qualified the idea of moral bankruptcy, so **collective moral corruption is not established**.
 
-**Language, religion, and social customs:** Not specified.
+The old empire's exact relationship to the present crown, the sequence of contraction or fragmentation, historic borders, named conquests, capitals and dates remain open. This description does not establish that the old empire's authority survives legally over any other sovereign realm.
 
-**Geography and economy:** Not specified.
+#### Contemporary character and wider connections
 
-**Shared ancestry and relations to other realms:** Not specified.
+**Decline within a world of substantial powers:** Its diminished standing does not turn it into an inconsequential microstate. It remains one of the 39 substantial hereditary crowns. Its present institutions struggle to live up to the prestige they invoke. Specific economic failures, military defeats, population losses or uniformly corrupt officeholders have not been assigned.
 
-**Ruler and individual inspirations:** Not specified.
+**Northern Greek successor:** The Greek–Punjabi sultanate is **currently more put together**, culturally vigorous and politically substantial. Both inherit related classical prestige, but they are separate modern countries. Resentment, alliance, competition over ancient titles or reform modeled on the north could be explored later; none is yet a fixed bilateral policy.
 
-**Explicit exclusions / do-not-infer:** None specified.
+**Southern descendants and Indian-related societies:** This is part of the broad Indian-rooted civilizational background the user associates with **Natalia's Bengali-majority empire (07A)**, the **Indian–Samoan kingdom (07B)** and the **Sinhala-associated offshore kingdom (01B)**. It strengthens the previously tentative link between the Italian/Gujarati and Greek/Punjabi classical sources and the wider southern Indian-inspired world. Exact migration dates, exclusive ancestral sources and former imperial territory remain unchosen. Natalia's newer empire has surpassed the older northern source civilizations in present capacity.
 
-**User's description:** Not yet provided.
+#### Interpretive direction — assistant analysis, not additional events
+
+Its most useful dramatic foundation is **a sophisticated state that remembers how to speak the language of greatness but finds it harder to deliver the substance**. Rival offices, inherited obligations and prestigious institutions could frustrate reform without making every official foolish or dishonest. Concrete structures and causes of decline should be chosen later, rather than invented from the analogy alone.
+
+**Still open:** Proper country name; current ruler; dynasty; succession and governing institutions; specifics of imperial history and decline; architecture, religion and everyday culture; economic and military capacity; and present diplomacy with the Greek successor and the southern descendant powers.
+
 
 ### 01B — The Astronomers' Court
 
@@ -376,16 +387,16 @@ There is an important difference between **declining relative power** and **outr
 
 ### 04B — Northern Chinese–Bruneian Sultanate (Greater Marudu B; formerly The Gold-Stool Court)
 
-**Canonical map anchor — matched:** Northwestern continent, **northeasternmost territory identified by the user as China**. The **Greek–Punjabi–Bruneian realm (04C)** lies immediately south. The old roster identifier is **Bruneian / Chinese / Ashanti**; the user's latest description instead specifies **selective Yoruba cultural elements**. Preserve the old triad as a historical identifier, not as a competing demographic instruction. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Canonical map anchor — matched:** Northwestern continent, **northeasternmost territory identified by the user as China**. The **Greek–Punjabi–Bruneian realm (04C)** lies immediately south. The cultural references are **Bruneian / Chinese / Ashanti**. The user corrected the intervening mention of Yoruba: **Ashanti is the intended selective influence**. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
-**Status and nomenclature:** A substantial, powerful **hereditary sultanate**, with a predominantly **Han-Chinese-inspired population**, an isolationist orientation and a sophisticated royal bureaucracy. Proper national and dynasty names remain unchosen. *The Gold-Stool Court* is a legacy label, not a requirement to preserve Ashanti-inspired institutions after the user's new Yoruba direction.
+**Status and nomenclature:** A substantial, powerful **hereditary sultanate**, with a predominantly **Han-Chinese-inspired population**, an isolationist orientation and a sophisticated royal bureaucracy. Proper national and dynasty names remain unchosen. *The Gold-Stool Court* remains a legacy label rather than a mandate for any particular institution.
 
 #### Ethnicity, culture and built environment — user's direction
 
-- **Chinese foundation:** The people are **principally Han-Chinese-inspired ethnically and culturally**, more than Bruneian or Yoruba. This makes the kingdom somewhat distinctive within its northwestern continent. No percentages are assigned.
+- **Chinese foundation:** The people are **principally Han-Chinese-inspired ethnically and culturally**, more than Bruneian or Ashanti. This makes the kingdom somewhat distinctive within its northwestern continent. No percentages are assigned.
 - **Bruneian architecture and institutional influence:** Bruneian inspiration is prominent in **architecture**, the **hereditary sultanate**, courtly atmosphere and governmental vocabulary. This exists alongside Chinese bureaucratic and cultural foundations; it does not establish a Bruneian ethnic majority.
-- **Selective Yoruba traditions:** The user now identifies **Yoruba traditions and cultural elements**, explicitly **not a Yoruba-majority population**. Exact practices and domains remain unchosen. This updates the previous selective Ashanti reference; do not silently treat Ashanti and Yoruba as interchangeable or import the former entry's material-cultural details as Yoruba customs.
-- **Unspecified cultural domains:** Languages, religion, everyday food and clothing, specific Yoruba practices and detailed architectural synthesis remain open. Sultanate titles alone do not establish a fully specified religious system.
+- **Selective Ashanti traditions:** The user explicitly corrected the previous Yoruba mention: **Ashanti is correct**. Selected ceremonial, artistic and cultural elements supplement the Chinese–Bruneian foundation, without an Ashanti-majority population. Exact practices remain open; do not infer comprehensive Ashanti social organization or religion.
+- **Unspecified cultural domains:** Languages, religion, everyday food and clothing, specific Ashanti practices and detailed architectural synthesis remain open. Sultanate titles alone do not establish a fully specified religious system.
 
 #### Prehistoric migration and the wrapping world map
 
@@ -429,34 +440,39 @@ There is an important difference between **declining relative power** and **outr
 
 A **nineteen-year-old dowager regent with limited personal respect** sits at the center of **a highly capable state**. Ministers may believe they can govern around her; foreign courts may mistake a succession crisis for an absence of national power. Her challenge is to turn legal office into practical command while keeping the bureaucracy and armed forces functioning. Whether she succeeds, how ruthless she becomes and what that means for her son remain for later development.
 
-**Decisions still open:** National and dynasty names; infant sultan's name; late husband's biography and death; detailed institutions and faction leaders; concrete methods of Weitian's consolidation; exact Yoruba traditions; religion and language; economic structure; precise migration route; desert ownership; mapped mountains and approaches; foreign adversaries; and any eventual change from regency to personal sovereignty.
+**Decisions still open:** National and dynasty names; infant sultan's name; late husband's biography and death; detailed institutions and faction leaders; concrete methods of Weitian's consolidation; exact Ashanti traditions; religion and language; economic structure; precise migration route; desert ownership; mapped mountains and approaches; foreign adversaries; and any eventual change from regency to personal sovereignty.
 
 
-### 04C — The Orators' Court
+### 04C — Greek–Punjabi–Bruneian Classical Sultanate (formerly The Orators' Court)
 
-**Canonical map anchor — matched:** Northwestern continent: **Greek–Punjabi–Bruneian**, immediately SOUTH of China (04B) and NORTH of Italy (01A); user confirmed by 'Greece'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Canonical map anchor — matched:** Northwestern continent, **immediately south of the Chinese sultanate (04B) and north of the Italian–Gujarati realm (01A)**. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
-**Reference inspirations (not weighted):** Bruneian; Greek; Punjabi
+**User-established identity:** An **Indian-inspired ethnic society**, retaining the original **Punjabi** reference, with a distinctive **Greek-classical cultural and historical tradition**, within the continent's broader **Arab/Indonesian, Muslim-Indonesian and Indian-influenced sultanate civilization**. Bruneian remains a particular court and institutional reference. These influences occupy different domains rather than implying an ethnically Greek settler class or numerical cultural proportions.
 
-**Tentative ancestral cross-reference (from Abran A discussion):** The user imagines the **Bengali-majority French–Russian–Bengali Abran empire** as descended in part from older **northern Greek/Punjabi and Italian/Gujarati-like civilizations**, with a major southward migration sometime in the past. This **Bruneian–Greek–Punjabi (Greater Marudu C)** realm is a plausible match for the vaguely recalled Greek/Punjabi ancestor civilization, but the user has **not confirmed the precise modern realm or ethnicity match**. Abran A has surpassed its ancestral sources in population, economic output and military power; no exact relationship, former sovereignty or established migration date should be assumed. Develop this kingdom separately later.
+**Government:** A **hereditary sultanate**, like the other eight northwestern realms. Detailed succession law, ministries, councils and the distribution of authority remain unchosen. No individual ruler, named dynasty or court biography is established.
 
-**Overall cultural influence:** Not specified.
+#### Classical history and inherited prestige — user's direction
 
-**Domain-specific influences:** Not specified.
+Together with the southern Italian–Gujarati kingdom, this realm is a modern **inheritor of an ancient Indian-rooted, Rome-like imperial civilization** on this continent. Both have **long, storied classical histories**. Their traditions are related but distinct: this kingdom embodies the more **Greek-classical** strand, while its southern neighbor embodies the more **Roman/Italian** strand.
 
-**Government and succession:** Not specified.
+The history should allow a recognizable Greek-versus-Roman distinction within one broad Indian-rooted civilizational inheritance. The empire's founding date, former capital, borders, dynasties, relationship to earlier Greek-style polities and eventual fragmentation remain unchosen. Do not assume either present sultanate always had its current government throughout antiquity, or that their modern borders are ancient imperial provinces.
 
-**Language, religion, and social customs:** Not specified.
+**Present condition:** Although below its ancient civilizational height, this kingdom is **cohesive, culturally strong and a consequential contemporary power**. It is doing materially and politically better than the southern Italian successor. Classical prestige remains supported by functioning modern institutions; it is not simply a collection of ruins or a state living entirely on memory.
 
-**Geography and economy:** Not specified.
+#### Regional position and relationships
 
-**Shared ancestry and relations to other realms:** Not specified.
+**Direct rivalry with China:** The **Chinese–Bruneian–Ashanti sultanate to the north is a direct rival**. Their frontier includes the narrow inhabited southern approach described in China's entry. This adds a concrete strategic relationship to the two states' differing cultural origins. It does not establish a present war, a territorial claim, an inevitable invasion during Yao Weitian's regency or hostility based solely on ethnicity.
 
-**Ruler and individual inspirations:** Not specified.
+**Italian successor to the south:** A related civilization and direct neighbor whose Roman-style imperial legacy remains prestigious despite decline. Their common inheritance does not establish a shared modern crown, an automatic alliance or Greek ownership of the south.
 
-**Explicit exclusions / do-not-infer:** None specified.
+**Wider Indian-related world:** The user links these northern classical civilizations to the wider Indian-inspired peoples of the offshore **Persian–Sinhala–Malay island (01B)** and the southern **French–Russian–Bengali (07A)** and **French–Indian–Samoan (07B)** kingdoms. This establishes a broad ancestral and civilizational connection, not a precise family tree or proof that the ancient empire ruled all those territories. Existing migration details remain qualified where their exact routes and parent populations are undecided.
 
-**User's description:** Not yet provided.
+#### Interpretive direction — assistant analysis, not additional events
+
+Its distinctive present character is a **living classical culture inside a modern sultanate**. Scholarship, public argument, art or legal thought could express the Greek influence, alongside Punjabi/Indian everyday culture and Bruneian/Indonesian court forms. Particular academies, religious institutions, architectural designs and political mechanisms await later decisions. Neither an ancient republic nor Greek religious practice is imported automatically.
+
+**Still open:** Proper country name; monarch and dynasty; ancient imperial chronology; exact ethnic/linguistic relationships; specific art, dress, food and religion; economy and military organization; concrete northern disputes; and the modern relationship with the southern Roman successor.
+
 
 ## 05. The Kelabit Confederacy
 
