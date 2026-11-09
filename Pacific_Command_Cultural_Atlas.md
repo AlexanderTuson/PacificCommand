@@ -788,9 +788,9 @@ Whether "Battalia Sands" names Kelabit B or a separate ancestral homeland; true 
 
 ## 06. The Kingdom of Benguet
 
-### 06A — Varamoa — The Khmer–Portuguese–Malagasy Great Kingdom (formerly The Terrace-and-Flood Kingdom)
+### 06A — Varmeya — The Khmer–Portuguese–Malagasy Great Kingdom (formerly The Terrace-and-Flood Kingdom)
 
-**Country name — selected by the user:** **Varamoa**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
+**Country name — selected by the user:** **Varmeya**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Central-eastern, LOWER mainland (under the upper-right continent): large middle territory labeled 'Malagasy / Khmer'; southeast of 'Ainu / Tonga', west of 'Srivijaya / Micronesian', north of 'Ternate / Thai'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
