@@ -98,11 +98,17 @@
 - **Asymmetric prestige:** The older continental kingdom remains important and culturally prestigious, but politically and administratively less adaptable; its island rival is in a rapid Meiji-like modernization period. The **older China versus modernizing Japan** comparison is an analogy for the relationship, while Egypt and the Ottoman Empire are additional analogies for a declining ancient center—not a literal imported historical sequence.
 - **Upland/lowland distinction:** The Tibetan–Ethiopian and Timurid–Armenian neighbors are mountainous kingdoms, in contrast to the productive lowlands. The user imagines them as historically less developed as centralized great states, with their modern significance changing; their internal cultures, exact institutions and military abilities are **not** thereby decided.
 
+## Approved common country names
+
+All **39 common country names** are now selected by the user. See [Country Name Register](COUNTRY_NAMES.md) for the complete mapping to stable realm IDs and former cultural labels. These selections supersede earlier wording that a country's name is unchosen or provisional. Individual rulers, dynasty names, demonyms, pronunciations and detailed formal styles remain open unless separately established. Existing code/persona identifiers remain unchanged.
+
 ## Realm profiles
 
 ## 01. The Malay Sultanate
 
-### 01A — Italian–Gujarati–Malay Classical Successor Sultanate (formerly The Contract Empire)
+### 01A — Suravena — Italian–Gujarati–Malay Classical Successor Sultanate (formerly The Contract Empire)
+
+**Country name — selected by the user:** **Suravena**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Sultanate governance and court identity — user clarification:** This state is a **hereditary sultanate**, governed through a **sultanic court, royal household, ministers/viziers and associated officials**, within the region's **Indonesian Muslim / Malay–Bruneian–Acehnese court tradition**. The sovereign is a **sultan or sultanah**, with regency where established. Formal audiences, dynastic patronage, court etiquette and the relationship between the sovereign and senior officeholders should express that sultanate identity. Other cultural references shape a distinctive local version of this court; they do not replace it with a European royal court, Norse kingship or a separate warlord regime. Exact institutions may differ among the nine, and unchosen ruler identities remain open.
 
@@ -137,7 +143,9 @@ Its most useful dramatic foundation is **a sophisticated state that remembers ho
 **Still open:** Proper country name; current ruler; dynasty; succession and governing institutions; specifics of imperial history and decline; architecture, religion and everyday culture; economic and military capacity; and present diplomacy with the Greek successor and the southern descendant powers.
 
 
-### 01B — Persian–Sinhala Island Sultanate (formerly The Astronomers' Court)
+### 01B — Naviraya — Persian–Sinhala Island Sultanate (formerly The Astronomers' Court)
+
+**Country name — selected by the user:** **Naviraya**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** The **Persian / Sinhala / Malay island off the northwestern continent**. The user describes it as the island south of the central mainland sultanate; use the original drawing for exact position, shoreline and sea distances. It has a highly strategic maritime location, but no particular channel or monopoly is specified. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -175,7 +183,9 @@ Its most useful dramatic foundation is **a sophisticated state that remembers ho
 
 **Still open:** Proper country name; ruler and dynasty; precise arrival/transfer of authority; pre-arrival monarchy; institutions; economic and military detail; exact straits and bases; current territorial or dynastic claims; and specific episodes in the eighty-year confrontation.
 
-### 01C — Finnish–Moroccan Twin-River Sultanate (formerly The Mint-Tea Sultanate)
+### 01C — Mazheran — Finnish–Moroccan Twin-River Sultanate (formerly The Mint-Tea Sultanate)
+
+**Country name — selected by the user:** **Mazheran**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** The **large central mainland territory** on the northwestern continent, identified earlier as **Finland / Moroccan**, now developed as a vast desert-and-river sultanate. Two enormous rivers empty into a bay; exact headwaters, channels and river mouths must be traced on the original drawing. Original borders remain authoritative. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -226,7 +236,9 @@ Its most useful dramatic foundation is **a sophisticated state that remembers ho
 
 ## 02. Tayabas
 
-### 02A — Tayabas A (formerly The Fiddle-and-Drum Commonwealth)
+### 02A — Banilao — Tayabas A (formerly The Fiddle-and-Drum Commonwealth)
+
+**Country name — selected by the user:** **Banilao**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Upper-right continental complex, southwest/southern edge: clearly written 'Hungary / Yoruba'; west of 'Sundan / Chamorro' and south of 'Tibet / Ethiopia'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -255,7 +267,9 @@ Its most useful dramatic foundation is **a sophisticated state that remembers ho
 
 **User description:** “I'm imagining it like the German Empire before globalization, one foot in the modern era but they still have a landed aristocracy nobles etc. I like the name Lorenzo Magdangal. I think the title should be Kaiser.”
 
-### 02B — Korean–Scottish Highland Crown (formerly The Clan Federation)
+### 02B — Dunseol — Korean–Scottish Highland Crown (formerly The Clan Federation)
+
+**Country name — selected by the user:** **Dunseol**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Eastern side of the northeastern continent, below **Manchu–Bone (06C)** and east of **Brazilian–Mongolian (02C)**. Reference sources: **Filipino / Korean / Scottish**. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -274,7 +288,9 @@ Its most useful dramatic foundation is **a sophisticated state that remembers ho
 **Relations:** Manchu–Bone is a powerful northern neighbor with whom trade and security rivalry coexist. Brazilian–Mongolian markets and transport links matter to its west. Uyghur-associated and other northern highland societies share translated literature, frontier family links and military customs without constituting one ethnic nation. Cooperation is possible without an automatic permanent alliance.
 
 
-### 02C — Brazilian–Mongolian Frontier Crown (formerly The Frontier Captaincy)
+### 02C — Oravento — Brazilian–Mongolian Frontier Crown (formerly The Frontier Captaincy)
+
+**Country name — selected by the user:** **Oravento**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Northeastern continent, below Timurid–Armenian country and between Tibetan–Ethiopian and Korean–Scottish regions, bordering the **northern strait opposite the Viet–Mexican peninsula**. References: **Filipino / Brazilian / Mongolian**.
 
@@ -295,7 +311,9 @@ Its most useful dramatic foundation is **a sophisticated state that remembers ho
 
 ## 03. The Principality of Calayan
 
-### 03A — Calayan A: The Shadow Shogunate
+### 03A — Seyakara — Calayan A: The Shadow Shogunate
+
+**Country name — selected by the user:** **Seyakara**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Upper-right world quadrant, western offshore island/peninsula chain just west of 'Germany / Egypt': label 'Japan / Ottoman'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -321,7 +339,9 @@ Its most useful dramatic foundation is **a sophisticated state that remembers ho
 
 **Explicit exclusions / do-not-infer:** No automatic import of real-world Japanese, Ottoman, Javanese, or Bruneian events or ethnic tensions; do not treat the dynasty as politically foreign after seven centuries or infer that phenotype determines culture. Do not depict Akihiro as naive or foolish simply because he is young.
 
-### 03B — Tibetan–Ethiopian Highland River Crown (formerly The Temple-Mountain Court)
+### 03B — Doramet — Tibetan–Ethiopian Highland River Crown (formerly The Temple-Mountain Court)
+
+**Country name — selected by the user:** **Doramet**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Northeastern continent, below German–Egyptian and Timurid–Armenian country and above Hungarian–Yoruba. References: **Javanese / Tibetan / Ethiopian**.
 
@@ -342,7 +362,9 @@ Its most useful dramatic foundation is **a sophisticated state that remembers ho
 **Relations:** The great river links **Sudanese–Chamorro upstream, this realm's valleys and the German–Egyptian downstream heartland**. Water, transport and engineering agreements create interdependence without granting any crown ownership of the entire basin. Timurid–Armenian routes make it a cultural and commercial bridge. Its political tension lies between provincial autonomy and the shared works that make the state function.
 
 
-### 03C — German–Egyptian–Javanese Realm (formerly The Staff-College Principality)
+### 03C — Merekhet — German–Egyptian–Javanese Realm (formerly The Staff-College Principality)
+
+**Country name — selected by the user:** **Merekhet**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Upper-right continent, western/northwestern edge of the mainland: 'Germany / Egypt', east of the 'Japan / Ottoman' islands and northwest of 'Tibet / Ethiopia'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -410,7 +432,9 @@ There is an important difference between **declining relative power** and **outr
 
 ## 04. Greater Marudu
 
-### 04A — Mandinka–Icelandic Northern Sultanate (formerly The Ancestor Claim)
+### 04A — Sambrek — Mandinka–Icelandic Northern Sultanate (formerly The Ancestor Claim)
+
+**Country name — selected by the user:** **Sambrek**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Sultanate governance and court identity — user clarification:** This state is a **hereditary sultanate**, governed through a **sultanic court, royal household, ministers/viziers and associated officials**, within the region's **Indonesian Muslim / Malay–Bruneian–Acehnese court tradition**. The sovereign is a **sultan or sultanah**, with regency where established. Formal audiences, dynastic patronage, court etiquette and the relationship between the sovereign and senior officeholders should express that sultanate identity. Other cultural references shape a distinctive local version of this court; they do not replace it with a European royal court, Norse kingship or a separate warlord regime. Exact institutions may differ among the nine, and unchosen ruler identities remain open.
 
@@ -443,7 +467,9 @@ A **hereditary sultanate**, with exact ministries, councils, succession arrangem
 **Still open:** Proper name; ruler and dynasty; exact northern colonies; prehistoric ancestry and hair/eye trait distribution; detailed economy and institutions; scale of modern naval forces; architecture beyond the specified turf barns; and the history and settlement of island disputes.
 
 
-### 04B — Northern Chinese–Bruneian Sultanate (Greater Marudu B; formerly The Gold-Stool Court)
+### 04B — Zhaoren — Northern Chinese–Bruneian Sultanate (Greater Marudu B; formerly The Gold-Stool Court)
+
+**Country name — selected by the user:** **Zhaoren**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Sultanate governance and court identity — user clarification:** This state is a **hereditary sultanate**, governed through a **sultanic court, royal household, ministers/viziers and associated officials**, within the region's **Indonesian Muslim / Malay–Bruneian–Acehnese court tradition**. The sovereign is a **sultan or sultanah**, with regency where established. Formal audiences, dynastic patronage, court etiquette and the relationship between the sovereign and senior officeholders should express that sultanate identity. Other cultural references shape a distinctive local version of this court; they do not replace it with a European royal court, Norse kingship or a separate warlord regime. Exact institutions may differ among the nine, and unchosen ruler identities remain open.
 
@@ -503,7 +529,9 @@ A **nineteen-year-old dowager regent with limited personal respect** sits at the
 **Decisions still open:** National and dynasty names; infant sultan's name; late husband's biography and death; detailed institutions and faction leaders; concrete methods of Weitian's consolidation; exact Ashanti traditions; religion and language; economic structure; precise migration route; desert ownership; mapped mountains and approaches; foreign adversaries; and any eventual change from regency to personal sovereignty.
 
 
-### 04C — Greek–Punjabi–Bruneian Classical Sultanate (formerly The Orators' Court)
+### 04C — Neravon — Greek–Punjabi–Bruneian Classical Sultanate (formerly The Orators' Court)
+
+**Country name — selected by the user:** **Neravon**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Sultanate governance and court identity — user clarification:** This state is a **hereditary sultanate**, governed through a **sultanic court, royal household, ministers/viziers and associated officials**, within the region's **Indonesian Muslim / Malay–Bruneian–Acehnese court tradition**. The sovereign is a **sultan or sultanah**, with regency where established. Formal audiences, dynastic patronage, court etiquette and the relationship between the sovereign and senior officeholders should express that sultanate identity. Other cultural references shape a distinctive local version of this court; they do not replace it with a European royal court, Norse kingship or a separate warlord regime. Exact institutions may differ among the nine, and unchosen ruler identities remain open.
 
@@ -538,7 +566,9 @@ Its distinctive present character is a **living classical culture inside a moder
 
 ## 05. The Kelabit Confederacy
 
-### 05A — Ainu-Ancestry Māori–Ryukyuan–Basque Maritime Crossroads Kingdom (formerly The Longhouse Canoes)
+### 05A — Orunaka — Ainu-Ancestry Māori–Ryukyuan–Basque Maritime Crossroads Kingdom (formerly The Longhouse Canoes)
+
+**Country name — selected by the user:** **Orunaka**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Southwest quadrant, offshore island group to the EAST of the Natalia/India-Samoa/southern-continent landmass: hand label 'Ryukyu / Basque'. This is the Māori–Ryukyuan–Basque kingdom in the roster, despite its separately established Ainu ancestry. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -608,7 +638,9 @@ Proper kingdom/dynasty/ruler; exact location and structure of central maritime c
 
 **Core characterization:** A **relatively small-population, centrally placed maritime crossroads kingdom** whose people are **ethnically Ainu-inspired**, closely linked to the ancient **Ainu–Tongan wayfinding homeland**, with unusually strong continuity between ancestral navigation and their **living sea-oriented culture**. Its **Māori tradition is especially evident in moko-inspired facial tattoos among respected elders**, while **Ryukyuan** culture contributes a distinctive island/court layer and **Basque** references may shape public festivals and maritime institutions. Despite having limited demographic mass, the **hereditary monarchy invests in an accomplished navy and an unusually influential Royal Admiralty dominated by ancient naval aristocratic houses**, whose leader holds disproportionate sway on the sovereign's council while remaining subordinate to the crown. The realm can exercise far-reaching influence through **reliable harbors, navigation knowledge, naval readiness and its connective geography**, without being the world's biggest empire.
 
-### 05B — Māori–Inuit–Tuareg Desert-to-Polar Kingdom (formerly The Dreaming Confederacy)
+### 05B — Tamaruq — Māori–Inuit–Tuareg Desert-to-Polar Kingdom (formerly The Dreaming Confederacy)
+
+**Country name — selected by the user:** **Tamaruq**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Southwest continent, immense SOUTHERN territory marked 'Tuareg / Inuit', below 'Nepal / Cossack' and the separate 'Bedouin' label; includes the far-southern coastline. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -667,7 +699,9 @@ Country and dynasty names; ruling monarch; chronology and means of clan unificat
 
 **Core characterization:** **The greatest realm by land area but sparsely inhabited**, a desert-to-polar kingdom in the **south of Natalia's continent**, with **one integrated Māori–Inuit–Tuareg-inspired population**, all three influences important in both desert and cold regions despite climate-specific differences. The clans **unified themselves beneath one dominant hereditary chiefly dynasty**. There are **some significant cities and a functioning modern military**, but it has less infrastructure and economic development than densely populated great powers. Historical sovereignty was protected partly because outsiders found such huge difficult territory unrewarding to govern. A **recent oil discovery near the polar coast** is the favored possible catalyst for a radical transformation of the country's international significance; **a newly drilled onshore coastal oil deposit is the most technically plausible starting scenario**.
 
-### 05C — Māori–Nepali–Cossack Highland Warrior Kingdom (formerly The Contract League)
+### 05C — Koralen — Māori–Nepali–Cossack Highland Warrior Kingdom (formerly The Contract League)
+
+**Country name — selected by the user:** **Koralen**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Southwest continent, WESTERN/SOUTHWESTERN mountain-and-steppe territory labeled 'Nepal / Cossack'; directly south of Natalia's land and west/northwest of the southern 'Tuareg / Inuit' territory. The hand-drawn mountains cluster along its eastern and northeastern margins. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -711,7 +745,9 @@ Whether "Battalia Sands" names Kelabit B or a separate ancestral homeland; true 
 
 ## 06. The Kingdom of Benguet
 
-### 06A — The Khmer–Portuguese–Malagasy Great Kingdom (formerly The Terrace-and-Flood Kingdom)
+### 06A — Varamoa — The Khmer–Portuguese–Malagasy Great Kingdom (formerly The Terrace-and-Flood Kingdom)
+
+**Country name — selected by the user:** **Varamoa**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Central-eastern, LOWER mainland (under the upper-right continent): large middle territory labeled 'Malagasy / Khmer'; southeast of 'Ainu / Tonga', west of 'Srivijaya / Micronesian', north of 'Ternate / Thai'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -764,7 +800,9 @@ Final realm name; exact dynastic history; capital; shape and political division 
 
 **Core characterization:** An **ancient, predominantly Khmer, equatorial agricultural and architectural great kingdom**, immensely wealthy in water-engineered farmland and monumental blue-and-white Khmer/Portuguese temple-palaces. **Continentally dominant, militarily formidable, culturally prestigious, but not the main holder of overseas islands.** Its new queen, **21-year-old Isabela Varman**, is kind and capable yet politically inexperienced after inheriting from her father as his only child.
 
-### 06B — Portuguese–Levantine–Hawaiian Ocean Crown (formerly The Relic Kingdom)
+### 06B — Levanua — Portuguese–Levantine–Hawaiian Ocean Crown (formerly The Relic Kingdom)
+
+**Country name — selected by the user:** **Levanua**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Far-west island group off the northwestern continent, labeled **Hawaii / Levantine**. This is the Portuguese–Levantine–Hawaiian realm, not automatically a separate previously mentioned Hawaiian ancestral homeland.
 
@@ -785,7 +823,9 @@ Final realm name; exact dynastic history; capital; shape and political division 
 **Relationships:** It trades with the northwestern sultanates, both Persian-associated successors and more distant Pacific-related societies. It seeks room to maneuver rather than permanent alignment in the mainland–Sinhala confrontation. Actual islands, channels and treaties remain to be specified on the canonical map.
 
 
-### 06C — Manchu–Bone Great Maritime Crown (formerly The Banner Kingdom)
+### 06C — Nurakai — Manchu–Bone Great Maritime Crown (formerly The Banner Kingdom)
+
+**Country name — selected by the user:** **Nurakai**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Northeastern continent's large far-northeastern coastal realm, above Korean–Scottish country. References: **Portuguese / Manchu / Bone**.
 
@@ -808,7 +848,9 @@ Final realm name; exact dynastic history; capital; shape and political division 
 
 ## 07. The Abran Empire
 
-### 07A — Natalia Naporov's French–Russian–Bengali Great Empire (formerly The Exile Empire)
+### 07A — Navarisse — Natalia Naporov's French–Russian–Bengali Great Empire (formerly The Exile Empire)
+
+**Country name — selected by the user:** **Navarisse**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Southwest continent, NORTHERN-WESTERN region marked 'Russia / France / Bengal', immediately west of 'India / Samoa' and north of the mountain belt and the narrow 'Maguindanao' label. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -874,7 +916,9 @@ How did Natalia come to the throne and how securely does she sit on it? What are
 
 **Core characterization:** One of the **world's largest, richest, most modern and militarily formidable monarchies**, with a predominantly Bengali-inspired population, French–Russian court traditions and older Cossack-inspired southern plains populations. Its **foundation is strong**; its true challenge is managing **the immense social and political complexity** of a country whose aristocrats, merchants and commoners have competing interests. **National cohesion could make it a superpower**, while unmanaged divisions could squander or fracture its potential—but neither outcome is inevitable. **Empress Natalia Naporov** is genuinely Catherine-the-Great-like in **statecraft and power**, yet **deeply sheltered by one of history's most lavish dynastic courts**, with limited insight into ordinary people's lives. Keeping the empire unified is a great task even for an exceptional ruler. Her exact accession remains unsettled.
 
-### 07B — French–Indian–Samoan Maritime Great Kingdom (formerly The Tea-and-Tattoo Court)
+### 07B — Indravai — French–Indian–Samoan Maritime Great Kingdom (formerly The Tea-and-Tattoo Court)
+
+**Country name — selected by the user:** **Indravai**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Southwest continent, NORTHERN-EASTERN region marked 'India / Samoa', directly east of Natalia's country, north of the narrow 'Maguindanao' label, and on the east-facing ocean coast. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -903,7 +947,9 @@ The exact Indian–Samoan cultural balance; detailed history and relations betwe
 
 **Core characterization:** A **wealthy, powerful and culturally sophisticated French–Indian–Samoan hereditary monarchy** beside Natalia Naporov's continental demographic giant, on the **ocean-facing eastern part of the northern southern-continent coast**. **Ancient Polynesian/Samoan-like settlers** probably landed here first and intermingled with **later Indian-inspired migration**, with Indian influence prominent in modern culture and Samoan/Polynesian practices enduring strongly. **Siva Afi / fire-knife dancing** is a favored distinguishing cultural tradition. A **major power in its own right, not Natalia's vassal**, it is reminiscent of **Spain beside France** in continental importance, without inheriting Spanish colonial history.
 
-### 07C — Bedouin–Maguindanao Kingdom: The Crown of Wells and Harbors (French institutional inspiration; formerly The Duelling Empire)
+### 07C — Walim — Bedouin–Maguindanao Kingdom: The Crown of Wells and Harbors (French institutional inspiration; formerly The Duelling Empire)
+
+**Country name — selected by the user:** **Walim**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Status and provenance:** **Abran C**, a single **connected coastal peninsular hereditary kingdom** in the southwest continent. Original three cultural inspirations: **French / Bedouin / Maguindanao**. The user has now firmly established **two genuinely distinct but historically connected principal ethnic populations**—**a forest/woodland Maguindanao-inspired people** and **a drylands/desert Bedouin-inspired people**—both beneath **one powerful king paramount**. The user explicitly delegated freedom to develop this nation's history in detail. The **Pact of Wells and Harbors**, historical sequence, institutions, economical specializations, state ceremonies and named events below are **assistant-authored worldbuilding additions under that delegation**, preserved as a coherent working history until the user revises them. The user's own foundational decisions are distinguished from these inventions.
 
@@ -1006,7 +1052,9 @@ The Maguindanao inspiration can borrow the **economics of riverine port societie
 
 ## 08. The Banyumas Republic
 
-### 08A — Srivijaya–Micronesian Mercantile Kingdom (formerly The Guild-and-Stone Republic)
+### 08A — Talumara — Srivijaya–Micronesian Mercantile Kingdom (formerly The Guild-and-Stone Republic)
+
+**Country name — selected by the user:** **Talumara**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Central-eastern LOWER continent: coastal territory 'Srivijaya / Micronesian' east of 'Malagasy / Khmer', west of 'Cham / Melanesian', north of 'Ternate / Thai'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -1086,7 +1134,9 @@ Final country name, reigning king and dynasty; precise succession and origins of
 
 **Core characterization:** A **Srivijaya-majority, Micronesian-ancestry, unusually Dutch-influenced hereditary kingdom governed by a powerful centralized king**, on flat tropical coasts with remarkable bays and western highlands. Successive monarchs have enriched the treasury through **aggressive crown-directed mercantilism and a powerful royally chartered, paramilitary-capable overseas trading company** which operates **as an arm of the crown rather than an independent sovereign power**. Demographic growth, land reclamation, practical hydraulic engineering, windmills and expanding agriculture combine with international trade, southern ocean waystations and a **growing royal navy**. Rising but not yet dominant, it balances **Cham sea-lane tolls and restrictions** with the **Khmer great kingdom's border pressure**.
 
-### 08B — Ainu–Tongan Ancestral Homeland (formerly The Elders' Assembly)
+### 08B — Aruhanga — Ainu–Tongan Ancestral Homeland (formerly The Elders' Assembly)
+
+**Country name — selected by the user:** **Aruhanga**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Central-eastern LOWER continent, northwest: compact 'Ainu / Tonga' territory, west/northwest of 'Malagasy / Khmer'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -1146,7 +1196,9 @@ National name; state name versus ancestral homeland name; **name and lineage of 
 
 **Core characterization:** A relatively modest but ancient **Ainu-ancestry, Ainu-and-Tongan-culture, tropical wayfinders' homeland**, **ruled by a hereditary dynasty of chiefs**, centrally situated and historically crucial as the **source of Japanese- and Ryukyuan-associated maritime diasporas**, without itself being a major industrial or military hegemon. **The wayfinding tradition belongs to the people; chiefly lineage anchors the monarchy.**
 
-### 08C — Cham–Melanesian Strait Kingdom (formerly The Highland Republic)
+### 08C — Chavaran — Cham–Melanesian Strait Kingdom (formerly The Highland Republic)
+
+**Country name — selected by the user:** **Chavaran**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Central-eastern LOWER continent, far EAST coast/tip: 'Cham / Melanesian' territory east of 'Srivijaya / Micronesian', directly across water from the south-projecting Viet/Mexican peninsula of the upper-right continent. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -1217,7 +1269,9 @@ Proper realm name; title and ruling house; balance between coastal and inland el
 
 ## 09. The Kelantan Sultanate
 
-### 09A — Zulu–Swiss Highland Sultanate (formerly The Chiefs' Sultanate)
+### 09A — Ndalek — Zulu–Swiss Highland Sultanate (formerly The Chiefs' Sultanate)
+
+**Country name — selected by the user:** **Ndalek**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Sultanate governance and court identity — user clarification:** This state is a **hereditary sultanate**, governed through a **sultanic court, royal household, ministers/viziers and associated officials**, within the region's **Indonesian Muslim / Malay–Bruneian–Acehnese court tradition**. The sovereign is a **sultan or sultanah**, with regency where established. Formal audiences, dynastic patronage, court etiquette and the relationship between the sovereign and senior officeholders should express that sultanate identity. Other cultural references shape a distinctive local version of this court; they do not replace it with a European royal court, Norse kingship or a separate warlord regime. Exact institutions may differ among the nine, and unchosen ruler identities remain open.
 
@@ -1256,7 +1310,9 @@ As the world's only landlocked sovereign power, it has no sovereign coastline or
 **Still open:** Proper name; ruler and dynasty; administrative and aristocratic institutions; economic base; transit arrangements; specific border wars; exact Persian/Nordic counterparts; and the military's relationship to civilian government.
 
 
-### 09B — Norwegian–Maldivian Forest-and-Fjord Sultanate (formerly The Wayfinder Sultanate)
+### 09B — Malvik — Norwegian–Maldivian Forest-and-Fjord Sultanate (formerly The Wayfinder Sultanate)
+
+**Country name — selected by the user:** **Malvik**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Sultanate governance and court identity — user clarification:** This state is a **hereditary sultanate**, governed through a **sultanic court, royal household, ministers/viziers and associated officials**, within the region's **Indonesian Muslim / Malay–Bruneian–Acehnese court tradition**. The sovereign is a **sultan or sultanah**, with regency where established. Formal audiences, dynastic patronage, court etiquette and the relationship between the sovereign and senior officeholders should express that sultanate identity. Other cultural references shape a distinctive local version of this court; they do not replace it with a European royal court, Norse kingship or a separate warlord regime. Exact institutions may differ among the nine, and unchosen ruler identities remain open.
 
@@ -1295,7 +1351,9 @@ As the world's only landlocked sovereign power, it has no sovereign coastline or
 **Still open:** Proper name; ruler and dynasty; precise Maldivian cultural contribution; ancestry and migrations; economic structure; north–south political integration; detailed naval history; southern strait geography; and whether treehouse communities are adopted.
 
 
-### 09C — Omani–Danish Strait Sultanate (formerly The Sea-Law Sultanate)
+### 09C — Omarvik — Omani–Danish Strait Sultanate (formerly The Sea-Law Sultanate)
+
+**Country name — selected by the user:** **Omarvik**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Sultanate governance and court identity — user clarification:** This state is a **hereditary sultanate**, governed through a **sultanic court, royal household, ministers/viziers and associated officials**, within the region's **Indonesian Muslim / Malay–Bruneian–Acehnese court tradition**. The sovereign is a **sultan or sultanah**, with regency where established. Formal audiences, dynastic patronage, court etiquette and the relationship between the sovereign and senior officeholders should express that sultanate identity. Other cultural references shape a distinctive local version of this court; they do not replace it with a European royal court, Norse kingship or a separate warlord regime. Exact institutions may differ among the nine, and unchosen ruler identities remain open.
 
@@ -1334,7 +1392,9 @@ A **hereditary sultanate** with a substantial maritime capability, coastal defen
 
 ## 10. Ponorogo City
 
-### 10A — Uyghur–Irish Northern Highland Crown (formerly The Caravan Court)
+### 10A — Taluyr — Uyghur–Irish Northern Highland Crown (formerly The Caravan Court)
+
+**Country name — selected by the user:** **Taluyr**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** The slender far-northern crest of the northeastern continent, north/east of Timurid–Armenian country and west of Manchu–Bone. References: **Balinese / Uyghur / Irish**.
 
@@ -1355,7 +1415,9 @@ A **hereditary sultanate** with a substantial maritime capability, coastal defen
 **Relations:** Manchu–Bone is a major neighbor and market; Timurid–Armenian country is an important connecting power with a distinct ancestry. Korean–Scottish and other northern societies share literary and martial exchanges. The crown guards its bargaining position among larger partners without a predetermined alliance or permanent neutral status.
 
 
-### 10B — Timurid–Armenian Crossroads Crown (formerly The Illuminators' Court)
+### 10B — Samarvan — Timurid–Armenian Crossroads Crown (formerly The Illuminators' Court)
+
+**Country name — selected by the user:** **Samarvan**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Northeastern continent's long north-central territory, between German–Egyptian and Uyghur–Irish regions, north of Tibetan–Ethiopian and Brazilian–Mongolian country. References: **Balinese / Timurid / Armenian**.
 
@@ -1376,7 +1438,9 @@ A **hereditary sultanate** with a substantial maritime capability, coastal defen
 **Relations and tension:** It connects German–Egyptian/Tibetan–Ethiopian river politics with Uyghur–Irish, Manchu-associated and Brazilian–Mongolian networks. Its royal court resists becoming merely a corridor through which others extract wealth. The tension between restoring an imperial sphere and earning influence through stable commerce remains a national political debate, not an individual ruler's assigned ambition.
 
 
-### 10C — Vietnamese–Mexican Jungle Kingdom (formerly The Mandarin Court)
+### 10C — Yaxara — Vietnamese–Mexican Jungle Kingdom (formerly The Mandarin Court)
+
+**Country name — selected by the user:** **Yaxara**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Upper-right continent's SOUTH-PROJECTING PENINSULA immediately above the 'Cham / Melanesian' strait; tiny faint label 'Mex / Viet' (read as Mexican/Vietnamese). NOT on the bottom-right island cluster. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -1435,11 +1499,13 @@ Final kingdom name, royal house and person; exact Vietnamese/Maya/Balinese cultu
 
 **Shared regional history — assistant design:** Ancient coastal and inland societies developed related but distinct peoples before the modern crowns. Around **six centuries before the opening**, several royal houses created the **Compact of Three Seals**: mutual recognition of inheritance and reciprocal access for merchants. It was a limited diplomatic settlement, never a unified empire. Later wars repeatedly breached it, but each kingdom still invokes its original seal to defend its own version of legitimate regional order. They share kinship, commercial and literary connections without forming one ethnicity or a permanent alliance.
 
-### 11A — Kingdom of Kisiwa (Spanish–Swahili; formerly The Convoy League)
+### 11A — Savarene — Kingdom (Spanish–Swahili; formerly The Convoy League)
+
+**Country name — selected by the user:** **Savarene**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Far SOUTHEAST island cluster, southwestern/southern part of the eastern large island/continent, labeled **Spain / Swahili**. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
-**Identity and atmosphere:** **Kisiwa** is a working country name. A populous **African, predominantly Swahili-inspired society**, with Spanish influence in royal ceremony, civic institutions, architectural composition and public performance. Its character is **ocean-facing royal cities, crowded markets, grand civic squares, shipyards and a proud, argumentative public life**. No Spanish settler caste or imported colonial conquest explains these cultural references. The monarchy is the largest aggregate economic and military power of these three, but its neighbors are consequential states.
+**Identity and atmosphere:** **Savarene** is the user-selected country name. A populous **African, predominantly Swahili-inspired society**, with Spanish influence in royal ceremony, civic institutions, architectural composition and public performance. Its character is **ocean-facing royal cities, crowded markets, grand civic squares, shipyards and a proud, argumentative public life**. No Spanish settler caste or imported colonial conquest explains these cultural references. The monarchy is the largest aggregate economic and military power of these three, but its neighbors are consequential states.
 
 **Culture — assistant design:** Coastal towns have masonry courtyard houses, carved doors, shaded galleries and painted plaster. Royal squares and arcaded administrative buildings introduce Spanish-inspired proportions within this local architectural tradition; materials vary with climate. Public dress combines long tailored tunics, wrapped cloth, embroidered jackets and substantial outer garments for the cold south. Swahili-inspired poetic contests and sung histories coexist with guitar-like string ensembles and formal court dances. Family houses sponsor libraries, burial grounds, charitable kitchens and civic festivals. Ocean fish, grain dishes, beans, spiced stews and preserved foods give city cuisine substance; no particular tropical crop is guaranteed.
 
@@ -1447,7 +1513,7 @@ Final kingdom name, royal house and person; exact Vietnamese/Maya/Balinese cultu
 
 **History — assistant design:**
 - **About 500 years ago — the Harbor Inheritance:** A royal marriage joined the strongest farming crown to a dynasty with extensive coastal rights. The crown retained municipal charters in exchange for customs revenues and royal naval service. This created a durable crown whose wealth rested on farms and cities together.
-- **About 320 years ago — the disputed succession:** Two royal cousins sought the crown. Burmese rulers backed one claimant with money, ships and diplomatic recognition. The other prevailed with provincial and city support. Burma did not create Kisiwa's monarchy, but its intervention made foreign influence in royal succession an enduring national grievance.
+- **About 320 years ago — the disputed succession:** Two royal cousins sought the crown. Burmese rulers backed one claimant with money, ships and diplomatic recognition. The other prevailed with provincial and city support. Burma did not create Savarene's monarchy, but its intervention made foreign influence in royal succession an enduring national grievance.
 - **The following two centuries — the Western Sea Wars:** Several separate wars with Burma concerned naval access, rival commercial partners and influence over nearby islands. Both crowns won campaigns and suffered expensive reversals. Neither permanently subdued the other. Exact overseas holdings await map design; this history creates no newly drawn colony.
 - **About 90 years ago — the Bread and Charter Settlement:** Harvest failures, war taxation and a blockade provoked city strikes and provincial tax resistance. The crown survived by accepting regular provincial tax grants and public accounting of extraordinary war expenditure. The resulting **Assembly of Estates and Cities** constrains the purse while the monarch retains executive authority.
 - **About 35 years ago — the Arsenal Settlement:** The monarchy expanded shipbuilding, rail workshops and technical education, financing them through negotiated city and estate contributions. This produced a modern state with persistent disputes over who pays for royal ambition.
@@ -1456,40 +1522,44 @@ Final kingdom name, royal house and person; exact Vietnamese/Maya/Balinese cultu
 
 **Economy and military:** Broad agriculture, fisheries, manufacturing, major port commerce and heavy shipbuilding support a large population and sustained armed forces. The crown has a balanced army and navy, with sufficient industry to replace losses over time. Its fleet can contest its own region and undertake foreign deployments; it cannot assume global sea control. Food costs, provincial taxation and imported industrial inputs limit endurance.
 
-**Relationships:** Burma is the great historical maritime rival: the **Britain–France dynamic** describes recurring strategic competition, mutual cultural awareness and occasional cooperation, not French ethnicity or institutions. Kisiwa and Sereh compete over prestige and regional leadership; Kisiwa and Marazi dispute industrial contracts and old claims to royal precedence. Kisiwa recognizes both neighboring crowns as sovereign.
+**Relationships:** Burma is the great historical maritime rival: the **Britain–France dynamic** describes recurring strategic competition, mutual cultural awareness and occasional cooperation, not French ethnicity or institutions. Savarene and Daromir compete over prestige and regional leadership; Savarene and Suralem dispute industrial contracts and old claims to royal precedence. Savarene recognizes both neighboring crowns as sovereign.
 
-### 11B — Kingdom of Sereh (Somali–Polish; formerly The Clan Diet)
+### 11B — Daromir — Kingdom (Somali–Polish; formerly The Clan Diet)
+
+**Country name — selected by the user:** **Daromir**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Far SOUTHEAST island cluster, eastern/northeastern large sector of the eastern island/continent, labeled **Somali / Polish**. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
-**Identity and atmosphere:** **Sereh** is a working name. Its people are **African and predominantly Somali-inspired**, with Polish influence in aristocratic political culture, urban design, military ceremony and literary romanticism. The national image is **a vigorous society of trading towns, substantial provincial estates, public argument and intensely remembered obligations**. Neither pastoralism nor clan identity makes its population uniformly nomadic or its modern state incapable.
+**Identity and atmosphere:** **Daromir** is the user-selected country name. Its people are **African and predominantly Somali-inspired**, with Polish influence in aristocratic political culture, urban design, military ceremony and literary romanticism. The national image is **a vigorous society of trading towns, substantial provincial estates, public argument and intensely remembered obligations**. Neither pastoralism nor clan identity makes its population uniformly nomadic or its modern state incapable.
 
 **Culture — assistant design:** Family genealogies, negotiated compensation and oral poetry remain influential alongside mass literacy, newspapers, universities and commercial law. Poetry is political: election speeches for provincial offices, weddings and royal occasions can all become competitive performances. Layered cloth, embroidered waistcoats and long cold-weather coats appear beside modern working clothes. Buildings range from courtyard townhouses to plastered market halls and steep-roofed civic buildings. Somali-inspired seafaring and household hospitality combine with Polish-inspired literary salons, choral traditions and elaborate noble processions. Fermented dairy, breads, fish, meat and grain dishes connect town and countryside.
 
 **History — assistant design:**
 - **About 450 years ago — the Oath of Nine Houses:** Powerful provincial houses accepted a hereditary royal line after a ruinous sequence of succession feuds. The crown gained a common treasury and foreign policy; the houses retained extensive local authority. Their assembly could confirm an eligible dynastic heir but could not freely elect an unrelated king.
-- **About 240 years ago — the Empty Crown Crisis:** An underage sovereign and feuding regents allowed provincial commanders to withhold troops and taxes during war with Kisiwa. Sereh lost the campaign. The experience generated two competing memories: royalists blame fragmentation; provincial nobles blame ministers who started a war without consent.
+- **About 240 years ago — the Empty Crown Crisis:** An underage sovereign and feuding regents allowed provincial commanders to withhold troops and taxes during war with Savarene. Daromir lost the campaign. The experience generated two competing memories: royalists blame fragmentation; provincial nobles blame ministers who started a war without consent.
 - **About 150 years ago — the Restoration of Service:** A queen negotiated regular army service and national taxation in exchange for enforceable provincial rights. This was a reconstruction of state capacity, not a change from republic to monarchy.
-- **About 70 years ago — the Officers' Petition:** After a costly frontier campaign against Marazi, serving officers and town delegates demanded standardized supply, salaried administration and military promotion beyond the great houses. The crown adopted much of the program. Traditional family networks survived inside a more capable professional state.
+- **About 70 years ago — the Officers' Petition:** After a costly frontier campaign against Suralem, serving officers and town delegates demanded standardized supply, salaried administration and military promotion beyond the great houses. The crown adopted much of the program. Traditional family networks survived inside a more capable professional state.
 - **About 20 years ago — the Settlement of the Registers:** A national census and land-registration campaign improved revenue but exposed unequal ownership, disputed grazing rights and old debts. Its unfinished litigation still shapes domestic politics.
 
 **Government:** The hereditary sovereign rules with a powerful **Council of Houses and Towns**. Succession is hereditary within the royal dynasty, with confirmation procedures intended to resolve disputed eligibility. Legislation and taxation require negotiated support, but the army has a unified royal command. **Current ruler and dynasty remain unchosen.**
 
-**Economy and military:** An extensive agricultural and livestock economy, fisheries, commercial ports, textiles, metalworking and railway industry support substantial cities and a large modern army. The state is especially strong in trained reserves, mobile ground forces and logistical organization. Cavalry traditions persist ceremonially and in suitable terrain, but its army also requires artillery, trucks, rail supply and competent infantry. Its navy is credible and regionally useful, smaller than Kisiwa's. Uneven provincial investment and bargaining over revenue constrain mobilization.
+**Economy and military:** An extensive agricultural and livestock economy, fisheries, commercial ports, textiles, metalworking and railway industry support substantial cities and a large modern army. The state is especially strong in trained reserves, mobile ground forces and logistical organization. Cavalry traditions persist ceremonially and in suitable terrain, but its army also requires artillery, trucks, rail supply and competent infantry. Its navy is credible and regionally useful, smaller than Savarene's. Uneven provincial investment and bargaining over revenue constrain mobilization.
 
-**Relationships:** Sereh has fought Kisiwa over regional leadership and Marazi over border jurisdictions and access, without gaining permanent domination over either. It sometimes trades with Burma to balance Kisiwa, but remembers that accepting foreign assistance can turn commercial partners into political patrons. Its diplomacy is independent rather than membership in a fixed Burmese bloc.
+**Relationships:** Daromir has fought Savarene over regional leadership and Suralem over border jurisdictions and access, without gaining permanent domination over either. It sometimes trades with Burma to balance Savarene, but remembers that accepting foreign assistance can turn commercial partners into political patrons. Its diplomacy is independent rather than membership in a fixed Burmese bloc.
 
-### 11C — Kingdom of Marazi (African-rooted, Andean–Yemeni culture; formerly The Ridge-Drum Highlands)
+### 11C — Suralem — Kingdom (African-rooted, Andean–Yemeni culture; formerly The Ridge-Drum Highlands)
+
+**Country name — selected by the user:** **Suralem**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Far SOUTHEAST island cluster, the comparatively narrow central/southeastern territory between Spain–Swahili and Somali–Polish, labeled **Andean / Yemeni**. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md). Its smaller map footprint does not establish a tiny population or negligible power.
 
-**Identity and atmosphere:** **Marazi** is a working name. Its population descends from **the region's African native peoples**, without an invented separate Andean or Yemeni settler caste. **Andean and Yemeni inspirations shape living culture:** community labor traditions, textiles, terraced cultivation, tower-house towns, water stewardship, civic bargaining and a richly layered court. Its distinctive atmosphere is **dense, vertical towns, intensely cultivated districts and industrial valleys under an old, politically inventive crown**.
+**Identity and atmosphere:** **Suralem** is the user-selected country name. Its population descends from **the region's African native peoples**, without an invented separate Andean or Yemeni settler caste. **Andean and Yemeni inspirations shape living culture:** community labor traditions, textiles, terraced cultivation, tower-house towns, water stewardship, civic bargaining and a richly layered court. Its distinctive atmosphere is **dense, vertical towns, intensely cultivated districts and industrial valleys under an old, politically inventive crown**.
 
 **Terrain and culture — assistant design:** A settled upland belt and productive valleys provide a working explanation for terracing and vertical architecture; precise elevations and river courses await map verification. This is a cold southern highland interpretation, not a tropical desert state. Thick woven garments, patterned shawls, fitted jackets and silverwork complement tall masonry houses with decorated plaster surrounds. Terraces, communal storehouses and neighborhood water associations combine with schools, hospitals, rail engineering and modern municipal administration. Festivals use processional drums and pipe ensembles alongside sung verse and public recitations of local obligations. Terraced grains, hardy root crops, pulses and preserved foods underpin cuisine; exact crop species remain undecided.
 
 **History — assistant design:**
 - **About 550 years ago — the Covenant of Storehouses:** A royal house gained durable recognition by coordinating food reserves and adjudicating water rights among previously independent districts. The sovereign became **Keeper of the Measures**, an office promising fair allocation rather than ownership of all water.
-- **About 300 years ago — the Two Interventions:** Kisiwa and Sereh separately intervened in Marazi's disputed succession, each supporting a royal branch. The wars ended with neither neighbor retaining control. The surviving monarch accepted a **Council of Valleys**, giving districts a binding role in taxation and infrastructure. This was a difficult political settlement, not a miraculous victory by invincible mountain defenders.
+- **About 300 years ago — the Two Interventions:** Savarene and Daromir separately intervened in Suralem's disputed succession, each supporting a royal branch. The wars ended with neither neighbor retaining control. The surviving monarch accepted a **Council of Valleys**, giving districts a binding role in taxation and infrastructure. This was a difficult political settlement, not a miraculous victory by invincible mountain defenders.
 - **About 130 years ago — the Surveyor's Reforms:** Standard measures, paid engineering services and connected roads expanded agricultural output and royal revenue. Communal labor obligations gradually became a mixture of paid public service, taxes and narrowly limited local duties.
 - **About 65 years ago — the Mines Settlement:** Industrial mining and metalworking expanded. The crown protected district water rights and required royalties and local investment, while granting long leases to private firms. The bargain helped finance technical schools and transport but left lasting conflict over pollution and company influence.
 - **About 25 years ago — the Blackwater Inquiry:** A mining accident contaminated a farming district's water supply. A public royal commission exposed both company negligence and official concealment. Compensation and inspection reforms followed. Whether the system now enforces its own laws is an active political issue.
@@ -1498,22 +1568,24 @@ Final kingdom name, royal house and person; exact Vietnamese/Maya/Balinese cultu
 
 **Economy and military:** Dense cultivation, textiles, mining, metallurgy, precision workshops, public engineering and technical exports sustain a substantial population and state. Its power does not rest on a single pass, an unbeatable toll or a miraculous mineral monopoly. It has modern infantry, artillery, fortifications and sophisticated military engineering; it can defend its territory, support allies and supply foreign contracts. It has the smallest navy of the three, sufficient for coastal defense and limited deployments. Imported fuel and some bulk commodities create vulnerabilities without making it helpless.
 
-**Relationships:** Marazi trades and competes with both larger neighbors and remembers their succession interventions. It refuses permanent dependence on either. Arms and engineering contracts with Burma can earn money while alarming Kisiwa; contracts with Kisiwa can alienate Sereh. Its room for maneuver comes from capable institutions, production and diplomacy, not universal affection or automatic neutrality.
+**Relationships:** Suralem trades and competes with both larger neighbors and remembers their succession interventions. It refuses permanent dependence on either. Arms and engineering contracts with Burma can earn money while alarming Savarene; contracts with Savarene can alienate Daromir. Its room for maneuver comes from capable institutions, production and diplomacy, not universal affection or automatic neutrality.
 
 ### The southeastern balance — assistant-authored shared political dynamic
 
-**Three overlapping contests:** Kisiwa seeks maritime security and regional leadership; Sereh wants equal standing and freedom from Kisiwa's predominance; Marazi protects its political autonomy while selling indispensable-but-replaceable industrial expertise. None can cheaply absorb another. Their populations, production, armed forces, foreign partners and resistance to occupation make conquest a serious undertaking.
+**Three overlapping contests:** Savarene seeks maritime security and regional leadership; Daromir wants equal standing and freedom from Savarene's predominance; Suralem protects its political autonomy while selling indispensable-but-replaceable industrial expertise. None can cheaply absorb another. Their populations, production, armed forces, foreign partners and resistance to occupation make conquest a serious undertaking.
 
-**The most recent common war:** About **45 years before the opening**, a Marazi succession dispute drew competing Kisiwa and Sereh interventions. Marazi factions themselves invited help, so this was not simply innocent unity against foreigners. The resulting **Three Crowns War** exhausted the participants without extinguishing any crown. The **Peace of Three Seals** renewed mutual recognition and ended claims to impose a sovereign on a neighbor. Demobilization, compensation disputes and veterans' memories remain politically consequential. Exact territorial adjustments are unassigned.
+**The most recent common war:** About **45 years before the opening**, a Suralem succession dispute drew competing Savarene and Daromir interventions. Suralem factions themselves invited help, so this was not simply innocent unity against foreigners. The resulting **Three Crowns War** exhausted the participants without extinguishing any crown. The **Peace of Three Seals** renewed mutual recognition and ended claims to impose a sovereign on a neighbor. Demobilization, compensation disputes and veterans' memories remain politically consequential. Exact territorial adjustments are unassigned.
 
-**Burma's role:** Burma has at different times supported different regional partners to prevent Kisiwa from predominating. Its long rivalry with Kisiwa can produce limited cooperation with Sereh or Marazi, but neither accepts permanent client status. Kisiwa and Burma have also cooperated when disorder threatened shipping or a third power threatened both. Historical rivalry does not require permanent war.
+**Burma's role:** Burma has at different times supported different regional partners to prevent Savarene from predominating. Its long rivalry with Savarene can produce limited cooperation with Daromir or Suralem, but neither accepts permanent client status. Savarene and Burma have also cooperated when disorder threatened shipping or a third power threatened both. Historical rivalry does not require permanent war.
 
 **Regional political tensions:** Naval expenditure, provincial taxation, land ownership, industrial development and water rights create interests that foreign courts can exploit. Royal marriages and cousinly ties can cross national rivalries, but no individual royal relatives are defined. No inevitable war, secret alliance or fixed campaign outcome is established. The western Taiwanese–Caribbean crown has its own independent interests.
 
 
 ## 12. Apayao
 
-### 12A — Burmese Island Kingdom (British–Tausug–Burmese; formerly The Raider Coast-Watch)
+### 12A — Tharawa — Burmese Island Kingdom (British–Tausug–Burmese; formerly The Raider Coast-Watch)
+
+**Country name — selected by the user:** **Tharawa**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Far southeastern island cluster: **Burma** is the **main large home island** plus **the small archipelago directly to its NORTH** within the user's hand-drawn red outline. Both are existing sovereign territory of the **British–Tausug–Burmese (Apayao A)** kingdom. The user is interested in possibly adding **an overseas colonial possession in the future**, but has **not selected or designated any colonial location**. Source: the original full-world pencil map and authoritative detail photo saved in Library as `/PacificCommand/Maps/Annotated_Burma_Territory.jpeg`. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -1565,7 +1637,9 @@ Proper kingdom name; dynasty and ruler; succession details; royal powers; whethe
 
 **User's description — summary:** “Britain, but if Britain was Burmese”: Burmese people, architecture, clothing, food and core culture; a sovereign hereditary Burmese crown with British-Burma-inspired governing institutions; a colder southern island setting; eastern mainland rivalries and a Britain–Ireland-like relationship with the distinct western island. Parliament remains a possibility.
 
-### 12B — Ternate–Thai Independent Peninsula Kingdom (formerly The Spice Jetty)
+### 12B — Rakthai — Ternate–Thai Independent Peninsula Kingdom (formerly The Spice Jetty)
+
+**Country name — selected by the user:** **Rakthai**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Central-eastern LOWER continent: southern small peninsula/cape labeled 'Ternate / Thai', below the 'Malagasy / Khmer' and 'Srivijaya / Micronesian' territories. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -1619,7 +1693,9 @@ Proper kingdom and dynasty names; monarch's identity; exact peninsula/islet outl
 
 **Core characterization:** A **small, long-independent, refined Ternate–Thai hereditary palace kingdom**, occupying a **peninsula/islet-like territory with a southern range of moderate mountains and valuable rice fields**. It has a **distinguished Thai-style monarch and sophisticated traditional court**, a **stout, genuinely effective defensive military** that has repelled incursions across its traversable mountain approaches, and a **historically skilled diplomatic tradition** that together have preserved the kingdom's **centuries of independence**. It maintains a relatively reserved foreign policy, is **not a backwater**, and does not need great continental size or an enormous overseas empire to be militarily respected. Particular past victories, monarchs, treaties and dynastic names remain open.
 
-### 12C — Taiwanese–Caribbean Island Kingdom (formerly The Penal Settlement)
+### 12C — Aravela — Taiwanese–Caribbean Island Kingdom (formerly The Penal Settlement)
+
+**Country name — selected by the user:** **Aravela**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Far SOUTHEAST island cluster, western island labeled **Formosan / Caribbean**, immediately west/southwest of **Burma (Apayao A / 12A)**. The user additionally establishes **outlying islands** belonging to this kingdom; their exact locations and boundaries remain to be identified on the original drawing. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -1665,13 +1741,15 @@ Kingdom and dynasty names; ruler and accession; detailed Taiwanese and Caribbean
 
 ## 13. Besuki
 
-### 13A — Kingdom of Vairao (Tidore–Tahitian; formerly The Clove-and-Frangipani Station)
+### 13A — Vairao — Kingdom (Tidore–Tahitian; formerly The Clove-and-Frangipani Station)
+
+**Country name — selected by the user:** **Vairao**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Central-eastern region, western offshore island group SW of **Ainu / Tonga** and **Malagasy / Khmer**, labeled **Tidore / Tahitian**. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md). Specific harbors, settlement sites and terrain below are assistant design directions to reconcile with the existing island outlines.
 
 **User-established foundation and provenance:** **Besuki A / 13A**, an independent hereditary kingdom, **one of the smallest of the 39**, with a **Tahitian-style royal court**. The user explicitly delegated further development to the assistant. The following working name, history, institutions, customs and economy are **assistant-authored working canon under that delegation**, revisable by the user. Earlier speculation that it may have the smallest population remains a relative possibility, not a measured ranking. Small scale is relative to this world's substantial international powers.
 
-**Working name:** **Vairao** is a provisional fictional kingdom name using Tahitian-inspired naming; it is not a claim to reproduce the history of any actual place bearing that name. The old *Clove-and-Frangipani Station* title does not establish colonial status.
+**Working name:** **Vairao** is the user-selected country name, developed through Tahitian-inspired naming; it is not a claim to reproduce the history of any actual place bearing that name. The old *Clove-and-Frangipani Station* title does not establish colonial status.
 
 #### National atmosphere and cultural identity
 
@@ -1726,7 +1804,9 @@ Its independent weight comes from the combination of national revenue, functioni
 **Core characterization:** One of the smaller substantial crowns: a **Tahitian-inspired royal archipelago with Tidore maritime court traditions and Dutch-inspired practical administration**, where the hereditary monarch's legitimacy rests on **reciprocity, public provision and keeping island communities politically connected**. Its warm ceremonial life accompanies a modern state, a serious maritime economy and a capable fleet. Its defining political question is whether the crown can preserve reciprocal obligations as commercial wealth and modern institutions change who holds power.
 
 
-### 13B — Gowa–Torres Strait Ocean Crown (formerly The Reef Station)
+### 13B — Walaroa — Gowa–Torres Strait Ocean Crown (formerly The Reef Station)
+
+**Country name — selected by the user:** **Walaroa**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Far-west islands west of Natalia's continent, labeled **Gowa / Torres Strait**. References: **Dutch / Gowa / Torres Strait**. The label does not create the real Torres Strait's geography on this map.
 
@@ -1747,7 +1827,9 @@ Its independent weight comes from the combination of national revenue, functioni
 **National tension:** Communities want national security and improved connections while resisting commercial leases that restrict established access to land and sea. Royal policy must reconcile those rights with industrial investment. No personal royal scandal or named current political figure is invented.
 
 
-### 13C — Sudanese–Chamorro River-and-Archipelago Crown (formerly The Boat-Builders' Station)
+### 13C — Nalaru — Sudanese–Chamorro River-and-Archipelago Crown (formerly The Boat-Builders' Station)
+
+**Country name — selected by the user:** **Nalaru**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Northeastern continent's narrow southern/southeastern mainland coastal realm, **including its archipelago directly south**, exactly as confirmed in the user's red outline. Source: `/PacificCommand/Maps/Annotated_Sudan_Chamorro_Territory.jpeg`. Its maritime neighborhood links the northern continent to the southern continental block. References now **Dutch / Sudanese / Chamorro**.
 
