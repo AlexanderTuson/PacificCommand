@@ -92,7 +92,7 @@ The original coastal outline and the curved/connected region on the photograph g
 
 ## Northwestern civilizational context
 
-**User-established:** All nine northwestern crowns, including offshore 01B, are hereditary sultanates in a broadly Arab/Indonesian, Muslim-Indonesian and Indian-influenced region. Greek–Punjabi **04C** lies south of China and north of Italian–Gujarati **01A**. The two are distinct modern inheritors of an ancient Indian-rooted, Rome-like empire: Greece remains cohesive and culturally strong; Italy is a diminished successor. Greece is China's direct rival. Exact imperial borders and migration routes to related Sinhala, Bengali and Indian-associated peoples remain unassigned. No modern border is altered by this historical context.
+**User-established:** All nine northwestern crowns, including offshore 01B, are **hereditary sultanates with sultanate-style governance and courts**, within a broadly Arab/Indonesian, Muslim-Indonesian and Indian-influenced region. Use **sultanate** as their political designation; cultural analogies do not replace their shared sultanic court identity. Greek–Punjabi **04C** lies south of China and north of Italian–Gujarati **01A**. The two are distinct modern inheritors of an ancient Indian-rooted, Rome-like empire: Greece remains cohesive and culturally strong; Italy is a diminished successor. Greece is China's direct rival. Exact imperial borders and migration routes to related Sinhala, Bengali and Indian-associated peoples remain unassigned. No modern border is altered by this historical context.
 
 ## World wrap and prehistoric northern connection
 
