@@ -105,6 +105,106 @@
 
 All **39 common country names** are now selected by the user. See [Country Name Register](COUNTRY_NAMES.md) for the complete mapping to stable realm IDs and former cultural labels. These selections supersede earlier wording that a country's name is unchosen or provisional. Individual rulers, dynasty names, demonyms, pronunciations and detailed formal styles remain open unless separately established. Existing code/persona identifiers remain unchanged.
 
+## Recent geopolitical history, 1900–1940
+
+**Authority and status (9 November 2026):** This chapter records the five-war framework approved in *Develop Leader Character*, including the user's subsequent corrections. Current country names, realm IDs, cultures and geography follow this branch and [COUNTRY_NAMES.md](COUNTRY_NAMES.md). The approved conflict outcomes below are distinguished from **working chronology** and **provisional implementation details**. The [integrated 1900–1940 timeline](Pacific_Command_Recent_History_1900_1940.md) develops smaller incidents and other powers' responses as proposals for discussion.
+
+**Preserved constraints:** There are still **39 sovereign hereditary kingdoms**, including the nine northwestern sultanates. No kingdom is eliminated, merged or newly created. Ndalek remains the only landlocked realm. Warfare uses the established surface-fleet and land-war setting without aircraft. The original drawing and confirmed geographic index remain authoritative. This chapter creates no coordinates, island outlines, province polygons, new adjacency or map edits.
+
+**Names and cultural continuity:** Use **Koralen War** in place of Southern Passes War / War of the Southern Passes / War of the Southern Passages, and **Peninsular War** in place of Northern Peninsula War. **Northern Passage War** is a separate conflict. Malvik remains the approved name of 09B; Norsara was an unselected chat proposal. The chat's proposed southeastern demographic redesign and detailed migration/conquest story are not imported over the requested branch canon. The approved Varmeya–Aravela overseas alignment can stand without settling that cultural revision.
+
+### Five wars and working dates
+
+| Working dates | Approved conflict name | Central outcome |
+|---|---|---|
+| 1907–1912 | War of the Two Straits | Varmeya, Talumara and Yaxara defeat Chavaran and Oravento; Rakhthai mediates. |
+| **1910–1914** | Northern Passage War | Omarvik withstands Farvik and Malvik; Mazheran's intervention exposes limits to distant power projection. |
+| 1917–1929 | Koralen War | Twelve years of intermittent campaigning develop into industrial attrition; brokered peace produces minimal border change. |
+| 1927–1932 | War of the Eastern Crowns | Aravela, supported by Varmeya, defeats the naval coalition of Savarene, Daromir, Suralem and Tharawa and gains northern Tharawan islands. |
+| 1934–1937 | Peninsular War | Seyakara attacks Merekhet and secures a defensible mainland foothold without conquering the entire peninsula. |
+
+**Dating distinction:** The user approved moving the Northern Passage War earlier and allowing overlap; **1910–1914 is the new editorial working placement**, replacing the earlier 1922–1926 proposal. The other date ranges carry forward the discussion's proposed schedule; they are not independently fixed calendar canon. The approved Koralen duration is 10–12 years; the working 1917–1929 span selects twelve elapsed years, not thirteen full campaigning years. Exact months remain open.
+
+The overlap is deliberate: the two passage wars divide commercial attention in 1910–1912; the Eastern Crowns War begins while the Koralen War still consumes southern resources in 1927–1929. Connections run through credit, shipping, supplies and diplomacy, not one permanent alliance dividing the entire world.
+
+### War of the Two Straits
+
+**Approved history:** Chavaran's overseas possessions and pressure on Yaxara threaten the balance around the straits. Oravento attacks Yaxara independently, hoping to exploit its distraction; Chavaran and Oravento subsequently coordinate out of necessity rather than beginning as a seamless alliance. Yaxara fights for independence and recovery of occupied territory.
+
+**Varmeya joins Talumara and Yaxara.** It defends an international order favorable to its own leadership and commerce: an independent Yaxara and open passage are preferable to Chavari conquest and excessive tolls. Varmeya accepts that strengthening Talumara may create a future competitor. Talumara brings its own commercial and territorial objectives; the coalition's shared enemy does not erase conflicting interests.
+
+**Rakhthai stays out of the fighting** and hosts or brokers the peace. Its role is diplomatic, not an unrecorded military intervention.
+
+**Approved settlement:** Yaxara remains independent and recovers Chavari-held possessions on its territory. Chavaran relinquishes its overseas colonial possessions, cedes a province to Talumara and accepts naval restrictions. Varmeya receives a small strategic headland/tip possession from Oravento; Oravento abandons its offensive. Chavaran and Oravento remain sovereign. This is the dismantling of Chavaran's overseas position, not the surrender of its entire homeland.
+
+**Consequences:** Talumara emerges stronger, turning wartime partnership with Varmeya into an increasingly difficult commercial relationship. Oravento resents the enclave; Chavaran carries a grievance over lost possessions and naval limits. Yaxara must guard independence from both defeated attackers and overbearing protectors.
+
+**Still provisional:** Treaty name, exact campaign sequence and entry years, province and headland names/boundaries, recipients of any other colonial possessions, reparations and inspection machinery. A 25-year naval restriction ending in 1937 was suggested, not settled. Do not treat 1937 as an automatic legal rearmament date.
+
+### Northern Passage War
+
+**Approved framework:** Farvik challenges Omarvik over northern island positions and maritime predominance. Malvik joins Farvik; Omarvik defends its passage and coastal position. Mazheran attempts to sustain Omarvik through overseas support, but its intervention falls short of its claims to great-power reach. Omarvik survives; Farvik does not establish northern supremacy.
+
+**Retained working narrative:** Farvik's initial island occupation and Omarvik's response escalate the dispute. Malvik begins outside the war, then joins when emergency shipping controls threaten its commerce. Mazheran provides supplies and eventually a squadron, but distant maintenance, basing and supply demands prevent a decisive intervention. Its failure is relative: Mazheran remains formidable near home.
+
+Suravena helps broker a compromise; Omarvik retains the principal passage, with commercial-access guarantees and limits on disputed fortifications. The discussion envisages a division of disputed island holdings rather than elimination of either rival. Exact allocations remain provisional.
+
+**Consequences:** Naviraya reads Mazheran's overstretch as an opportunity to strengthen defenses and diversify suppliers, not proof that it could safely invade the mainland. Levanua has greater value as a commercial intermediary; landlocked Ndalek seeks reliable transit agreements. Farvik and Malvik reassess the cost of coalition warfare.
+
+**Still provisional:** The new 1910–1914 placement, individual engagements, island titles, tariff provisions and the identities/tenures of wartime commanders. Moving the war earlier does not automatically move a current ruler's accession or personal biography. Mansur Syah's association with Omarvik's diplomacy can be retained; personal claims about Hamzah Keita or Rashid Makinen VI require a reign-date check before being fixed.
+
+### Koralen War
+
+**Approved history:** Navarisse fights Koralen in a long war lasting 10–12 years. Its opening frontier campaign becomes intermittent, with quiet periods, limited attacks and repeated unsuccessful negotiations. Over time, mobilization, artillery, entrenched defenses and industrial supply turn it into a grueling war of attrition. Neither side achieves a decisive national victory; negotiated peace changes the border very little.
+
+Koralen's resistance rests on consolidation and industrialization under repeated external pressure. It is a substantial independent state, not a collection of inherently inferior peoples awaiting conquest. Earlier expansionist claims of northern superiority belong to court propaganda, not the atlas's factual voice.
+
+**Alliance dilemma:** Indravai and Walim have longstanding cooperative ties with Navarisse but fear its unchecked growth. They avoid openly breaking with it while refusing an unrestricted military commitment. Commercial cooperation, diplomatic sympathy and participation in an offensive war are different obligations. Their pressure helps bring the war to a settlement.
+
+**Working phases:** 1917–1919 initial offensive and resistance; 1920–1923 intermittent fighting and entrenchment; 1924–1927 the most intensive industrial attrition; 1928–1929 exhaustion and mediation. Intensity varies within each phase.
+
+**Consequences:** Navarisse remains a great power but learns that its partners cannot be commanded and its resources cannot guarantee cheap conquest. Koralen preserves independence at immense social and economic cost. The northern partners retain their relationship with Navarisse while trust deteriorates.
+
+**Still provisional:** “Concord of the Three Crowns” as a formal alliance name, precise treaty obligations, named battles and casualty totals. The suggested small foothill concession and limited railway approach are optional implementations of minimal border change, not mapped acquisitions or approved rail routes.
+
+### War of the Eastern Crowns
+
+**Approved revised history:** This is primarily a major naval war. **Savarene, Daromir, Suralem and Tharawa oppose Aravela's expansion**; Tharawa is a belligerent, not the neutral holdout of the superseded draft. Their objectives differ: leadership, security, commercial independence and protection against Aravelan pressure need not produce unified command.
+
+**Aravela receives overseas support from Varmeya**, defeats the coalition and establishes regional naval predominance. It takes some northern Tharawan islands. All four defeated crowns remain sovereign and consequential; predominance is not effortless control of every sea lane.
+
+This supersedes the earlier Aravela–Daromir versus Savarene–Suralem version and its major continental fronts. No Daromiri invasion or Suralemi territorial award from that draft is carried forward.
+
+**Consequences:** Varmeya gains an overseas partner but must balance that commitment against its interests nearer home. Aravela's victory deepens Tharawan resentment and leaves the defeated coalition arguing over burdens and responsibility. Victory does not erase the cost of maintaining distant garrisons.
+
+**Still provisional:** The war's immediate trigger, battle sequence, degree of Varmeyen combat participation versus supply and finance, coalition command structure, peace terms beyond the approved island gain, and names/boundaries of the ceded islands. Aravela's already confirmed northern home archipelago is **not automatically identical** to the newly described Tharawan acquisition. Reconciliation with the original map remains open; neither existing island group is reassigned by inference.
+
+### Peninsular War
+
+**Approved revised history:** **Seyakara is the aggressor.** It attacks Merekhet to seize the northern peninsula, captures a defensible fortified foothold, and fails to take the whole peninsula. This supplies a recent acquisition history for Seyakara's already established peninsula-tip position; it does not replace the older, multigenerational rivalry or explain all ancient archipelago losses through one modern war.
+
+Most nearby continental powers oppose Seyakaran expansion, but few commit to defending Merekhet. Their concern about a dangerous precedent competes with fear of Seyakara, mistrust of Merekhet's old imperial ambitions and reluctance to carry the costs of intervention.
+
+**User-directed response:** Nurakai applies blockade pressure. **Implementation remains provisional:** targets, duration, effectiveness and whether it amounts to formal belligerency are not fixed. It is not a proven airtight cordon. Samarvan's possible aid remains open; a coherent proposed motive is preventing domination of its commercial connections while extracting limits on Merekheti claims, rather than an unexplained rescue expedition.
+
+**Consequences:** Seyakara gains leverage and a costly mainland commitment; Merekhet suffers a sharp loss of prestige without ceasing to be powerful. Nurakai must decide how far it is willing to enforce continental opposition. Other crowns learn that condemnation does not guarantee a coalition.
+
+**Still provisional:** Fortress name, landing sites, operational chronology, formal recognition versus armistice possession, blockade mechanics, Samarvan's participation and ruler-specific commands. Akihiro and Arya's rivalry should not settle accession dates or ages retroactively.
+
+### Territorial reconciliation ledger
+
+| Historical change | Approved narrative scope | Geographic work still open |
+|---|---|---|
+| Chavari withdrawal from Yaxara and overseas possessions | Independence/recovery and loss of Chavari colonial holdings | Inventory, boundaries and recipients outside Yaxara |
+| Chavaran → Talumara | One province | Name and exact boundary |
+| Oravento → Varmeya | Small strategic headland/tip possession | Site, boundary and administrative form |
+| Northern Passage settlement | Compromise without destruction of a crown | Exact island allocation and fortification zones |
+| Koralen settlement | Minimal border change | Whether any specific foothill/railway concession is retained |
+| Tharawa → Aravela | Some northern Tharawan islands | Identity and reconciliation with Aravela's existing outlined islands |
+| Merekhet → Seyakara | Fortified foothold on the peninsula, not the whole peninsula | Acquisition terms and fortress site; preserve the established tip position |
+
+Earlier “history unchosen” passages in realm entries are superseded **only to the extent of these approved outcomes**. Their unresolved geography remains unresolved. The map index continues to describe the verified drawing, not an invented reconstruction of 1900 borders.
+
 ## Realm profiles
 
 ## 01. The Malay Sultanate
