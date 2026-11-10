@@ -11,7 +11,7 @@ This roster replaces the old PERSONAS.md government assumptions for these curren
 The existing Cultural Atlas governs national foundations. The roster's proposed personal relationships build on those foundations without fixing alliances or future outcomes. Previous atlas statements that a ruler was deliberately undeveloped describe the earlier stage of work; this document now supplies working proposals under the user's new instruction. Existing country names and national adjectives remain as selected in COUNTRY_NAMES.md.
 
 
-**Latest user revisions:** Naviraya's ruler is now a Sinhala-named, Persian-dynasty security monarch under fear of the stronger Mazheran; Dunseol's ruler receives a Korean-sounding name; Sonny becomes a Robert Baratheon-like figure; Sekar is intensely pious; Keita is a governing-focused former great-power dreamer; Hassan is a fiery nationalist; Pieter favors recovering older strait leverage after a proposed accommodating policy turn; Dlamini combines Shaka-like martial ambition with Swiss-court education; Yaxara and Daromir have kings; Marisol's presence follows the user's Swahili Isabella reference; Aravela receives a grander British-inflected royal name. New full names remain working proposals.
+**Latest user revisions:** Naviraya's ruler is now a Sinhala-named, Persian-dynasty security monarch under fear of the stronger Mazheran; Dunseol's ruler receives a Korean-sounding name; Sonny becomes a Robert Baratheon-like figure; Sekar is intensely pious; Keita is a governing-focused former great-power dreamer; Hassan is a fiery nationalist; Pieter favors recovering older strait leverage after a proposed accommodating policy turn; Dlamini combines Shaka-like martial ambition with Swiss-court education; Yaxara and Daranow have kings; Marisol's presence follows the user's Swahili Isabella reference; Aravela receives a grander British-inflected royal name. New full names remain working proposals.
 
 ## Roster
 
@@ -42,14 +42,14 @@ The existing Cultural Atlas governs national foundations. The roster's proposed 
 | 08B | Aruhanga | Queen Mele Kamui | Working design; 63 |
 | 08C | Chavaran | King Pieter Kila | Working design; 46 |
 | 09A | Ndalek | Sultan Iskandar Dlamini | Working design; 45 |
-| 09B | Malvik | Sultanah Safiyya Didi | Working design; 29 |
+| 09B | Vayland | Sultanah Safiyya Didi | Working design; 29 |
 | 09C | Omarvik | Sultan Mansur Syah | Working design; 62 |
 | 10A | Taluyr | King Yusuf O'Raden | Working design; 47 |
 | 10B | Samarvan | King Timur Hakobian | Working design; 41 |
 | 10C | Yaxara | King Itzam Kaan Tran | Working design; 38 |
 | 11A | Savarene | Queen Marisol Mwana | Working design; 48 |
-| 11B | Daromir | King Jan Warsame | Working design; 49 |
-| 11C | Suralem | King Seru Inti | Working design; 43 |
+| 11B | Daranow | King Jan Warsame | Working design; 49 |
+| 11C | Maravia | King Seru Inti | Working design; 43 |
 | 12A | Aravela | King Edward Thiridhamma | Working design; 44 |
 | 12B | Rakhthai | Queen Nuku Siraya | Working design; 57 |
 | 12C | Tharawa | King Jian Pan | Working design; 46 |
@@ -303,7 +303,7 @@ He insists on rigorous training, reliable logistics and commanders who earn auth
 
 **A scene that reveals the character:** He receives a foreign envoy with impeccable courtesy, then turns to an aristocratic commander and calmly explains why lineage will not excuse the regiment's poor performance.
 
-### 09B — Malvik: Sultanah Safiyya Didi
+### 09B — Vayland: Sultanah Safiyya Didi
 
 **Opening age:** 29 (proposed). **Provenance:** Adapted from the navigator-sultanah; real service retained without making her an infallible pilot.
 
@@ -311,7 +311,7 @@ Safiyya is taciturn with courtiers, lively among mariners and impatient with exa
 
 Her technical confidence and willingness to expose herself to difficulty earn genuine respect. But she overvalues direct experience and finds it hard to trust abstractions: sound statistical advice may seem less persuasive than the voyage she personally made. A single determined ruler cannot inspect an entire state.
 
-**Political pressure and relationships:** She shares maritime interests with Mansur but dislikes his slow bargaining. Expanding Malvikan influence is tempting, yet shipbuilding, commercial traffic and distant commitments all compete for the same resources.
+**Political pressure and relationships:** She shares maritime interests with Mansur but dislikes his slow bargaining. Expanding Vaylandic influence is tempting, yet shipbuilding, commercial traffic and distant commitments all compete for the same resources.
 
 **A scene that reveals the character:** She spots a harbor defect during an inspection, then has to decide whether to approve a nationwide program based on surveys she cannot personally repeat.
 
@@ -375,7 +375,7 @@ She is purposeful, politically capable and intent on sustaining a strong crown a
 
 **A scene that reveals the character:** She hears a contentious delegation in magnificent formal dress, listens without interruption and delivers a short decision that makes clear how little the ceremony has distracted her from the substance.
 
-### 11B — Daromir: King Jan Warsame
+### 11B — Daranow: King Jan Warsame
 
 **Opening age:** 49 (proposed). **Provenance:** User changes the ruler to a king. The original Jan Warsame name is restored as a proposal; the patient poet-negotiator character is retained.
 
@@ -383,11 +383,11 @@ Jan is patient, unsentimental and privately a fine poet. He seldom quotes his ow
 
 He can make a difficult settlement stick because participants feel their interests were actually understood. His weakness is letting the protection of consent excuse delay when powerful interests refuse every meaningful remedy. People outside the negotiating room can wait years for a compromise.
 
-**Political pressure and relationships:** Marisol finds him frustratingly difficult to provoke. Suralem's ruler respects his seriousness but wonders how much Daromir can commit while provincial magnates retain so much leverage.
+**Political pressure and relationships:** Marisol finds him frustratingly difficult to provoke. Maravia's ruler respects his seriousness but wonders how much Daranow can commit while provincial magnates retain so much leverage.
 
 **A scene that reveals the character:** After months of bargaining, he obtains unanimous assent to a defense measure and asks, before celebrating, which essential provision was removed to obtain it.
 
-### 11C — Suralem: King Seru Inti
+### 11C — Maravia: King Seru Inti
 
 **Opening age:** 43 (proposed). **Provenance:** Adapted from the old dramatic drummer-spokesman; hereditary crown replaces league appointment.
 
@@ -395,7 +395,7 @@ Seru is expressive, sentimental and stubborn about ordinary fairness. He loves p
 
 He can translate a technical injustice into a grievance the whole country understands. But he is susceptible to a vivid individual appeal and can divert attention from quieter, larger harms. His engineers sometimes have to argue against the rescue project he has already publicly embraced.
 
-**Political pressure and relationships:** He trades with Savarene, Daromir and Aravela while resisting dependence on any one buyer. A profitable contract becomes politically difficult when the production cost is borne by communities whose water rights he has sworn to protect.
+**Political pressure and relationships:** He trades with Savarene, Daranow and Aravela while resisting dependence on any one buyer. A profitable contract becomes politically difficult when the production cost is borne by communities whose water rights he has sworn to protect.
 
 **A scene that reveals the character:** He is moved by a child's petition, then stays late with officials trying to determine what a fair remedy would mean for everyone else.
 

@@ -1,6 +1,6 @@
 # Pacific Command — Country Names and National Adjectives
 
-All common country names below were selected by the user. Preserve these spellings, including Merekhet, Varmeya, Indravai, Walim, Malvik, Samarvan, Savarene and Rakhthai. Suralem is capitalized from the user's lowercase entry. Legacy cultural labels and realm IDs remain identifiers. None of these choices finalizes a demonym, pronunciation, dynasty or unchosen sovereign title. The nine northwestern realms remain sultanates.
+All common country names below were selected by the user. Preserve these spellings, including Merekhet, Varmeya, Indravai, Walim, Vayland, Samarvan, Savarene and Rakhthai. Legacy cultural labels and realm IDs remain identifiers. None of these choices finalizes a demonym, pronunciation, dynasty or unchosen sovereign title. The nine northwestern realms remain sultanates.
 
 | Realm ID | Approved common name | National adjective | Previous identifying label |
 |---|---|---|---|
@@ -29,14 +29,14 @@ All common country names below were selected by the user. Preserve these spellin
 | 08B | **Aruhanga** | **Aruhangan** | Ainu–Tongan Ancestral Homeland (formerly The Elders' Assembly) |
 | 08C | **Chavaran** | **Chavari** | Cham–Melanesian Strait Kingdom (formerly The Highland Republic) |
 | 09A | **Ndalek** | **Ndaleki** | Zulu–Swiss Highland Sultanate (formerly The Chiefs' Sultanate) |
-| 09B | **Malvik** | **Malvikan** | Norwegian–Maldivian Forest-and-Fjord Sultanate (formerly The Wayfinder Sultanate) |
+| 09B | **Vayland** | **Vaylandic** | Norwegian–Maldivian Forest-and-Fjord Sultanate (formerly The Wayfinder Sultanate) |
 | 09C | **Omarvik** | **Omarvikan** | Omani–Danish Strait Sultanate (formerly The Sea-Law Sultanate) |
 | 10A | **Taluyr** | **Taluyri** | Uyghur–Irish Northern Highland Crown (formerly The Caravan Court) |
 | 10B | **Samarvan** | **Samarvani** | Timurid–Armenian Crossroads Crown (formerly The Illuminators' Court) |
 | 10C | **Yaxara** | **Yaxaran** | Vietnamese–Mexican Jungle Kingdom (formerly The Mandarin Court) |
 | 11A | **Savarene** | **Savareni** | Kingdom of Kisiwa (Spanish–Swahili; formerly The Convoy League) |
-| 11B | **Daromir** | **Daromiri** | Kingdom of Sereh (Somali–Polish; formerly The Clan Diet) |
-| 11C | **Suralem** | **Suralemi** | Kingdom of Marazi (African-rooted, Andean–Yemeni culture; formerly The Ridge-Drum Highlands) |
+| 11B | **Daranow** | **Daranovian** | Kingdom of Sereh (Somali–Polish; formerly The Clan Diet) |
+| 11C | **Maravia** | **Maravian** | Kingdom of Marazi (African-rooted, Andean–Yemeni culture; formerly The Ridge-Drum Highlands) |
 | 12A | **Aravela** | **Aravelan** | Burmese Island Kingdom (British–Tausug–Burmese; formerly The Raider Coast-Watch) |
 | 12B | **Rakhthai** | **Rakhthai** | Ternate–Thai Independent Peninsula Kingdom (formerly The Spice Jetty) |
 | 12C | **Tharawa** | **Tharawan** | Taiwanese–Caribbean Island Kingdom (formerly The Penal Settlement) |
@@ -56,7 +56,7 @@ Adjectives do not automatically establish singular or plural nouns for inhabitan
 
 ## Superseded country-name drafts
 
-Savarene replaces Kisiwa (11A); Daromir replaces Sereh (11B); Suralem replaces Marazi (11C). Vairao (13A) is now confirmed. All alternative naming-prototype candidates remain unselected. These country choices do not approve unplaced settlement or landform candidates, or alter established personal names.
+Savarene replaces Kisiwa (11A); Daranow replaces Sereh (11B); Maravia replaces Marazi (11C). Vairao (13A) is now confirmed. All alternative naming-prototype candidates remain unselected. These country choices do not approve unplaced settlement or landform candidates, or alter established personal names.
 
 ## Latest naming decisions
 
@@ -68,3 +68,9 @@ Savarene replaces Kisiwa (11A); Daromir replaces Sereh (11B); Suralem replaces M
 - **12C Tharawa — Tharawan** is the Taiwanese–Caribbean realm.
 
 The last two names were exchanged between existing realm IDs; their populations, histories, borders and governments did not exchange. Former usage of either name must be resolved by realm ID and document version, not treated as an unambiguous alias.
+
+## Country-name revisions — 9 November 2026
+
+The user selected **Vayland** (09B, replacing Malvik), **Daranow** (11B, replacing Daromir), and **Maravia** (11C, replacing Suralem). **Aravela, Savarene and Tharawa remain unchanged**. The former names are historical aliases for the same realm IDs, not additional kingdoms. Earlier Sereh and Marazi labels refer to 11B and 11C respectively.
+
+**Working national adjectives:** Vaylandic, Daranovian and Maravian are editorial forms used consistently in the documentation; the user selected the country names, not explicitly these adjective forms. They remain revisable. These naming decisions do not alter cultures, rulers, geography, war outcomes or the total of 39 sovereign realms.
