@@ -173,7 +173,7 @@ Koralen's resistance rests on consolidation and industrialization under repeated
 
 **Aravela receives overseas support from Varmeya**, defeats the coalition and establishes regional naval predominance. It takes some northern Tharawan islands. All four defeated crowns remain sovereign and consequential; predominance is not effortless control of every sea lane.
 
-This supersedes the earlier Aravela–Daranow versus Savarene–Maravia version and its major continental fronts. No Daranovian invasion or Maravian territorial award from that draft is carried forward.
+This supersedes the earlier Aravela–Daranow versus Savarene–Maravia version and its major continental fronts. No Darnic invasion or Maravian territorial award from that draft is carried forward.
 
 **Consequences:** Varmeya gains an overseas partner but must balance that commitment against its interests nearer home. Aravela's victory deepens Tharawan resentment and leaves the defeated coalition arguing over burdens and responsibility. Victory does not erase the cost of maintaining distant garrisons.
 
