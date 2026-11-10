@@ -111,14 +111,14 @@ All **39 common country names** are now selected by the user. See [Country Name 
 
 **Preserved constraints:** There are still **39 sovereign hereditary kingdoms**, including the nine northwestern sultanates. No kingdom is eliminated, merged or newly created. Ndalek remains the only landlocked realm. Warfare uses the established surface-fleet and land-war setting without aircraft. The original drawing and confirmed geographic index remain authoritative. This chapter creates no coordinates, island outlines, province polygons, new adjacency or map edits.
 
-**Names and cultural continuity:** Use **Koralen War** in place of Southern Passes War / War of the Southern Passes / War of the Southern Passages, and **Peninsular War** in place of Northern Peninsula War. **Northern Passage War** is a separate conflict. Vayland is the newly selected name of 09B (formerly Malvik); Norsara was an unselected chat proposal. Daranow replaces Daromir (11B), and Maravia replaces Suralem (11C). Aravela, Savarene and Tharawa are retained. See the country-name register for revisable adjective forms. The chat's proposed southeastern demographic redesign and detailed migration/conquest story are not imported over the requested branch canon. The approved Varmeya–Aravela overseas alignment can stand without settling that cultural revision.
+**Names and cultural continuity:** Use **Koralen War** in place of Southern Passes War / War of the Southern Passes / War of the Southern Passages, and **Peninsular War** in place of Northern Peninsula War. **Northern Passage War** is a separate conflict. Veyland is the newly selected name of 09B (formerly Malvik); Norsara was an unselected chat proposal. Daranow replaces Daromir (11B), and Maravia replaces Suralem (11C). Aravela, Savarene and Tharawa are retained. See the country-name register for revisable adjective forms. The chat's proposed southeastern demographic redesign and detailed migration/conquest story are not imported over the requested branch canon. The approved Varmeya–Aravela overseas alignment can stand without settling that cultural revision.
 
 ### Five wars and working dates
 
 | Working dates | Approved conflict name | Central outcome |
 |---|---|---|
 | 1907–1912 | War of the Two Straits | Varmeya, Talumara and Yaxara defeat Chavaran and Oravento; Rakhthai mediates. |
-| **1910–1914** | Northern Passage War | Omarvik withstands Farvik and Vayland; Mazheran's intervention exposes limits to distant power projection. |
+| **1910–1914** | Northern Passage War | Omarvik withstands Farvik and Veyland; Mazheran's intervention exposes limits to distant power projection. |
 | 1917–1929 | Koralen War | Twelve years of intermittent campaigning develop into industrial attrition; brokered peace produces minimal border change. |
 | 1927–1932 | War of the Eastern Crowns | Aravela, supported by Varmeya, defeats the naval coalition of Savarene, Daranow, Maravia and Tharawa and gains northern Tharawan islands. |
 | 1934–1937 | Peninsular War | Seyakara attacks Merekhet and secures a defensible mainland foothold without conquering the entire peninsula. |
@@ -143,13 +143,13 @@ The overlap is deliberate: the two passage wars divide commercial attention in 1
 
 ### Northern Passage War
 
-**Approved framework:** Farvik challenges Omarvik over northern island positions and maritime predominance. Vayland joins Farvik; Omarvik defends its passage and coastal position. Mazheran attempts to sustain Omarvik through overseas support, but its intervention falls short of its claims to great-power reach. Omarvik survives; Farvik does not establish northern supremacy.
+**Approved framework:** Farvik challenges Omarvik over northern island positions and maritime predominance. Veyland joins Farvik; Omarvik defends its passage and coastal position. Mazheran attempts to sustain Omarvik through overseas support, but its intervention falls short of its claims to great-power reach. Omarvik survives; Farvik does not establish northern supremacy.
 
-**Retained working narrative:** Farvik's initial island occupation and Omarvik's response escalate the dispute. Vayland begins outside the war, then joins when emergency shipping controls threaten its commerce. Mazheran provides supplies and eventually a squadron, but distant maintenance, basing and supply demands prevent a decisive intervention. Its failure is relative: Mazheran remains formidable near home.
+**Retained working narrative:** Farvik's initial island occupation and Omarvik's response escalate the dispute. Veyland begins outside the war, then joins when emergency shipping controls threaten its commerce. Mazheran provides supplies and eventually a squadron, but distant maintenance, basing and supply demands prevent a decisive intervention. Its failure is relative: Mazheran remains formidable near home.
 
 Suravena helps broker a compromise; Omarvik retains the principal passage, with commercial-access guarantees and limits on disputed fortifications. The discussion envisages a division of disputed island holdings rather than elimination of either rival. Exact allocations remain provisional.
 
-**Consequences:** Naviraya reads Mazheran's overstretch as an opportunity to strengthen defenses and diversify suppliers, not proof that it could safely invade the mainland. Levanua has greater value as a commercial intermediary; landlocked Ndalek seeks reliable transit agreements. Farvik and Vayland reassess the cost of coalition warfare.
+**Consequences:** Naviraya reads Mazheran's overstretch as an opportunity to strengthen defenses and diversify suppliers, not proof that it could safely invade the mainland. Levanua has greater value as a commercial intermediary; landlocked Ndalek seeks reliable transit agreements. Farvik and Veyland reassess the cost of coalition warfare.
 
 **Still provisional:** The new 1910–1914 placement, individual engagements, island titles, tariff provisions and the identities/tenures of wartime commanders. Moving the war earlier does not automatically move a current ruler's accession or personal biography. Mansur Syah's association with Omarvik's diplomacy can be retained; personal claims about Hamzah Keita or Rashid Makinen VI require a reign-date check before being fixed.
 
@@ -1467,9 +1467,9 @@ As the world's only landlocked sovereign power, it has no sovereign coastline or
 **Still open:** Proper name; ruler and dynasty; administrative and aristocratic institutions; economic base; transit arrangements; specific border wars; exact Persian/Nordic counterparts; and the military's relationship to civilian government.
 
 
-### 09B — Vayland — Norwegian–Maldivian Forest-and-Fjord Sultanate (formerly The Wayfinder Sultanate)
+### 09B — Veyland — Norwegian–Maldivian Forest-and-Fjord Sultanate (formerly The Wayfinder Sultanate)
 
-**Country name — selected by the user:** **Vayland**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
+**Country name — selected by the user:** **Veyland**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Sultanate governance and court identity — user clarification:** This state is a **hereditary sultanate**, governed through a **sultanic court, royal household, ministers/viziers and associated officials**, within the region's **Indonesian Muslim / Malay–Bruneian–Acehnese court tradition**. The sovereign is a **sultan or sultanah**, with regency where established. Formal audiences, dynastic patronage, court etiquette and the relationship between the sovereign and senior officeholders should express that sultanate identity. Other cultural references shape a distinctive local version of this court; they do not replace it with a European royal court, Norse kingship or a separate warlord regime. Exact institutions may differ among the nine, and unchosen ruler identities remain open.
 

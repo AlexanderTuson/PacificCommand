@@ -42,7 +42,7 @@ The existing Cultural Atlas governs national foundations. The roster's proposed 
 | 08B | Aruhanga | Queen Mele Kamui | Working design; 63 |
 | 08C | Chavaran | King Pieter Kila | Working design; 46 |
 | 09A | Ndalek | Sultan Iskandar Dlamini | Working design; 45 |
-| 09B | Vayland | Sultanah Safiyya Didi | Working design; 29 |
+| 09B | Veyland | Sultanah Safiyya Didi | Working design; 29 |
 | 09C | Omarvik | Sultan Mansur Syah | Working design; 62 |
 | 10A | Taluyr | King Yusuf O'Raden | Working design; 47 |
 | 10B | Samarvan | King Timur Hakobian | Working design; 41 |
@@ -303,7 +303,7 @@ He insists on rigorous training, reliable logistics and commanders who earn auth
 
 **A scene that reveals the character:** He receives a foreign envoy with impeccable courtesy, then turns to an aristocratic commander and calmly explains why lineage will not excuse the regiment's poor performance.
 
-### 09B — Vayland: Sultanah Safiyya Didi
+### 09B — Veyland: Sultanah Safiyya Didi
 
 **Opening age:** 29 (proposed). **Provenance:** Adapted from the navigator-sultanah; real service retained without making her an infallible pilot.
 
@@ -311,7 +311,7 @@ Safiyya is taciturn with courtiers, lively among mariners and impatient with exa
 
 Her technical confidence and willingness to expose herself to difficulty earn genuine respect. But she overvalues direct experience and finds it hard to trust abstractions: sound statistical advice may seem less persuasive than the voyage she personally made. A single determined ruler cannot inspect an entire state.
 
-**Political pressure and relationships:** She shares maritime interests with Mansur but dislikes his slow bargaining. Expanding Vaylandic influence is tempting, yet shipbuilding, commercial traffic and distant commitments all compete for the same resources.
+**Political pressure and relationships:** She shares maritime interests with Mansur but dislikes his slow bargaining. Expanding Vey influence is tempting, yet shipbuilding, commercial traffic and distant commitments all compete for the same resources.
 
 **A scene that reveals the character:** She spots a harbor defect during an inspection, then has to decide whether to approve a nationwide program based on surveys she cannot personally repeat.
 
