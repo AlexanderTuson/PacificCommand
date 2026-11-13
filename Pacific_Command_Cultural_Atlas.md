@@ -105,6 +105,349 @@
 
 All **39 common country names** are now selected by the user. See [Country Name Register](COUNTRY_NAMES.md) for the complete mapping to stable realm IDs and former cultural labels. These selections supersede earlier wording that a country's name is unchosen or provisional. Individual rulers, dynasty names, demonyms, pronunciations and detailed formal styles remain open unless separately established. Existing code/persona identifiers remain unchanged.
 
+## Historical world chronicle: origins, vanished states and dynastic order (3400 BCE–1940 CE)
+
+> **Status, precedence and limits.** The user enthusiastically endorsed the connected historical framework developed in November 2026 and requested that **all of it** be recorded in the atlas. This chapter consolidates that accepted worldbuilding direction, including the named extinct kingdoms, political mechanisms and working dates. The **broad relationships** are accepted design foundations; **specific years, invented extinct-state names, marriage participants, campaign sequences and unplaced historical provinces** remain a *dated working chronology* until individually fixed on a historical map. Where early speculative narratives disagree with later user corrections, this chapter records the later version. In particular: proto-Austronesian expansion **precedes** Ainu expansion; Zhaoren and the older northeastern highland realm have **separate histories**; Samarvan is **not an intervener in Zhaoren's Warring States period**; **a Varmeyan king marries an Aravelan princess**, not the reverse; and Aravela first emerges through **deliberate Varmeyan colonization** followed by independence. All present-day sovereign borders come from the original user-drawn map, not from invented historical place names. The five modern wars are described in greater detail in the following chapter.
+
+### A guide to the historical method
+
+The setting has many distinct **cultural spheres**, but they are not timeless political blocs. An ancient migration does not establish a present territorial claim. A dynasty may retain its name through conquest or marriage even as its culture changes. Former tributaries can become sovereign equals; former colonial dependencies can reunite with their mother country by inheritance and later separate again. The 39 hereditary monarchies of 1940 are a *snapshot*, not the only states ever to have existed.
+
+The dates below are **fictional Pacific Command years**; the setting does **not** reproduce the technological, religious, or economic development of real Earth by century. Comparisons to foreign historical institutions are thematic analogies, not imports of their actual events or populations. The indigenous monarchies of the southern continent had organized governments, cities, armies, inter-kingdom diplomacy, and sophisticated institutions before northern imperial expansion. Any rhetoric of “civilized northern crowns” is a claim made by imperial courts, **not** the historian's objective characterization of other peoples.
+
+#### Epochs and turning points
+
+| Period | Broad developments |
+|---|---|
+| **3400–2000 BCE** | First, proto-Austronesian-inspired long-distance seafaring and settlements across the central/southern oceans, including ancestral southern populations. |
+| **2100–1300 BCE** | Separate prehistoric Sinic-associated migrations from the northeastern highlands across the world-wrapping northern ocean to the future Zhaoren region. |
+| **1700–700 BCE** | **Later** Ainu-associated maritime expansion centered on the ancestral region of Aruhanga, influencing Orunaka and the northern island populations ancestral to Seyakara. The migrations overlap in calendar time but have different roots and directions. |
+| **700 BCE–900 CE** | Independent river kingdoms, agricultural states, classical traditions, highland principalities and maritime chiefdoms mature; the present dynasties do not yet exist. |
+| **900–1350** | Merekhet's Lower River Empire, Mazheran's Persian imperial consolidation, the Two Classical Courts, the first large Zhaoreni empire, Khoradai, early maritime kingdoms, and the beginning of Varmeyan colonial expansion. |
+| **1350–1650** | Classical and highland fragmentation, Persian conquest, Zhaoren's Warring States, rise of Samarvan, southern expansion by Navarisse and Indravai, Chavaran's overseas empire, Aravelan independence and many surviving local crowns. |
+| **1650–1850** | Reunifications, dynastic composite monarchies, Varmeya–Aravela union, the Seven Standards resistance to expansion, disintegration of northern island dominions, southern conquests, and Aravelan separation. |
+| **1850–1900** | Mazherani civil war and Navirayan exiles; Koralen's consolidation and industrialization; the rise of modern Navarissian, Talumaran, Aravelan and Seyakaran capacity; unresolved post-imperial autonomy disputes. |
+| **1900–1940** | The overlapping **War of the Two Straits, Northern Passage War, Koralen War, War of the Eastern Crowns and Peninsular War**. Sovereignty changes but all 39 modern crowns survive. |
+
+### I. Prehistoric settlement and the cultural spheres
+
+#### The first voyagers: proto-Austronesian expansion, c. 3400–2000 BCE
+
+The first great oceanic settlement movement in the adopted chronology is **proto-Austronesian-inspired**, not Ainu. Many generations of voyagers colonize islands and coastlines and establish mixed agricultural, maritime and chiefly societies. The movement has no single emperor, conquest decree or common modern nationality. The older oceanic stratum contributes to the peoples associated with modern **Walaroa, Vairao** and other island societies, and establishes lasting populations on the southwestern continent.
+
+The coast of modern **Indravai** receives significant settlement around **2800 BCE**. The territory of modern **Navarisse** is substantially populated by around **2400 BCE** through related coastal and inland movements. Their earliest inhabitants develop independent states over the following millennia; Navarisse is **not** initially a Bengali-ancestry empire, nor is Indravai initially a northern Indian colony. The southward-moving peoples eventually contribute to the old plains, mountain and desert societies from which **Koralen** and **Tamaruq** emerge.
+
+The modern island kingdoms do not all retain identical maritime institutions. **Walaroa** develops its own commercial crown and shipping administration; **Vairao** becomes a smaller, sophisticated independent harbor kingdom. Centuries of settlement and interaction produce locally distinct languages, ceremonies, economies and royal lines.
+
+#### A separate northern Sinic movement, c. 2100–1300 BCE
+
+Ancestors of much of modern **Zhaoren's** Sinic-associated population cross the northern ocean **from the northeastern continent**, following coastlines and island chains. The world map wraps horizontally; the northeastern and northwestern edges are geographically connected. This is a prehistoric population movement, **not** a migration ordered by the later Kingdom of Khoradai, modern Nurakai, or any Zhaoreni empire. By c. **1100 BCE**, numerous independent agricultural and highland polities inhabit the future Zhaoreni heartland. Cultural influence later spreads farther than any one dynasty's borders.
+
+#### The second great oceanic movement: Ainu-associated expansion, c. 1700–700 BCE
+
+The **Ainu-associated voyagers of the ancestral Aruhangan region** spread across the nearby oceans long after the first proto-Austronesian dispersals began. Ancestral links extend particularly toward **Orunaka** and the northern island cultures that later contribute to **Seyakara**. The migrants encounter and intermingle with older societies rather than replacing all earlier populations. **Aruhanga** remains an ancient hereditary chiefly homeland, never the permanent sovereign of every descendant island. **Orunaka** retains living naval and navigational traditions; Seyakara subsequently follows a very different imperial and industrial path.
+
+#### Later movement of the classical Indian-related peoples, c. 750–1150 CE
+
+Populations associated with the classical Indian-rooted northern world—especially the broad civilizational background of **Ner and Suravena**—settle in greater numbers on the **northern southwestern continent**, transforming both Navarisse and Indravai. They become particularly prominent in the ancestry of the Bengali-associated modern Navarissian population and the Indian-associated Indravan population. They encounter older coastal, agricultural and highland societies, which do **not** vanish. Indravai combines an ancient Samoan-inspired oceanic stratum with prominent later Indian-associated traditions; Navarisse develops a densely populated Bengali-associated heartland, with southern Cossack-influenced communities continuing in its frontier provinces. Neither migration gives Ner or Suravena sovereignty over the southern crowns.
+
+#### The major living cultural worlds
+
+| Sphere | Living connections; political history |
+|---|---|
+| **Classical Indian / two classical courts** | **Ner, Suravena**; their scholarly, aristocratic and trading inheritance informs later Indravan/Navarissian settlement traditions, without constituting a current empire. |
+| **Persian / two-river imperial** | **Mazheran, Naviraya**, wider older links to Levanua; Kalven's Finnish-associated heritage survives within Mazheran, now ruled by a Moroccan-associated dynasty. |
+| **Sinic Zhaoreni** | **Zhaoren**, with dynastic cycles of competing kingdoms and reunification; distant prehistoric kinship, *not* current political identity, with northern northeastern peoples. |
+| **Northern northeastern highland / Khoradai** | **Nurakai, Dunseol, Taluyr**, with connections to Oravento; a **separate** extinct highland monarchy, not Zhaoren's founding dynasty. |
+| **Nordic–African northern seafaring** | **Farvik, Veyland, Omarvik**; competing maritime dynasties and the extinct island crown Solvara, as well as an independent indigenous African institutional history. |
+| **Older African highland and northwest societies** | **Ndalek** and related neighboring peoples; old sovereign institutions and resistance to Persian or northern maritime ambitions, not a uniform subordinate population. |
+| **Merekheti river civilization** | **Merekhet, Doramet, Nalaru**; an old lower-river empire and the independent former river and island crowns that outlasted it. |
+| **Samarvani crossroads civilization** | **Samarvan** and former route dependencies within Taluyr/Doramet/Merekhet's wider political world; politically distinct from Zhaoren. |
+| **Southern indigenous kingdoms** | **Koralen, Tamaruq, Walim**; older Kezh-Orda, Sarukai, Eshavara, Torghan, Iramu and Qashir, with different fates under northern expansion. |
+| **Ainu-connected maritime** | **Aruhanga, Orunaka** and distant ancestral links to Seyakara; no automatic shared monarch or identical state. |
+| **Southeast Asian / central continent** | **Varmeya, Talumara, Chavaran, Rakhthai**, multiple island crowns; contested trade, sovereignty and colonies. |
+| **Brazilian–Mexican borderland** | **Oravento, Yaxara**, cross-strait frontier conflict and intertwined upland/river cultures. |
+| **Southeastern European-inspired archipelago** | **Aravela, Savarene, Daranow, Tharawa**: related evolving maritime/noble traditions, with Aravela's specific **Varmeyan colonial institutional ancestry**; **Maravia** remains a distinct Andean-inspired society. |
+| **Other independent oceanic island systems** | **Vairao, Walaroa, Levanua**, and the island components of Nalaru and other crowns, linked by commerce and migration but not one polity. |
+
+### II. The northwestern imperial world: classical courts, Persian dynasty and northern sea crowns
+
+#### The Crown of the Two Classical Courts, c. 960–1440
+
+**Ner and Suravena** are living heirs of one older Indian-rooted classical civilization. Around **960**, a dynastic order known provisionally as the **Crown of the Two Classical Courts** links prosperous scholarly cities and powerful administrative/military districts. Its different courts disagree about precedence and the allocation of imperial offices. Over time, the Ner-associated northern tradition develops different intellectual and court practices from Suravena's Roman/Italian-inspired governmental inheritance. Growing political separation culminates in rival courts during the fourteenth century.
+
+A **1396 royal marriage settlement** attempts to reconcile competing claims; it fails to specify unequivocally which dynasty has superior ceremonial authority. By **1440**, the courts have become separate sovereigns. Both remain old, sophisticated sultanates in 1940, but **Ner is relatively cohesive and politically vigorous**, while **Suravena** struggles with a costly imperial inheritance and privileged noble houses. A **1532 Suravenan aristocratic tax revolt** entrenches exemptions that remain obstacles to modern reform. The classical sphere's emigrants and scholars influenced southern settlement, without establishing an empire that ruled Navarisse or Indravai.
+
+#### The High Sultanate of the Nine Seals, c. 1360–1660
+
+A **different**, looser political formation overlays parts of the nine-sultanate northwestern world: the **High Sultanate of the Nine Seals**. It is a prestigious hereditary diplomatic, legal, commercial and ceremonial hierarchy, **not** the permanent direct annexation of all nine modern states. Sovereigns and great houses participate at different levels. Suravena favors its dignities, Ner defends independent scholarly and political authority, Mazheran's Persian emperors acknowledge no inferior status, and smaller or more isolated courts accept some commercial rules while retaining sovereign control. **Ndalek** protects its mountain autonomy. Around **1660**, disputes over senior succession and recognition dissolve the common political institutions. Its charters and titles nevertheless remain cited in disputes about court precedence and trading privileges.
+
+#### Mazheran and the Persian imperial succession, c. 1050–1862
+
+Mazheran's **two-river civilization** predates the Persian-associated imperial dynasty by many centuries. Around **1050**, a powerful Persian-associated monarchy begins consolidating the rich river lowlands, grand coastal cities, deserts and northern approaches. The greatest imperial expansion occurs between roughly **1420 and 1530**, including conquests, tributary arrangements and dynastic incorporation of culturally different regions. Mazheran remains wealthy, populous and difficult to defeat throughout its later contraction; decline is relative to a more expansive past, **not** proof of impotence near its homeland.
+
+**Kalven (c. 830–1274)** was a substantial Finnish-associated northern lake-and-forest monarchy within today's Mazheran. Persian emperors sought access to its river routes around **1190**; a succession of campaigns culminated in the **1262–1274 war**, ending Kalven's sovereign crown. The **1318 marriage** of a Persian imperial prince into Kalven's former royal line embedded local noble families in imperial service. Kalveni ways of life, military traditions and aristocratic privileges persisted and spread; the modern Finnish cultural layer is **not** simply a recent foreign minority enclave. The **Kalveni Charters** become a continuing constitutional issue for Mazheran: which medieval privileges can a reforming sovereign revoke?
+
+**Darsala (c. 1130–1518)** was a smaller, prosperous frontier crown between the Persian and classical-Indian-influenced political worlds; its exact historical footprint is *not mapped*. It survived by managing both sides until a **1436–1448 succession war** attracted competing Persian and Suravenan interests. A later dynastic dispute invited another Persian intervention, and Darsala's sovereignty ended in **1518**. Its families preserve commercial and cross-border aristocratic ties, useful in later attempts to influence Mazheran's government.
+
+The older empire's claims and relationships also reached **Ndalek, Farvik, Veyland and Omarvik**, without proving all were conquered. Ndalek's strong highland state resisted attempts to impose permanent military control, including a proposed substantial campaign around **590** within earlier imperial interactions; these early contacts are older than the consolidated c. 1050 Persian dynasty, so should be described as **pre-imperial/earlier river-state expansion**, not that dynasty's war. Farvikan coastal houses sometimes accepted commercial obligations; northern seafarers alternated between trade and raids. Many former dependencies gradually escaped imperial authority as coastal kingdoms consolidated.
+
+**The Mazherani Civil War (1856–1862)** ends the Persian-associated ruling order. A victorious **Moroccan-associated** coalition of military, coastal-commercial and provincial interests establishes the present dynasty. The defeated Persian-associated court and comparatively small military-governing exile population escape to **Naviraya**, an already inhabited and predominantly Sinhala-associated agricultural island kingdom. A proposed **1865 dynastic marriage** gives the Persian exile line legitimate connection to Naviraya's existing sovereignty. The exiles greatly strengthen Naviraya's government, defenses and martial institutions **without demographically replacing its majority**. In 1940 the Farrokhzad court fears the far stronger Mazheran; Mazheran regards its modern dynasty as legitimate and resents the exile claim. The rival claims persist without making wholesale reconquest the island's only policy.
+
+The older empire's uneven industrial and maritime capacity becomes visible when **Mazheran fails to sustain a decisive overseas intervention in the Northern Passage War of 1910–1914** under the legacy of Rashid Makinen VI. This is a logistical and political failure of distant force projection, not the disappearance of domestic strength. Rashid VII inherits the enormous but difficult-to-govern successor realm.
+
+#### The indigenous older African and northwestern highland states
+
+**Ndalek** has a long-lived Zulu-associated highland aristocracy and hereditary sultanate, with fortified communities proposed by c. **1500 BCE**, a politically unified kingdom around **520 BCE**, and later sultanic institutional development. It resists imperial penetration and, in 1940, remains the world's only landlocked sovereign. Its army is credible; its foreign vulnerability lies in dependence on negotiated trade/transit and imported material rather than an imagined navy.
+
+**Farvik**, of Mandinka-associated population and Nordic/Icelandic seafaring culture, possesses an established hereditary northern crown from around **640 CE**. Its overseas voyaging and island settlements become significant between the twelfth and fourteenth centuries. **Veyland**, a distinct Norwegian–Maldivian-inspired African/South Asian-related maritime civilization, enjoys a northern maritime high-water mark later. **Omarvik** grows powerful through passage control, coastal fortifications and reliable maritime law. Their old cultural ties do not erase their separate national interests.
+
+#### Veyland's Northern Maritime Dominion and the vanished island crown
+
+The **Northern Maritime Dominion (c. 1580–1810)** describes Veyland's period of maritime precedence, especially **1580–1710**. It includes directly held islands, protected lesser island crowns, harbors and trading stations—not an uninterrupted occupation of all Farvik or Omarvik. Its rule becomes costly as outer island dynasties seek independence or help from neighboring sultanates; the Dominion's remaining dependent holdings have largely dissolved by **1810**, though Veyland remains a substantial navy.
+
+**Solvara (c. 1350–1762)** was a sovereign multi-island crown among the disputed northern islands. Its independent rulers balanced Farvik, Veyland and Omarvik for centuries. A contested succession in **1748** gives competing foreign dynasties claims through marriage. The **War of the Solvaran Succession, 1749–1762** produces sea battles, occupations and a negotiated **partition of Solvara** among the northern crowns. A proposed **1762 Farvikan–Omarvikan marriage settlement** does not remove disagreement. The island families retain old local rights, while each modern ruler cites a different genealogy and treaty. Later **Northern Passage War** claims over certain island groups thus inherit a much older dispute.
+
+The **Northern Passage War (1910–1914)** ends Omarvik's successful defense of its principal passage, negotiated commercial access and a compromise over disputed islands; Farvik and Veyland cannot force maritime predominance. Mansur Syah's court gains lasting diplomatic prestige. **Farvik's Hamzah Keita is a young man**, not necessarily the sovereign who initiated the war. Mazheran's faraway squadron is not the decisive force it proclaimed. Some exact Solvaran successor islands remain **historically unplaced** until a 1700/1900 map is drawn.
+
+### III. Zhaoren: the Sinic world of competing kingdoms and reunifications
+
+Zhaoren's history must not be compressed into one empire, and its ethnocultural ancestry must not be confused with the geographically distant later **Khoradai** highland realm. The prehistoric Sinic migration leads to a variety of **independent valley and highland polities** by c. 1100 BCE; their institutions and shared traditions develop locally for centuries.
+
+| Era | Dates | Character |
+|---|---|---|
+| **Valley Crowns** | c. 1100 BCE–780 CE | Many separate Sinic-associated kingdoms, shared cultural traditions, competing dynasties |
+| **First Unification** | 780–1120 | A single royal court consolidates the heartland |
+| **Great Imperial Age** | 1120–1425 | Administratively accomplished and prestigious empire; southern marches and frontier dependencies extend beyond present borders |
+| **Age of Contending Crowns** | 1425–1672 | Warring States era, several large independent kingdoms and smaller principalities, succession wars, alliances and revivals |
+| **Second Unification** | 1672–1756 | Northern military dynasty defeats rival courts and recentralizes most of the Zhaoreni heartland |
+| **Three Courts Period** | 1756–1811 | Another disputed imperial succession; three major competing successor courts |
+| **Restored Sultanate** | **1811–1940** | Present unified powerful but cautious sultanate; surviving old princely and bureaucratic families retain considerable political leverage |
+
+**Shanlu (1431–1668)**, the fertile central kingdom, is wealthy, scholarly and claims legitimate succession from the old imperial family. Its greatest vulnerability is the power of privileged landowning houses.
+
+**Beiyang (1428–1672)**, an ambitious northern military kingdom, develops disciplined frontier forces and strong central royal authority. Its rulers believe unity requires a powerful crown, even when reunification is costly.
+
+**Lian (1442–1657)**, the wealthy southern commercial kingdom close to **Ner**, maintains foreign agreements and a distinctive aristocratic court. Lian sometimes cooperates with Ner to preserve its sovereignty against northern rivals.
+
+The **War of the Three Granaries (1587–1602)** begins when Shanlu tries to enforce authority over an agricultural district held by Lian. Lian appeals to Ner, which intervenes seeking commercial and frontier concessions. Beiyang attacks Shanlu's northern territories while its main forces are south. Shanlu survives but loses ground; Lian endures at the price of dependence; Ner gains frontier leverage; Beiyang becomes stronger without completing reunification. In **1657** Lian falls, and **1672** marks a first major reunification under the victorious northern line. The three courts later split again in **1756**. The final **1811 reunification** builds a modern Zhaoreni sultanate from the surviving imperial bureaucracy and several politically important family branches.
+
+A proposed modern dynastic settlement joins **Beiyang military and Shanlu imperial ancestry** in the present royal line. Former rival courts survive as noble networks, regional political loyalties and competing narratives of legitimate governance. **Yao Weitian** in 1940 is regent for her infant son: a very young sovereign guardian in a country that remembers how civil war followed earlier weak successions. Her ministries' resistance can be grounded in genuine fear of disunity as well as personal ambition.
+
+The ancient southern march history helps explain long-standing rivalry with **Ner** and the modern **1915 Ner–Zhaoren frontier crisis**. Zhaoren's modern selective diplomacy is a conscious response to the recurrent costs of reconstituting empire, not proof of economic or military backwardness.
+
+**Geographic exclusion:** **Samarvan does not cause or intervene in Zhaoren's Warring States wars.** Earlier speculative versions placing Samarvani armies at the War of Three Granaries or Zhaoren's breakup are superseded: its imperial sphere lies too far away for that narrative. Nor is Zhaoren the political continuation of the much older northeastern highland kingdom below.
+
+### IV. The older northeastern highlands: Khoradai, Nurakai, Dunseol and Oravento
+
+**Khoradai (c. 690–1480)** is a **separate** northern highland and trading-route kingdom or imperial order associated broadly with the ancestral political world of **Taluyr, Nurakai, Dunseol and northern Oravento**. Its core lies near Taluyr and the western approaches of Nurakai, **not in the modern Zhaoreni region**. It grows through military consolidation and marriages; from c. **930–1180**, its monarchy exercises extensive influence over plateau routes, fortified towns and neighboring houses, but cannot permanently absorb every coastal and southern principality.
+
+A **1420–1480 succession crisis** breaks Khoradai's common government. Nurakai's coastal houses recover their freedom; Taluyr's upland kings refuse further levy obligations; Dunseol supports factions willing to preserve provincial rights. Former Khoradai territory subsequently enters several distinct state-building processes.
+
+**Lethain (c. 1180–1549)** was a wealthy **coastal crown** with significant ports and shipbuilding. It retained autonomy under some Khoradai arrangements and became fully sovereign as that order collapsed. A **1526 marriage** joined its ruling family to a powerful inland military dynasty. Their heirs inherited both crowns in **1549**, establishing much of modern **Nurakai's** political foundation: inland strength plus Lethain's commercial and maritime capacity. Lethaini aristocrats in 1940 can cite equal-union agreements against the centralizing policies of **King Rodrigo Aisin**.
+
+**Aserun (c. 1320–1712)**, a distinct highland/valley crown between the later **Dunseol and Nurakai**, was protected in the **War of the Northern Valleys (1599–1605)** when Nurakai demanded permanent military transit. Dunseol intervened, ensuring Aserun survived at the price of closer ties. A subsequent succession led to **Aserun's dynastic incorporation into Dunseol in 1712**, with strong inherited provincial privileges. Nurakai regards the outcome as a lost chance for strategic consolidation; Dunseol regards it as a legitimate inheritance. Aseruni legal exceptions help explain Dunseol's powerful estates.
+
+**Esvaran (c. 1160–1658)** occupied an upland-to-river frontier between northern highland culture and southern trade. Its kings maintained relations with Khoradai's successors while competing intermittently with the precursors of **Yaxara** across the northern strait. Its **1658 dynastic union with a more populous southern river crown** forms the core of modern **Oravento**. The northern military houses and southern merchant cities continue debating frontier adventure against commercial peace. This tension appears in **King Sonny Batbold-Alcantara's** era.
+
+**Taluyr** retains its upland heritage and claims to preserve some of Khoradai's most venerable court customs. **Nurakai** may claim the most substantial political inheritance; **Dunseol** emphasizes the legal rights of former constituent houses. Shared heritage does not create a common nationality or fixed alliance.
+
+### V. The independent Samarvani empire of the routes
+
+**Samarvan** is a separate, ethnically and politically distinctive Central Asian/Caucasian-inspired crossroads civilization. A durable urban and highland kingdom predates its empire. Its rulers centralize from approximately **1460** and build the **Empire of the Four Roads (c. 1550–1730)**, reaching a high-water mark around **1640**. The empire's strength lies in trained armies, engineering, wealthy cities, scholarship, caravan and railway-precursor corridors, and commercial leverage across parts of the **Taluyr–Doramet–Merekhet** wider region—not intervention in faraway Zhaoren's civil wars.
+
+A disputed succession around **1681** accelerates the loss of dependencies. Taluyri kings and Dorameti houses reject imperial levies; Merekhet recovers influence over some commerce. By **1730**, the empire's outer holdings are mostly lost, yet Samarvan's prosperous core remains an important modern crown. In 1940 **King Timur Hakobian** faces a choice between consensual influence over routes and dreams of old imperial sovereignty. A proposed **1591 Samarvan–Taluyr royal marriage** supplies both courts with competing genealogical claims that can survive formal political separation.
+
+### VI. The Merekheti river system: the Lower River Empire, Doramet and Nalaru
+
+The lower river civilization of **Merekhet** is distinct from Mazheran's **two-river Persian** world. Merekhet's extensive urban and agricultural antiquity precedes the **Lower River Empire (c. 920–1560)**, whose strongest period is approximately **920–1240**. Its officials command fertile lower reaches, river crossings and some upstream dependent valleys, and historically project power toward northern archipelagos. Its control over distant highlands is more uneven than over navigable lowlands.
+
+Around **1241–1260**, a distinct maritime **Kurozade** royal family conquers competing island principalities in the territory of future **Seyakara**, ending important Merekheti island holdings. This retains the roughly seven-century foreign-conqueror dynastic origin while allowing the Kurozades to become thoroughly Seyakaran over time. Continued rivalry later shifts toward coastal access and the northern peninsula.
+
+**Thesara (c. 980–1496)** was a middle-river kingdom with farms, towns, fortified crossings and powerful local royal institutions. It sometimes recognized Merekheti imperial overlordship, sometimes rebelled. A **1438 marriage** joined Thesara's crown to highland **Dorameti** interests. Combined lowland and highland forces resist Merekhet, and the **1496 independence settlement** unites Thesara with the emerging sovereign kingdom of **Doramet** while preserving old provincial privileges. Modern Dorameti river districts and mountain nobles may disagree about taxes, waterworks and legitimacy; Queen Tenzin Sekar's religious and administrative responsibilities span both traditions.
+
+**Halumai (c. 1050–1582)** was an independent island kingdom near the mainland district of modern **Nalaru**. Its boats and harbors created a capable maritime crown, while the adjacent mainland kingdom held rich river districts. A **1574 naval and commercial conflict** leads to a marriage settlement; their **1582 union** forms the modern Nalaruan river-and-archipelago monarchy. The older island charter remains cited when revenues from island customs are spent on mainland irrigation. Queen Nahla Taitano inherits a historic balance of *two voluntarily joined powers*, not simply a mainland province and insignificant islands.
+
+Later Merekheti rulers retain a powerful lower-river heartland and considerable prestige but no longer control Doramet or Nalaru. A proposed **1768–1775 Seyakara–Merekhet naval war** changes passage rights without permanently granting Seyakara a mainland fortress; another crisis **1876–1879** encourages Seyakaran naval reform. The **1934–1937 Peninsular War** is the **aggressive Seyakaran conquest** of a defensible mainland district, not of the whole peninsula. Other northern powers condemn it, Nurakai applies naval blockade pressure, but few directly fight for Merekhet.
+
+### VII. Varmeya's central continent and Aravela's colonial and dynastic history
+
+#### Varmeya's old continental monarchy
+
+**Varmeya**, a Khmer–Malagasy-inspired irrigated agricultural and monumental palace civilization, consolidates a powerful hereditary crown around **840 CE**. It is already the main continental great power by **1100**. Its strength rests on productive irrigation, cities, administration and armies, though sea-route control belongs partly to independent coastal states. The crown's interest in distant naval access leads to **deliberate colonization of the already inhabited island later called Aravela**. In 1940 Varmeya remains an immensely strong continental state under **Queen Isabela Varman**, even though the crown once shared far greater combined resources with Aravela.
+
+#### The old Aravelan local kingdoms and the colonial crown
+
+**Balevan (c. 850–1258)** was an independent maritime monarchy among several established island states before Varmeyan colonization. Its European-inspired local population has its **own precolonial political history**. When Varmeyan royal settlers arrive in **1186**, Balevan initially grants commercial harbor access. Varmeya expands colonial stations and military authority from **1210–1258**, ultimately conquering Balevan after a **1246–1258 campaign**. Balevan's royal line survives among the new provincial aristocracy. **1264** marks the creation of the **subordinate Aravelan Crown** within the Varmeyan imperial system.
+
+Over the next centuries Aravela develops into a prosperous colony with growing local autonomy and an island aristocracy intermarried with Varmeyan colonial administrators and Balevani noble houses. Varmeyan legal, ceremonial, institutional and architectural influences take root **culturally**; the modern predominantly European-inspired island society isn't portrayed as newly populated or demographically replaced wholesale by Varmeyan settlers. Its later British-inspired governing and naval character evolves locally rather than from actual British conquest.
+
+In **1519–1534**, tax demands, appointments made from overseas and growing Aravelan commercial ambitions produce a prolonged **Aravelan War of Independence**. Varmeya recognizes the sovereign Aravelan crown in **1536**. Former Balevani houses join independence factions; the new monarch remains descended from the old Varmeyan colonial line. The struggle is for **independent government**, not denial of centuries of shared culture.
+
+#### The 1692 marriage: *Varmeyan king* and *Aravelan princess*
+
+**This direction is settled.** In **1692**, the **reigning King of Varmeya** marries an **Aravelan princess** (working personal name: **Elenora**). Varmeyan propagandists celebrate her marriage as drawing Aravela “back into the fold”; Aravelan nobles interpret it as a marriage between equal sovereign states and fear renewed subordination. **Their son inherits both crowns in 1718**, creating the **Union / Crown of the Two Seas (1718–1843)**. The political language differs: a Varmeyan **Restoration of the Two Seas** versus an Aravelan **Dual Accession**.
+
+The shared ruler presides over **two separate legal, aristocratic, administrative and fiscal systems**. Varmeya brings land power and population; Aravela brings shipyards, commerce and a navy. The composite monarchy is an extraordinary overseas great power but never completely fuses the two populations or political systems.
+
+**Rakhthai resists a major composite-monarchy campaign in 1746–1751**, making the cost of forced expansion visible. The **War of the Eastern Harbors (1794–1802)** involves the shared crown and other maritime kingdoms, including **Chavaran and Talumara**, and highlights different mainland/overseas priorities. The union develops overseas stations, military concessions, and direct possessions; these need to be placed individually rather than inventing uncontrolled 1940 enclaves.
+
+The dual monarchy ends in **1843** because the two kingdoms' succession rules recognize **different legitimate heirs** after the common sovereign's death. Negotiated partition rather than total military collapse restores two independent crowns under related dynastic branches. Financial liabilities, naval facilities, commercial concessions, archival claims, and inherited family ties survive. The modern **Varmeya–Aravela alliance** is therefore the continuation of colonization, independence, marriage, personal union, and separation—not an implausibly casual friendship. Varmeya later supports Aravela in its **1927–1932 naval war**, even as Varmeya's interest in maritime access creates friction with its growing neighbor Talumara.
+
+#### The central mountain and strait successor kingdoms
+
+**Kadamar (c. 1180–1602)** was a fortified mountain crown along the historic approaches between Varmeya and the region of Talumara. It controlled valuable passes and resisted Varmeyan annexation. Talumara finances and supplies Kadamari resistance during the **War of the Mountain Gates (1593–1602)**, but divisions among its royal heirs allow Varmeya to impose union. Kadarami aristocrats retain charters and tax privileges within Varmeya. In 1940 a road or railway dispute can revive a centuries-old argument over those rights.
+
+**Velasora (1330–1638)** was a prosperous coastal port kingdom in the later Chavaran–Talumara commercial frontier. Its kings balance both powers until Chavaran demands permanent military access. The **Seven-Year War of Velasora (1631–1638)** ends its independent crown and adds the province to Chavaran, despite Talumaran material assistance. **In 1912 Chavaran cedes the same historical Velasoran province to Talumara** as part of the War of the Two Straits settlement; the old monarchy is *not* restored. Thus Talumara's 1912 acquisition is not simply a new coast on a blank map, but a conquered kingdom changing masters again. Former Velasoran royal families may seek autonomy, and Chavaran resents the loss.
+
+**Tirasen (c. 1240–1616)** was an autonomous strait kingdom on the Yaxaran side. It joins other Yaxaran political forces in **1598** but is conquered by Chavaran in **1616**, its royal line fleeing inland. The future Yaxaran crown consolidates around **1624**, and Tiraseni descendants join its nobility. **Yaxara recovers the former Tirasen territory in 1912** and retains it as part of its sovereign realm rather than restoring an independent monarchy. This explains an internal tension for King Itzam Kaan Tran: restoring lost territory can also strengthen noble families with older claims than his dynasty.
+
+The **War of the Three Harbors (1461–1469)** sets **Varmeya against Chavaran** over access to profitable sea routes. **Talumara supports Chavaran**, fearing Varmeyan monopolization, although Talumara later becomes Chavaran's principal commercial opponent. Chavaran's maritime expansion from **c. 1530–1810** includes colonies and protectorates on the Yaxaran bank and other islands, but not guaranteed absolute control of all shipping. Its modern empire is destroyed by the **War of the Two Straits, 1907–1912**. Chavaran and Oravento begin as opportunistic co-belligerents, then coordinate against **Yaxara, Talumara and Varmeya**. Varmeya helps to ensure an independent Yaxara and reduce tolls, Talumara receives Velasora, and Varmeya gains a **small strategically fortified headland from Oravento**. **Rakhthai remains neutral and brokers peace.** Chavaran relinquishes overseas colonial possessions, suffers naval restrictions and remains sovereign. The location of the Varmeyan enclave and recipients of any other former Chavari possessions still require mapping.
+
+**Talumara's** royal trading charter around **1712**, commercial stations and expanding fleet precede its **1888** land-reclamation/engineering surge. It is an increasingly capable maritime monarchy, not an older republic. Its post-1912 rise eventually challenges the very Varmeyan power that helped it defeat Chavaran. **Chavaran's** current grievance includes losing Velasora, Tirasen and its former trade privileges; the precise expiration of the 1912 naval restrictions is not fully fixed.
+
+#### Rakhthai's repeated successful defenses
+
+**Rakhthai** is not a passive buffer. A sophisticated, relatively compact Ternate–Thai-inspired kingdom with a credible professional defense and longstanding court diplomacy, it repels a **1589–1593 Varmeyan invasion**, resists the **1746–1751 dual-monarchy campaign**, and negotiates through the **1874–1877 Trade Rights Crisis** without surrendering permanent foreign military authority. Mountains help, but success depends on troops, organization and bargaining. This history makes its **neutral mediation in 1912** credible, not accidental. Rakhthai's royal institutions predate all three confrontations; no foreign occupation of the entire realm is implied.
+
+#### Island crowns and long-distance maritime links
+
+**Aruhanga** retains an ancient hereditary chiefly and navigator homeland without a lost global conquest empire. A proposed **1620 protection arrangement** defends coastal and island-community autonomy from exclusive foreign commercial control; later charters have local constitutional meaning. **Orunaka**, culturally and genealogically linked by ancient Ainu-associated seafaring, establishes or formalizes its hereditary **Royal Admiralty c. 1420**, with powerful naval families influential at court but no political subordination to Aruhanga.
+
+**Vairao** is a smaller but significant island crown with a useful fleet, ship repair, maritime services and diplomatic influence. A proposed **1768 harbor-access settlement** prevents a large power from establishing permanent military control; **1841 Harbor Edicts** finance engineering and inter-island communication. Its ceremonial traditions reflect its Tahitian-associated character; it need not possess a distant colonial empire.
+
+**Walaroa** consolidates maritime island administration and customs around **1730–1783**, balancing its sovereign ports against Navarissian investment and later trade diversion. **Levanua** becomes a separate oceanic mediator; commercial connections to the Persian-associated world and access after Mazheran's civil war place it between Naviraya and Mazheran. A working **1819 harbor settlement** protects local autonomy while allowing regulated foreign trade. None of the island crowns should automatically be granted territory not present on the original map.
+
+### VIII. The southwestern continent: old native kingdoms, northern expansion and the surviving crowns
+
+#### The origins of Navarisse and Indravai
+
+The **land now called Indravai** was settled in the early proto-Austronesian-inspired expansion around **2800 BCE**, with a persistent Samoan/oceanic ancestral stratum. **Navarisse's territory** has ancient settled populations by c. **2400 BCE**. The **750–1150 CE northern migration** of Indian-rooted populations helps produce Indravai's prominent Indian cultural layer and Navarisse's mainly Bengali-associated ancestry. These migrations did **not** produce an immediate Navarissian imperial state, nor destroy all older societies. Indigenous Cossack-influenced plains kingdoms and mountain societies long predate modern northern expansion. The Indo-associated national and aristocratic traditions later intersect with independently developed centralized, French-inspired institutions.
+
+**Navarisse and Indravai** begin serious **separate**, often competing, expansion roughly **1450–1630**. Navarisse seeks agricultural plains, military roads, sovereignty and large tax bases; Indravai extends commercial influence, ports, naval access and treaty relationships along the east-facing coast. Both encounter independent indigenous **hereditary kingdoms with cities, organized armies and political diplomacy**. Neither northern state has the demographic right to rule them merely because of its newer settlements.
+
+#### The old southern native monarchies
+
+**Kezh-Orda** is a formidable agricultural plains monarchy with fortified cities, an organized cavalry and landholding aristocracy, and many courtly relations. **Sarukai** is an important river-and-grassland monarchy, politically sophisticated but vulnerable to disputed successions. **Eshavara** is a productive eastern coastal state and maritime/trading kingdom with a deep local crown. **Torghan** is a separate mountain/foothill kingdom that eventually becomes a constituent part of modern **Koralen**. These are not historical “tribes” in the sense of politically helpless victims: their crowns negotiate, invade, raise large armies, fight each other and repeatedly defeat northern expeditions.
+
+**Eshavaran Succession (1586–1604):** rival heirs solicit Indravai's help. Indravai supplies credit, officers and eventually armed forces, then obtains a **1604 dynastic union**. Eshavara's crown remains separately constituted for a time before its offices and territories are increasingly integrated into Indravai. In 1940 old Eshavaran nobility may celebrate a legitimate marriage succession or condemn the slow loss of independence.
+
+**League of the Seven Standards (formed 1635):** seven southern hereditary monarchs create a defensive compact, retaining separate sovereign governments. Kezh-Orda, Sarukai and Torghan play major roles, alongside other now-extinct crowns. The **War of the Seven Standards (1684–1696)** follows Navarissian expansion toward Sarukai. The southern coalition wins enough battles and sustains sufficient resistance to deny Navarisse a decisive conquest; the treaty leaves most member states independent. Their victory is celebrated well after the league's eventual destruction.
+
+**Navarissian Naporov consolidation:** the legitimate **House of Naporov** establishes a durable more centralized imperial rule around **1668**, inheriting and expanding older southern settlements. The dynasty's greater administrative and military capacity strengthens the state for subsequent frontier campaigning. It is *not* Natalia's recently installed usurper house.
+
+**Kezh-Ordan War (1768–1781):** Navarisse mounts a long, expensive imperial conquest against a powerful but increasingly isolated plains kingdom. Its capital falls in **1781**; Kezh-Orda loses sovereignty. The old ruling family survives with titles and estates, while different members become Navarissian officers, refugees toward Koralen or future critics of the empire. The defeat marks the loss of a major indigenous crown, **not** the disappearance of its living culture.
+
+**Sarukaian Succession and Conquest (1822–1837):** northern intervention in a disputed Sarukaian succession turns into a prolonged campaign, with rival candidates seeking support from Navarisse and Koraleni-linked houses. The old Sarukaian monarchy is dissolved in **1837**, and its lands enter Navarisse. **An 1864 rebellion and a later compromise on provincial privileges** demonstrate that annexation did not erase political memory or inherited legal obligations. In 1940 subjects of Sarukaian and Kezh-Ordan origin may support the empire, favor more autonomy, or claim lost dynastic rights.
+
+**Koralen's consolidation (1818–1867)** unites surviving highland and foothill crowns, including **Torghan**, by intermarriage, consent, and coercive internal campaigns. Old houses retain differing privileges. Rapid **industrial and military reform from c. 1854 onward** transforms a defensible highland monarchy into an organized modern great regional opponent with artillery, factories, rail-linked supply and a unified army. It is the best remaining continental example of sustained sovereign resistance to Navarissian frontier expansion. It does **not** need to be the *only* indigenous state: **Tamaruq and Walim** also remain independent, but by different strategies. Its **1917–1929 Koralen War** against Navarisse escalates from intermittent mountain operations into prolonged industrial attrition. Indravai and Walim remain technically aligned with Navarisse but fear unlimited imperial domination and refuse unrestricted military commitment. After twelve years, peace brings **minimal** frontier change and overwhelming social costs.
+
+**Tamaruq** is a very large, sparsely populated kingdom of indigenous southern background, with diverse environments and ancient settlement. Its major dynastic consolidation occurs around **1738**. A functioning hereditary crown and military preserve sovereignty by distance, governance and diplomacy rather than by outnumbering Navarisse. Later mineral/resource prospects and infrastructure create distinct domestic goals in 1940; do not portray this enormous realm as empty.
+
+#### Iramu, Qashir and the indigenous rise of Walim
+
+**Walim** is originally and ethnically part of the indigenous southern world, **not** a colony of the two northern French-institutional monarchies. It combines two **distinct** but intertwined societies in one sovereign kingdom: the Maguindanao-inspired forest/coastal people and the Bedouin-inspired dryland people.
+
+**Iramu (c. 1090–1544)** is a substantial coastal and forest kingdom with harbors, farms, trade, hereditary courts and professional defense. **Qashir (c. 1170–1544)** is an established dryland kingdom with towns, fortified wells, commercial routes and a hereditary sovereign, **not** an unorganized collection of nomads.
+
+The **Crisis of the Two Harvests (1531–1544)**—concurrent dry years, coastal storms, trade disruptions and pressure from neighbors—encourages military and financial cooperation. A proposed **1543 Iramu–Qashir royal marriage** culminates in the **1544 Pact of Wells and Harbors**, creating a **single, connected Walimi crown** with recognized forest/coastal and dryland rights. The union is not a northern annexation or an invented divide into separate contemporary sovereigns.
+
+Through **1680–1760**, Walimi rulers deliberately adapt selected Navarissian/Indravan centralized, French-inspired administrative, military, legal and court traditions **to strengthen indigenous independence**. A proposed **1706 Walimi–Indravan dynastic marriage** facilitates political cooperation. Walim joins Navarisse and Indravai in the **1752 Concord of the Three Crowns**, an agreement among three sovereign monarchies with different origins. Its diplomatic success generates an enduring moral and political argument: Walim avoids northern annexation but distances itself from old indigenous allies, especially during the **1768–1781 conquest of Kezh-Orda**. This should remain a live subject of disagreement among Walimi noble houses under **Queen Samira Lacoste**; their criticism is a political standpoint, not a predetermined ethnic rivalry.
+
+#### The Northern Crown Concord and the imperial dilemma
+
+The **Concord of the Three Crowns (1752)** includes **Navarisse, Indravai and Walim**, formalizing existing royal, commercial and military relationships. It is neither a common ethnicity nor an automatic offensive military alliance. The alliance balances shared interests with anxiety about Navarisse's population, industrial strength and territorial expansion. **Indravai** remains a major prosperous independent kingdom with ancient oceanic roots and later northern ancestry; **Walim** remains indigenous and sovereign with adopted northern high-state practices.
+
+The **Koralen War (1917–1929)** exposes the Concord's limitations. Navarisse mobilizes enormous resources and seeks limited territorial concessions; Koralen fights a long, grueling, on-and-off campaign, ultimately denying decisive conquest. Indravai and Walim **do not simply desert their ally**; they fulfill selected commercial/diplomatic obligations while declining unrestricted participation and later pressing for peace. The Concord survives, but its shared assumptions about legitimate expansion and leadership are damaged. The comparison to frontier/Indian-war-like expansion is *structural*—older indigenous states face encroaching northern expansionists—but the southern kingdoms here are fully developed sovereign monarchies with their own state rivalries and political choices.
+
+### IX. The southeastern archipelago: native crowns, colonies, European-inspired successors and naval predominance
+
+Modern **Aravela, Savarene, Daranow and Tharawa** belong to the revised predominantly European-inspired cultural setting of the southeast, with distinct languages and institutions rather than literal migrants from real Europe. **Maravia** retains a separate Andean-inspired political and cultural identity. These different societies have long been capable of sovereign government; the Varmeyan colonization history explains the unusual **institutional and dynastic** roots of Aravela, not a claim that the whole region was settled by Varmeya.
+
+**Balevan** preceded Varmeya's occupation of Aravela and contributes old local noble lines to the new Aravelan national government (see the earlier central-continent section). Its role persists in the **1519–1534 independence movement**.
+
+**Savarene and Daranow** share a sovereign during the proposed **Crown of the Southern Harbors (1558–1687)**, a composite monarchy that unites valuable fleets and cities but leaves separate estates and aristocratic claims. The union ends after a succession controversy, creating a durable political rivalry rather than two permanently identical cultures. **Maravia** remains independent despite rival outside intervention in royal successions, notably the **1696–1704 succession crisis / war**, after which its local district council's taxation and infrastructure rights are strengthened. A proposed earlier **1392–1401 dynastic dispute** may be retained as a *separate earlier antecedent*, not conflated with the better-developed later crisis.
+
+**Tharawa** and Aravela retain long-disputed commercial and naval claims: a proposed **1621 Aravelan harbor arrangement**, and **Tharawa's renegotiation of foreign naval privileges in 1769**, create contradictory later interpretations of access and sovereignty.
+
+**Westera (c. 1370–1723)** is a former independent northern island kingdom with dynastic and trading ties to Tharawa. A **1723 royal marriage** joins Westera to Tharawa under provincial charters. In the **War of the Eastern Crowns (1927–1932)**, parts of the old Westeran island area are among the **northern Tharawan islands conquered by Aravela**. Aravela's already-existing home-island northern archipelago must not be misidentified as the new conquest. Westeran families may support Tharawan reunion, Aravelan provincial autonomy or an older separate identity.
+
+**Aravela's naval imperial development after 1843** follows its separation from Varmeya: shipyards, convoy systems, trade, overseas concessions and modern fleet organization become instruments of strategic reach. In the **War of the Eastern Crowns (1927–1932)**, **Savarene, Daranow, Maravia and Tharawa** form a naval coalition to check Aravela. **Varmeya supports Aravela** through the old dynastic relationship; the combined anti-Aravelan fleets fail to impose a decisive naval victory. Aravela emerges regionally predominant and gains northern Tharawan islands, while all four rivals retain sovereign, substantial states with unresolved grievances. The former discarded Aravela–Daranow versus Savarene–Maravia continental-war storyline is **not** part of this continuity.
+
+### X. Dynastic and political settlement ledger
+
+The dates and personal names in this table are **working genealogy prompts**. They explain changing sovereignty and alliances; they do not replace the established 1940 rulers or claim unapproved exact dynasty names.
+
+| Year | Marriage, compact or succession | Enduring consequence |
+|---|---|---|
+| **1318** | Persian imperial heir marries into the former **Kalven** royal house | Kalveni privileges and northern aristocratic identity persist within Mazheran. |
+| **1396** | Marriage arrangement between **Ner and Suravena**'s rival classical branches | Competing ceremonial seniority claims survive the separation of the two classical courts. |
+| **1438** | **Thesara–Doramet** dynastic marriage | River crown supports highland independence and joins Doramet in 1496. |
+| **1526 / 1549** | **Lethain** princess marries inland dynasty; heirs inherit both crowns | Nurakai's modern coastal-inland polity originates in a royal union, not solely conquest. |
+| **1543–1544** | **Iramu–Qashir** marriage and Pact of Wells and Harbors | Indigenous forest and dryland monarchies form united **Walim**. |
+| **1574 / 1582** | **Halumai–mainland Nalaru** maritime peace and succession union | Island/mainland autonomy compromise becomes the foundation of Nalaru's present constitution. |
+| **1591** | Working **Samarvan–Taluyr** dynastic marriage | Old Samarvani route/precedence claims survive after its imperial contraction. |
+| **1604** | **Eshavara–Indravai** royal succession settlement | Eshavaran separate monarchy gradually becomes part of Indravai. |
+| **1658** | **Esvaran** joined to southern river crown | Forms the modern composite frontier kingdom of Oravento. |
+| **1668** | Naporov dynasty consolidates modern **Navarisse** | Legitimate long-established dynasty, not Natalia's newly installed personal faction. |
+| **1692 / 1718** | **King of Varmeya** marries **princess of Aravela**; **their son** inherits both crowns | The Crown of the Two Seas and conflict over “restoration” versus equal dual sovereignty. |
+| **1706 / 1752** | Walim–Indravai marriage and later **Three-Crown Concord** | Indigenous Walim joins northern diplomatic institutions without being colonized. |
+| **1712** | **Aserun** royal succession to Dunseol | Aseruni provincial noble rights survive a separate sovereign crown. |
+| **1723** | **Westera** dynasty joined to Tharawa | Former separate island rights survive under Tharawa, then become contested after Aravelan conquest in 1932. |
+| **1762** | Farvik–Omarvik settlement and intertwined Solvaran claims | Competing legitimacies survive even after Solvara's partition. |
+| **1811** | Zhaoreni courts reunited | Present powerful sultanate rests on reconciliation of older rival dynasty claims. |
+| **1843** | Varmeya–Aravela dual crown divides by **different succession laws** | Two sovereign allies retain strong family and institutional bonds. |
+| **1865** | Persian exile prince marries into **Naviraya**'s ruling house | Historical basis for a Sinhala-majority defensive kingdom ruled through an exile-influenced Persian line. |
+
+### XI. Extinct and absorbed kingdom index
+
+These are **working historical states**, not additional 1940 sovereign countries. Their **exact footprints, capitals, languages, rulers and flags are not yet fixed**. Some historical provinces are identified by narrative rather than by approved boundaries on the user-drawn map.
+
+| Lost kingdom or historical order | Active / decisive dates | End or transformation | Principal surviving political consequence |
+|---|---|---|---|
+| **Crown of the Two Classical Courts** | c. 960–1440 | Rival sovereign courts | Ner / Suravena precedence and classical rights |
+| **High Sultanate of the Nine Seals** | c. 1360–1660 | Succession/recognition crisis | Shared northwestern sultanic law and ceremonial legacy |
+| **Kalven** | c. 830–1274 | Persian conquest | Finnish-associated Mazherani estates and charters |
+| **Darsala** | c. 1130–1518 | Persian annexation after interventions | Transfrontier Persian/classical noble interests |
+| **Solvara** | c. 1350–1762 | Partition after succession war | Farvik–Veyland–Omarvik island claims |
+| **Northern Maritime Dominion** | c. 1580–1810 | Dependent islands break away | Veyland's reduced historical naval predominance |
+| **Shanlu** | 1431–1668 | Zhaoreni reunification | Imperial aristocratic genealogy |
+| **Beiyang** | 1428–1672 | Foundational unifying dynasty | Zhaoreni military royal legitimacy |
+| **Lian** | 1442–1657 | Conquered in Zhaoreni unification | Southern noble/Neri cultural and legal ties |
+| **Khoradai** | c. 690–1480 | Succession-led breakup | Nurakai, Dunseol, Taluyr and Oravento's differing roots |
+| **Lethain** | c. 1180–1549 | Inheritance union | Nurakai's powerful coastal aristocracy |
+| **Aserun** | c. 1320–1712 | Succession union | Dunseoli provincial guarantees and Nurakai grievance |
+| **Esvaran** | c. 1160–1658 | Dynastic union | Northern component of Oravento |
+| **Empire of the Four Roads** | c. 1550–1730 | Outer dependencies independent | Samarvan's lost route claims and wealthy surviving core |
+| **Lower River Empire** | c. 920–1560 | Upper dependencies and islands lost | Merekhet, Doramet, Nalaru, Seyakara rivalry |
+| **Thesara** | c. 980–1496 | Joined Doramet | Lowland river estates within a highland crown |
+| **Halumai** | c. 1050–1582 | Joined mainland Nalaru | Island autonomy and revenue-sharing disputes |
+| **Kadamar** | c. 1180–1602 | Varmeyan conquest | Highland noble transit privileges |
+| **Velasora** | 1330–1638 | Chavari conquest; ceded in 1912 | Contested Talumaran province and former royal houses |
+| **Tirasen** | c. 1240–1616 | Chavari conquest; recovered 1912 | Yaxaran reclaimed coast and noble rivalries |
+| **Balevan** | c. 850–1258 | Varmeyan colonial conquest | Precolonial Aravelan aristocracy and independence memory |
+| **Westera** | c. 1370–1723 | Joined Tharawa; partly annexed in 1932 | Competing Tharawan/Aravelan island loyalties |
+| **Eshavara** | antiquity–1604 union | Gradual merger into Indravai | Distinct old coastal royal estates |
+| **Kezh-Orda** | until 1781 | Thirteen-year Navarissian conquest | Plains former royal line and mixed loyalties |
+| **Sarukai** | until 1837 | Succession war and annexation | Navarissian provincial rights, rebellion memory |
+| **Torghan** | until Koraleni consolidation, c. 1818–1867 | Highland union | Constituent Koraleni royal traditions |
+| **Iramu** | c. 1090–1544 | Pact of Wells and Harbors | Walim's Maguindanao-associated forest/coastal crown |
+| **Qashir** | c. 1170–1544 | Pact of Wells and Harbors | Walim's Bedouin-associated dryland crown |
+| **League of the Seven Standards** | 1635–19th c. | Coalition fragmented by conquests | Southern resistance, Koralen's founding memory |
+| **Crown of the Two Seas** | 1718–1843 | Succession-law separation | Varmeya–Aravela dynastic alliance |
+| **Crown of the Southern Harbors** | 1558–1687 | Separate successions | Savarene–Daranow rivalry and joint naval heritage |
+
+### XII. Geographic, genealogical and narrative reconciliation tasks
+
+1. **Do not change the authoritative 1940 borders.** The extinct kingdoms are overlays on older political maps. Their placement must be reconciled with the original hand-drawn photo, especially **Kalven, Darsala, Solvara, Lethain, Aserun, Esvaran, Thesara, Halumai, Kadamar, Velasora, Tirasen, Balevan, Westera, Eshavara, Kezh-Orda and Sarukai**. Do not assign unmarked coastlines, coordinates, capitals, specific fortresses or islands without map work.
+2. **Preserve the user's current proper names** and approved national adjectives from COUNTRY_NAMES.md: e.g. **Veyland**, not Malvik or Norsara; **Daranow**, not Daromir; **Maravia**, not Suralem; **Seyakara**, **Varmeya**, **Talumara**, **Yaxara**, **Rakhthai**, etc. There are **39 sovereign hereditary states in 1940**.
+3. **Status of dates:** The user's approval covers the *historical architecture and stories*. The chronology assigns substantial detail and should be treated as coherent **working historical canon**, with years, small-state personal names and unplaced territorial arrangements still revisable. Statements from old atlas entries that these histories “have not been chosen” are superseded by the developed proposals to the extent directly described here. This is not authorization to invent additional annexations outside the drawn map.
+4. **Preserve ruler ages and names separately.** The present ruler roster remains controlling for established 1940 characters. For example, **Yao Weitian 19**, **Akihiro Kurozade 25**, **Isabela Varman 21**; **Mansur Syah** elderly with **Faris** serving as regent. Do not retroactively place them on thrones centuries ago or automatically make living current rulers the commanders of ancient wars. Arya's precise age remains a working question.
+5. **Explicitly separate demographic ancestry from institutions.** The southern native crowns are politically mature; Walim remains indigenous even while borrowing Navarissian/Indravan high-state institutions. Aravela's *political and colonial* descent from Varmeya does not imply a homogeneous immigrant population or erase its older island kingdoms. The original island migrations are prehistoric, while recent territorial borders and royal house inheritances are concentrated in the last 500–900 years.
+6. **Do not import real-world timetables.** A year in Pacific Command is a chronological label, not an instruction that railways, gunpowder, industrialization, banking or seafaring must develop on the same dates as real history.
+7. **Postwar continuity:** The detailed **1900–1940 geopolitical chapter below** controls the most recent major wars. The historical events above establish the older reasons for their rivalries; they should not be treated as replacement major-war narratives. Contemporary bilateral crises, royal successions, protectorate reforms, economic upswings and crises should build on this framework, not independently reset allegiances.
+
+
 ## Recent geopolitical history, 1900–1940
 
 **Authority and status (9 November 2026):** This chapter records the five-war framework approved in *Develop Leader Character*, including the user's subsequent corrections. Current country names, realm IDs, cultures and geography follow this branch and [COUNTRY_NAMES.md](COUNTRY_NAMES.md). The approved conflict outcomes below are distinguished from **working chronology** and **provisional implementation details**. The [integrated 1900–1940 timeline](Pacific_Command_Recent_History_1900_1940.md) develops smaller incidents and other powers' responses as proposals for discussion.
