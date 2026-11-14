@@ -95,11 +95,11 @@ Confirmed hereditary sovereign of House Magdangal; ban is the established fictio
 
 **Opening age:** 53 (proposed). **Provenance:** Renamed from Esteban Kang-Villar at the user's request for a predominantly Korean-sounding name. Kang is the proposed dynastic family name; Seong-jun the personal name, presented family-first. Established character retained.
 
-Impeccably courteous, socially attentive and difficult to embarrass, Seong-jun knows how every great household is connected to every other. He is an affectionate father and an exhausting host: leaving his table early requires a convincing explanation. He wants a crown respected by powerful families without making the state their private property.
+Impeccably courteous, socially attentive and difficult to embarrass, Seong-jun knows how every great household is connected to every other. He is an affectionate father and an exhausting host: leaving his table early requires a convincing explanation. He wants a crown respected by powerful families without making the state their private property. Dunseol's inherited **Doctrine of the Guarded Gate** makes him deliberately reserved, diplomatic, careful, comparatively isolationist in strategic commitments and determined to avoid foreign entanglements without closing the country to commerce or learning.
 
 He can bring feuding houses into a common undertaking and protect constitutional custom under pressure. Yet he habitually treats organized families as the country's natural spokespeople. A tenant, officer or merchant without the right relatives can be perfectly correct and still struggle to reach him. His Korean-sounding name does not remove Dunseol's Scottish and Filipino cultural layers.
 
-**Political pressure and relationships:** He values Lorenzo's authority but distrusts the prospect of Vardburg setting the terms of regional order. He finds Sonny's informality both enjoyable and politically unnerving.
+**Political pressure and relationships:** He values Lorenzo's authority but distrusts the prospect of Vardburg setting the terms of regional order. He finds Sonny's informality both enjoyable and politically unnerving. Arslan II Kairan's deliberately provocative diplomacy violates his instincts, although he recognizes the prince's serious commitments and may become a trusted older interlocutor.
 
 **A scene that reveals the character:** He knows precisely who has been excluded from a royal wedding invitation; his secretary must remind him who has been excluded from the land commission.
 
@@ -107,7 +107,7 @@ He can bring feuding houses into a common undertaking and protect constitutional
 
 **Opening age:** 40 (proposed). **Provenance:** User-directed Robert Baratheon-style development of the existing royal character. He remains a hereditary ruler; no usurpation, borrowed romance or copied succession plot is established.
 
-Sonny is boisterous, physically courageous and magnetic in company. He loves hunting, sport, drinking and the comradeship of campaigning. In his youth people expected enormous things from him, and there was good reason: he could inspire loyalty, endure hardship and face danger without hesitation. Governing has proved far less enjoyable than winning admiration.
+Sonny is boisterous, physically courageous and magnetic in company. He loves hunting, sport, drinking and the comradeship of campaigning. In his youth people expected enormous things from him, and there was good reason: he could inspire loyalty, endure hardship and face danger without hesitation. Governing has proved far less enjoyable than winning admiration. His northern **Esvaran** ancestors conquered much of the older, populous southern **Ibaravan** river kingdom in a long series of campaigns that culminated in the **1658 dynastic union**; the resulting composite monarchy now relies just as much on southern commercial and administrative traditions as on its northern martial inheritance. Sonny particularly romanticizes the old cavalry conquests, to some southern ministers' alarm.
 
 He increasingly delegates the exhausting work, rewards old companions and escapes into pleasures he can still understand. Ministers compete to manage his absences; the public sometimes sees flashes of the magnificent king he might have become. His warmth and courage remain real, but they no longer compensate for neglected decisions. This makes him distinct from Rashid: Sonny can be imposing and dangerous, even while failing at sustained government.
 
@@ -227,11 +227,11 @@ He is reliable in a crisis and unusually willing to bear a financial cost for a 
 
 **Opening age:** 47 (proposed). **Provenance:** Adapted from the old banner king; national superiority claims and colonial origins discarded.
 
-Rodrigo is austere, formal and intensely purposeful. He maintains demanding personal habits and expects ministers and nobles to justify their privileges through service. He wants his already substantial kingdom to become a power that nobody can threaten or casually exclude.
+Rodrigo is austere, formal and intensely purposeful. He maintains demanding personal habits and expects ministers and nobles to justify their privileges through service. He wants his already substantial kingdom to become a power that nobody can threaten or casually exclude. His legitimacy is not invented: Nurakai holds **Khoradai's original imperial capital, core institutions, archives and direct hereditary succession**, consolidated with Lethain's coastal crown in 1549. He believes this inheritance gives Nurakai regional responsibilities, but his neighboring sovereigns reject any implied right of supervision.
 
 He can mobilize effort and hold corrupt grandees accountable. He also distrusts dissent and interprets public hesitation as a failure of duty. His personal probity coexists with punishments that can be disproportionate, and with officials who conceal bad news to avoid appearing disloyal.
 
-**Political pressure and relationships:** He respects Timur of Samarvan's abilities but dislikes his attractive language about regional partnership. Both want influence over the same wider networks, and neither wishes to be the junior partner.
+**Political pressure and relationships:** He sees Prince Arslan II Kairan's provocations as a genuine diplomatic liability, although he respects the Taluyri ruler's soldierly discipline. Dunseol's guarded independence also tests his plans. He respects Timur of Samarvan's abilities but dislikes his attractive language about regional partnership. Both want influence over the same wider networks, and neither wishes to be the junior partner.
 
 **A scene that reveals the character:** He dismisses an influential relative for misconduct and then punishes the newspaper that exposed the affair for undermining confidence in the crown.
 
@@ -327,17 +327,20 @@ He is a consistent negotiator whose guarantees carry weight. His weakness is rig
 
 **A scene that reveals the character:** He offers a visiting royal exactly the same port conditions as a small merchant, then discovers that one ostensibly equal charge has very unequal effects.
 
-### 10A — Taluyr: King Yusuf O'Raden
+### 10A — Taluyr: Governing Prince Arslan II Kairan
 
-**Opening age:** 47 (proposed). **Provenance:** Adapted from the old hospitable caravan prince; defenseless miniature-court premises discarded.
+**Opening age:** approximately 32. **Office:** Governing Prince / recognized regent and hereditary heir exercising most day-to-day sovereign functions; **Prince Ciaran Kairan**, his approximately 76-year-old father, remains the senior reigning sovereign. **There is no Taluyri King.** This replaces the obsolete King Yusuf O'Raden profile, surname and age; the Kairan name and proud father–son relationship are user-approved. **Arslan I Kairan** united the modern principality in 1836. The first three Kairan reigns and exact succession years remain working chronology.
 
-Yusuf is expansive, funny and difficult to dislike. He remembers who was anxious at their first audience and asks after people without making it feel rehearsed. He wants Taluyr to be a place where bargains can be made without either side losing dignity.
+Arslan is red- or copper-haired, with mainly Uyghur-associated facial features, lean and fit, personally fearless, quick-witted and almost aggressively charismatic. His public persona borrows the confrontational showmanship and cheek of Conor McGregor: flamboyant jokes, stinging diplomatic insults, explosive confidence and a reputation as an unpredictable troublemaker. This is partly a deliberate way of keeping Taluyr in foreign headlines and refusing condescension from older kingdoms. He can genuinely lose his temper and overplay the performance, so it does not always work.
 
-He is excellent at lowering tension and building connections that survive formal disputes. He dislikes delivering an unambiguous refusal, however, and sometimes leaves two parties believing he has promised each of them the same thing. The resulting breach hurts precisely because they trusted him personally.
+Beneath the theater he is intensely conscientious about Taluyr's independence, exceptionally dedicated to preparation, tactically clear-headed during real crises and respected by military professionals. He served in a **regular infantry regiment as an ordinary enlisted soldier, not an officer** (working period 1927–1931), becoming familiar with training, field conditions, practical command consequences and the lives of his comrades. He is not merely a royal costume fighter or a secretly invincible general. He understands the price of military action and the weaknesses of a small country among much larger states.
 
-**Political pressure and relationships:** He sees value in Timur's regional plans but resists becoming their charming public face. He maintains real defensive forces; hospitality is a diplomatic skill, not a substitute for national security.
+**Father and son:** Ciaran is an accomplished elderly statesman who maintained Taluyr's independence through decades of diplomacy and modernization. He is **enormously proud** of Arslan: a leader whom people would follow into fire, one capable of taking Taluyr beyond mere survival to genuine standing and achievement. Arslan loves and profoundly respects his father, listens when he speaks, never seeks to humiliate him and regards the entrusted government as a sacred filial duty. The transfer of executive responsibility since about 1936–1938 reflects confidence and health, **not** a coup, estrangement or reluctant concession. Ciaran may admonish Arslan privately for needless provocation without doubting his son's potential.
 
-**A scene that reveals the character:** He keeps a conversation warm through an entire supper, then must decide whether to tell a friend that the requested treaty will not be signed.
+**Political pressure and relationships:** Taluyr's old district princes, towns and chartered assemblies protected its autonomy both from Khoradai and from Samarvan, yet fragmented the country until Arslan I's **1836** unification. Arslan II's popularity and combative efficiency can challenge those very safeguards; he must learn that negotiating with Taluyri representatives isn't equivalent to surrendering to outsiders. He sees **Timur Hakobian of Samarvan** as an elegant but intrusive would-be imperial patron and **Rodrigo Aisin of Nurakai** as the disciplined representative of a genuinely powerful Khoradai successor that sometimes confuses heritage with the right to lead. He enjoys **Sonny Batbold-Alcantara's** exuberance but may grow disillusioned by Sonny's lack of administrative discipline. **Kang Seong-jun of Dunseol** can understand him and offer a model of diplomacy he finds maddeningly quiet.
+
+**A scene that reveals the character:** He infuriates Samarvan's delegates by mocking the empire's old claims in front of reporters, then sits down privately with impeccably prepared customs and railway proposals. Later he stands instantly as his frail father enters and asks for his judgment without any hint of performance.
+
 
 ### 10B — Samarvan: King Timur Hakobian
 
