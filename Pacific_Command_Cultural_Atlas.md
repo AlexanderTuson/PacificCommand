@@ -1,6 +1,9 @@
 # Pacific Command — Realm Cultural Atlas
 
-**Status:** Developing 39 independent realms. Tayabas A, Calayan A, Calayan C, Greater Marudu B and Banyumas B (the Ainu–Tongan homeland) have user-specified foundations; 3 Malay Sultanate variants deferred at user request.
+> **Current ruler-development companion:** See [Rulers of the 39 Realms](REALM_RULERS.md) for the seven retained portrait characters and thirty-two developed profiles, including established Queen Isabela Varman. This user-requested roster now supplies revisable working rulers where the entries below previously left individuals unwritten. It distinguishes established facts from proposed names, ages, personalities and relationships; it does not change national boundaries, governments or cultural foundations. Older elected/colonial persona backgrounds remain superseded.
+
+
+**Status:** All **39 sovereign realms now have developed first-pass cultural atlas entries**. Depth varies; names, institutions, demographics and histories remain open where noted. Individual rulers are designed only where explicitly chosen by the user; national development does not imply completed character biographies.
 
 **Provenance:** Imported from the earlier `Pacific_Command_Cultural_Atlas_v3.md` in the ChatGPT file library; new Calayan C decisions added 2026-11-06. This is the working, GitHub-tracked cultural atlas. No numerical cultural ratings have been assigned unless explicitly recorded.
 
@@ -8,7 +11,7 @@
 
 **Use this source, not an AI-remade map:** The true geographic reference is the user's **unaltered original pencil-and-ink political world map**, uploaded in the conversation and stored in the ChatGPT Library at `/PacificCommand/Maps/Canonical_Original_Handdrawn_World_Map.png`. The old `borderless_hand_drawn_fantasy_world_map.png` file was **an AI recreation with errors** and is **not** authoritative.
 
-**[Geographical index for all 39 realms](Pacific_Command_Geography_Map_Index.md)** records each realm's visible handwritten anchor or unresolved status. **All 39 realms have now been geographically anchored**, either through legible cultural shorthand, the user's direct explanations, or user-supplied red-outlined regional close-ups. The two last uncertain placements, **Burma (12A)** and **Sudan–Chamorro (13C)**, have been clarified with their respective NORTHERN and SOUTHERN island chains. This does **not** finalize the cultural interpretation of the handwritten 'Sudan' label, nor does it establish the possible additional overseas colony Burma may receive. Confirmed user corrections outrank earlier assistant geography assumptions.
+**[Geographical index for all 39 realms](Pacific_Command_Geography_Map_Index.md)** records each realm's visible handwritten anchor or unresolved status. **All 39 realms have now been geographically anchored**, either through legible cultural shorthand, the user's direct explanations, or user-supplied red-outlined regional close-ups. The two last uncertain placements, **Burma (12A)** and **Sudan–Chamorro (13C)**, have been clarified with their respective NORTHERN and SOUTHERN island chains. The user has confirmed **Sudanese**, replacing the old Sundanese inspiration for 13C. Burma's possible additional overseas colony remains unselected. Confirmed user corrections outrank earlier assistant geography assumptions.
 
 **Precedence rule:** The actual drawn coastlines, borders, mountain symbols and relative positions override assistant-invented map interpretations, earlier generative renditions and unwarranted transit-route or neighboring-country guesses. **Do not delete valid user-authored national/cultural histories simply because a geographical aspect requires clarification**. Geography from voice notes can add features not explicitly sketched (such as mountains); only actual conflicts need follow-up. When a realm's identity is unresolved, retain its broad regional connection and ask the user for the precise polygon.
 
@@ -34,6 +37,12 @@
 
 **Worldbuilding process:** Establish the geographical position, national identity, history, economic and military status, and regional relationships of individual realms **before** extensively expanding personal dynasties and character biographies. Review countries one at a time, use their three cultural labels as **references/identifiers**, and choose actual realm names through discussion. Treat comparisons to real-world countries as atmospheric or structural analogies, **not** imports of their actual ethnic history, wars, religious assumptions or social hierarchies. Record user-specified decisions in detail; label assistant proposals and unconfirmed possibilities separately.
 
+## Scale and international weight — user clarification (8 November 2026)
+
+**All 39 crowns are substantial actors:** The user wants **39 large, consequential hereditary monarchies**, each with enough population, productive capacity, institutions and military or maritime capability to be a **major player on the world stage**. Great-power war should be a major event. There are meaningful differences in strength—Natalia's French–Russian–Bengali empire remains among the most formidable—but no single state is overwhelmingly dominant over the whole system. This is a design objective for the fictional world's scale, not a literal mapping of Second World War powers or a requirement for 39 identical economies.
+
+**How to interpret earlier relative labels:** “Small,” “modest,” “less developed” and “not a hegemon” in existing entries describe **relative differences within this large-scale system**, not disposable microstates. Geographic footprint need not predict population or international significance. The user tentatively identifies **Tidore–Tahitian (13A)** as probably the **smallest by population**; no figure or hard ranking is established. Existing specific cultural, technological and geographical decisions remain in force. This clarification does not automatically assign every realm battleship fleets, vast heavy industry or identical strategic reach.
+
 ## Emerging geographic-civilizational regions
 
 ### Sultanate Crescent (provisional regional label)
@@ -46,6 +55,43 @@
 - **Important distinction:** Calayan A is *not* automatically a sultanate; proximity and cultural connections do not require identical governments.
 - **Not decided:** Exact ancestry and linguistic similarity; route of cultural exchange; boundaries, island count, continental configuration, religious commonalities, alliances, and rivalries.
 
+### Central twin-river mainland and Persian–Sinhala island — user-established linked history
+
+**01C**, the central Finnish–Moroccan–Malay sultanate, is an ancient Persian-imperial successor with two great rivers, desert expanses, coastal/riverine population concentrations and eastern forests. Its present Moroccan-associated ruling family won a civil war **about eighty years before the opening**. Persian-associated forces and a small governing population fled to the **Sinhala-majority island 01B**, where they assimilated into local society while contributing government, martial and intellectual traditions. Defensive modernization made the island a substantial regional power. The states have skirmished for eight decades; the Taiwan–China analogy does not settle legal claims or import republican institutions. Both retain Indonesian-influenced hereditary sultanate governance and courts.
+
+### Northern and interior northwestern powers — user-established geographic relationships
+
+**04A Mandinka–Icelandic** is a smaller sheltered northern sultanate with old northern-island settlements; **09C Omani–Danish** is somewhat larger, with an important strait and a Northern Passage role. They have skirmished over northern islands. **09B Norwegian–Maldivian**, directly south of 09C, stretches from fjord and temperate forests into tropical forests and southern jungle islands and has significant naval/strait access. **09A Zulu–Swiss** is the **only landlocked realm in the entire world**, spanning shrublands and high mountains, with long crown continuity and shifting defensive frontiers. Ethnic and cultural directions differ among all four; these connections do not establish precise island titles, strait rights or unchosen neighboring-state identities.
+
+### Northwest sultanate civilization and classical Indian inheritance — user clarification
+
+**All nine northwestern realms are hereditary sultanates**, including the offshore Sinhala-associated sultanate. **Sultanate governance and court atmosphere are defining requirements**, not merely hereditary titles. Refer to these nine as sultanates. Their courts follow the broader Indonesian Muslim / Malay–Bruneian–Acehnese tradition, with sultans/sultanahs, dynastic households, ministerial or vizierial government and formal court life; local cultures give each a distinctive expression. The wider region has **Arab/Indonesian, Muslim-Indonesian and Indian cultural influences**; this does not make all nine populations ethnically identical or impose identical government institutions. The Chinese realm's Han-inspired majority and prehistoric northeastern origins remain a distinctive exception within this setting.
+
+**A classical Indian-rooted empire:** The Greek–Punjabi (04C) and Italian–Gujarati (01A) realms are modern heirs to an ancient **Rome-like Indian civilization/empire** on this continent, with distinct Greek and Roman strands. Both are below their ancient height; **Greece remains comparatively cohesive and culturally powerful, while Italy is a diminished successor whose imperial self-image exceeds its current performance**. Their broad civilizational links reach the Sinhala-associated offshore people and the southern Bengali- and Indian-inspired kingdoms, without settling exact migrations or ancient imperial borders.
+
+### Northeastern continent — integrated civilizational design
+
+**Authority:** The user supplied the connections below and delegated coherent histories, institutions and relations. Supporting shared history is assistant-authored working canon. Preserve existing national foundations and borders. All crowns are hereditary monarchies; the all-sultanate requirement applies to the northwestern nine, not automatically to this continent.
+
+**The great river — user direction:** An enormous Nile-like system runs **Sudanese–Chamorro (13C) → Tibetan–Ethiopian (03B) → German–Egyptian (03C) → sea**, sustaining the downstream fertile heartland. **Hydrological implementation — assistant design:** a descending corridor passes through broad valleys and, where needed, upland gorges; surrounding highlands add tributaries. The river never needs to climb over a mountain crest. Sudanese coastal districts can also have separate seaward drainage. Exact sources, elevations, divides, channels and outlets await map tracing.
+
+**Northern cultural continuum — user direction:** **Uyghur–Irish (10A), Manchu–Bone (06C), Korean–Scottish (02B) and Brazilian–Mongolian (02C)** belong to a connected northern continental/highland cultural zone, combining northern East Asian-associated and Celtic/highland references in related fictional cultures with **distinct ethnic groups**. This does not claim a single real-world ethnic or linguistic family. “Northern continental/highland” is a working regional term, avoiding an imposed real-world umbrella classification.
+
+**Western Chinese ancestry:** **04B Chinese–Bruneian–Ashanti** is related through prehistoric migration across the wrapping ocean. No single modern northern crown is its exclusive ancestor or gains territorial claims from this connection. The Tibetan-associated strand in 03B supplies another old connection between highland and river populations.
+
+**Crossroads:** **Timurid–Armenian (10B)** is a distinct, powerful Caucasus/Central Asian-style civilization between the river and highland worlds, with a Samarkand-like city and an unnamed historical conqueror's imperial legacy. **Brazilian–Mongolian** intentionally bridges northern networks and tropical river/coastal cultures beside the Viet–Mayan peninsula. **Sudanese–Chamorro** connects African river society, Pacific-associated islands and a Mediterranean-like sea neighborhood linking northern and southern continents.
+
+**Shared historical sequence — assistant design:**
+1. **Settlement and exchange:** Distinct river, northern continental, crossroads and Pacific-associated populations developed sustained exchange. Migration and borrowed institutions created connections without one universal origin.
+2. **River imperial ascendancy:** German–Egyptian power spread along productive valleys and ports more readily than remote uplands. Preserve its user-proposed reach toward Hungarian–Yoruba country and the Japanese-associated archipelago without making every neighbor a former province.
+3. **Competing consolidation:** Northern crowns formed through valley alliances, frontier warfare, service houses and port integration. A distinct Timurid-associated imperial formation temporarily joined crossroads cities and uplands; its exact chronology remains open.
+4. **Contraction and successors:** Old imperial reach contracted unevenly. Modern crowns inherited local authority, administration, commercial networks and military traditions through different settlements, not one common independence war.
+5. **Industrial competition:** Ports, transport, professional armies, shipbuilding and modern revenue systems shifted relative power. Manchu–Bone is among the larger powers; Timurid–Armenian is strong; Korean–Scottish and Uyghur–Irish are consequential without assigned supremacy; Sudanese–Chamorro is comparatively smaller. The established German–Egyptian/Japanese–Ottoman rivalry remains central.
+
+**Present relationships:** Water works link upstream and downstream states; transport routes serve commerce and military security; coastal investment generates naval competition. Cooperation can coexist with rivalry. No permanent ethnic bloc or inevitable war is imposed. Hungarian–Yoruba's Filipino foundation and chosen sovereign, and Viet–Mayan's deliberately incomplete internal politics, remain intact.
+
+**Unresolved voice-note labels:** “In Lun C” and “Viryr Ivis” have no unambiguous roster match. Do not invent extra realms or attach a ranking to a guessed identity. The explicit smaller Sudanese–Chamorro/larger Manchu–Bone/strong Timurid–Armenian directions apply independently.
+
 ### Northern Imperial River Basin and Calayan rivalry (provisional regional description)
 
 - **Geographic anchor:** The user's new map places the Javanese–German–Egyptian realm in a broad northern coastal river valley, near mountainous Javanese–Tibetan–Ethiopian and Balinese–Timurid–Armenian realms, with a Japanese–Ottoman–Javanese island principality offshore. A distinctive northern peninsula projects into the sea. The island power controls its tip.
@@ -55,93 +101,703 @@
 - **Asymmetric prestige:** The older continental kingdom remains important and culturally prestigious, but politically and administratively less adaptable; its island rival is in a rapid Meiji-like modernization period. The **older China versus modernizing Japan** comparison is an analogy for the relationship, while Egypt and the Ottoman Empire are additional analogies for a declining ancient center—not a literal imported historical sequence.
 - **Upland/lowland distinction:** The Tibetan–Ethiopian and Timurid–Armenian neighbors are mountainous kingdoms, in contrast to the productive lowlands. The user imagines them as historically less developed as centralized great states, with their modern significance changing; their internal cultures, exact institutions and military abilities are **not** thereby decided.
 
+## Approved common country names
+
+All **39 common country names** are now selected by the user. See [Country Name Register](COUNTRY_NAMES.md) for the complete mapping to stable realm IDs and former cultural labels. These selections supersede earlier wording that a country's name is unchosen or provisional. Individual rulers, dynasty names, demonyms, pronunciations and detailed formal styles remain open unless separately established. Existing code/persona identifiers remain unchanged.
+
+## Historical world chronicle: origins, vanished states and dynastic order (3400 BCE–1940 CE)
+
+> **Status, precedence and limits.** The user enthusiastically endorsed the connected historical framework developed in November 2026 and requested that **all of it** be recorded in the atlas. This chapter consolidates that accepted worldbuilding direction, including the named extinct kingdoms, political mechanisms and working dates. The **broad relationships** are accepted design foundations; **specific years, invented extinct-state names, marriage participants, campaign sequences and unplaced historical provinces** remain a *dated working chronology* until individually fixed on a historical map. Where early speculative narratives disagree with later user corrections, this chapter records the later version. In particular: proto-Austronesian expansion **precedes** Ainu expansion; Zhaoren and the older northeastern highland realm have **separate histories**; Samarvan is **not an intervener in Zhaoren's Warring States period**; **a Varmeyan king marries an Aravelan princess**, not the reverse; and Aravela first emerges through **deliberate Varmeyan colonization** followed by independence. All present-day sovereign borders come from the original user-drawn map, not from invented historical place names. The five modern wars are described in greater detail in the following chapter.
+
+### A guide to the historical method
+
+The setting has many distinct **cultural spheres**, but they are not timeless political blocs. An ancient migration does not establish a present territorial claim. A dynasty may retain its name through conquest or marriage even as its culture changes. Former tributaries can become sovereign equals; former colonial dependencies can reunite with their mother country by inheritance and later separate again. The 39 hereditary monarchies of 1940 are a *snapshot*, not the only states ever to have existed.
+
+The dates below are **fictional Pacific Command years**; the setting does **not** reproduce the technological, religious, or economic development of real Earth by century. Comparisons to foreign historical institutions are thematic analogies, not imports of their actual events or populations. The indigenous monarchies of the southern continent had organized governments, cities, armies, inter-kingdom diplomacy, and sophisticated institutions before northern imperial expansion. Any rhetoric of “civilized northern crowns” is a claim made by imperial courts, **not** the historian's objective characterization of other peoples.
+
+#### Epochs and turning points
+
+| Period | Broad developments |
+|---|---|
+| **3400–2000 BCE** | First, proto-Austronesian-inspired long-distance seafaring and settlements across the central/southern oceans, including ancestral southern populations. |
+| **2100–1300 BCE** | Separate prehistoric Sinic-associated migrations from the northeastern highlands across the world-wrapping northern ocean to the future Zhaoren region. |
+| **1700–700 BCE** | **Later** Ainu-associated maritime expansion centered on the ancestral region of Aruhanga, influencing Orunaka and the northern island populations ancestral to Seyakara. The migrations overlap in calendar time but have different roots and directions. |
+| **700 BCE–900 CE** | Independent river kingdoms, agricultural states, classical traditions, highland principalities and maritime chiefdoms mature; the present dynasties do not yet exist. |
+| **900–1350** | Merekhet's Lower River Empire, Mazheran's Persian imperial consolidation, the Two Classical Courts, the first large Zhaoreni empire, Khoradai, early maritime kingdoms, and the beginning of Varmeyan colonial expansion. |
+| **1350–1650** | Classical and highland fragmentation, Persian conquest, Zhaoren's Warring States, rise of Samarvan, southern expansion by Navarisse and Indravai, Chavaran's overseas empire, Aravelan independence and many surviving local crowns. |
+| **1650–1850** | Reunifications, dynastic composite monarchies, Varmeya–Aravela union, the Seven Standards resistance to expansion, disintegration of northern island dominions, southern conquests, and Aravelan separation. |
+| **1850–1900** | Mazherani civil war and Navirayan exiles; Koralen's consolidation and industrialization; the rise of modern Navarissian, Talumaran, Aravelan and Seyakaran capacity; unresolved post-imperial autonomy disputes. |
+| **1900–1940** | The overlapping **War of the Two Straits, Northern Passage War, Koralen War, War of the Eastern Crowns and Peninsular War**. Sovereignty changes but all 39 modern crowns survive. |
+
+### I. Prehistoric settlement and the cultural spheres
+
+#### The first voyagers: proto-Austronesian expansion, c. 3400–2000 BCE
+
+The first great oceanic settlement movement in the adopted chronology is **proto-Austronesian-inspired**, not Ainu. Many generations of voyagers colonize islands and coastlines and establish mixed agricultural, maritime and chiefly societies. The movement has no single emperor, conquest decree or common modern nationality. The older oceanic stratum contributes to the peoples associated with modern **Walaroa, Vairao** and other island societies, and establishes lasting populations on the southwestern continent.
+
+The coast of modern **Indravai** receives significant settlement around **2800 BCE**. The territory of modern **Navarisse** is substantially populated by around **2400 BCE** through related coastal and inland movements. Their earliest inhabitants develop independent states over the following millennia; Navarisse is **not** initially a Bengali-ancestry empire, nor is Indravai initially a northern Indian colony. The southward-moving peoples eventually contribute to the old plains, mountain and desert societies from which **Koralen** and **Tamaruq** emerge.
+
+The modern island kingdoms do not all retain identical maritime institutions. **Walaroa** develops its own commercial crown and shipping administration; **Vairao** becomes a smaller, sophisticated independent harbor kingdom. Centuries of settlement and interaction produce locally distinct languages, ceremonies, economies and royal lines.
+
+#### A separate northern Sinic movement, c. 2100–1300 BCE
+
+Ancestors of much of modern **Zhaoren's** Sinic-associated population cross the northern ocean **from the northeastern continent**, following coastlines and island chains. The world map wraps horizontally; the northeastern and northwestern edges are geographically connected. This is a prehistoric population movement, **not** a migration ordered by the later Kingdom of Khoradai, modern Nurakai, or any Zhaoreni empire. By c. **1100 BCE**, numerous independent agricultural and highland polities inhabit the future Zhaoreni heartland. Cultural influence later spreads farther than any one dynasty's borders.
+
+#### The second great oceanic movement: Ainu-associated expansion, c. 1700–700 BCE
+
+The **Ainu-associated voyagers of the ancestral Aruhangan region** spread across the nearby oceans long after the first proto-Austronesian dispersals began. Ancestral links extend particularly toward **Orunaka** and the northern island cultures that later contribute to **Seyakara**. The migrants encounter and intermingle with older societies rather than replacing all earlier populations. **Aruhanga** remains an ancient hereditary chiefly homeland, never the permanent sovereign of every descendant island. **Orunaka** retains living naval and navigational traditions; Seyakara subsequently follows a very different imperial and industrial path.
+
+#### Later movement of the classical Indian-related peoples, c. 750–1150 CE
+
+Populations associated with the classical Indian-rooted northern world—especially the broad civilizational background of **Ner and Suravena**—settle in greater numbers on the **northern southwestern continent**, transforming both Navarisse and Indravai. They become particularly prominent in the ancestry of the Bengali-associated modern Navarissian population and the Indian-associated Indravan population. They encounter older coastal, agricultural and highland societies, which do **not** vanish. Indravai combines an ancient Samoan-inspired oceanic stratum with prominent later Indian-associated traditions; Navarisse develops a densely populated Bengali-associated heartland, with southern Cossack-influenced communities continuing in its frontier provinces. Neither migration gives Ner or Suravena sovereignty over the southern crowns.
+
+#### The major living cultural worlds
+
+| Sphere | Living connections; political history |
+|---|---|
+| **Classical Indian / two classical courts** | **Ner, Suravena**; their scholarly, aristocratic and trading inheritance informs later Indravan/Navarissian settlement traditions, without constituting a current empire. |
+| **Persian / two-river imperial** | **Mazheran, Naviraya**, wider older links to Levanua; Kalven's Finnish-associated heritage survives within Mazheran, now ruled by a Moroccan-associated dynasty. |
+| **Sinic Zhaoreni** | **Zhaoren**, with dynastic cycles of competing kingdoms and reunification; distant prehistoric kinship, *not* current political identity, with northern northeastern peoples. |
+| **Northern northeastern highland / Khoradai** | **Nurakai, Dunseol, Taluyr**, with connections to Oravento; a **separate** extinct highland monarchy, not Zhaoren's founding dynasty. |
+| **Nordic–African northern seafaring** | **Farvik, Veyland, Omarvik**; competing maritime dynasties and the extinct island crown Solvara, as well as an independent indigenous African institutional history. |
+| **Older African highland and northwest societies** | **Ndalek** and related neighboring peoples; old sovereign institutions and resistance to Persian or northern maritime ambitions, not a uniform subordinate population. |
+| **Merekheti river civilization** | **Merekhet, Doramet, Nalaru**; an old lower-river empire and the independent former river and island crowns that outlasted it. |
+| **Samarvani crossroads civilization** | **Samarvan** and former route dependencies within Taluyr/Doramet/Merekhet's wider political world; politically distinct from Zhaoren. |
+| **Southern indigenous kingdoms** | **Koralen, Tamaruq, Walim**; older Kezh-Orda, Sarukai, Eshavara, Torghan, Iramu and Qashir, with different fates under northern expansion. |
+| **Ainu-connected maritime** | **Aruhanga, Orunaka** and distant ancestral links to Seyakara; no automatic shared monarch or identical state. |
+| **Southeast Asian / central continent** | **Varmeya, Talumara, Chavaran, Rakhthai**, multiple island crowns; contested trade, sovereignty and colonies. |
+| **Brazilian–Mexican borderland** | **Oravento, Yaxara**, cross-strait frontier conflict and intertwined upland/river cultures. |
+| **Southeastern European-inspired archipelago** | **Aravela, Savarene, Daranow, Tharawa**: related evolving maritime/noble traditions, with Aravela's specific **Varmeyan colonial institutional ancestry**; **Maravia** remains a distinct Andean-inspired society. |
+| **Other independent oceanic island systems** | **Vairao, Walaroa, Levanua**, and the island components of Nalaru and other crowns, linked by commerce and migration but not one polity. |
+
+### II. The northwestern imperial world: classical courts, Persian dynasty and northern sea crowns
+
+#### The Crown of the Two Classical Courts, c. 960–1440
+
+**Ner and Suravena** are living heirs of one older Indian-rooted classical civilization. Around **960**, a dynastic order known provisionally as the **Crown of the Two Classical Courts** links prosperous scholarly cities and powerful administrative/military districts. Its different courts disagree about precedence and the allocation of imperial offices. Over time, the Ner-associated northern tradition develops different intellectual and court practices from Suravena's Roman/Italian-inspired governmental inheritance. Growing political separation culminates in rival courts during the fourteenth century.
+
+A **1396 royal marriage settlement** attempts to reconcile competing claims; it fails to specify unequivocally which dynasty has superior ceremonial authority. By **1440**, the courts have become separate sovereigns. Both remain old, sophisticated sultanates in 1940, but **Ner is relatively cohesive and politically vigorous**, while **Suravena** struggles with a costly imperial inheritance and privileged noble houses. A **1532 Suravenan aristocratic tax revolt** entrenches exemptions that remain obstacles to modern reform. The classical sphere's emigrants and scholars influenced southern settlement, without establishing an empire that ruled Navarisse or Indravai.
+
+#### The High Sultanate of the Nine Seals, c. 1360–1660
+
+A **different**, looser political formation overlays parts of the nine-sultanate northwestern world: the **High Sultanate of the Nine Seals**. It is a prestigious hereditary diplomatic, legal, commercial and ceremonial hierarchy, **not** the permanent direct annexation of all nine modern states. Sovereigns and great houses participate at different levels. Suravena favors its dignities, Ner defends independent scholarly and political authority, Mazheran's Persian emperors acknowledge no inferior status, and smaller or more isolated courts accept some commercial rules while retaining sovereign control. **Ndalek** protects its mountain autonomy. Around **1660**, disputes over senior succession and recognition dissolve the common political institutions. Its charters and titles nevertheless remain cited in disputes about court precedence and trading privileges.
+
+#### Mazheran and the Persian imperial succession, c. 1050–1862
+
+Mazheran's **two-river civilization** predates the Persian-associated imperial dynasty by many centuries. Around **1050**, a powerful Persian-associated monarchy begins consolidating the rich river lowlands, grand coastal cities, deserts and northern approaches. The greatest imperial expansion occurs between roughly **1420 and 1530**, including conquests, tributary arrangements and dynastic incorporation of culturally different regions. Mazheran remains wealthy, populous and difficult to defeat throughout its later contraction; decline is relative to a more expansive past, **not** proof of impotence near its homeland.
+
+**Kalven (c. 830–1274)** was a substantial Finnish-associated northern lake-and-forest monarchy within today's Mazheran. Persian emperors sought access to its river routes around **1190**; a succession of campaigns culminated in the **1262–1274 war**, ending Kalven's sovereign crown. The **1318 marriage** of a Persian imperial prince into Kalven's former royal line embedded local noble families in imperial service. Kalveni ways of life, military traditions and aristocratic privileges persisted and spread; the modern Finnish cultural layer is **not** simply a recent foreign minority enclave. The **Kalveni Charters** become a continuing constitutional issue for Mazheran: which medieval privileges can a reforming sovereign revoke?
+
+**Darsala (c. 1130–1518)** was a smaller, prosperous frontier crown between the Persian and classical-Indian-influenced political worlds; its exact historical footprint is *not mapped*. It survived by managing both sides until a **1436–1448 succession war** attracted competing Persian and Suravenan interests. A later dynastic dispute invited another Persian intervention, and Darsala's sovereignty ended in **1518**. Its families preserve commercial and cross-border aristocratic ties, useful in later attempts to influence Mazheran's government.
+
+The older empire's claims and relationships also reached **Ndalek, Farvik, Veyland and Omarvik**, without proving all were conquered. Ndalek's strong highland state resisted attempts to impose permanent military control, including a proposed substantial campaign around **590** within earlier imperial interactions; these early contacts are older than the consolidated c. 1050 Persian dynasty, so should be described as **pre-imperial/earlier river-state expansion**, not that dynasty's war. Farvikan coastal houses sometimes accepted commercial obligations; northern seafarers alternated between trade and raids. Many former dependencies gradually escaped imperial authority as coastal kingdoms consolidated.
+
+**The Mazherani Civil War (1856–1862)** ends the Persian-associated ruling order. A victorious **Moroccan-associated** coalition of military, coastal-commercial and provincial interests establishes the present dynasty. The defeated Persian-associated court and comparatively small military-governing exile population escape to **Naviraya**, an already inhabited and predominantly Sinhala-associated agricultural island kingdom. A proposed **1865 dynastic marriage** gives the Persian exile line legitimate connection to Naviraya's existing sovereignty. The exiles greatly strengthen Naviraya's government, defenses and martial institutions **without demographically replacing its majority**. In 1940 the Farrokhzad court fears the far stronger Mazheran; Mazheran regards its modern dynasty as legitimate and resents the exile claim. The rival claims persist without making wholesale reconquest the island's only policy.
+
+The older empire's uneven industrial and maritime capacity becomes visible when **Mazheran fails to sustain a decisive overseas intervention in the Northern Passage War of 1910–1914** under the legacy of Rashid Makinen VI. This is a logistical and political failure of distant force projection, not the disappearance of domestic strength. Rashid VII inherits the enormous but difficult-to-govern successor realm.
+
+#### The indigenous older African and northwestern highland states
+
+**Ndalek** has a long-lived Zulu-associated highland aristocracy and hereditary sultanate, with fortified communities proposed by c. **1500 BCE**, a politically unified kingdom around **520 BCE**, and later sultanic institutional development. It resists imperial penetration and, in 1940, remains the world's only landlocked sovereign. Its army is credible; its foreign vulnerability lies in dependence on negotiated trade/transit and imported material rather than an imagined navy.
+
+**Farvik**, of Mandinka-associated population and Nordic/Icelandic seafaring culture, possesses an established hereditary northern crown from around **640 CE**. Its overseas voyaging and island settlements become significant between the twelfth and fourteenth centuries. **Veyland**, a distinct Norwegian–Maldivian-inspired African/South Asian-related maritime civilization, enjoys a northern maritime high-water mark later. **Omarvik** grows powerful through passage control, coastal fortifications and reliable maritime law. Their old cultural ties do not erase their separate national interests.
+
+#### Veyland's Northern Maritime Dominion and the vanished island crown
+
+The **Northern Maritime Dominion (c. 1580–1810)** describes Veyland's period of maritime precedence, especially **1580–1710**. It includes directly held islands, protected lesser island crowns, harbors and trading stations—not an uninterrupted occupation of all Farvik or Omarvik. Its rule becomes costly as outer island dynasties seek independence or help from neighboring sultanates; the Dominion's remaining dependent holdings have largely dissolved by **1810**, though Veyland remains a substantial navy.
+
+**Solvara (c. 1350–1762)** was a sovereign multi-island crown among the disputed northern islands. Its independent rulers balanced Farvik, Veyland and Omarvik for centuries. A contested succession in **1748** gives competing foreign dynasties claims through marriage. The **War of the Solvaran Succession, 1749–1762** produces sea battles, occupations and a negotiated **partition of Solvara** among the northern crowns. A proposed **1762 Farvikan–Omarvikan marriage settlement** does not remove disagreement. The island families retain old local rights, while each modern ruler cites a different genealogy and treaty. Later **Northern Passage War** claims over certain island groups thus inherit a much older dispute.
+
+The **Northern Passage War (1910–1914)** ends Omarvik's successful defense of its principal passage, negotiated commercial access and a compromise over disputed islands; Farvik and Veyland cannot force maritime predominance. Mansur Syah's court gains lasting diplomatic prestige. **Farvik's Hamzah Keita is a young man**, not necessarily the sovereign who initiated the war. Mazheran's faraway squadron is not the decisive force it proclaimed. Some exact Solvaran successor islands remain **historically unplaced** until a 1700/1900 map is drawn.
+
+### III. Zhaoren: the Sinic world of competing kingdoms and reunifications
+
+Zhaoren's history must not be compressed into one empire, and its ethnocultural ancestry must not be confused with the geographically distant later **Khoradai** highland realm. The prehistoric Sinic migration leads to a variety of **independent valley and highland polities** by c. 1100 BCE; their institutions and shared traditions develop locally for centuries.
+
+| Era | Dates | Character |
+|---|---|---|
+| **Valley Crowns** | c. 1100 BCE–780 CE | Many separate Sinic-associated kingdoms, shared cultural traditions, competing dynasties |
+| **First Unification** | 780–1120 | A single royal court consolidates the heartland |
+| **Great Imperial Age** | 1120–1425 | Administratively accomplished and prestigious empire; southern marches and frontier dependencies extend beyond present borders |
+| **Age of Contending Crowns** | 1425–1672 | Warring States era, several large independent kingdoms and smaller principalities, succession wars, alliances and revivals |
+| **Second Unification** | 1672–1756 | Northern military dynasty defeats rival courts and recentralizes most of the Zhaoreni heartland |
+| **Three Courts Period** | 1756–1811 | Another disputed imperial succession; three major competing successor courts |
+| **Restored Sultanate** | **1811–1940** | Present unified powerful but cautious sultanate; surviving old princely and bureaucratic families retain considerable political leverage |
+
+**Shanlu (1431–1668)**, the fertile central kingdom, is wealthy, scholarly and claims legitimate succession from the old imperial family. Its greatest vulnerability is the power of privileged landowning houses.
+
+**Beiyang (1428–1672)**, an ambitious northern military kingdom, develops disciplined frontier forces and strong central royal authority. Its rulers believe unity requires a powerful crown, even when reunification is costly.
+
+**Lian (1442–1657)**, the wealthy southern commercial kingdom close to **Ner**, maintains foreign agreements and a distinctive aristocratic court. Lian sometimes cooperates with Ner to preserve its sovereignty against northern rivals.
+
+The **War of the Three Granaries (1587–1602)** begins when Shanlu tries to enforce authority over an agricultural district held by Lian. Lian appeals to Ner, which intervenes seeking commercial and frontier concessions. Beiyang attacks Shanlu's northern territories while its main forces are south. Shanlu survives but loses ground; Lian endures at the price of dependence; Ner gains frontier leverage; Beiyang becomes stronger without completing reunification. In **1657** Lian falls, and **1672** marks a first major reunification under the victorious northern line. The three courts later split again in **1756**. The final **1811 reunification** builds a modern Zhaoreni sultanate from the surviving imperial bureaucracy and several politically important family branches.
+
+A proposed modern dynastic settlement joins **Beiyang military and Shanlu imperial ancestry** in the present royal line. Former rival courts survive as noble networks, regional political loyalties and competing narratives of legitimate governance. **Yao Weitian** in 1940 is regent for her infant son: a very young sovereign guardian in a country that remembers how civil war followed earlier weak successions. Her ministries' resistance can be grounded in genuine fear of disunity as well as personal ambition.
+
+The ancient southern march history helps explain long-standing rivalry with **Ner** and the modern **1915 Ner–Zhaoren frontier crisis**. Zhaoren's modern selective diplomacy is a conscious response to the recurrent costs of reconstituting empire, not proof of economic or military backwardness.
+
+**Geographic exclusion:** **Samarvan does not cause or intervene in Zhaoren's Warring States wars.** Earlier speculative versions placing Samarvani armies at the War of Three Granaries or Zhaoren's breakup are superseded: its imperial sphere lies too far away for that narrative. Nor is Zhaoren the political continuation of the much older northeastern highland kingdom below.
+
+### IV. Khoradai and its successor states: the northern highland inheritance
+
+The northeastern continent's northern highland civilizations share old population movements, noble genealogies, literary and military traditions, and a long history of political competition. They are **not one undifferentiated ethnic nation**. Modern **Nurakai, Dunseol, Taluyr and the northern traditions of Oravento** each interpret the legacy of **Khoradai (c. 690–1480)** differently. The ancient Khoradai order is culturally related to northern Chinese/Manchu-associated highland traditions, but is **not** an earlier incarnation of distant **Zhaoren**, whose own dynastic history arose in another region across the world-wrapping ocean.
+
+**Fixed geographical principle: Khoradai's original imperial capital and principal dynastic heartland are within the territory of modern Nurakai.** The core lay around the western approaches of that modern realm, near Taluyr's passes. Its capital remains a historic Nurakai city in 1940: a living administrative, educational and ceremonial center, not an abandoned ruin. The city's proper name, current capital status within Nurakai, and exact mapped location have not yet been chosen; it must not be placed in Taluyr, Samarvan, Zhaoren or any nonexistent map territory. Taluyr's northern uplands, Dunseol's eastern valleys and the southern military frontier had varying relationships to the historic imperial court.
+
+#### The imperial rise, c. 690–930
+
+Before unification, the northern highlands contained agricultural basins, defended towns, mobile pastoral communities, commercial corridors, distinct hereditary houses and substantial local institutions. A powerful ruling family—**House Khoran** is the adopted working historical name—consolidated the Nurakai heartland beginning around **690**. Its early sovereigns combined military victories with dynastic marriages, chartered privileges and deliberate institution-building. They developed a durable treasury, military service arrangements, written administration, fortified roads, agricultural projects and a cosmopolitan court.
+
+By **930**, Khoradai exercised great influence over the northern region. Its authority was asymmetric: it governed the imperial heartland directly, treated wealthy eastern valleys through charters and hereditary agreements, and bargained with the northern marches over crossings, military levies and trade. Southern service families gained imperial commissions and lands near the river and coastal frontier. Khoradai was formidable without being able to administer every valley or coastal polity in the same way.
+
+#### The high imperial age, c. 930–1180
+
+**The Nurakai heartland** held Khoradai's original imperial capital, royal archives, richest direct crown estates and central military-administrative institutions. Successive emperors developed standing service households and an increasingly sophisticated bureaucracy. The continuity of these institutions is the strongest foundation for Nurakai's later claim of direct imperial descent.
+
+**The Dunseoli eastern valleys** contained prosperous towns, highland estates and partly autonomous hereditary provinces. Their rulers recognized Khoradai's supremacy in various periods but insisted on legally defined tax, military and jurisdictional rights. Those charters eventually became the basis of Dunseol's political philosophy: crown and province must be bound by enforceable obligations rather than arbitrary supremacy.
+
+**The Taluyri northern marches** comprised defended passes, irrigated valleys, market towns, older local dynasties and hard-to-coordinate upland communities. Their princes and councils could cooperate with the empire and gain from its roads and trade; they could also refuse levies or turn on unwanted governors. No one military defeat made every district accept foreign rule. The mobility of local forces, local knowledge, mixed loyalties and the political cost of occupying each valley all mattered more than any myth of an unconquerable landscape.
+
+**The southern frontier** supported Khoradai-related military houses and mixed highland–river contacts. Its northern lineages later contributed to the kingdom of **Esvaran**, one of the two major ancestors of Oravento. The distinct, populous southern river civilization of **Ibarava** was not created by northern conquest.
+
+A remembered sovereign, **Emperor Khoran IV** (working historical figure, in the early-to-mid twelfth century), captures the shared but divided historical inheritance. Nurakai commemorates his laws, imperial service system and road-building. Dunseol emphasizes charters protecting provincial rights. Taluyr remembers the resistance that compelled him to acknowledge local autonomy. Oravento's northern service houses recall the military grants and frontier appointments associated with his reign. The four national histories can all contain truth without agreeing on what made him great.
+
+#### Taluyr: repeated victories in war, repeated failures of occupation
+
+Taluyr's comparison to a difficult-to-govern highland frontier concerns **state capacity, geography and politics**, not the supposed primitiveness of its people. Its highlands have cultivated valleys, towns, education, markets, and regional aristocracies. A foreign army can seize a principal road or town, but collecting revenue, administering outlying districts and sustaining local legitimacy requires bargains with numerous communities. Occupation can succeed temporarily. Taluyri armies can lose decisively. What repeatedly fails is converting limited military control into a universally accepted and durable foreign government.
+
+- **First Northern Submission, c. 975–989:** Khoradai's armies seized major approaches and won the submission of several local princes. Imperial histories recorded conquest; Taluyri chronicles emphasized that the crown soon restored negotiated district autonomy because occupation was expensive and revenues unreliable. Collaboration and resistance existed simultaneously.
+- **War of the Seven Valleys, c. 1134–1146:** An emperor associated in Taluyri memory with Khoran IV tried to replace hereditary northern authorities with appointed governors. Imperial forces won important pitched battles and occupied towns, but repeated disruptions, costly garrisons, and renewed alliances among the valleys led to an agreement recognizing provincial charters. Both the military defeat and the political survival form part of Taluyri national memory.
+- **Samarvani occupation, c. 1689–1702:** In a later era, Samarvan's sophisticated imperial forces controlled key transport routes and worked through cooperative local elites. Other Taluyri houses resisted, merchants argued over the merits of integrated trade and imperial tolls, and Samarvan's own post-1681 succession difficulties magnified costs. Imperial officials eventually withdrew from much of the uplands and returned to negotiated relationships. This fits the contraction of Samarvan's **Empire of the Four Roads** by about **1730**.
+
+The same local rights that complicated foreign conquest also obstructed domestic unification. Taluyri princes and towns sometimes fought one another, sought foreign patrons or benefited from outside investment. Their story is not one of permanent national solidarity.
+
+#### The Khoradai succession crisis, 1420–1480, and Nurakai's survival
+
+The long succession crisis beginning about **1420** set branches of the Khoradai royal house, centralizing courtiers and provincial supporters of chartered autonomy against one another. The court lost power in the northern marches and eastern valleys; coastal houses recovered independence. By about **1480** the *unified empire* had ceased to exist.
+
+**The imperial dynasty did not become extinct.** A surviving hereditary branch retained Khoradai's original capital and royal heartland within modern Nurakai, with archives, regalia, ceremonies, officials and a continuing claim to the former imperial crown. Nurakai therefore has a particularly strong, direct **dynastic and institutional** succession, as opposed to merely possessing related ancestry or having later conquered an imperial province. That does **not** automatically restore sovereignty over all former subjects or their descendants.
+
+The old coastal **Kingdom of Lethain (c. 1180–1549)** had substantial shipbuilding, ports, commerce and its own aristocratic traditions. It retained autonomy under varying Khoradai arrangements and became fully independent as imperial unity failed. A **1526 dynastic marriage** joined Lethain's ruling family with the surviving highland imperial branch; their heirs inherited both crowns in **1549**, creating the political foundation of modern **Nurakai**. The resulting monarchy combined an inherited imperial heartland with a wealthy maritime coast. Lethaini houses retained legally meaningful claims to the original terms of union; modern **King Rodrigo Aisin** must balance these guarantees against his desire for centralized authority.
+
+In 1940, Nurakai is one of the region's largest, strongest and most economically developed monarchies. Its royal court can claim authentic Khoradai continuity and substantial responsibility for regional order. Taluyr, Dunseol and Oravento may respect the genealogy while rejecting any conclusion that Nurakai possesses a right to govern or supervise them. **The legacy is real; the political entitlement is disputed.**
+
+#### Dunseol: the guarded-gate kingdom
+
+The eastern valley and coastal communities from which **Dunseol** emerged retained strong memories of imperial overreach and of legally negotiated privilege. During Khoradai's collapse, its sovereigns pursued recognition of independence and domestic consolidation rather than conquest of the old imperial capital. Their enduring preference is **diplomatic restraint, practical neutrality when possible, and caution about binding foreign commitments**, not hermetic isolation. Dunseol remains literate, prosperous, industrial, outward-trading and militarily competent. Its ports, schools, workshops and visiting scholars connect it to the outside world.
+
+The **Doctrine of the Guarded Gate** is a working name for its governing tradition: foreign trade and diplomacy are welcome; permanent foreign bases, reckless intervention, grand imperial reunification schemes and unnecessary security dependencies are suspect. The crown's honor lies in maintaining independent choice. Dunseol has a sophisticated civil service, Council of Provinces and hereditary houses with legal privileges, not merely a loose federation of clans.
+
+**Aserun (c. 1320–1712)** was a distinct crown between later Dunseol and Nurakai. In the **War of the Northern Valleys (1599–1605)**, Nurakai demanded permanent military transit; Dunseol intervened to prevent Aserun's subordination. The costly conflict helped reinforce Dunseol's reluctance to be drawn into wars beyond its defensive needs. A subsequent inheritance incorporated Aserun into Dunseol in **1712**, while preserving Aseruni legal guarantees. Some modern provincial interests defend genuine local liberties; others use inherited immunities to obstruct reforms.
+
+Modern **King Kang Seong-jun** is deliberately reserved, diplomatic, meticulous and careful. His courtesy is a governing method, not simple indecision. He prefers to leave conferences with guarantees and all parties' dignity intact, and to keep Dunseol out of foreign adventures. His vulnerability is that an overlearned habit of neutrality might fail if a neighboring hegemon really threatens Dunseol's freedom of action. He need not share Nurakai's imperial ambitions or Taluyr's public provocations.
+
+#### The Esvaran–Ibaravan conquest and the creation of Oravento
+
+The southern half of modern **Oravento** was not an empty Mongolian-derived frontier. It belonged to an old, populous, economically advanced, **Brazilian-inspired river and coastal civilization**, here named **Ibarava** (working proper name). Its developed towns, cultivated river basin, commercial and maritime institutions, royal lineages, monumental civic life and administrative culture preceded the northern conquest. By roughly **900** it had a substantial hereditary monarchy, and its principal former city can plausibly remain a major Oraventan commercial center in 1940; the exact city name remains open.
+
+The northern **Kingdom of Esvaran (c. 1160–1658)** developed from Khoradai-connected highland and military houses along the upland-to-river frontier. Esvaran had its own hereditary crown, mobile military traditions and extensive northern kinship networks, while also interacting with southern traders and elites. Contacts and intermarriage preceded conquest. The northern houses did not create Ibarava's prosperity.
+
+Beginning around **1570**, Esvaran rulers launched repeated, irregular campaigns against Ibaravan territories. Their armies could dominate uplands and some open approaches, but southern river defenses, fortified cities and well-organized communities demanded sustained campaigns and alliances with local contenders. Ibaravan nobles varied in their responses: some resisted, some bargained, some supported rival claimants backed by Esvaran. Political control shifted unevenly across generations rather than through one effortless decisive battle.
+
+The established **1658 dynastic union** is retained and given a deeper meaning. It formalized a settlement after decades of northern military ascendancy, negotiated accommodation and intermarriage between royal houses. Under the resulting composite crown the population-rich southern realm and its established administrative and merchant institutions were indispensable. Official Oraventan accounts might emphasize the lawful joining of crowns; regional Ibaravan histories may emphasize the prior invasions, forced concessions and confiscations. **Both conquest and dynastic union belong to Oravento's origins.**
+
+Over centuries, northern military houses settled and intermarried, southern aristocrats entered the common court, and a distinct **Oraventan** identity developed. This is not a permanent foreign caste ruling an untouched subject majority. Yet northern martial ancestry and southern river-merchant interests still influence regional politics. The established **Filipino-associated coastal** cultural layer is also retained through littoral settlements, crafts and communal institutions; the kingdom is not reduced to a two-part ethnic caricature.
+
+Modern **King Sonny Batbold-Alcantara** personifies the fused royal inheritance. His physical courage, military camaraderie and fondness for the legend of Esvaran's conquests appeal to martial houses, while his southern advisers emphasize agriculture, industry, ports, finance and the costly consequences of frontier campaigns. His conspicuous charm and dislike of sustained administration are real liabilities, not disguises for secret administrative genius. The aftermath of the **1907–1912 War of the Two Straits** sharpens the conflict between nostalgic military prestige and dependable commerce.
+
+Whether descendants of the former Ibaravan royal dynasty retain a specific **recognized dynastic office or title** in 1940 is still an open genealogical detail; their older cultural, political and aristocratic inheritance is not erased.
+
+#### The new Principality of Taluyr, 1730–1940
+
+The collapse of Samarvani outer power left a patchwork of Taluyri district princes, chartered towns and local assemblies. Their independence was genuine, but rivalry over tolls, routes, defense and foreign patronage made collective action difficult. The modern **unified sovereign Principality of Taluyr** dates from the **Charter of the High Valleys, 1836**. The Taluyri people, settlements and local dynasties are much older than the unified state.
+
+**Prince Arslan I Kairan** was an established Taluyri hereditary noble and gifted organizer who united older houses and towns by negotiation, military preparation and the common fear of permanent dependence on larger neighbors. He did not create the population or conquer an empty land. The charter recognized him and his successors as the hereditary **sovereign prince** while preserving important local tax, judicial and representative guarantees. **There is no Taluyri king: prince is the supreme sovereign rank**, not a junior title beneath a king. The governing council of districts and towns remains an important national institution.
+
+The Kairan dynasty is a Taluyri ruling family of blended regional traditions, not the formerly proposed **O'Raden** house. An initial dynastic sequence is: **Arslan I** (founder, c. 1836–1868), **Prince Tegin** (consolidator, c. 1868–1904), and **Prince Ciaran Kairan** (reigning from around 1904). Exact intermediate genealogical details are open. In 1940 **Ciaran**, about **76**, remains the legally senior sovereign prince. His son **Prince Arslan II Kairan**, about **32**, has assumed the great majority of daily government, with his father's full approval—first increasingly from about **1936**, and in an expressly recognized governing or regency capacity by about **1938**. Both properly bear the rank **prince**; Arslan II is the **governing prince and heir**, not a crowned king. The dynasty's two Arslans symbolize national foundation and a new era of confidence.
+
+Arslan II has distinct Uyghur-associated features, distinctive natural red or copper hair, a boisterous public presence and a provocative, media-savvy personality. He served **as an ordinary infantry soldier, not a commissioned officer** (working years **1927–1931**). That experience gave him practical military competence, lasting loyalty to common soldiers and firsthand awareness of the difference between grand strategy and the consequences of procurement or command failure. His confrontational diplomatic theatrics are sometimes calculated: beneath them he can be exceptionally dedicated, fearless under genuine pressure, well briefed, tactically astute and level-headed. He is not invulnerable to real anger, vanity or political overreach; his performances can damage trade relations or Taluyr's internal chartered balance.
+
+**Ciaran is profoundly proud of his son.** The elder prince sees a courageous leader people will follow through danger, a man who can build greatness on the older generation's long stewardship. Arslan reciprocates with love, formal respect and a genuine sense of duty. He will argue fiercely in private but never intentionally humiliate his father; the delegation of power is an act of confidence, not a family coup or resentment plot. Old ministers and provincial houses do not all share Ciaran's confidence. Arslan's popularity among soldiers and townspeople can unsettle the same chartered institutions that preserved Taluyri freedom.
+
+#### The four successor interpretations in 1940
+
+| Realm and ruler | What the Khoradai inheritance means now | Major risk or contradiction |
+|---|---|---|
+| **Nurakai — King Rodrigo Aisin** | Direct hereditary succession, original imperial capital and heartland, court institutions and a claim to regional responsibility | Imperial responsibility can become a rationale for overcentralization at home and unwanted supremacy abroad |
+| **Dunseol — King Kang Seong-jun** | Ancient constitutional and provincial rights, diplomatic care, preparedness without reckless entanglement | Caution may become paralysis if the regional balance changes sharply |
+| **Taluyr — Prince Ciaran and governing Prince Arslan II Kairan** | Ancient independent communities, repeated resistance to occupation, a recently unified sovereign crown | Arslan's combative pride and popular authority may test the founding charter and commercial relationships |
+| **Oravento — King Sonny Batbold-Alcantara** | Northern Khoradai-descended martial houses combined with an older southern Ibaravan civilization and coastal traditions | Nostalgia for conquest conflicts with the economy, institutions and communities that support the present state |
+
+This history allows genuine interpersonal rather than merely ethnic hostility. **Rodrigo and Arslan II** can respect the same old empire yet disagree over whether Nurakai is entitled to lead the region; **Kang and Arslan** can appreciate one another while embodying opposite diplomatic temperaments; **Sonny** can appeal to both men's sense of military courage but neglect the administration needed to sustain that prestige. **King Timur Hakobian of Samarvan**, from a distinct civilization, also inherits a separate imperial tradition whose former footholds in Taluyr complicate regional diplomacy. The important dividing lines are sovereignty, route access, institutional legitimacy and different lessons drawn from history—not predestined ethnic conflict.
+
+**Working chronology**
+
+| Dates | Regional development |
+|---|---|
+| Before 690 | Independent northern highland polities and developed southern Ibaravan river civilization |
+| c. 690–930 | House Khoran consolidates the Khoradai heartland and its original capital **in modern Nurakai** |
+| c. 930–1180 | Khoradai's imperial height; differing arrangements with Dunseol and Taluyr |
+| c. 975–989 | First Northern Submission; temporary imperial occupation and negotiated Taluyri autonomy |
+| c. 1134–1146 | War of the Seven Valleys; armed resistance and restored local charters |
+| c. 1160 | Esvaran's northern frontier crown emerges |
+| c. 1420–1480 | Khoradai's succession crisis and imperial breakup; dynastic heartland survives in Nurakai |
+| 1526 / 1549 | Marriage and inheritance union with Lethain establishes modern Nurakai |
+| c. 1570–1658 | Esvaran's campaigns against Ibarava and eventual composite dynastic settlement |
+| 1599–1605 | Dunseol protects Aserun in the War of the Northern Valleys |
+| c. 1689–1702 | Samarvani Taluyr occupation and political resistance during imperial contraction |
+| 1712 | Aserun enters Dunseol with inherited provincial privileges |
+| c. 1730 | Samarvan's outer empire largely contracts |
+| 1836 | Prince Arslan I Kairan and the Charter of the High Valleys unite Taluyr |
+| c. 1904 | Prince Ciaran Kairan accedes in Taluyr |
+| 1936–1940 | Arslan II increasingly governs Taluyr with his proud father's approval; restrained Dunseol and powerful Nurakai pursue distinct regional policies |
+
+These new proper names, intermediate campaigns and specific reign details extend the approved regional design. Exact unmapped city names, provincial borders and the surviving Ibaravan royal family's formal status remain unassigned; no new sovereign 1940 realm is added.
+
+
+### V. The independent Samarvani empire of the routes
+
+**Samarvan** is a separate, ethnically and politically distinctive Central Asian/Caucasian-inspired crossroads civilization. A durable urban and highland kingdom predates its empire. Its rulers centralize from approximately **1460** and build the **Empire of the Four Roads (c. 1550–1730)**, reaching a high-water mark around **1640**. The empire's strength lies in trained armies, engineering, wealthy cities, scholarship, caravan and railway-precursor corridors, and commercial leverage across parts of the **Taluyr–Doramet–Merekhet** wider region—not intervention in faraway Zhaoren's civil wars.
+
+A disputed succession around **1681** accelerates the loss of dependencies. Taluyri kings and Dorameti houses reject imperial levies; Merekhet recovers influence over some commerce. By **1730**, the empire's outer holdings are mostly lost, yet Samarvan's prosperous core remains an important modern crown. In 1940 **King Timur Hakobian** faces a choice between consensual influence over routes and dreams of old imperial sovereignty. A proposed **1591 Samarvan–Taluyr royal marriage** supplies both courts with competing genealogical claims that can survive formal political separation.
+
+### VI. The Merekheti river system: the Lower River Empire, Doramet and Nalaru
+
+The lower river civilization of **Merekhet** is distinct from Mazheran's **two-river Persian** world. Merekhet's extensive urban and agricultural antiquity precedes the **Lower River Empire (c. 920–1560)**, whose strongest period is approximately **920–1240**. Its officials command fertile lower reaches, river crossings and some upstream dependent valleys, and historically project power toward northern archipelagos. Its control over distant highlands is more uneven than over navigable lowlands.
+
+Around **1241–1260**, a distinct maritime **Kurozade** royal family conquers competing island principalities in the territory of future **Seyakara**, ending important Merekheti island holdings. This retains the roughly seven-century foreign-conqueror dynastic origin while allowing the Kurozades to become thoroughly Seyakaran over time. Continued rivalry later shifts toward coastal access and the northern peninsula.
+
+**Thesara (c. 980–1496)** was a middle-river kingdom with farms, towns, fortified crossings and powerful local royal institutions. It sometimes recognized Merekheti imperial overlordship, sometimes rebelled. A **1438 marriage** joined Thesara's crown to highland **Dorameti** interests. Combined lowland and highland forces resist Merekhet, and the **1496 independence settlement** unites Thesara with the emerging sovereign kingdom of **Doramet** while preserving old provincial privileges. Modern Dorameti river districts and mountain nobles may disagree about taxes, waterworks and legitimacy; Queen Tenzin Sekar's religious and administrative responsibilities span both traditions.
+
+**Halumai (c. 1050–1582)** was an independent island kingdom near the mainland district of modern **Nalaru**. Its boats and harbors created a capable maritime crown, while the adjacent mainland kingdom held rich river districts. A **1574 naval and commercial conflict** leads to a marriage settlement; their **1582 union** forms the modern Nalaruan river-and-archipelago monarchy. The older island charter remains cited when revenues from island customs are spent on mainland irrigation. Queen Nahla Taitano inherits a historic balance of *two voluntarily joined powers*, not simply a mainland province and insignificant islands.
+
+Later Merekheti rulers retain a powerful lower-river heartland and considerable prestige but no longer control Doramet or Nalaru. A proposed **1768–1775 Seyakara–Merekhet naval war** changes passage rights without permanently granting Seyakara a mainland fortress; another crisis **1876–1879** encourages Seyakaran naval reform. The **1934–1937 Peninsular War** is the **aggressive Seyakaran conquest** of a defensible mainland district, not of the whole peninsula. Other northern powers condemn it, Nurakai applies naval blockade pressure, but few directly fight for Merekhet.
+
+### VII. Varmeya's central continent and Aravela's colonial and dynastic history
+
+#### Varmeya's old continental monarchy
+
+**Varmeya**, a Khmer–Malagasy-inspired irrigated agricultural and monumental palace civilization, consolidates a powerful hereditary crown around **840 CE**. It is already the main continental great power by **1100**. Its strength rests on productive irrigation, cities, administration and armies, though sea-route control belongs partly to independent coastal states. The crown's interest in distant naval access leads to **deliberate colonization of the already inhabited island later called Aravela**. In 1940 Varmeya remains an immensely strong continental state under **Queen Isabela Varman**, even though the crown once shared far greater combined resources with Aravela.
+
+#### The old Aravelan local kingdoms and the colonial crown
+
+**Balevan (c. 850–1258)** was an independent maritime monarchy among several established island states before Varmeyan colonization. Its European-inspired local population has its **own precolonial political history**. When Varmeyan royal settlers arrive in **1186**, Balevan initially grants commercial harbor access. Varmeya expands colonial stations and military authority from **1210–1258**, ultimately conquering Balevan after a **1246–1258 campaign**. Balevan's royal line survives among the new provincial aristocracy. **1264** marks the creation of the **subordinate Aravelan Crown** within the Varmeyan imperial system.
+
+Over the next centuries Aravela develops into a prosperous colony with growing local autonomy and an island aristocracy intermarried with Varmeyan colonial administrators and Balevani noble houses. Varmeyan legal, ceremonial, institutional and architectural influences take root **culturally**; the modern predominantly European-inspired island society isn't portrayed as newly populated or demographically replaced wholesale by Varmeyan settlers. Its later British-inspired governing and naval character evolves locally rather than from actual British conquest.
+
+In **1519–1534**, tax demands, appointments made from overseas and growing Aravelan commercial ambitions produce a prolonged **Aravelan War of Independence**. Varmeya recognizes the sovereign Aravelan crown in **1536**. Former Balevani houses join independence factions; the new monarch remains descended from the old Varmeyan colonial line. The struggle is for **independent government**, not denial of centuries of shared culture.
+
+#### The 1692 marriage: *Varmeyan king* and *Aravelan princess*
+
+**This direction is settled.** In **1692**, the **reigning King of Varmeya** marries an **Aravelan princess** (working personal name: **Elenora**). Varmeyan propagandists celebrate her marriage as drawing Aravela “back into the fold”; Aravelan nobles interpret it as a marriage between equal sovereign states and fear renewed subordination. **Their son inherits both crowns in 1718**, creating the **Union / Crown of the Two Seas (1718–1843)**. The political language differs: a Varmeyan **Restoration of the Two Seas** versus an Aravelan **Dual Accession**.
+
+The shared ruler presides over **two separate legal, aristocratic, administrative and fiscal systems**. Varmeya brings land power and population; Aravela brings shipyards, commerce and a navy. The composite monarchy is an extraordinary overseas great power but never completely fuses the two populations or political systems.
+
+**Rakhthai resists a major composite-monarchy campaign in 1746–1751**, making the cost of forced expansion visible. The **War of the Eastern Harbors (1794–1802)** involves the shared crown and other maritime kingdoms, including **Chavaran and Talumara**, and highlights different mainland/overseas priorities. The union develops overseas stations, military concessions, and direct possessions; these need to be placed individually rather than inventing uncontrolled 1940 enclaves.
+
+The dual monarchy ends in **1843** because the two kingdoms' succession rules recognize **different legitimate heirs** after the common sovereign's death. Negotiated partition rather than total military collapse restores two independent crowns under related dynastic branches. Financial liabilities, naval facilities, commercial concessions, archival claims, and inherited family ties survive. The modern **Varmeya–Aravela alliance** is therefore the continuation of colonization, independence, marriage, personal union, and separation—not an implausibly casual friendship. Varmeya later supports Aravela in its **1927–1932 naval war**, even as Varmeya's interest in maritime access creates friction with its growing neighbor Talumara.
+
+#### The central mountain and strait successor kingdoms
+
+**Kadamar (c. 1180–1602)** was a fortified mountain crown along the historic approaches between Varmeya and the region of Talumara. It controlled valuable passes and resisted Varmeyan annexation. Talumara finances and supplies Kadamari resistance during the **War of the Mountain Gates (1593–1602)**, but divisions among its royal heirs allow Varmeya to impose union. Kadarami aristocrats retain charters and tax privileges within Varmeya. In 1940 a road or railway dispute can revive a centuries-old argument over those rights.
+
+**Velasora (1330–1638)** was a prosperous coastal port kingdom in the later Chavaran–Talumara commercial frontier. Its kings balance both powers until Chavaran demands permanent military access. The **Seven-Year War of Velasora (1631–1638)** ends its independent crown and adds the province to Chavaran, despite Talumaran material assistance. **In 1912 Chavaran cedes the same historical Velasoran province to Talumara** as part of the War of the Two Straits settlement; the old monarchy is *not* restored. Thus Talumara's 1912 acquisition is not simply a new coast on a blank map, but a conquered kingdom changing masters again. Former Velasoran royal families may seek autonomy, and Chavaran resents the loss.
+
+**Tirasen (c. 1240–1616)** was an autonomous strait kingdom on the Yaxaran side. It joins other Yaxaran political forces in **1598** but is conquered by Chavaran in **1616**, its royal line fleeing inland. The future Yaxaran crown consolidates around **1624**, and Tiraseni descendants join its nobility. **Yaxara recovers the former Tirasen territory in 1912** and retains it as part of its sovereign realm rather than restoring an independent monarchy. This explains an internal tension for King Itzam Kaan Tran: restoring lost territory can also strengthen noble families with older claims than his dynasty.
+
+The **War of the Three Harbors (1461–1469)** sets **Varmeya against Chavaran** over access to profitable sea routes. **Talumara supports Chavaran**, fearing Varmeyan monopolization, although Talumara later becomes Chavaran's principal commercial opponent. Chavaran's maritime expansion from **c. 1530–1810** includes colonies and protectorates on the Yaxaran bank and other islands, but not guaranteed absolute control of all shipping. Its modern empire is destroyed by the **War of the Two Straits, 1907–1912**. Chavaran and Oravento begin as opportunistic co-belligerents, then coordinate against **Yaxara, Talumara and Varmeya**. Varmeya helps to ensure an independent Yaxara and reduce tolls, Talumara receives Velasora, and Varmeya gains a **small strategically fortified headland from Oravento**. **Rakhthai remains neutral and brokers peace.** Chavaran relinquishes overseas colonial possessions, suffers naval restrictions and remains sovereign. The location of the Varmeyan enclave and recipients of any other former Chavari possessions still require mapping.
+
+**Talumara's** royal trading charter around **1712**, commercial stations and expanding fleet precede its **1888** land-reclamation/engineering surge. It is an increasingly capable maritime monarchy, not an older republic. Its post-1912 rise eventually challenges the very Varmeyan power that helped it defeat Chavaran. **Chavaran's** current grievance includes losing Velasora, Tirasen and its former trade privileges; the precise expiration of the 1912 naval restrictions is not fully fixed.
+
+#### Rakhthai's repeated successful defenses
+
+**Rakhthai** is not a passive buffer. A sophisticated, relatively compact Ternate–Thai-inspired kingdom with a credible professional defense and longstanding court diplomacy, it repels a **1589–1593 Varmeyan invasion**, resists the **1746–1751 dual-monarchy campaign**, and negotiates through the **1874–1877 Trade Rights Crisis** without surrendering permanent foreign military authority. Mountains help, but success depends on troops, organization and bargaining. This history makes its **neutral mediation in 1912** credible, not accidental. Rakhthai's royal institutions predate all three confrontations; no foreign occupation of the entire realm is implied.
+
+#### Island crowns and long-distance maritime links
+
+**Aruhanga** retains an ancient hereditary chiefly and navigator homeland without a lost global conquest empire. A proposed **1620 protection arrangement** defends coastal and island-community autonomy from exclusive foreign commercial control; later charters have local constitutional meaning. **Orunaka**, culturally and genealogically linked by ancient Ainu-associated seafaring, establishes or formalizes its hereditary **Royal Admiralty c. 1420**, with powerful naval families influential at court but no political subordination to Aruhanga.
+
+**Vairao** is a smaller but significant island crown with a useful fleet, ship repair, maritime services and diplomatic influence. A proposed **1768 harbor-access settlement** prevents a large power from establishing permanent military control; **1841 Harbor Edicts** finance engineering and inter-island communication. Its ceremonial traditions reflect its Tahitian-associated character; it need not possess a distant colonial empire.
+
+**Walaroa** consolidates maritime island administration and customs around **1730–1783**, balancing its sovereign ports against Navarissian investment and later trade diversion. **Levanua** becomes a separate oceanic mediator; commercial connections to the Persian-associated world and access after Mazheran's civil war place it between Naviraya and Mazheran. A working **1819 harbor settlement** protects local autonomy while allowing regulated foreign trade. None of the island crowns should automatically be granted territory not present on the original map.
+
+### VIII. The southwestern continent: old native kingdoms, northern expansion and the surviving crowns
+
+#### The origins of Navarisse and Indravai
+
+The **land now called Indravai** was settled in the early proto-Austronesian-inspired expansion around **2800 BCE**, with a persistent Samoan/oceanic ancestral stratum. **Navarisse's territory** has ancient settled populations by c. **2400 BCE**. The **750–1150 CE northern migration** of Indian-rooted populations helps produce Indravai's prominent Indian cultural layer and Navarisse's mainly Bengali-associated ancestry. These migrations did **not** produce an immediate Navarissian imperial state, nor destroy all older societies. Indigenous Cossack-influenced plains kingdoms and mountain societies long predate modern northern expansion. The Indo-associated national and aristocratic traditions later intersect with independently developed centralized, French-inspired institutions.
+
+**Navarisse and Indravai** begin serious **separate**, often competing, expansion roughly **1450–1630**. Navarisse seeks agricultural plains, military roads, sovereignty and large tax bases; Indravai extends commercial influence, ports, naval access and treaty relationships along the east-facing coast. Both encounter independent indigenous **hereditary kingdoms with cities, organized armies and political diplomacy**. Neither northern state has the demographic right to rule them merely because of its newer settlements.
+
+#### The old southern native monarchies
+
+**Kezh-Orda** is a formidable agricultural plains monarchy with fortified cities, an organized cavalry and landholding aristocracy, and many courtly relations. **Sarukai** is an important river-and-grassland monarchy, politically sophisticated but vulnerable to disputed successions. **Eshavara** is a productive eastern coastal state and maritime/trading kingdom with a deep local crown. **Torghan** is a separate mountain/foothill kingdom that eventually becomes a constituent part of modern **Koralen**. These are not historical “tribes” in the sense of politically helpless victims: their crowns negotiate, invade, raise large armies, fight each other and repeatedly defeat northern expeditions.
+
+**Eshavaran Succession (1586–1604):** rival heirs solicit Indravai's help. Indravai supplies credit, officers and eventually armed forces, then obtains a **1604 dynastic union**. Eshavara's crown remains separately constituted for a time before its offices and territories are increasingly integrated into Indravai. In 1940 old Eshavaran nobility may celebrate a legitimate marriage succession or condemn the slow loss of independence.
+
+**League of the Seven Standards (formed 1635):** seven southern hereditary monarchs create a defensive compact, retaining separate sovereign governments. Kezh-Orda, Sarukai and Torghan play major roles, alongside other now-extinct crowns. The **War of the Seven Standards (1684–1696)** follows Navarissian expansion toward Sarukai. The southern coalition wins enough battles and sustains sufficient resistance to deny Navarisse a decisive conquest; the treaty leaves most member states independent. Their victory is celebrated well after the league's eventual destruction.
+
+**Navarissian Naporov consolidation:** the legitimate **House of Naporov** establishes a durable more centralized imperial rule around **1668**, inheriting and expanding older southern settlements. The dynasty's greater administrative and military capacity strengthens the state for subsequent frontier campaigning. It is *not* Natalia's recently installed usurper house.
+
+**Kezh-Ordan War (1768–1781):** Navarisse mounts a long, expensive imperial conquest against a powerful but increasingly isolated plains kingdom. Its capital falls in **1781**; Kezh-Orda loses sovereignty. The old ruling family survives with titles and estates, while different members become Navarissian officers, refugees toward Koralen or future critics of the empire. The defeat marks the loss of a major indigenous crown, **not** the disappearance of its living culture.
+
+**Sarukaian Succession and Conquest (1822–1837):** northern intervention in a disputed Sarukaian succession turns into a prolonged campaign, with rival candidates seeking support from Navarisse and Koraleni-linked houses. The old Sarukaian monarchy is dissolved in **1837**, and its lands enter Navarisse. **An 1864 rebellion and a later compromise on provincial privileges** demonstrate that annexation did not erase political memory or inherited legal obligations. In 1940 subjects of Sarukaian and Kezh-Ordan origin may support the empire, favor more autonomy, or claim lost dynastic rights.
+
+**Koralen's consolidation (1818–1867)** unites surviving highland and foothill crowns, including **Torghan**, by intermarriage, consent, and coercive internal campaigns. Old houses retain differing privileges. Rapid **industrial and military reform from c. 1854 onward** transforms a defensible highland monarchy into an organized modern great regional opponent with artillery, factories, rail-linked supply and a unified army. It is the best remaining continental example of sustained sovereign resistance to Navarissian frontier expansion. It does **not** need to be the *only* indigenous state: **Tamaruq and Walim** also remain independent, but by different strategies. Its **1917–1929 Koralen War** against Navarisse escalates from intermittent mountain operations into prolonged industrial attrition. Indravai and Walim remain technically aligned with Navarisse but fear unlimited imperial domination and refuse unrestricted military commitment. After twelve years, peace brings **minimal** frontier change and overwhelming social costs.
+
+**Tamaruq** is a very large, sparsely populated kingdom of indigenous southern background, with diverse environments and ancient settlement. Its major dynastic consolidation occurs around **1738**. A functioning hereditary crown and military preserve sovereignty by distance, governance and diplomacy rather than by outnumbering Navarisse. Later mineral/resource prospects and infrastructure create distinct domestic goals in 1940; do not portray this enormous realm as empty.
+
+#### Iramu, Qashir and the indigenous rise of Walim
+
+**Walim** is originally and ethnically part of the indigenous southern world, **not** a colony of the two northern French-institutional monarchies. It combines two **distinct** but intertwined societies in one sovereign kingdom: the Maguindanao-inspired forest/coastal people and the Bedouin-inspired dryland people.
+
+**Iramu (c. 1090–1544)** is a substantial coastal and forest kingdom with harbors, farms, trade, hereditary courts and professional defense. **Qashir (c. 1170–1544)** is an established dryland kingdom with towns, fortified wells, commercial routes and a hereditary sovereign, **not** an unorganized collection of nomads.
+
+The **Crisis of the Two Harvests (1531–1544)**—concurrent dry years, coastal storms, trade disruptions and pressure from neighbors—encourages military and financial cooperation. A proposed **1543 Iramu–Qashir royal marriage** culminates in the **1544 Pact of Wells and Harbors**, creating a **single, connected Walimi crown** with recognized forest/coastal and dryland rights. The union is not a northern annexation or an invented divide into separate contemporary sovereigns.
+
+Through **1680–1760**, Walimi rulers deliberately adapt selected Navarissian/Indravan centralized, French-inspired administrative, military, legal and court traditions **to strengthen indigenous independence**. A proposed **1706 Walimi–Indravan dynastic marriage** facilitates political cooperation. Walim joins Navarisse and Indravai in the **1752 Concord of the Three Crowns**, an agreement among three sovereign monarchies with different origins. Its diplomatic success generates an enduring moral and political argument: Walim avoids northern annexation but distances itself from old indigenous allies, especially during the **1768–1781 conquest of Kezh-Orda**. This should remain a live subject of disagreement among Walimi noble houses under **Queen Samira Lacoste**; their criticism is a political standpoint, not a predetermined ethnic rivalry.
+
+#### The Northern Crown Concord and the imperial dilemma
+
+The **Concord of the Three Crowns (1752)** includes **Navarisse, Indravai and Walim**, formalizing existing royal, commercial and military relationships. It is neither a common ethnicity nor an automatic offensive military alliance. The alliance balances shared interests with anxiety about Navarisse's population, industrial strength and territorial expansion. **Indravai** remains a major prosperous independent kingdom with ancient oceanic roots and later northern ancestry; **Walim** remains indigenous and sovereign with adopted northern high-state practices.
+
+The **Koralen War (1917–1929)** exposes the Concord's limitations. Navarisse mobilizes enormous resources and seeks limited territorial concessions; Koralen fights a long, grueling, on-and-off campaign, ultimately denying decisive conquest. Indravai and Walim **do not simply desert their ally**; they fulfill selected commercial/diplomatic obligations while declining unrestricted participation and later pressing for peace. The Concord survives, but its shared assumptions about legitimate expansion and leadership are damaged. The comparison to frontier/Indian-war-like expansion is *structural*—older indigenous states face encroaching northern expansionists—but the southern kingdoms here are fully developed sovereign monarchies with their own state rivalries and political choices.
+
+### IX. The southeastern archipelago: native crowns, colonies, European-inspired successors and naval predominance
+
+Modern **Aravela, Savarene, Daranow and Tharawa** belong to the revised predominantly European-inspired cultural setting of the southeast, with distinct languages and institutions rather than literal migrants from real Europe. **Maravia** retains a separate Andean-inspired political and cultural identity. These different societies have long been capable of sovereign government; the Varmeyan colonization history explains the unusual **institutional and dynastic** roots of Aravela, not a claim that the whole region was settled by Varmeya.
+
+**Balevan** preceded Varmeya's occupation of Aravela and contributes old local noble lines to the new Aravelan national government (see the earlier central-continent section). Its role persists in the **1519–1534 independence movement**.
+
+**Savarene and Daranow** share a sovereign during the proposed **Crown of the Southern Harbors (1558–1687)**, a composite monarchy that unites valuable fleets and cities but leaves separate estates and aristocratic claims. The union ends after a succession controversy, creating a durable political rivalry rather than two permanently identical cultures. **Maravia** remains independent despite rival outside intervention in royal successions, notably the **1696–1704 succession crisis / war**, after which its local district council's taxation and infrastructure rights are strengthened. A proposed earlier **1392–1401 dynastic dispute** may be retained as a *separate earlier antecedent*, not conflated with the better-developed later crisis.
+
+**Tharawa** and Aravela retain long-disputed commercial and naval claims: a proposed **1621 Aravelan harbor arrangement**, and **Tharawa's renegotiation of foreign naval privileges in 1769**, create contradictory later interpretations of access and sovereignty.
+
+**Westera (c. 1370–1723)** is a former independent northern island kingdom with dynastic and trading ties to Tharawa. A **1723 royal marriage** joins Westera to Tharawa under provincial charters. In the **War of the Eastern Crowns (1927–1932)**, parts of the old Westeran island area are among the **northern Tharawan islands conquered by Aravela**. Aravela's already-existing home-island northern archipelago must not be misidentified as the new conquest. Westeran families may support Tharawan reunion, Aravelan provincial autonomy or an older separate identity.
+
+**Aravela's naval imperial development after 1843** follows its separation from Varmeya: shipyards, convoy systems, trade, overseas concessions and modern fleet organization become instruments of strategic reach. In the **War of the Eastern Crowns (1927–1932)**, **Savarene, Daranow, Maravia and Tharawa** form a naval coalition to check Aravela. **Varmeya supports Aravela** through the old dynastic relationship; the combined anti-Aravelan fleets fail to impose a decisive naval victory. Aravela emerges regionally predominant and gains northern Tharawan islands, while all four rivals retain sovereign, substantial states with unresolved grievances. The former discarded Aravela–Daranow versus Savarene–Maravia continental-war storyline is **not** part of this continuity.
+
+### X. Dynastic and political settlement ledger
+
+The dates and personal names in this table are **working genealogy prompts**. They explain changing sovereignty and alliances; they do not replace the established 1940 rulers or claim unapproved exact dynasty names.
+
+| Year | Marriage, compact or succession | Enduring consequence |
+|---|---|---|
+| **1318** | Persian imperial heir marries into the former **Kalven** royal house | Kalveni privileges and northern aristocratic identity persist within Mazheran. |
+| **1396** | Marriage arrangement between **Ner and Suravena**'s rival classical branches | Competing ceremonial seniority claims survive the separation of the two classical courts. |
+| **1438** | **Thesara–Doramet** dynastic marriage | River crown supports highland independence and joins Doramet in 1496. |
+| **1526 / 1549** | **Lethain** princess marries inland dynasty; heirs inherit both crowns | Nurakai's modern coastal-inland polity originates in a royal union, not solely conquest. |
+| **1543–1544** | **Iramu–Qashir** marriage and Pact of Wells and Harbors | Indigenous forest and dryland monarchies form united **Walim**. |
+| **1574 / 1582** | **Halumai–mainland Nalaru** maritime peace and succession union | Island/mainland autonomy compromise becomes the foundation of Nalaru's present constitution. |
+| **1591** | Working **Samarvan–Taluyr** dynastic marriage | Old Samarvani route/precedence claims survive after its imperial contraction. |
+| **1604** | **Eshavara–Indravai** royal succession settlement | Eshavaran separate monarchy gradually becomes part of Indravai. |
+| **1658** | **Esvaran** joined to southern river crown | Forms the modern composite frontier kingdom of Oravento. |
+| **1668** | Naporov dynasty consolidates modern **Navarisse** | Legitimate long-established dynasty, not Natalia's newly installed personal faction. |
+| **1692 / 1718** | **King of Varmeya** marries **princess of Aravela**; **their son** inherits both crowns | The Crown of the Two Seas and conflict over “restoration” versus equal dual sovereignty. |
+| **1706 / 1752** | Walim–Indravai marriage and later **Three-Crown Concord** | Indigenous Walim joins northern diplomatic institutions without being colonized. |
+| **1712** | **Aserun** royal succession to Dunseol | Aseruni provincial noble rights survive a separate sovereign crown. |
+| **1723** | **Westera** dynasty joined to Tharawa | Former separate island rights survive under Tharawa, then become contested after Aravelan conquest in 1932. |
+| **1762** | Farvik–Omarvik settlement and intertwined Solvaran claims | Competing legitimacies survive even after Solvara's partition. |
+| **1811** | Zhaoreni courts reunited | Present powerful sultanate rests on reconciliation of older rival dynasty claims. |
+| **1843** | Varmeya–Aravela dual crown divides by **different succession laws** | Two sovereign allies retain strong family and institutional bonds. |
+| **1865** | Persian exile prince marries into **Naviraya**'s ruling house | Historical basis for a Sinhala-majority defensive kingdom ruled through an exile-influenced Persian line. |
+
+### XI. Extinct and absorbed kingdom index
+
+These are **working historical states**, not additional 1940 sovereign countries. Their **exact footprints, capitals, languages, rulers and flags are not yet fixed**. Some historical provinces are identified by narrative rather than by approved boundaries on the user-drawn map.
+
+| Lost kingdom or historical order | Active / decisive dates | End or transformation | Principal surviving political consequence |
+|---|---|---|---|
+| **Crown of the Two Classical Courts** | c. 960–1440 | Rival sovereign courts | Ner / Suravena precedence and classical rights |
+| **High Sultanate of the Nine Seals** | c. 1360–1660 | Succession/recognition crisis | Shared northwestern sultanic law and ceremonial legacy |
+| **Kalven** | c. 830–1274 | Persian conquest | Finnish-associated Mazherani estates and charters |
+| **Darsala** | c. 1130–1518 | Persian annexation after interventions | Transfrontier Persian/classical noble interests |
+| **Solvara** | c. 1350–1762 | Partition after succession war | Farvik–Veyland–Omarvik island claims |
+| **Northern Maritime Dominion** | c. 1580–1810 | Dependent islands break away | Veyland's reduced historical naval predominance |
+| **Shanlu** | 1431–1668 | Zhaoreni reunification | Imperial aristocratic genealogy |
+| **Beiyang** | 1428–1672 | Foundational unifying dynasty | Zhaoreni military royal legitimacy |
+| **Lian** | 1442–1657 | Conquered in Zhaoreni unification | Southern noble/Neri cultural and legal ties |
+| **Khoradai** | c. 690–1480 | Succession-led breakup; original capital and dynastic line retained **inside Nurakai** | Nurakai's direct crown succession; Dunseol, Taluyr and northern Oravento's distinct inherited traditions |
+| **Lethain** | c. 1180–1549 | Inheritance union | Nurakai's powerful coastal aristocracy |
+| **Aserun** | c. 1320–1712 | Succession union | Dunseoli provincial guarantees and Nurakai grievance |
+| **Esvaran and Ibarava** | Esvaran c. 1160–1658; Ibarava ancient | Northern conquest followed by formal dynastic union in 1658 | Composite Oraventan crown, incorporated southern river civilization, competing historical interpretations |
+| **Empire of the Four Roads** | c. 1550–1730 | Outer dependencies independent | Samarvan's lost route claims and wealthy surviving core |
+| **Lower River Empire** | c. 920–1560 | Upper dependencies and islands lost | Merekhet, Doramet, Nalaru, Seyakara rivalry |
+| **Thesara** | c. 980–1496 | Joined Doramet | Lowland river estates within a highland crown |
+| **Halumai** | c. 1050–1582 | Joined mainland Nalaru | Island autonomy and revenue-sharing disputes |
+| **Kadamar** | c. 1180–1602 | Varmeyan conquest | Highland noble transit privileges |
+| **Velasora** | 1330–1638 | Chavari conquest; ceded in 1912 | Contested Talumaran province and former royal houses |
+| **Tirasen** | c. 1240–1616 | Chavari conquest; recovered 1912 | Yaxaran reclaimed coast and noble rivalries |
+| **Balevan** | c. 850–1258 | Varmeyan colonial conquest | Precolonial Aravelan aristocracy and independence memory |
+| **Westera** | c. 1370–1723 | Joined Tharawa; partly annexed in 1932 | Competing Tharawan/Aravelan island loyalties |
+| **Eshavara** | antiquity–1604 union | Gradual merger into Indravai | Distinct old coastal royal estates |
+| **Kezh-Orda** | until 1781 | Thirteen-year Navarissian conquest | Plains former royal line and mixed loyalties |
+| **Sarukai** | until 1837 | Succession war and annexation | Navarissian provincial rights, rebellion memory |
+| **Torghan** | until Koraleni consolidation, c. 1818–1867 | Highland union | Constituent Koraleni royal traditions |
+| **Iramu** | c. 1090–1544 | Pact of Wells and Harbors | Walim's Maguindanao-associated forest/coastal crown |
+| **Qashir** | c. 1170–1544 | Pact of Wells and Harbors | Walim's Bedouin-associated dryland crown |
+| **League of the Seven Standards** | 1635–19th c. | Coalition fragmented by conquests | Southern resistance, Koralen's founding memory |
+| **Crown of the Two Seas** | 1718–1843 | Succession-law separation | Varmeya–Aravela dynastic alliance |
+| **Crown of the Southern Harbors** | 1558–1687 | Separate successions | Savarene–Daranow rivalry and joint naval heritage |
+
+### XII. Geographic, genealogical and narrative reconciliation tasks
+
+1. **Do not change the authoritative 1940 borders.** The extinct kingdoms are overlays on older political maps. Their placement must be reconciled with the original hand-drawn photo, especially **Kalven, Darsala, Solvara, Lethain, Aserun, Esvaran, Thesara, Halumai, Kadamar, Velasora, Tirasen, Balevan, Westera, Eshavara, Kezh-Orda and Sarukai**. Do not assign unmarked coastlines, coordinates, capitals, specific fortresses or islands without map work.
+2. **Preserve the user's current proper names** and approved national adjectives from COUNTRY_NAMES.md: e.g. **Veyland**, not Malvik or Norsara; **Daranow**, not Daromir; **Maravia**, not Suralem; **Seyakara**, **Varmeya**, **Talumara**, **Yaxara**, **Rakhthai**, etc. There are **39 sovereign hereditary states in 1940**.
+3. **Status of dates:** The user's approval covers the *historical architecture and stories*. The chronology assigns substantial detail and should be treated as coherent **working historical canon**, with years, small-state personal names and unplaced territorial arrangements still revisable. Statements from old atlas entries that these histories “have not been chosen” are superseded by the developed proposals to the extent directly described here. This is not authorization to invent additional annexations outside the drawn map.
+4. **Preserve ruler ages and names separately.** The present ruler roster remains controlling for established 1940 characters. For example, **Yao Weitian 19**, **Akihiro Kurozade 25**, **Isabela Varman 21**; **Mansur Syah** elderly with **Faris** serving as regent. Do not retroactively place them on thrones centuries ago or automatically make living current rulers the commanders of ancient wars. Arya's precise age remains a working question.
+5. **Explicitly separate demographic ancestry from institutions.** The southern native crowns are politically mature; Walim remains indigenous even while borrowing Navarissian/Indravan high-state institutions. Aravela's *political and colonial* descent from Varmeya does not imply a homogeneous immigrant population or erase its older island kingdoms. The original island migrations are prehistoric, while recent territorial borders and royal house inheritances are concentrated in the last 500–900 years.
+6. **Do not import real-world timetables.** A year in Pacific Command is a chronological label, not an instruction that railways, gunpowder, industrialization, banking or seafaring must develop on the same dates as real history.
+7. **Postwar continuity:** The detailed **1900–1940 geopolitical chapter below** controls the most recent major wars. The historical events above establish the older reasons for their rivalries; they should not be treated as replacement major-war narratives. Contemporary bilateral crises, royal successions, protectorate reforms, economic upswings and crises should build on this framework, not independently reset allegiances.
+
+
+## Recent geopolitical history, 1900–1940
+
+**Authority and status (9 November 2026):** This chapter records the five-war framework approved in *Develop Leader Character*, including the user's subsequent corrections. Current country names, realm IDs, cultures and geography follow this branch and [COUNTRY_NAMES.md](COUNTRY_NAMES.md). The approved conflict outcomes below are distinguished from **working chronology** and **provisional implementation details**. The [integrated 1900–1940 timeline](Pacific_Command_Recent_History_1900_1940.md) develops smaller incidents and other powers' responses as proposals for discussion.
+
+**Preserved constraints:** There are still **39 sovereign hereditary kingdoms**, including the nine northwestern sultanates. No kingdom is eliminated, merged or newly created. Ndalek remains the only landlocked realm. Warfare uses the established surface-fleet and land-war setting without aircraft. The original drawing and confirmed geographic index remain authoritative. This chapter creates no coordinates, island outlines, province polygons, new adjacency or map edits.
+
+**Names and cultural continuity:** Use **Koralen War** in place of Southern Passes War / War of the Southern Passes / War of the Southern Passages, and **Peninsular War** in place of Northern Peninsula War. **Northern Passage War** is a separate conflict. Veyland is the newly selected name of 09B (formerly Malvik); Norsara was an unselected chat proposal. Daranow replaces Daromir (11B), and Maravia replaces Suralem (11C). Aravela, Savarene and Tharawa are retained. See the country-name register for revisable adjective forms. The chat's proposed southeastern demographic redesign and detailed migration/conquest story are not imported over the requested branch canon. The approved Varmeya–Aravela overseas alignment can stand without settling that cultural revision.
+
+### Five wars and working dates
+
+| Working dates | Approved conflict name | Central outcome |
+|---|---|---|
+| 1907–1912 | War of the Two Straits | Varmeya, Talumara and Yaxara defeat Chavaran and Oravento; Rakhthai mediates. |
+| **1910–1914** | Northern Passage War | Omarvik withstands Farvik and Veyland; Mazheran's intervention exposes limits to distant power projection. |
+| 1917–1929 | Koralen War | Twelve years of intermittent campaigning develop into industrial attrition; brokered peace produces minimal border change. |
+| 1927–1932 | War of the Eastern Crowns | Aravela, supported by Varmeya, defeats the naval coalition of Savarene, Daranow, Maravia and Tharawa and gains northern Tharawan islands. |
+| 1934–1937 | Peninsular War | Seyakara attacks Merekhet and secures a defensible mainland foothold without conquering the entire peninsula. |
+
+**Dating distinction:** The user approved moving the Northern Passage War earlier and allowing overlap; **1910–1914 is the new editorial working placement**, replacing the earlier 1922–1926 proposal. The other date ranges carry forward the discussion's proposed schedule; they are not independently fixed calendar canon. The approved Koralen duration is 10–12 years; the working 1917–1929 span selects twelve elapsed years, not thirteen full campaigning years. Exact months remain open.
+
+The overlap is deliberate: the two passage wars divide commercial attention in 1910–1912; the Eastern Crowns War begins while the Koralen War still consumes southern resources in 1927–1929. Connections run through credit, shipping, supplies and diplomacy, not one permanent alliance dividing the entire world.
+
+### War of the Two Straits
+
+**Approved history:** Chavaran's overseas possessions and pressure on Yaxara threaten the balance around the straits. Oravento attacks Yaxara independently, hoping to exploit its distraction; Chavaran and Oravento subsequently coordinate out of necessity rather than beginning as a seamless alliance. Yaxara fights for independence and recovery of occupied territory.
+
+**Varmeya joins Talumara and Yaxara.** It defends an international order favorable to its own leadership and commerce: an independent Yaxara and open passage are preferable to Chavari conquest and excessive tolls. Varmeya accepts that strengthening Talumara may create a future competitor. Talumara brings its own commercial and territorial objectives; the coalition's shared enemy does not erase conflicting interests.
+
+**Rakhthai stays out of the fighting** and hosts or brokers the peace. Its role is diplomatic, not an unrecorded military intervention.
+
+**Approved settlement:** Yaxara remains independent and recovers Chavari-held possessions on its territory. Chavaran relinquishes its overseas colonial possessions, cedes a province to Talumara and accepts naval restrictions. Varmeya receives a small strategic headland/tip possession from Oravento; Oravento abandons its offensive. Chavaran and Oravento remain sovereign. This is the dismantling of Chavaran's overseas position, not the surrender of its entire homeland.
+
+**Consequences:** Talumara emerges stronger, turning wartime partnership with Varmeya into an increasingly difficult commercial relationship. Oravento resents the enclave; Chavaran carries a grievance over lost possessions and naval limits. Yaxara must guard independence from both defeated attackers and overbearing protectors.
+
+**Still provisional:** Treaty name, exact campaign sequence and entry years, province and headland names/boundaries, recipients of any other colonial possessions, reparations and inspection machinery. A 25-year naval restriction ending in 1937 was suggested, not settled. Do not treat 1937 as an automatic legal rearmament date.
+
+### Northern Passage War
+
+**Approved framework:** Farvik challenges Omarvik over northern island positions and maritime predominance. Veyland joins Farvik; Omarvik defends its passage and coastal position. Mazheran attempts to sustain Omarvik through overseas support, but its intervention falls short of its claims to great-power reach. Omarvik survives; Farvik does not establish northern supremacy.
+
+**Retained working narrative:** Farvik's initial island occupation and Omarvik's response escalate the dispute. Veyland begins outside the war, then joins when emergency shipping controls threaten its commerce. Mazheran provides supplies and eventually a squadron, but distant maintenance, basing and supply demands prevent a decisive intervention. Its failure is relative: Mazheran remains formidable near home.
+
+Suravena helps broker a compromise; Omarvik retains the principal passage, with commercial-access guarantees and limits on disputed fortifications. The discussion envisages a division of disputed island holdings rather than elimination of either rival. Exact allocations remain provisional.
+
+**Consequences:** Naviraya reads Mazheran's overstretch as an opportunity to strengthen defenses and diversify suppliers, not proof that it could safely invade the mainland. Levanua has greater value as a commercial intermediary; landlocked Ndalek seeks reliable transit agreements. Farvik and Veyland reassess the cost of coalition warfare.
+
+**Still provisional:** The new 1910–1914 placement, individual engagements, island titles, tariff provisions and the identities/tenures of wartime commanders. Moving the war earlier does not automatically move a current ruler's accession or personal biography. Mansur Syah's association with Omarvik's diplomacy can be retained; personal claims about Hamzah Keita or Rashid Makinen VI require a reign-date check before being fixed.
+
+### Koralen War
+
+**Approved history:** Navarisse fights Koralen in a long war lasting 10–12 years. Its opening frontier campaign becomes intermittent, with quiet periods, limited attacks and repeated unsuccessful negotiations. Over time, mobilization, artillery, entrenched defenses and industrial supply turn it into a grueling war of attrition. Neither side achieves a decisive national victory; negotiated peace changes the border very little.
+
+Koralen's resistance rests on consolidation and industrialization under repeated external pressure. It is a substantial independent state, not a collection of inherently inferior peoples awaiting conquest. Earlier expansionist claims of northern superiority belong to court propaganda, not the atlas's factual voice.
+
+**Alliance dilemma:** Indravai and Walim have longstanding cooperative ties with Navarisse but fear its unchecked growth. They avoid openly breaking with it while refusing an unrestricted military commitment. Commercial cooperation, diplomatic sympathy and participation in an offensive war are different obligations. Their pressure helps bring the war to a settlement.
+
+**Working phases:** 1917–1919 initial offensive and resistance; 1920–1923 intermittent fighting and entrenchment; 1924–1927 the most intensive industrial attrition; 1928–1929 exhaustion and mediation. Intensity varies within each phase.
+
+**Consequences:** Navarisse remains a great power but learns that its partners cannot be commanded and its resources cannot guarantee cheap conquest. Koralen preserves independence at immense social and economic cost. The northern partners retain their relationship with Navarisse while trust deteriorates.
+
+**Still provisional:** “Concord of the Three Crowns” as a formal alliance name, precise treaty obligations, named battles and casualty totals. The suggested small foothill concession and limited railway approach are optional implementations of minimal border change, not mapped acquisitions or approved rail routes.
+
+### War of the Eastern Crowns
+
+**Approved revised history:** This is primarily a major naval war. **Savarene, Daranow, Maravia and Tharawa oppose Aravela's expansion**; Tharawa is a belligerent, not the neutral holdout of the superseded draft. Their objectives differ: leadership, security, commercial independence and protection against Aravelan pressure need not produce unified command.
+
+**Aravela receives overseas support from Varmeya**, defeats the coalition and establishes regional naval predominance. It takes some northern Tharawan islands. All four defeated crowns remain sovereign and consequential; predominance is not effortless control of every sea lane.
+
+This supersedes the earlier Aravela–Daranow versus Savarene–Maravia version and its major continental fronts. No Darnic invasion or Maravian territorial award from that draft is carried forward.
+
+**Consequences:** Varmeya gains an overseas partner but must balance that commitment against its interests nearer home. Aravela's victory deepens Tharawan resentment and leaves the defeated coalition arguing over burdens and responsibility. Victory does not erase the cost of maintaining distant garrisons.
+
+**Still provisional:** The war's immediate trigger, battle sequence, degree of Varmeyen combat participation versus supply and finance, coalition command structure, peace terms beyond the approved island gain, and names/boundaries of the ceded islands. Aravela's already confirmed northern home archipelago is **not automatically identical** to the newly described Tharawan acquisition. Reconciliation with the original map remains open; neither existing island group is reassigned by inference.
+
+### Peninsular War
+
+**Approved revised history:** **Seyakara is the aggressor.** It attacks Merekhet to seize the northern peninsula, captures a defensible fortified foothold, and fails to take the whole peninsula. This supplies a recent acquisition history for Seyakara's already established peninsula-tip position; it does not replace the older, multigenerational rivalry or explain all ancient archipelago losses through one modern war.
+
+Most nearby continental powers oppose Seyakaran expansion, but few commit to defending Merekhet. Their concern about a dangerous precedent competes with fear of Seyakara, mistrust of Merekhet's old imperial ambitions and reluctance to carry the costs of intervention.
+
+**User-directed response:** Nurakai applies blockade pressure. **Implementation remains provisional:** targets, duration, effectiveness and whether it amounts to formal belligerency are not fixed. It is not a proven airtight cordon. Samarvan's possible aid remains open; a coherent proposed motive is preventing domination of its commercial connections while extracting limits on Merekheti claims, rather than an unexplained rescue expedition.
+
+**Consequences:** Seyakara gains leverage and a costly mainland commitment; Merekhet suffers a sharp loss of prestige without ceasing to be powerful. Nurakai must decide how far it is willing to enforce continental opposition. Other crowns learn that condemnation does not guarantee a coalition.
+
+**Still provisional:** Fortress name, landing sites, operational chronology, formal recognition versus armistice possession, blockade mechanics, Samarvan's participation and ruler-specific commands. Akihiro and Arya's rivalry should not settle accession dates or ages retroactively.
+
+### Territorial reconciliation ledger
+
+| Historical change | Approved narrative scope | Geographic work still open |
+|---|---|---|
+| Chavari withdrawal from Yaxara and overseas possessions | Independence/recovery and loss of Chavari colonial holdings | Inventory, boundaries and recipients outside Yaxara |
+| Chavaran → Talumara | One province | Name and exact boundary |
+| Oravento → Varmeya | Small strategic headland/tip possession | Site, boundary and administrative form |
+| Northern Passage settlement | Compromise without destruction of a crown | Exact island allocation and fortification zones |
+| Koralen settlement | Minimal border change | Whether any specific foothill/railway concession is retained |
+| Tharawa → Aravela | Some northern Tharawan islands | Identity and reconciliation with Aravela's existing outlined islands |
+| Merekhet → Seyakara | Fortified foothold on the peninsula, not the whole peninsula | Acquisition terms and fortress site; preserve the established tip position |
+
+Earlier “history unchosen” passages in realm entries are superseded **only to the extent of these approved outcomes**. Their unresolved geography remains unresolved. The map index continues to describe the verified drawing, not an invented reconstruction of 1900 borders.
+
 ## Realm profiles
 
 ## 01. The Malay Sultanate
 
-### 01A — The Contract Empire
+### 01A — Suravena — Italian–Gujarati–Malay Classical Successor Sultanate (formerly The Contract Empire)
 
-**Canonical map anchor — matched:** Northwestern continent: **Italian–Gujarati–Malay**, region directly SOUTH of the Greek–Punjabi realm (04C); user confirmed by the shorthand 'Italy'. Its exact coastline shape is preserved from the drawing. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Country name — selected by the user:** **Suravena**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
-**Review status:** Deferred at user request; revisit later.
+**Sultanate governance and court identity — user clarification:** This state is a **hereditary sultanate**, governed through a **sultanic court, royal household, ministers/viziers and associated officials**, within the region's **Indonesian Muslim / Malay–Bruneian–Acehnese court tradition**. The sovereign is a **sultan or sultanah**, with regency where established. Formal audiences, dynastic patronage, court etiquette and the relationship between the sovereign and senior officeholders should express that sultanate identity. Other cultural references shape a distinctive local version of this court; they do not replace it with a European royal court, Norse kingship or a separate warlord regime. Exact institutions may differ among the nine, and unchosen ruler identities remain open.
 
-**Tentative future cross-reference (do not prematurely develop this realm):** The user describes Abran A, a powerful modern French–Russian–Bengali empire, as partly descended from **older northern Italian/Gujarati-like and Greek/Punjabi-like civilizations**, now less powerful than their southern successor. **Malay Sultanate A / Italian–Gujarati–Malay** is a plausible original-roster candidate for the Italian/Gujarati civilization, and the user tentatively considers that older Italian-inspired realm **to be in decline**. The match, cultural geography, direction of migrations and current political situation **are still unconfirmed**. Keep Malay A deferred until dedicated discussion.
+**Canonical map anchor — matched:** Northwestern continent, **directly south of the Greek–Punjabi–Bruneian realm (04C)**, identified by the user's shorthand **Italy**. Existing coastlines remain authoritative. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
-**Reference inspirations (not weighted):** Malay; Italian; Gujarati
+**Development status:** The earlier deferral is **superseded by the user's dedicated description**. Other deferred Malay-roster realms are not automatically developed by this change.
 
-**Overall cultural influence:** Not specified.
+**User-established identity:** An **Indian-inspired ethnic population**, retaining the original **Gujarati** reference, with an **Italian/Roman-classical tradition** and **Malay, Arab/Indonesian and Muslim-Indonesian cultural and governing influences**. This is an independently developed society, not a literal Roman population ruling an Indian colony. Exact proportions, language and specific customs remain unchosen.
 
-**Domain-specific influences:** Not specified.
+**Government:** A **hereditary sultanate** with a **complex political structure** and an inherited tradition of greatness. The constitution, noble privileges, bureaucratic offices, legislative bodies and succession procedures remain unspecified. Do not import a Roman Senate, republic or elected sovereign from the classical analogy. Current ruler and dynasty names are unchosen.
 
-**Government and succession:** Not specified.
+#### Ancient greatness and the present successor — user's direction
 
-**Language, religion, and social customs:** Not specified.
+An **ancient, Rome-like Indian empire** once existed on the northwestern continent. This sultanate and the Greek-associated kingdom immediately north are modern heirs to that civilizational tradition. This realm carries the more **Roman/Italian strand**, distinct from its northern neighbor's Greek-classical inheritance.
 
-**Geography and economy:** Not specified.
+The present state has **long, storied histories and a genuine legacy of greatness**, but is now **a diminished successor—a shell of its former self relative to its old stature**. Its leaders repeatedly aspire to ancient imperial standards that contemporary political reality fails to match. The gap is between national claims and present performance; the user qualified the idea of moral bankruptcy, so **collective moral corruption is not established**.
 
-**Shared ancestry and relations to other realms:** Not specified.
+The old empire's exact relationship to the present crown, the sequence of contraction or fragmentation, historic borders, named conquests, capitals and dates remain open. This description does not establish that the old empire's authority survives legally over any other sovereign realm.
 
-**Ruler and individual inspirations:** Not specified.
+#### Contemporary character and wider connections
 
-**Explicit exclusions / do-not-infer:** None specified.
+**Decline within a world of substantial powers:** Its diminished standing does not turn it into an inconsequential microstate. It remains one of the 39 substantial hereditary crowns. Its present institutions struggle to live up to the prestige they invoke. Specific economic failures, military defeats, population losses or uniformly corrupt officeholders have not been assigned.
 
-**User's description:** Not yet provided.
+**Northern Greek successor:** The Greek–Punjabi sultanate is **currently more put together**, culturally vigorous and politically substantial. Both inherit related classical prestige, but they are separate modern countries. Resentment, alliance, competition over ancient titles or reform modeled on the north could be explored later; none is yet a fixed bilateral policy.
 
-### 01B — The Astronomers' Court
+**Southern descendants and Indian-related societies:** This is part of the broad Indian-rooted civilizational background the user associates with **Natalia's Bengali-majority empire (07A)**, the **Indian–Samoan kingdom (07B)** and the **Sinhala-associated offshore kingdom (01B)**. It strengthens the previously tentative link between the Italian/Gujarati and Greek/Punjabi classical sources and the wider southern Indian-inspired world. Exact migration dates, exclusive ancestral sources and former imperial territory remain unchosen. Natalia's newer empire has surpassed the older northern source civilizations in present capacity.
 
-**Canonical map anchor — matched:** Northwestern continent: **Persian–Sinhala–Malay**, the ISLAND off the continent's coast; user confirmed by 'Sinhala'. Which specific offshore island is intended follows the original drawing and user's stated coastal-island anchor. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+#### Interpretive direction — assistant analysis, not additional events
 
-**Review status:** Deferred at user request; revisit later.
+Its most useful dramatic foundation is **a sophisticated state that remembers how to speak the language of greatness but finds it harder to deliver the substance**. Rival offices, inherited obligations and prestigious institutions could frustrate reform without making every official foolish or dishonest. Concrete structures and causes of decline should be chosen later, rather than invented from the analogy alone.
 
-**Reference inspirations (not weighted):** Malay; Persian; Sinhala
+**Still open:** Proper country name; current ruler; dynasty; succession and governing institutions; specifics of imperial history and decline; architecture, religion and everyday culture; economic and military capacity; and present diplomacy with the Greek successor and the southern descendant powers.
 
-**Overall cultural influence:** Not specified.
 
-**Domain-specific influences:** Not specified.
+### 01B — Naviraya — Persian–Sinhala Island Sultanate (formerly The Astronomers' Court)
 
-**Government and succession:** Not specified.
+**Country name — selected by the user:** **Naviraya**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
-**Language, religion, and social customs:** Not specified.
+#### Latest ruler direction — user revision
 
-**Geography and economy:** Not specified.
+**Working ruler name:** Sultan Vijaya Farrokhzad. Sinhala-inspired personal name Vijaya; Persian dynastic name Farrokhzad. New naming proposal. User-established direction replaces the astronomer-sultan with a Syngman Rhee-inspired hereditary security ruler. Full revised character, political tensions and illustrative scene appear in [REALM_RULERS.md](REALM_RULERS.md). The latest user direction supersedes incompatible earlier persona suggestions; new exact names and opening ages remain revisable proposals. National cultural foundations remain in force.
 
-**Shared ancestry and relations to other realms:** Not specified.
+**Canonical map anchor — matched:** The **Persian / Sinhala / Malay island off the northwestern continent**. The user describes it as the island south of the central mainland sultanate; use the original drawing for exact position, shoreline and sea distances. It has a highly strategic maritime location, but no particular channel or monopoly is specified. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
-**Ruler and individual inspirations:** Not specified.
+**Development status:** The prior deferral is superseded by the user's dedicated description. This realm is developed jointly with mainland **01C**, from which Persian-associated forces and political elites fled **about eighty years before the game opening**.
 
-**Explicit exclusions / do-not-infer:** None specified.
+**Government and court identity:** A **hereditary sultanate** within the northwestern **Indonesian Muslim / Malay–Bruneian–Acehnese court tradition**, with a sultanic household, ministers/viziers, formal audiences, dynastic patronage and Indonesian-influenced architecture. Local influences shape this shared sultanate foundation. Exact offices, succession procedures, ruler and dynasty names remain unchosen.
 
-**User's description:** Not yet provided.
+#### Population, assimilation and culture — user's direction
 
-### 01C — The Mint-Tea Sultanate
+**Sinhala majority:** The island's large pre-existing **Sinhala-inspired population** is connected to the world's broader Indian/South Asian-inspired peoples. Their society was not an empty stage for newcomers. Exact local founding history, ancestry and languages remain unchosen.
 
-**Canonical map anchor — matched:** Northwestern continent: **Finnish–Moroccan–Malay**, the LARGE CENTRAL CONTINENTAL territory; user confirmed by 'Finland'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**A much smaller Persian arrival:** After losing the mainland civil war, **Persian-associated military forces and a comparatively small political/governing population** relocated here. They brought **Persian governmental structures, a martial tradition and intellectual heritage**. Their arrival transformed the state's capacity and strategic importance, but did not demographically replace the Sinhala population.
 
-**Review status:** Deferred at user request; revisit later.
+**Assimilation rather than a permanent ethnic hierarchy:** Over the ensuing eighty years, the newcomers have **assimilated deeply into the much larger Sinhala society**, merging their political and cultural inheritance with the island's existing traditions. The user specifically rejects treating Sinhala people as a relegated lower class. They have substantially benefited from development and national advancement. This does not require claiming that every individual agrees with the government or that all inequalities have disappeared.
 
-**Reference inspirations (not weighted):** Malay; Finnish; Moroccan
+**The historical analogy:** The user invokes a smaller incoming elite becoming absorbed into a larger host culture. This describes the desired fictional outcome, not a mandate to reproduce a real Chinese dynasty, Mongol ancestry or a predetermined conquest. Whether the initial arrival involved conquest, an invitation, coercion or a negotiated transfer remains **qualified and unchosen**.
 
-**Overall cultural influence:** Not specified.
+**Distinct domains:** Persian-inspired governing, martial and scholarly traditions coexist with a strongly **Sinhala-influenced national culture**, within the island's **Malay/Indonesian sultanate** structure and court atmosphere. It should not become a perpetually foreign Persian military caste ruling a static Sinhala peasantry. Exact language use, everyday clothing, food, religious institutions and architectural synthesis remain open.
 
-**Domain-specific influences:** Not specified.
+#### Eight decades of defensive modernization
 
-**Government and succession:** Not specified.
+**Starting point:** Before the mainland refugees arrived, the island was comparatively poor and agrarian, with substantial rice-growing communities in the user's analogy. It was not previously one of the region's strongest powers. The earlier government's precise form and its relationship to the mainland empire remain unspecified.
 
-**Language, religion, and social customs:** Not specified.
+**Transformation through necessity:** Fear of mainland conflict drove **rapid development, growth and state-building over roughly eighty years**. The island has become a **substantial modern power capable of competing with mainland states for regional relevance**. No fixed industrial inventory, population figure or military ranking is established. Development benefited the Sinhala majority as well as the incoming population.
 
-**Geography and economy:** Not specified.
+**Strategic location:** Its position is a significant national asset. Exact sea routes, bases, naval strength and control of adjacent waters remain open. Strategic geography alone does not make all passing trade dependent on the island.
 
-**Shared ancestry and relations to other realms:** Not specified.
+#### The mainland relationship
 
-**Ruler and individual inspirations:** Not specified.
+**Civil-war connection:** The mainland Moroccan-associated victory and Persian-associated flight are linked events in the histories of **01C and 01B**. The island and mainland have **skirmished during the ensuing eighty years**. The conflict is enduring but not necessarily uninterrupted war.
 
-**Explicit exclusions / do-not-infer:** None specified.
+**Taiwan–China analogy:** The intended structural parallel is a defeated mainland faction establishing itself offshore and developing under threat from the victorious mainland power. This does not automatically assign real-world parties, republican government, international recognition disputes, identical sovereignty claims, or plans for reunification. Both present states are hereditary sultanates in this world's sovereign-realm system. Their legal claims, peace terms and long-term ambitions remain open.
 
-**User's description:** Not yet provided.
+**Core characterization:** A **Sinhala-majority island sultanate whose Persian-associated arrivals were absorbed into local society while contributing government, martial organization and intellectual traditions**. Eighty years of development under mainland pressure have made it a strategically important modern power, with a merged national identity and a continuing cross-water rivalry.
+
+**Still open:** Proper country name; ruler and dynasty; precise arrival/transfer of authority; pre-arrival monarchy; institutions; economic and military detail; exact straits and bases; current territorial or dynastic claims; and specific episodes in the eighty-year confrontation.
+
+### 01C — Mazheran — Finnish–Moroccan Twin-River Sultanate (formerly The Mint-Tea Sultanate)
+
+**Country name — selected by the user:** **Mazheran**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
+
+#### Current ruler — user-established revision
+
+**Sultan Rashid Makinen VII** is the current hereditary sovereign. **Rashid Makinen VI, his father**, was the naval veteran; the older naval-service biography must not be assigned to VII. The user explicitly confirmed father VI / son VII. The son's age, accession date and the father's exact service chronology remain open.
+
+VII wishes to govern well and is not a terrible ruler, but is indulgent, insufficiently forceful and only moderately effective. His Gulf oil-sultan aesthetic combines personal comfort and coastal wealth with a realm whose power is dimming. Mazheran needs exceptional strength to hold together under pressure from surrounding enemies and the rival across the sea; his abilities do not meet that demand. In an easier kingdom he might govern more successfully. Do not reinterpret his indulgence as concealed brilliance, make him a formidable naval veteran, or assume cruelty or malice. His portrait is the current ruler's portrait. Exact petroleum reserves and production remain unquantified.
+
+**Canonical map anchor — matched:** The **large central mainland territory** on the northwestern continent, identified earlier as **Finland / Moroccan**, now developed as a vast desert-and-river sultanate. Two enormous rivers empty into a bay; exact headwaters, channels and river mouths must be traced on the original drawing. Original borders remain authoritative. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+
+**Development status:** The prior deferral is superseded. The roster references remain **Malay / Finnish / Moroccan**. The user's **Persian** description adds an **ancient imperial history and cultural stratum**, not a silent reassignment of this realm to the offshore Persian–Sinhala slot.
+
+**Government and court identity:** A **hereditary sultanate** within the northwestern **Indonesian Muslim / Malay–Bruneian–Acehnese court tradition**, with a sultanic household, ministers/viziers, formal audiences, dynastic patronage and Indonesian-influenced architecture. Local influences shape this shared sultanate foundation. Exact offices, succession procedures, ruler and dynasty names remain unchosen.
+
+#### Ancient heartland, diverse environments
+
+**Twin-river civilization:** An **extremely ancient land**, with **two great rivers and immense floodplains**, evoking the Tigris–Euphrates/Iraq landscape. Population, cultivation and settled wealth are strongly concentrated along the rivers and the coast. This analogy does not import actual Mesopotamian peoples, gods or historical events.
+
+**Desert center and ecological transitions:** Much of the interior is **vast desert**, but the entire realm is not desert. In the **north**, it transitions into **shrublands and then enormous mountains**. In the **east**, desert gives way to **shrubland, savannah, forests and exceptionally tall-canopy forests**. Exact rainfall, water sources, river engineering, species and ecological mechanisms remain to be designed.
+
+**Coastal concentration:** The reigning **sultan resides on the coast**, amid **extremely wealthy, grand cities**. Rich urban and river districts contrast with enormous sparsely inhabited areas. “Empty” desert here denotes sparse settlement rather than the literal absence of people or rights.
+
+#### People and cultural layers
+
+**Moroccan predominance:** The contemporary national identity is **primarily Moroccan-inspired**, with an **Arab/desert-Arab atmosphere**. The ruling family is **ethnically Moroccan-inspired**, distinct from the Persian-associated population and governing tradition displaced in the civil war. No numerical ethnic proportions or complete demographic census is established.
+
+**Persian imperial inheritance:** The sultanate is the remnant of a **once-greater Persian-associated empire**, with centuries of cultural accumulation and former conquests. The old realm incorporated **Norse-associated and African-associated provinces and peoples**, whose descendants and traditions became integrated into the wider society without requiring all origins to become indistinguishable. Which present crowns or districts correspond to these old provinces remains unchosen.
+
+**Finnish cultural strand:** **Finnish influence is real and longstanding**, particularly visible in the **eastern forests**, but also extending **along the coast and through the broader mixed culture**. It is not confined to one isolated forest enclave. The user has not selected individual Finnish customs, political structures or an ethnic percentage; those should be developed separately rather than filled with stereotyped assumptions.
+
+**Sultanic synthesis:** Moroccan/Arab, Persian-historical and Finnish elements coexist with **Indonesian-style architectural and court influence**, as throughout the continent. The state is not recast as a European kingdom, a literal Gulf monarchy or an ethnic clone of modern Iran.
+
+#### Imperial contraction and the civil war
+
+**An old contested land:** The realm has been fought over for **many centuries**, with repeated conflicts involving surrounding **northern Norse/African powers, African-associated interior societies, Indian-related realms and the Chinese sultanate**. The user corrected cardinal directions while speaking; follow the canonical map rather than enforcing every spoken bearing. Exact belligerents, frontiers, former imperial borders and individual campaigns remain open.
+
+**Decline from former scale:** It is now **below its old imperial height**, with a more hollow or uneven national capacity despite grand cities and real wealth. This is decline relative to a powerful past, not a collapse into insignificance. It remains **massive, populous, difficult to conquer and complicated to govern**.
+
+**About eighty years before the opening — civil war:** The user first considered sixty years, then settled on **about eighty years**. A major war pitted the old **Persian-associated dominant order** against a **Moroccan uprising/faction**. The Moroccan side won, establishing the present **Moroccan-ethnic ruling family**. This defines the principal political alignment without requiring every member of either population to have supported one faction.
+
+**The island flight:** Defeated Persian-associated forces and a small governing population fled to **01B, the Sinhala-associated island**, establishing the basis of its new political/military order. Whether all old royal branches fled, whether Persian communities remained on the mainland, and the exact fate of individual dynasts are unchosen. No ruler names, atrocities, wholesale expulsions or ethnic extinction are inferred.
+
+#### Wealth and present capacity
+
+**Gulf-state-like contrast:** The user's analogy concerns **extraordinary wealth concentrated in a few coastal and riverine places**, alongside great expanses of sparsely inhabited territory and uneven power. The country as a whole does not match its former imperial stature, even though some cities are extremely wealthy.
+
+**Oil — probable, not settled:** The user suggests **oil reserves probably exist**. Deposits, discovery dates, production levels, ownership and petroleum revenues remain unconfirmed. Do not treat a fully developed oil-export economy as already established or make oil the sole explanation for present wealth.
+
+**Depth and difficulty:** Its large population, territory, complicated social history and surviving institutions make conquest and lasting occupation formidable undertakings. Specific armies, fleet composition, industrial sectors, internal constitutional arrangements and a military ranking remain unassigned.
+
+**Core characterization:** A **vast, ancient twin-river and desert sultanate with magnificent coastal cities, a predominantly Moroccan contemporary identity, a Persian imperial inheritance and a geographically widespread Finnish cultural layer**. Its Moroccan ruling house took power in a civil war eighty years ago, driving the defeated Persian-associated order offshore. Richer in some districts than its overall decline suggests, it remains a consequential and difficult-to-govern continental power.
+
+**Still open:** Proper name; ruling dynasty and sultan's identity; exact rivers and bay; ancient imperial borders; concrete Finnish customs; present ethnic distribution; oil development; institutions and economic detail; named civil-war events; and current mainland–island claims.
+
 
 ## 02. Tayabas
 
-### 02A — Tayabas A (formerly The Fiddle-and-Drum Commonwealth)
+### 02A — Vardburg — Tayabas A (formerly The Fiddle-and-Drum Commonwealth)
+
+**Country name — selected by the user:** **Vardburg**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Upper-right continental complex, southwest/southern edge: clearly written 'Hungary / Yoruba'; west of 'Sundan / Chamorro' and south of 'Tibet / Ethiopia'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -170,61 +826,65 @@
 
 **User description:** “I'm imagining it like the German Empire before globalization, one foot in the modern era but they still have a landed aristocracy nobles etc. I like the name Lorenzo Magdangal. I think the title should be Kaiser.”
 
-### 02B — The Clan Federation
+### 02B — Dunseol — Korean–Scottish Highland Crown (formerly The Clan Federation)
 
-**Canonical map anchor — matched:** Upper-right continental complex, eastern side: 'Korea / Scottish' territory below 'Manchu / Bone' and east of 'Brazil / Mongolia'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Country name — selected by the user:** **Dunseol**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
-**Reference inspirations (not weighted):** Filipino; Korean; Scottish
+#### Latest ruler direction — user revision
 
-**Overall cultural influence:** Not specified.
+**Working ruler name:** King Kang Seong-jun. Renamed from Esteban Kang-Villar at the user's request for a predominantly Korean-sounding name. Kang is the proposed dynastic family name; Seong-jun the personal name, presented family-first. Established character retained. Full revised character, political tensions and illustrative scene appear in [REALM_RULERS.md](REALM_RULERS.md). The latest user direction supersedes incompatible earlier persona suggestions; new exact names and opening ages remain revisable proposals. National cultural foundations remain in force.
 
-**Domain-specific influences:** Not specified.
+**Canonical map anchor — matched:** Eastern side of the northeastern continent, below **Manchu–Bone (06C)** and east of **Brazilian–Mongolian (02C)**. Reference sources: **Filipino / Korean / Scottish**. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
-**Government and succession:** Not specified.
+**Development authority:** The user delegated national culture, history, institutions and relationships. The following specific institutional and historical designs are **assistant-authored working canon**, subject to revision. **No individual rulers, named dynasties, personal biographies or succession candidates are created.** Proper sovereign names remain open.
 
-**Language, religion, and social customs:** Not specified.
+**User foundation:** Part of the connected northern East Asian-associated/highland cultural zone, whose societies blend northern continental traditions with **Celtic/highland cultural elements**. It remains ethnically distinct within that shared zone and is not its largest power.
 
-**Geography and economy:** Not specified.
+**Culture and society:** Korean-inspired town life, scholarship, household ritual and cultivated valleys coexist with Scottish-inspired highland estates, woven district patterns, public musical competitions and histories of clan service. Filipino influence contributes coastal communal institutions, boatbuilding and a court culture accustomed to inter-island visitors. This is a literate modern society with factories, ports and schools. Highland identity is not confined to clans without state institutions, and patterned textiles do not imply everyone wears literal Scottish dress.
 
-**Shared ancestry and relations to other realms:** Not specified.
+**Royal government:** A **hereditary crown with a central civil administration and a Council of Provinces**. Provincial noble houses hold prestige and local property but cannot lawfully maintain independent foreign policy. The crown bargains with the council over taxation and military service. Town representatives have acquired a formal role through infrastructure funding, producing a system whose aristocratic origins remain visible inside a modern state.
 
-**Ruler and individual inspirations:** Not specified.
+**History:** Dunseol's autonomous, chartered eastern-valley houses emerged from the Khoradai imperial order while retaining local rights. After Khoradai's fragmentation, Dunseol's rulers pursued cautious independent consolidation, diplomatic restraint and carefully negotiated foreign relations rather than imperial reunification. The **Doctrine of the Guarded Gate** (working name) favors trade and contact while avoiding unnecessary alliances, permanent foreign bases and distant wars. Earlier valley principalities and coastal towns were joined under a hereditary crown through a mixture of royal marriages, wars and negotiated local privileges. Later frontier wars with Manchu-associated predecessors strengthened national military institutions. During the industrial era, the crown standardized recruitment and public education while preserving provincial ceremonial precedence. Local elites now defend both real district interests and their inherited advantages.
 
-**Explicit exclusions / do-not-infer:** None specified.
+**Capacity and political tension:** Cultivated valleys, fisheries, textiles, machine shops and commercial ports support a substantial modern army and useful navy. It cannot match Manchu–Bone's overall resources, but its organized defenses and diplomatic options prevent easy domination. Its recurring political argument concerns how much national taxation should fund frontier security versus provincial development.
 
-**User's description:** Not yet provided.
+**Relations:** The crown is comparatively isolationist in security commitments but outward-trading and strongly diplomatic; King Kang Seong-jun is notably reserved, careful and unprovocative. Manchu–Bone is a powerful northern neighbor with whom trade and security rivalry coexist. Brazilian–Mongolian markets and transport links matter to its west. Uyghur-associated and other northern highland societies share translated literature, frontier family links and military customs without constituting one ethnic nation. Cooperation is possible without an automatic permanent alliance.
 
-### 02C — The Frontier Captaincy
 
-**Canonical map anchor — matched:** Upper-right continental complex, central/eastern territory: 'Brazil / Mongolia', below 'Timurid / Armenian' and between 'Tibet / Ethiopia' and 'Korea / Scottish'. Its maritime strait relationship to Viet/Mexico should be checked from the drawn coastlines. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+### 02C — Oravento — Brazilian–Mongolian Frontier Crown (formerly The Frontier Captaincy)
 
-**Reference inspirations (not weighted):** Filipino; Brazilian; Mongolian
+**Country name — selected by the user:** **Oravento**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
-**New-map positional fact only:** This **Brazil / Mongolia-labeled** realm borders the **northern strait** across from the Vietnamese–Mexican realm, while a separate **southern strait** separates Vietnamese–Mexican from Cham–Melanesian. The Cham kings have historically sought influence or military positions farther north to keep ships from simply avoiding their southern tolls, but **no actual modern Cham possession or concrete prior conquest on the Brazilian–Mongolian shore is established**. The nation's larger identity remains to be discussed.
+#### Latest ruler direction — user revision
 
-**Northern incursions (from the Viet–Mayan description):** The user now specifies that **Brazilian–Mongolian powers have made incursions across the northern strait into the extremely flat, densely forested Vietnamese–Mexican realm**. The purpose, frequency, military success and whether those incursions were made by the current kingdom or predecessor regimes are not yet decided. Do not assume this defines Brazilian–Mongolian national character until its own dedicated discussion.
+**Working ruler name:** King Sonny Batbold-Alcantara. User-directed Robert Baratheon-style development of the existing royal character. He remains a hereditary ruler; no usurpation, borrowed romance or copied succession plot is established. Full revised character, political tensions and illustrative scene appear in [REALM_RULERS.md](REALM_RULERS.md). The latest user direction supersedes incompatible earlier persona suggestions; new exact names and opening ages remain revisable proposals. National cultural foundations remain in force.
 
-**Overall cultural influence:** Not specified.
+**Canonical map anchor — matched:** Northeastern continent, below Timurid–Armenian country and between Tibetan–Ethiopian and Korean–Scottish regions, bordering the **northern strait opposite the Viet–Mexican peninsula**. References: **Filipino / Brazilian / Mongolian**.
 
-**Domain-specific influences:** Not specified.
+**Development authority:** The user delegated national culture, history, institutions and relationships. The following specific institutional and historical designs are **assistant-authored working canon**, subject to revision. **No individual rulers, named dynasties, personal biographies or succession candidates are created.** Proper sovereign names remain open.
 
-**Government and succession:** Not specified.
+**User foundation:** Its placement deliberately connects the **northern continental/highland world** to the **Brazilian/Mexican-associated tropical borderlands**. It must make cultural sense beside both the highland powers and the Viet–Mayan jungle realm. It is a substantial crown, not the automatic regional hegemon.
 
-**Language, religion, and social customs:** Not specified.
+**One society at an ecological crossroads:** A working landscape of upland grasslands and river valleys descends into warmer forested and coastal districts; precise gradients await map tracing. Mongolian-inspired mobile pastoral traditions, horse culture and long-distance kinship coexist with Brazilian-inspired agricultural, river-port and urban cultural forms. Filipino influences appear in littoral communal life and maritime craft. Cultural exchange runs both ways: the port cities are not foreign enclaves, and the uplands are not an untouched ancient world.
 
-**Geography and economy:** Not specified.
+**Government:** A **hereditary monarchy with provincial military governorships, a treasury administration and a mixed provincial-commercial council**. Military houses were important in unification; modern governors are accountable to royal law and cannot freely wage foreign wars. The court's challenge is turning border revenues and service obligations into dependable national institutions.
 
-**Shared ancestry and relations to other realms:** Not specified.
+**History:** The southern river-and-coastal **Kingdom of Ibarava** was a populous, sophisticated Brazilian-inspired monarchy with powerful cities and institutions before northern conquests. The Khoradai-associated **Kingdom of Esvaran** developed as a separate highland military crown. Northern Esvaran campaigns against Ibarava, beginning around **1570**, involved protracted warfare, changing alliances and military ascendancy, followed by intermarriage and negotiated accommodation; the **1658 dynastic union** formally created the composite foundation of modern Oravento. The crown thus grew by linking northern military houses with the richer, more populous southern river kingdom. By 1940 their cultures and aristocracies are deeply integrated rather than permanently segregated. Regional histories disagree over whether 1658 should be remembered chiefly as union or conquest. Its predecessors crossed the northern strait into Viet–Mayan territory at several times, as already established by the user. Some expeditions sought tributary arrangements and coastal positions, while others were costly failures; exact holdings and dates are unassigned. King Sonny Batbold-Alcantara's fascination with heroic northern military conquest can clash with the southern river cities' demand for reliable administration and trade. The memory of profitable frontier expansion persists even as modern supply costs and the jungle's political complexity make renewed occupation difficult.
 
-**Ruler and individual inspirations:** Not specified.
+**Economy and military:** Food production, livestock, timber, river transport, processing industries and coastal commerce support significant armed forces. Mobile land forces, artillery and river/coastal logistics are complementary strengths. Neither horse culture nor tropical production makes the modern army technologically primitive. Rail and river connections between interior and ports are national priorities rather than assumed complete networks.
 
-**Explicit exclusions / do-not-infer:** None specified.
+**Relations and central tension:** The northern strait generates conflict with Viet–Mayan lords and crown officials, but also ordinary commerce and cross-water communities. Cham seeks ways to limit bypassing its southern tolls, creating commercial pressure without an established Cham possession on this coast. Timurid–Armenian and Korean–Scottish links connect the crown to the highland world. Merchants favor predictable access; military houses prize a frontier policy that sustains their influence.
 
-**User's description:** Not yet provided.
 
 ## 03. The Principality of Calayan
 
-### 03A — Calayan A: The Shadow Shogunate
+### 03A — Seyakara — Calayan A: The Shadow Shogunate
+
+**Country name — selected by the user:** **Seyakara**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
+
+#### Modernization and personal manner — user clarification
+
+Akihiro is a secretive, shadow-like sovereign and industrial modernizer. **Modernization was already underway before his present efforts; he is trying to complete it and bring Seyakara into its next stage.** Do not attribute the entire modernization process to him or assume that his secrecy automatically establishes a particular spy apparatus, coup or hidden policy. The latest spoken “shadow Sultan” reinforces his secretive ruling atmosphere; his established princely title and exact formal titulature require reconciliation before any wholesale title change. The user considers his broad character already developed.
 
 **Canonical map anchor — matched:** Upper-right world quadrant, western offshore island/peninsula chain just west of 'Germany / Egypt': label 'Japan / Ottoman'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -250,33 +910,36 @@
 
 **Explicit exclusions / do-not-infer:** No automatic import of real-world Japanese, Ottoman, Javanese, or Bruneian events or ethnic tensions; do not treat the dynasty as politically foreign after seven centuries or infer that phenotype determines culture. Do not depict Akihiro as naive or foolish simply because he is young.
 
-### 03B — The Temple-Mountain Court
+### 03B — Doramet — Tibetan–Ethiopian Highland River Crown (formerly The Temple-Mountain Court)
 
-**Canonical map anchor — matched:** Upper-right continent, south-central interior: 'Tibet / Ethiopia', below 'Germany / Egypt' and 'Timurid / Armenian', above 'Hungary / Yoruba'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Country name — selected by the user:** **Doramet**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
-**Reference inspirations (not weighted):** Javanese; Tibetan; Ethiopian
+#### Latest ruler direction — user revision
 
-**Map and regional role (new discussion):** This is one of the **mountain kingdoms** near the Javanese–German–Egyptian realm's fertile river basin. The user connects **Ethiopian** uplands, along with **Sudanese** regions elsewhere, to the drainage system feeding the great northern, Nile-like lowland valley. This country's exact watershed contribution and border geometry need tracing. The user contrasted such mountain kingdoms' historical development with the wealthy and long-established lowland imperial center, suggesting they did not historically attain the same level of centralized lowland power but are changing in modern times. This is not a determination of the sophistication of the people's culture, nor a settled timeline of state formation.
+**Working ruler name:** Queen Tenzin Sekar. User clarification makes Sekar incredibly pious. Her previous composed, attentive manner is retained; the religion's doctrines and institutional organization remain open. Full revised character, political tensions and illustrative scene appear in [REALM_RULERS.md](REALM_RULERS.md). The latest user direction supersedes incompatible earlier persona suggestions; new exact names and opening ages remain revisable proposals. National cultural foundations remain in force.
 
-**Overall cultural influence:** Not specified.
+**Canonical map anchor — matched:** Northeastern continent, below German–Egyptian and Timurid–Armenian country and above Hungarian–Yoruba. References: **Javanese / Tibetan / Ethiopian**.
 
-**Domain-specific influences:** Not specified.
+**Development authority:** The user delegated national culture, history, institutions and relationships. The following specific institutional and historical designs are **assistant-authored working canon**, subject to revision. **No individual rulers, named dynasties, personal biographies or succession candidates are created.** Proper sovereign names remain open.
 
-**Government and succession:** Not specified.
+**User foundation:** A **mountainous Tibetan–Ethiopian realm traversed by the great river system**, with fertile valleys and lower country as well as highlands. It links the African-associated river civilizations to the northern highland peoples; possible Tibetan-associated ancestral connections are developed as a historical bridge, not an assertion of real-world ethnic equivalence.
 
-**Language, religion, and social customs:** Not specified.
+**Culture:** Ethiopian-inspired highland agricultural, literary and court traditions form a strong social foundation. Tibetan-inspired elevated settlements, inward-facing courtyards, massive masonry walls, layered roof forms and scholarly institutions give the uplands their visual character. Javanese influence appears in ceremonial performance, court textiles and dynastic diplomacy along the lower river. Buildings respond to local elevation rather than imposing one mountain style on every floodplain town.
 
-**Geography and economy:** Not specified.
+**Ancestral bridge — working design:** Old migrations and intermarriage along highland routes contributed a Tibetan-associated strand related at great historical distance to the northern continental zone. African river/highland-associated populations and this strand developed one varied national society over centuries. No newly arrived race of foreign rulers or exact population percentages are established. Religion remains undesigned; Tibetan architecture does not automatically assign Buddhism, and Ethiopian inspiration does not automatically assign Christianity.
 
-**Shared ancestry and relations to other realms:** Not specified.
+**Government:** A **hereditary crown governing through valley administrations and recognized highland provincial houses**, with a national council negotiating transport, water management and provincial taxation. Scholarly establishments have property and educational influence but do not replace the royal government. Lowland and upland districts require different infrastructure and representation.
 
-**Ruler and individual inspirations:** Not specified.
+**History:** River settlements once experienced the influence and, in some periods, authority of the German–Egyptian imperial system; remote highlands retained more room for local rule. The modern crown consolidated valleys and highland houses as lowland imperial reach contracted. Successive reforms connected provincial taxation, river works and military service without eliminating local interests. Precise old borders remain open.
 
-**Explicit exclusions / do-not-infer:** None specified.
+**Economy and strategic role:** Valley farming, upland cultivation and livestock, textiles, mining and transport engineering support a modern state. Its army is especially competent in difficult terrain. It is neither landlocked—the world's sole landlocked realm remains Zulu–Swiss—nor automatically a major seaborne fleet power; existing drawn coastline is preserved.
 
-**User's description:** Not yet provided.
+**Relations:** The great river links **Sudanese–Chamorro upstream, this realm's valleys and the German–Egyptian downstream heartland**. Water, transport and engineering agreements create interdependence without granting any crown ownership of the entire basin. Timurid–Armenian routes make it a cultural and commercial bridge. Its political tension lies between provincial autonomy and the shared works that make the state function.
 
-### 03C — German–Egyptian–Javanese Realm (formerly The Staff-College Principality)
+
+### 03C — Merekhet — German–Egyptian–Javanese Realm (formerly The Staff-College Principality)
+
+**Country name — selected by the user:** **Merekhet**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Upper-right continent, western/northwestern edge of the mainland: 'Germany / Egypt', east of the 'Japan / Ottoman' islands and northwest of 'Tibet / Ethiopia'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -299,7 +962,7 @@ There is an important difference between **declining relative power** and **outr
 
 - **Position:** A coastal kingdom in the **northern portion of the large eastern continent** of the newly drawn map, immediately facing the island/archipelagic Japanese-inspired power offshore. The working label on the user's map is **Germany / Egypt**.
 - **Central landform:** A **great, very fertile lowland river valley** supporting an old center of civilization. The user specifically wants an **"awesome Nile-like river valley"**, not merely a modest stream. The river system is potentially enormous, a defining geographic and civilizational feature.
-- **Regional hydrology:** The map deliberately juxtaposes **Sudanese-, Ethiopian- and Egyptian-inspired areas** so that upstream watersheds drain into the major Egyptian-inspired valley. The **Tibetan–Ethiopian** kingdom lies in mountainous headwaters/highlands, with other southern catchments to be positioned after the map is traced. The precise river course, outlets, tributaries, dam locations and whether particular mountain areas sit within the watershed remain **unfixed**.
+- **Regional hydrology:** The user intends a giant system running from **Sudanese–Chamorro (13C), through Tibetan–Ethiopian (03B), into the German–Egyptian heartland and out to sea**. The highland realm contains descending valleys, gorges, tributaries and lower country; the river does not climb mountain crests. Exact sources, divides, channels, water works and outlets await map design.
 - **Highland neighbors:** The **Javanese–Tibetan–Ethiopian** and **Balinese–Timurid–Armenian** realms are **mountain kingdoms** adjoining the fertile core or belonging to its immediate regional setting. The user imagines them as having historically lacked the same level of powerful, highly organized lowland state development, but potentially becoming more significant in modernity. Their political history should be authored independently, not treated as simple backward borderlands.
 - **Northern peninsula:** A distinctive, narrow or projecting **northern peninsula** appears on the drawing. The German–Egyptian realm holds the mainland connection and most of its historical territory, while the **Japanese-inspired island principality controls the tip** in the current map. This is strategically prominent geography but its port facilities, fortifications and exact acquisition history are **not** yet decided.
 - **Landscape versus political borders:** The geography and drainage basin do **not** automatically coincide with today's national boundaries or the older empire's maximum extent. Both should be studied separately on the user's original drawing.
@@ -327,7 +990,7 @@ There is an important difference between **declining relative power** and **outr
 - **Tibetan–Ethiopian kingdom (Calayan B):** Mountainous neighbor and likely one of the geographic regions from which the great river receives water. Its own traditions, sovereignty, strength and past relations with the old empire remain to be detailed.
 - **Timurid–Armenian kingdom (Ponorogo B):** Another mountainous neighbor, part of the contrast with the river heartland. No specific war, feudal relationship or treaty has been established.
 - **Hungarian–Yoruba-labeled kingdom (Tayabas A):** Marks the **tentative southern limit of ancient imperial influence or rule**; the current diplomatic relationship and path to independence have not been described.
-- **Sudanese-inspired area(s):** The user explicitly positioned Sudanese, Ethiopian and Egyptian cultural labels with an integrated watershed in mind. **The exact mapping of the Sudanese label to the existing 39-persona identifiers has not yet been verified; do not assign an arbitrary realm ID.**
+- **Sudanese–Chamorro (13C):** The user confirms Sudanese rather than Sundanese inspiration. This upstream river-and-archipelago crown connects through Tibetan–Ethiopian country to the German–Egyptian basin; exact channels remain untraced.
 - **Western Malay / Bruneian / Acehnese cultural sphere:** A wider maritime and Javanese-related cultural neighborhood, connected by some customs but not identical with this ancient kingdom.
 
 #### Original draft character and compatibility
@@ -344,91 +1007,157 @@ There is an important difference between **declining relative power** and **outr
 
 ## 04. Greater Marudu
 
-### 04A — The Ancestor Claim
+### 04A — Farvik — Mandinka–Icelandic Northern Sultanate (formerly The Ancestor Claim)
 
-**Canonical map anchor — matched:** Northwestern continent: **Mandinka–Icelandic–Bruneian**, the TOP-CENTER territory; user confirmed by 'Iceland'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Country name — selected by the user:** **Farvik**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
-**Reference inspirations (not weighted):** Bruneian; Mandinka; Icelandic
+**Sultanate governance and court identity — user clarification:** This state is a **hereditary sultanate**, governed through a **sultanic court, royal household, ministers/viziers and associated officials**, within the region's **Indonesian Muslim / Malay–Bruneian–Acehnese court tradition**. The sovereign is a **sultan or sultanah**, with regency where established. Formal audiences, dynastic patronage, court etiquette and the relationship between the sovereign and senior officeholders should express that sultanate identity. Other cultural references shape a distinctive local version of this court; they do not replace it with a European royal court, Norse kingship or a separate warlord regime. Exact institutions may differ among the nine, and unchosen ruler identities remain open.
 
-**Overall cultural influence:** Not specified.
+#### Latest ruler direction — user revision
 
-**Domain-specific influences:** Not specified.
+**Working ruler name:** Sultan Hamzah Keita. User-established revision replaces dominant wounded-prestige politics with a governing-focused ruler who has largely relinquished his youthful great-power ambitions. Full revised character, political tensions and illustrative scene appear in [REALM_RULERS.md](REALM_RULERS.md). The latest user direction supersedes incompatible earlier persona suggestions; new exact names and opening ages remain revisable proposals. National cultural foundations remain in force.
 
-**Government and succession:** Not specified.
+**Canonical map anchor — matched:** Northwestern continent, **top-center territory identified as Iceland**, with a northern plain sheltered behind enormous **Himalayan-like mountains**. The user establishes a history of voyaging and colonies in the islands farther north; exact island holdings and boundaries remain to be identified against the original drawing. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
-**Language, religion, and social customs:** Not specified.
+**User-established foundation:** **Bruneian / Mandinka / Icelandic** references. A **respected, modern hereditary sultanate**, among the smaller regional powers but with substantial national institutions and the ability to defend itself. It is neither a tiny dependent polity nor an undifferentiated tribal society. The user explicitly rejects making its culture look frozen in an ancient or “primitive” period.
 
-**Geography and economy:** Not specified.
+#### People, culture and national atmosphere
 
-**Shared ancestry and relations to other realms:** Not specified.
+**Ethnicity:** The population is **African, specifically Mandinka-inspired**, including **some Black people with blond hair and blue eyes** as part of the user's fictional population design. These traits do not establish a separate European settler population, caste or prescribed biological explanation. Frequency, migration history and genetic mechanisms are unassigned.
 
-**Ruler and individual inspirations:** Not specified.
+**Cultural synthesis:** **Mandinka-inspired warrior/highland traditions** combine with **Icelandic/Norse cold-weather life, sagas, turf barns and northern seafaring traditions**. This is one modern national society, not a division between supposedly modern Icelanders and supposedly ancient Mandinka communities. Oral or written saga traditions and inherited martial prestige coexist with contemporary education, administration, transport and armed forces.
 
-**Explicit exclusions / do-not-infer:** None specified.
+**Court and public life:** The **Indonesian Muslim sultanate tradition**, with the original Bruneian reference, remains part of the same wider northwestern civilization. Relative geographical isolation creates a distinctive regional version of that tradition. The country is not defined by enormous palaces or the monumental grandeur of the classical powers. Exact court ceremonies, religious institutions, titles below the sovereign and clothing remain open.
 
-**User's description:** Not yet provided.
+#### Geography and historical trajectory
 
-### 04B — Greater Marudu B: The Gold-Stool Court
+**A sheltered northern kingdom:** Its plain lies behind major mountains that have helped it remain **on the margins of the continent's central political contests**. This is relative insulation, not a guarantee that passes cannot be crossed or that it has no diplomatic contact. Exact mountain alignments, routes and capital site remain unchosen.
 
-**Canonical map anchor — matched:** Northwestern continent: **Chinese–Ashanti–Bruneian**, the NORTHEASTERNMOST territory; user confirmed by 'China'. The Greek realm (04C) lies immediately south. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Old maritime history:** The sultanate has a history of **raiding, voyaging, seafaring and colonial settlements in the northern islands**. These are historical strands, not proof that its present economy rests on piracy. Dates, campaigns, particular islands, legal relationships with island communities and which historic colonies remain under the crown are open.
 
-**Status:** In development — cultural hierarchy and political foundation confirmed; percentages unassigned.
+**Northern rivalry:** It has **skirmished with the Omani–Danish kingdom (09C)** over northern islands. No particular island ownership, current war, conquest sequence or permanent alliance is established.
 
-**Ruler:** Dowager Sultanah Ya Weitian, age 19. Regent for her infant son, the hereditary Sultan, following her husband's death.
+#### Government, capacity and limits
 
-**Cultural reference hierarchy (not numeric):** Chinese **primary**; Bruneian **secondary**; Ashanti **selective**, primarily specific material-cultural and ceremonial practices.
+A **hereditary sultanate**, with exact ministries, councils, succession arrangements and monarch unchosen. It possesses functioning modern institutions and credible defenses without needing continental-hegemon scale. Highland martial traditions and northern maritime experience inform its identity; specific units, military equipment, industries, fleet composition and economic ranking remain unassigned.
 
-**Cultural domains specified:**
-- **Political structure:** A sophisticated, Chinese-inspired centralized bureaucracy, with ministers, scholars and appointed governors; no assumption that noble families replace the central administration.
-- **Dynastic form:** A hereditary sultanate. Bruneian influence informs the title, dynastic institutions, and some Arab-influenced cultural features via the Bruneian reference.
-- **Court dynamics:** Royal household and palace factions are politically important *within* the bureaucratic system. Rival political schemers compete for influence and access to government.
-- **Ashanti:** Selected ceremonial, artistic and cultural elements. Do **not** infer Ashanti religion, spirituality, general moral philosophy, or comprehensive social organization from this label.
-- **Other domains (language, religion, military, everyday life):** Not specified.
+**Core characterization:** A **smaller but respected Mandinka-ethnic, Icelandic/Norse-influenced northern sultanate**, sheltered by great mountains, living in the cold and remembering both warrior highlanders and distant seafaring settlements. Its modest royal scale and geographical insulation coexist with modern statehood and a consequential regional presence.
 
-**Ruler's political character and ambition:**
-- Weitian begins as a young dowager sultanah and lawful regent, **not** an empress.
-- She seeks to concentrate power in her own hands and aspires to an empress-like stature and authority, with Wu Zetian as the **primary** character inspiration and Empress Dowager Cixi as **secondary** inspiration.
-- Her struggle is not simply against one rival: she must outmaneuver competing court schemers and the established ministerial hierarchy, while keeping the government functioning.
-- Foreign rulers perceive Greater Marudu as vulnerable and weak after the Sultan's death; this external pressure makes her consolidation of authority urgent.
-- A potential conflict with the Malay Sultanate is part of the geopolitical backdrop, but conquest or survival is **not predetermined**.
+**Still open:** Proper name; ruler and dynasty; exact northern colonies; prehistoric ancestry and hair/eye trait distribution; detailed economy and institutions; scale of modern naval forces; architecture beyond the specified turf barns; and the history and settlement of island disputes.
 
-**Unspecified:** Formal path from regency to possible empress-like sovereign status; whether she claims an imperial title; names and objectives of specific court factions; her late husband's circumstances of death; exact cultural percentages; formal constitutional powers of the regent; court religion and everyday social life.
 
-**Historical relationships and geography:** Not specified beyond the existing Greater Marudu setting and external vulnerability.
+### 04B — Zhaoren — Northern Chinese–Bruneian Sultanate (Greater Marudu B; formerly The Gold-Stool Court)
 
-**Do not infer:** Real-world ethnic migration or ethnic conflict; imported historical events involving Wu Zetian or Cixi; automatic assumptions about Chinese or Ashanti spiritual systems; an inevitable Malay conquest.
+**Country name — selected by the user:** **Zhaoren**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
-**User description:** “I think A, but Weitian tries to seize more of the power ... A with elements of C. She is at first just a sultanah, but she wants to be more of an empress, like wu zetian. she has competing political schemers in her court and she has to manage it, espescially since other realms view her's as weak and vulnerable after the sultan dies.”
+**Sultanate governance and court identity — user clarification:** This state is a **hereditary sultanate**, governed through a **sultanic court, royal household, ministers/viziers and associated officials**, within the region's **Indonesian Muslim / Malay–Bruneian–Acehnese court tradition**. The sovereign is a **sultan or sultanah**, with regency where established. Formal audiences, dynastic patronage, court etiquette and the relationship between the sovereign and senior officeholders should express that sultanate identity. Other cultural references shape a distinctive local version of this court; they do not replace it with a European royal court, Norse kingship or a separate warlord regime. Exact institutions may differ among the nine, and unchosen ruler identities remain open.
 
-### 04C — The Orators' Court
+**Canonical map anchor — matched:** Northwestern continent, **northeasternmost territory identified by the user as China**. The **Greek–Punjabi–Bruneian realm (04C)** lies immediately south. The cultural references are **Bruneian / Chinese / Ashanti**. The user corrected the intervening mention of Yoruba: **Ashanti is the intended selective influence**. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
-**Canonical map anchor — matched:** Northwestern continent: **Greek–Punjabi–Bruneian**, immediately SOUTH of China (04B) and NORTH of Italy (01A); user confirmed by 'Greece'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Status and nomenclature:** A substantial, powerful **hereditary sultanate**, with a predominantly **Han-Chinese-inspired population**, an isolationist orientation and a sophisticated royal bureaucracy. Proper national and dynasty names remain unchosen. *The Gold-Stool Court* remains a legacy label rather than a mandate for any particular institution.
 
-**Reference inspirations (not weighted):** Bruneian; Greek; Punjabi
+#### Ethnicity, culture and built environment — user's direction
 
-**Tentative ancestral cross-reference (from Abran A discussion):** The user imagines the **Bengali-majority French–Russian–Bengali Abran empire** as descended in part from older **northern Greek/Punjabi and Italian/Gujarati-like civilizations**, with a major southward migration sometime in the past. This **Bruneian–Greek–Punjabi (Greater Marudu C)** realm is a plausible match for the vaguely recalled Greek/Punjabi ancestor civilization, but the user has **not confirmed the precise modern realm or ethnicity match**. Abran A has surpassed its ancestral sources in population, economic output and military power; no exact relationship, former sovereignty or established migration date should be assumed. Develop this kingdom separately later.
+- **Chinese foundation:** The people are **principally Han-Chinese-inspired ethnically and culturally**, more than Bruneian or Ashanti. This makes the sultanate somewhat distinctive within its northwestern continent. No percentages are assigned.
+- **Bruneian architecture and institutional influence:** Bruneian inspiration is prominent in **architecture**, the **hereditary sultanate**, courtly atmosphere and governmental vocabulary. This exists alongside Chinese bureaucratic and cultural foundations; it does not establish a Bruneian ethnic majority.
+- **Selective Ashanti traditions:** The user explicitly corrected the previous Yoruba mention: **Ashanti is correct**. Selected ceremonial, artistic and cultural elements supplement the Chinese–Bruneian foundation, without an Ashanti-majority population. Exact practices remain open; do not infer comprehensive Ashanti social organization or religion.
+- **Unspecified cultural domains:** Languages, religion, everyday food and clothing, specific Ashanti practices and detailed architectural synthesis remain open. Sultanate titles alone do not establish a fully specified religious system.
 
-**Overall cultural influence:** Not specified.
+#### Prehistoric migration and the wrapping world map
 
-**Domain-specific influences:** Not specified.
+**User-established ancestry:** The population's distant ancestors migrated **across the vast ocean from the northeastern continent in prehistory**, long before the present dynasty or political system. The user associates the source region with the **Mongolian-, Uyghur-, Manchu- and Korean-inspired peoples** toward that continent's eastern side. These correspond broadly to the **Brazil–Mongolia (02C), Uyghur–Irish (10A), Manchu–Bone (06C) and Korean–Scottish (02B)** roster regions; the association does not select a single exclusive parent population or settle their own national histories.
 
-**Government and succession:** Not specified.
+**World wrap matters:** The map **wraps horizontally**, so the eastern side of the northeastern continent and the northern Chinese realm of the northwestern continent connect across the map edge and ocean. This is a user-established global geographic relationship, not an inferred land bridge. Exact migration routes, intermediary islands, dates and navigation methods remain unchosen.
 
-**Language, religion, and social customs:** Not specified.
+**Deep ancestry versus modern sovereignty:** The migration was **prehistoric**, not a recent foreign conquest, royal invasion or modern colonization. The present sultanate has developed a distinct society over a very long period. Its current royal family's precise ancestry and the formation date of the state are not established by this population history.
 
-**Geography and economy:** Not specified.
+#### Northern geography and strategic approaches
 
-**Shared ancestry and relations to other realms:** Not specified.
+**User-established landscape:** The sultanate lies **far north** and has a **mountainous northern-Chinese atmosphere**. There are **mountains to its north** and a major **Himalayan-like mountain range to its east**. The user considers the northern mountains less strategically important than the eastern barrier; do not assume every mountain range functions as an impassable defensive wall.
 
-**Ruler and individual inspirations:** Not specified.
+**Southern front:** An **open plain** connects it toward its direct southern neighbor, **04C Greek–Punjabi–Bruneian**, but the actual **frontage is comparatively narrow**. The sultanate therefore has an important, limited southern land approach despite the openness of the terrain. No precise pass, fortress, river or border length has been selected.
 
-**Explicit exclusions / do-not-infer:** None specified.
+**Desert opening:** A **large opening toward desert country** exists, but that direction has few inhabitants and does not currently present an equivalent concentration of rival power. Its compass bearing, ownership, supply routes and exact population remain unspecified. Sparse settlement does not mean no one lives there.
 
-**User's description:** Not yet provided.
+**Geographic advantage:** The combination gives the sultanate a relatively favorable defensive position, with one principal inhabited land front and other approaches constrained by mountains or sparse country. This does not make invasion impossible or erase maritime vulnerability. The original coastlines and borders remain authoritative; verbally specified mountains may add detail not drawn on the map.
+
+#### Government, succession and court politics
+
+**Hereditary crown:** The reigning **sultan is a one-year-old infant**, inheriting after his father's recent death. His mother, **Dowager Sultanah Yao Weitian, age 19**, governs as **regent**. The user's current spelling **Yao Weitian** supersedes the earlier **Ya Weitian**. Neither the infant's name nor the late sultan's name, age, circumstances of death or dynasty name is established.
+
+**Complex vizier system and strong bureaucracy:** Multiple viziers, senior advisers, ministers, scholars and appointed officials compete within a sophisticated Chinese-inspired administrative state. Palace access, household connections and court maneuvering matter, but hereditary nobles do not automatically replace the central bureaucracy. Exact offices, chains of authority, examinations, provincial arrangements and legal powers remain open.
+
+**Contested personal authority:** Weitian holds the regency but is **not broadly respected as the actual ruler of government**. Established officeholders and court schemers expect to dominate or constrain a nineteen-year-old widow. This is a problem of practical authority and recognition; it does not remove her lawful position or establish that every official opposes her.
+
+**Her ambition:** Weitian intends to become the **effective ruler in her own right**, concentrating authority rather than serving as a ceremonial guardian of the infant sovereign. **Wu Zetian and Empress Dowager Cixi** are character inspirations; the earlier emphasis on Wu Zetian remains compatible with this description. She begins as a dowager sultanah and regent, not an already enthroned empress. Whether she later claims an imperial title, replaces her son's sovereignty, or instead governs through the regency remains undecided.
+
+**No imported biography:** The historical inspirations do not impose actual coups, romances, assassinations, religious policies, particular court factions or the outcome of her reign. Her infant son's eventual relationship with her is open.
+
+#### Power, isolation and foreign perceptions
+
+**A formidable state whose strength is underestimated:** The sultanate has **ports, a navy and a large martial army**, together with considerable underlying national capacity. It is relatively **isolationist**, but not disconnected from the known world or devoid of external commerce and diplomacy.
+
+**The “sleeping power” analogy:** The user's intended impression is of a country with substantial latent strength that outsiders discount in its present political condition. The recent sultan's death and disputed regent's authority make other courts perceive unusual weakness. This is **a gap between real capacity and perceived political vulnerability**, not proof that its army or society is inherently ineffective.
+
+**Relationship to existing threats:** The previously recorded possibility of conflict with a **Malay sultanate** remains a potential backdrop; no specific aggressor, invasion or conquest is predetermined. The identified direct southern neighbor is Greek–Punjabi–Bruneian, not automatically one of the Malay-roster kingdoms. Exact foreign alliances, trade partners, fleet size, industrial resources and military rankings remain unchosen.
+
+#### Established dramatic foundation
+
+A **nineteen-year-old dowager regent with limited personal respect** sits at the center of **a highly capable state**. Ministers may believe they can govern around her; foreign courts may mistake a succession crisis for an absence of national power. Her challenge is to turn legal office into practical command while keeping the bureaucracy and armed forces functioning. Whether she succeeds, how ruthless she becomes and what that means for her son remain for later development.
+
+**Decisions still open:** National and dynasty names; infant sultan's name; late husband's biography and death; detailed institutions and faction leaders; concrete methods of Weitian's consolidation; exact Ashanti traditions; religion and language; economic structure; precise migration route; desert ownership; mapped mountains and approaches; foreign adversaries; and any eventual change from regency to personal sovereignty.
+
+
+### 04C — Ner — Greek–Punjabi–Bruneian Classical Sultanate (formerly The Orators' Court)
+
+**Country name — selected by the user:** **Ner**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
+
+**Sultanate governance and court identity — user clarification:** This state is a **hereditary sultanate**, governed through a **sultanic court, royal household, ministers/viziers and associated officials**, within the region's **Indonesian Muslim / Malay–Bruneian–Acehnese court tradition**. The sovereign is a **sultan or sultanah**, with regency where established. Formal audiences, dynastic patronage, court etiquette and the relationship between the sovereign and senior officeholders should express that sultanate identity. Other cultural references shape a distinctive local version of this court; they do not replace it with a European royal court, Norse kingship or a separate warlord regime. Exact institutions may differ among the nine, and unchosen ruler identities remain open.
+
+#### Latest ruler direction — user revision
+
+**Working ruler name:** Sultan Hassan Kyriakos. User-directed fiery nationalist development supersedes the primarily charming conference-table poet. Full revised character, political tensions and illustrative scene appear in [REALM_RULERS.md](REALM_RULERS.md). The latest user direction supersedes incompatible earlier persona suggestions; new exact names and opening ages remain revisable proposals. National cultural foundations remain in force.
+
+**Canonical map anchor — matched:** Northwestern continent, **immediately south of the Chinese sultanate (04B) and north of the Italian–Gujarati realm (01A)**. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+
+**User-established identity:** An **Indian-inspired ethnic society**, retaining the original **Punjabi** reference, with a distinctive **Greek-classical cultural and historical tradition**, within the continent's broader **Arab/Indonesian, Muslim-Indonesian and Indian-influenced sultanate civilization**. Bruneian remains a particular court and institutional reference. These influences occupy different domains rather than implying an ethnically Greek settler class or numerical cultural proportions.
+
+**Government:** A **hereditary sultanate**, like the other eight northwestern realms. Detailed succession law, ministries, councils and the distribution of authority remain unchosen. No individual ruler, named dynasty or court biography is established.
+
+#### Classical history and inherited prestige — user's direction
+
+Together with the southern Italian–Gujarati kingdom, this realm is a modern **inheritor of an ancient Indian-rooted, Rome-like imperial civilization** on this continent. Both have **long, storied classical histories**. Their traditions are related but distinct: this sultanate embodies the more **Greek-classical** strand, while its southern neighbor embodies the more **Roman/Italian** strand.
+
+The history should allow a recognizable Greek-versus-Roman distinction within one broad Indian-rooted civilizational inheritance. The empire's founding date, former capital, borders, dynasties, relationship to earlier Greek-style polities and eventual fragmentation remain unchosen. Do not assume either present sultanate always had its current government throughout antiquity, or that their modern borders are ancient imperial provinces.
+
+**Present condition:** Although below its ancient civilizational height, this sultanate is **cohesive, culturally strong and a consequential contemporary power**. It is doing materially and politically better than the southern Italian successor. Classical prestige remains supported by functioning modern institutions; it is not simply a collection of ruins or a state living entirely on memory.
+
+#### Regional position and relationships
+
+**Direct rivalry with China:** The **Chinese–Bruneian–Ashanti sultanate to the north is a direct rival**. Their frontier includes the narrow inhabited southern approach described in China's entry. This adds a concrete strategic relationship to the two states' differing cultural origins. It does not establish a present war, a territorial claim, an inevitable invasion during Yao Weitian's regency or hostility based solely on ethnicity.
+
+**Italian successor to the south:** A related civilization and direct neighbor whose Roman-style imperial legacy remains prestigious despite decline. Their common inheritance does not establish a shared modern crown, an automatic alliance or Greek ownership of the south.
+
+**Wider Indian-related world:** The user links these northern classical civilizations to the wider Indian-inspired peoples of the offshore **Persian–Sinhala–Malay island (01B)** and the southern **French–Russian–Bengali (07A)** and **French–Indian–Samoan (07B)** kingdoms. This establishes a broad ancestral and civilizational connection, not a precise family tree or proof that the ancient empire ruled all those territories. Existing migration details remain qualified where their exact routes and parent populations are undecided.
+
+#### Interpretive direction — assistant analysis, not additional events
+
+Its distinctive present character is a **living classical culture inside a modern sultanate**. Scholarship, public argument, art or legal thought could express the Greek influence, alongside Punjabi/Indian everyday culture and Bruneian/Indonesian court forms. Particular academies, religious institutions, architectural designs and political mechanisms await later decisions. Neither an ancient republic nor Greek religious practice is imported automatically.
+
+**Still open:** Proper country name; monarch and dynasty; ancient imperial chronology; exact ethnic/linguistic relationships; specific art, dress, food and religion; economy and military organization; concrete northern disputes; and the modern relationship with the southern Roman successor.
+
 
 ## 05. The Kelabit Confederacy
 
-### 05A — Ainu-Ancestry Māori–Ryukyuan–Basque Maritime Crossroads Kingdom (formerly The Longhouse Canoes)
+### 05A — Orunaka — Ainu-Ancestry Māori–Ryukyuan–Basque Maritime Crossroads Kingdom (formerly The Longhouse Canoes)
+
+**Country name — selected by the user:** **Orunaka**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
+
+#### Current ruler — user-established revision
+
+**Rama Oyang** is the hereditary monarch. This exact spelling supersedes legacy **Tama Oyong**, the portrait filename **Rama Oyong**, and the proposal to retain him solely as an admiral. The supplied elderly naval figure is now the sovereign's portrait; the user prefers one principal ruler portrait per realm.
+
+The user wants him to have been the designated heir, rather than another younger son who inherited unexpectedly, and to have spent substantial time in the navy. A long reign is appealing but its length and his naval chronology remain undecided. A possible reconciliation is substantial service as crown prince during his father's long reign, followed by accession in middle age and a substantial reign of his own; this is a development proposal, not an established timeline. His personal naval experience complements the existing powerful Royal Admiralty, which remains subordinate to the hereditary crown. Elected-speaker origins and common-born career details from the old persona do not establish this monarch's biography. Exact age, dynasty, royal title and dates remain open.
 
 **Canonical map anchor — matched:** Southwest quadrant, offshore island group to the EAST of the Natalia/India-Samoa/southern-continent landmass: hand label 'Ryukyu / Basque'. This is the Māori–Ryukyuan–Basque kingdom in the roster, despite its separately established Ainu ancestry. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -498,7 +1227,9 @@ Proper kingdom/dynasty/ruler; exact location and structure of central maritime c
 
 **Core characterization:** A **relatively small-population, centrally placed maritime crossroads kingdom** whose people are **ethnically Ainu-inspired**, closely linked to the ancient **Ainu–Tongan wayfinding homeland**, with unusually strong continuity between ancestral navigation and their **living sea-oriented culture**. Its **Māori tradition is especially evident in moko-inspired facial tattoos among respected elders**, while **Ryukyuan** culture contributes a distinctive island/court layer and **Basque** references may shape public festivals and maritime institutions. Despite having limited demographic mass, the **hereditary monarchy invests in an accomplished navy and an unusually influential Royal Admiralty dominated by ancient naval aristocratic houses**, whose leader holds disproportionate sway on the sovereign's council while remaining subordinate to the crown. The realm can exercise far-reaching influence through **reliable harbors, navigation knowledge, naval readiness and its connective geography**, without being the world's biggest empire.
 
-### 05B — Māori–Inuit–Tuareg Desert-to-Polar Kingdom (formerly The Dreaming Confederacy)
+### 05B — Tamaruq — Māori–Inuit–Tuareg Desert-to-Polar Kingdom (formerly The Dreaming Confederacy)
+
+**Country name — selected by the user:** **Tamaruq**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Southwest continent, immense SOUTHERN territory marked 'Tuareg / Inuit', below 'Nepal / Cossack' and the separate 'Bedouin' label; includes the far-southern coastline. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -557,7 +1288,9 @@ Country and dynasty names; ruling monarch; chronology and means of clan unificat
 
 **Core characterization:** **The greatest realm by land area but sparsely inhabited**, a desert-to-polar kingdom in the **south of Natalia's continent**, with **one integrated Māori–Inuit–Tuareg-inspired population**, all three influences important in both desert and cold regions despite climate-specific differences. The clans **unified themselves beneath one dominant hereditary chiefly dynasty**. There are **some significant cities and a functioning modern military**, but it has less infrastructure and economic development than densely populated great powers. Historical sovereignty was protected partly because outsiders found such huge difficult territory unrewarding to govern. A **recent oil discovery near the polar coast** is the favored possible catalyst for a radical transformation of the country's international significance; **a newly drilled onshore coastal oil deposit is the most technically plausible starting scenario**.
 
-### 05C — Māori–Nepali–Cossack Highland Warrior Kingdom (formerly The Contract League)
+### 05C — Koralen — Māori–Nepali–Cossack Highland Warrior Kingdom (formerly The Contract League)
+
+**Country name — selected by the user:** **Koralen**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Southwest continent, WESTERN/SOUTHWESTERN mountain-and-steppe territory labeled 'Nepal / Cossack'; directly south of Natalia's land and west/northwest of the southern 'Tuareg / Inuit' territory. The hand-drawn mountains cluster along its eastern and northeastern margins. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -601,7 +1334,9 @@ Whether "Battalia Sands" names Kelabit B or a separate ancestral homeland; true 
 
 ## 06. The Kingdom of Benguet
 
-### 06A — The Khmer–Portuguese–Malagasy Great Kingdom (formerly The Terrace-and-Flood Kingdom)
+### 06A — Varmeya — The Khmer–Portuguese–Malagasy Great Kingdom (formerly The Terrace-and-Flood Kingdom)
+
+**Country name — selected by the user:** **Varmeya**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Central-eastern, LOWER mainland (under the upper-right continent): large middle territory labeled 'Malagasy / Khmer'; southeast of 'Ainu / Tonga', west of 'Srivijaya / Micronesian', north of 'Ternate / Thai'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -654,57 +1389,57 @@ Final realm name; exact dynastic history; capital; shape and political division 
 
 **Core characterization:** An **ancient, predominantly Khmer, equatorial agricultural and architectural great kingdom**, immensely wealthy in water-engineered farmland and monumental blue-and-white Khmer/Portuguese temple-palaces. **Continentally dominant, militarily formidable, culturally prestigious, but not the main holder of overseas islands.** Its new queen, **21-year-old Isabela Varman**, is kind and capable yet politically inexperienced after inheriting from her father as his only child.
 
-### 06B — The Relic Kingdom
+### 06B — Levanua — Portuguese–Levantine–Hawaiian Ocean Crown (formerly The Relic Kingdom)
 
-**Canonical map anchor — matched:** Far-west island group LEFT OF THE UNLABELED NORTHWESTERN CONTINENT: label 'Hawaii / Levantine'. This is the Portuguese–Levantine–Hawaiian roster realm; do not identify it with the unrelated Hawaiian homeland unless confirmed. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Country name — selected by the user:** **Levanua**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
-**Reference inspirations (not weighted):** Portuguese; Levantine; Hawaiian
+**Canonical map anchor — matched:** Far-west island group off the northwestern continent, labeled **Hawaii / Levantine**. This is the Portuguese–Levantine–Hawaiian realm, not automatically a separate previously mentioned Hawaiian ancestral homeland.
 
-**Overall cultural influence:** Not specified.
+**Development authority:** The user delegated national culture, history, institutions and relationships. The following specific institutional and historical designs are **assistant-authored working canon**, subject to revision. **No individual rulers, named dynasties, personal biographies or succession candidates are created.** Proper sovereign names remain open.
 
-**Domain-specific influences:** Not specified.
+**User foundation:** The user delegates full development, suggesting **a connection between the Levantine strand and the nearby Persian-associated civilization**, alongside **ethnic links to the wider Polynesian/Pacific Islander diaspora**. The connection is developed here without assigning the island as the origin of all Pacific peoples.
 
-**Government and succession:** Not specified.
+**Cultural formation:** A largely Pacific/Hawaiian-inspired island population received smaller maritime trading populations from the Persian-associated west-continent world over many centuries. Their Levantine-inspired mercantile, literary and household traditions became part of island society. Portuguese influence shapes seagoing ceremony, masonry port architecture, municipal institutions and musical performance. None of these labels establishes European colonization or a permanent foreign merchant caste.
 
-**Language, religion, and social customs:** Not specified.
+**Historical link to the Persian world:** Merchant households and scholarly exchanges connected these islands to the ancient central Persian-associated empire before its civil war. Later political change on the mainland disrupted contracts and created new partners; it did not automatically transfer these islands to the Sinhala exile sultanate. Both mainland and Sinhala courts retain commercial and cultural connections with the islands.
 
-**Geography and economy:** Not specified.
+**Court and government:** A **hereditary island monarchy**, with a royal council containing chiefly landholding houses, chartered towns and professional ministers. Pacific-inspired genealogy, formal welcomes, public gifts and performance coexist with Levantine-inspired audience courtyards, archives and Portuguese-inflected naval ceremony. This is an independent crown, not one of the nine northwestern sultanates; a religious identity or sultan's title is not automatically inherited from its commercial partners.
 
-**Shared ancestry and relations to other realms:** Not specified.
+**History:** Earlier island chiefly houses unified around control of inter-island security and food provision. Overseas merchants received regulated residence and trading rights under the crown rather than independent sovereignty. Customs reforms later replaced private collection privileges with salaried administration, funding schools, harbor works and a professional fleet. That transition enriched the state while leaving old merchant-chiefly partnerships politically influential.
 
-**Ruler and individual inspirations:** Not specified.
+**Capacity and national tension:** Agriculture, fisheries, food processing, ship repair, ocean commerce and long-distance services sustain a substantial modern population and maritime force. It can defend its archipelago and influence overseas affairs, although imported fuel and heavy equipment limit prolonged independent war. Its politics center on who benefits from harbor development, access to coastal land and the balance between island households and internationally connected firms. No magical control of all sea traffic is assumed.
 
-**Explicit exclusions / do-not-infer:** None specified.
+**Relationships:** It trades with the northwestern sultanates, both Persian-associated successors and more distant Pacific-related societies. It seeks room to maneuver rather than permanent alignment in the mainland–Sinhala confrontation. Actual islands, channels and treaties remain to be specified on the canonical map.
 
-**User's description:** Not yet provided.
 
-### 06C — The Banner Kingdom
+### 06C — Nurakai — Manchu–Bone Great Maritime Crown (formerly The Banner Kingdom)
 
-**Canonical map anchor — matched:** Upper-right continental complex, far northeastern mainland: large 'Manchu / Bone' coastal territory, above 'Korea / Scottish'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Country name — selected by the user:** **Nurakai**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
-**Reference inspirations (not weighted):** Portuguese; Manchu; Bone
+**Canonical map anchor — matched:** Northeastern continent's large far-northeastern coastal realm, above Korean–Scottish country. References: **Portuguese / Manchu / Bone**.
 
-**Overall cultural influence:** Not specified.
+**Development authority:** The user delegated national culture, history, institutions and relationships. The following specific institutional and historical designs are **assistant-authored working canon**, subject to revision. **No individual rulers, named dynasties, personal biographies or succession candidates are created.** Proper sovereign names remain open.
 
-**Domain-specific influences:** Not specified.
+**User foundation:** **One of the largest and strongest of the newly developed northeastern powers**, with a distinct place inside the wider northern continental cultural zone. Its strength does not make it dominant over the entire world.
 
-**Government and succession:** Not specified.
+**Culture and ethnic formation:** A predominantly Manchu-inspired continental population shares distant migration histories and exchange networks with neighboring northern peoples. Bone-inspired maritime court and noble-house traditions became deeply integrated through coastal settlement and dynastic links, giving the realm an inland-and-ocean identity. Portuguese influence contributes naval ceremonial forms, selected civic architecture and professional maritime institutions. These are cultural design strands, not imported colonial masters.
 
-**Language, religion, and social customs:** Not specified.
+**Court and administration:** A **hereditary crown with a powerful central administration, professional treasury and high-ranking provincial and maritime houses**. Manchu-inspired ranked service traditions distinguish historic military households, while Bone-inspired court conventions give coastal aristocrats recognized authority and ceremonial standing. Modern state service is broader than those houses; their privileges are a political question rather than a complete hereditary military caste system.
 
-**Geography and economy:** Not specified.
+**History:** Nurakai is the **direct dynastic and institutional successor of Khoradai**: the old empire's **original capital and heartland stand inside modern Nurakai**, and a surviving branch of its dynasty retained the royal archives, regalia and court after the empire fragmented around **1420–1480**. The 1526 marriage with the independent maritime **Kingdom of Lethain**, followed by joint inheritance in **1549**, founded the powerful modern inland-and-coastal Nurakai state. Lethain's terms of union still constrain royal centralization. Continental consolidation and the joining of major coastal houses produced a durable, populous realm. Frontier conflicts and sea trade gave successive courts incentives to build roads, arsenals and dockyards together. Older service estates were gradually converted into salaries, commissions and regulated landholdings, leaving wealthy noble interests inside a modern administrative state. Its monarchy's legitimacy draws on defending land frontiers and sustaining the maritime economy, not a myth of never having lost.
 
-**Shared ancestry and relations to other realms:** Not specified.
+**Resources and force:** Extensive agricultural districts, forests, ports, processing industries, heavy manufacturing and shipbuilding support a large modern army and serious ocean-going fleet. It has more strategic depth and replacement capacity than many of the region's smaller crowns, but still faces costs, supply constraints and competing domestic priorities. No precise tonnage, industrial ranking or resource monopoly is fixed.
 
-**Ruler and individual inspirations:** Not specified.
+**Relations:** Korean–Scottish country resists becoming a subordinate southern partner while trading extensively with it. Uyghur–Irish frontier routes offer northern overland connections, and Timurid–Armenian markets connect farther southwest. The Han-Chinese-inspired northwestern sultanate is a **distant relative through prehistoric population history**, not a lost province or modern possession. A shared old ancestry creates opportunities for diplomacy without enforcing solidarity.
 
-**Explicit exclusions / do-not-infer:** None specified.
+**Central tension:** The central court must balance inland security, coastal commercial demands and the inherited privileges of service houses. That balance gives the powerful state real internal politics rather than treating size as automatic unity.
 
-**User's description:** Not yet provided.
 
 ## 07. The Abran Empire
 
-### 07A — Natalia Naporov's French–Russian–Bengali Great Empire (formerly The Exile Empire)
+### 07A — Navarisse — Natalia Naporov's French–Russian–Bengali Great Empire (formerly The Exile Empire)
+
+**Country name — selected by the user:** **Navarisse**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Southwest continent, NORTHERN-WESTERN region marked 'Russia / France / Bengal', immediately west of 'India / Samoa' and north of the mountain belt and the narrow 'Maguindanao' label. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -770,7 +1505,9 @@ How did Natalia come to the throne and how securely does she sit on it? What are
 
 **Core characterization:** One of the **world's largest, richest, most modern and militarily formidable monarchies**, with a predominantly Bengali-inspired population, French–Russian court traditions and older Cossack-inspired southern plains populations. Its **foundation is strong**; its true challenge is managing **the immense social and political complexity** of a country whose aristocrats, merchants and commoners have competing interests. **National cohesion could make it a superpower**, while unmanaged divisions could squander or fracture its potential—but neither outcome is inevitable. **Empress Natalia Naporov** is genuinely Catherine-the-Great-like in **statecraft and power**, yet **deeply sheltered by one of history's most lavish dynastic courts**, with limited insight into ordinary people's lives. Keeping the empire unified is a great task even for an exceptional ruler. Her exact accession remains unsettled.
 
-### 07B — French–Indian–Samoan Maritime Great Kingdom (formerly The Tea-and-Tattoo Court)
+### 07B — Indravai — French–Indian–Samoan Maritime Great Kingdom (formerly The Tea-and-Tattoo Court)
+
+**Country name — selected by the user:** **Indravai**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Southwest continent, NORTHERN-EASTERN region marked 'India / Samoa', directly east of Natalia's country, north of the narrow 'Maguindanao' label, and on the east-facing ocean coast. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -799,7 +1536,9 @@ The exact Indian–Samoan cultural balance; detailed history and relations betwe
 
 **Core characterization:** A **wealthy, powerful and culturally sophisticated French–Indian–Samoan hereditary monarchy** beside Natalia Naporov's continental demographic giant, on the **ocean-facing eastern part of the northern southern-continent coast**. **Ancient Polynesian/Samoan-like settlers** probably landed here first and intermingled with **later Indian-inspired migration**, with Indian influence prominent in modern culture and Samoan/Polynesian practices enduring strongly. **Siva Afi / fire-knife dancing** is a favored distinguishing cultural tradition. A **major power in its own right, not Natalia's vassal**, it is reminiscent of **Spain beside France** in continental importance, without inheriting Spanish colonial history.
 
-### 07C — Bedouin–Maguindanao Kingdom: The Crown of Wells and Harbors (French institutional inspiration; formerly The Duelling Empire)
+### 07C — Walim — Bedouin–Maguindanao Kingdom: The Crown of Wells and Harbors (French institutional inspiration; formerly The Duelling Empire)
+
+**Country name — selected by the user:** **Walim**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Status and provenance:** **Abran C**, a single **connected coastal peninsular hereditary kingdom** in the southwest continent. Original three cultural inspirations: **French / Bedouin / Maguindanao**. The user has now firmly established **two genuinely distinct but historically connected principal ethnic populations**—**a forest/woodland Maguindanao-inspired people** and **a drylands/desert Bedouin-inspired people**—both beneath **one powerful king paramount**. The user explicitly delegated freedom to develop this nation's history in detail. The **Pact of Wells and Harbors**, historical sequence, institutions, economical specializations, state ceremonies and named events below are **assistant-authored worldbuilding additions under that delegation**, preserved as a coherent working history until the user revises them. The user's own foundational decisions are distinguished from these inventions.
 
@@ -902,7 +1641,15 @@ The Maguindanao inspiration can borrow the **economics of riverine port societie
 
 ## 08. The Banyumas Republic
 
-### 08A — Srivijaya–Micronesian Mercantile Kingdom (formerly The Guild-and-Stone Republic)
+### 08A — Talumara — Srivijaya–Micronesian Mercantile Kingdom (formerly The Guild-and-Stone Republic)
+
+**Country name — selected by the user:** **Talumara**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
+
+#### Willem and the royal portrait — user-established revision
+
+The user has retained **Willem's portrait** for the hereditary ruler and requests restrained princely/royal elements in his suit-and-tie appearance, comparable in informality to British royalty attending public events. He need not wear a crown. His tropical waterworks visit, civilian suit, patterned tie and ceremonial garlands remain appropriate to Talumara. A discreet royal order, signet ring and fine watch chain are proposed visual additions.
+
+His former presidency/elected chairmanship is superseded by the longstanding hereditary monarchy. A hydraulic-engineering education and practical public persona are compatible development suggestions; the user has not yet settled his full revised biography, accession, age, dynasty or royal title. The user's portrait spelling **Saliendra** differs from legacy **Sailendra**; use Willem pending a final spelling decision.
 
 **Canonical map anchor — matched:** Central-eastern LOWER continent: coastal territory 'Srivijaya / Micronesian' east of 'Malagasy / Khmer', west of 'Cham / Melanesian', north of 'Ternate / Thai'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -982,7 +1729,9 @@ Final country name, reigning king and dynasty; precise succession and origins of
 
 **Core characterization:** A **Srivijaya-majority, Micronesian-ancestry, unusually Dutch-influenced hereditary kingdom governed by a powerful centralized king**, on flat tropical coasts with remarkable bays and western highlands. Successive monarchs have enriched the treasury through **aggressive crown-directed mercantilism and a powerful royally chartered, paramilitary-capable overseas trading company** which operates **as an arm of the crown rather than an independent sovereign power**. Demographic growth, land reclamation, practical hydraulic engineering, windmills and expanding agriculture combine with international trade, southern ocean waystations and a **growing royal navy**. Rising but not yet dominant, it balances **Cham sea-lane tolls and restrictions** with the **Khmer great kingdom's border pressure**.
 
-### 08B — Ainu–Tongan Ancestral Homeland (formerly The Elders' Assembly)
+### 08B — Aruhanga — Ainu–Tongan Ancestral Homeland (formerly The Elders' Assembly)
+
+**Country name — selected by the user:** **Aruhanga**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Central-eastern LOWER continent, northwest: compact 'Ainu / Tonga' territory, west/northwest of 'Malagasy / Khmer'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -1042,7 +1791,13 @@ National name; state name versus ancestral homeland name; **name and lineage of 
 
 **Core characterization:** A relatively modest but ancient **Ainu-ancestry, Ainu-and-Tongan-culture, tropical wayfinders' homeland**, **ruled by a hereditary dynasty of chiefs**, centrally situated and historically crucial as the **source of Japanese- and Ryukyuan-associated maritime diasporas**, without itself being a major industrial or military hegemon. **The wayfinding tradition belongs to the people; chiefly lineage anchors the monarchy.**
 
-### 08C — Cham–Melanesian Strait Kingdom (formerly The Highland Republic)
+### 08C — Chavaran — Cham–Melanesian Strait Kingdom (formerly The Highland Republic)
+
+**Country name — selected by the user:** **Chavaran**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
+
+#### Latest ruler direction — user revision
+
+**Working ruler name:** King Pieter Kila. User retains his character and proposes a recent more hospitable strait policy contrasted with Pieter's desire to return to older maritime leverage. The resulting political design is provisional. The user tentatively proposes that recent policy has reduced high tolls and encouraged a hospitable role in global trade, while Pieter favors returning to stronger historical passage leverage. This is a provisional recent-policy layer, not a deletion of Chavaran's long toll-enforcement history. Full revised character, political tensions and illustrative scene appear in [REALM_RULERS.md](REALM_RULERS.md). The latest user direction supersedes incompatible earlier persona suggestions; new exact names and opening ages remain revisable proposals. National cultural foundations remain in force.
 
 **Canonical map anchor — matched:** Central-eastern LOWER continent, far EAST coast/tip: 'Cham / Melanesian' territory east of 'Srivijaya / Micronesian', directly across water from the south-projecting Viet/Mexican peninsula of the upper-right continent. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -1113,131 +1868,186 @@ Proper realm name; title and ruling house; balance between coastal and inland el
 
 ## 09. The Kelantan Sultanate
 
-### 09A — The Chiefs' Sultanate
+### 09A — Ndalek — Zulu–Swiss Highland Sultanate (formerly The Chiefs' Sultanate)
 
-**Canonical map anchor — matched:** Northwestern continent: **Swiss–Zulu–Acehnese**, the LANDLOCKED interior territory; user confirmed by 'Swiss'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Country name — selected by the user:** **Ndalek**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
-**Reference inspirations (not weighted):** Acehnese; Zulu; Swiss
+**Sultanate governance and court identity — user clarification:** This state is a **hereditary sultanate**, governed through a **sultanic court, royal household, ministers/viziers and associated officials**, within the region's **Indonesian Muslim / Malay–Bruneian–Acehnese court tradition**. The sovereign is a **sultan or sultanah**, with regency where established. Formal audiences, dynastic patronage, court etiquette and the relationship between the sovereign and senior officeholders should express that sultanate identity. Other cultural references shape a distinctive local version of this court; they do not replace it with a European royal court, Norse kingship or a separate warlord regime. Exact institutions may differ among the nine, and unchosen ruler identities remain open.
 
-**Overall cultural influence:** Not specified.
+#### Latest ruler direction — user revision
 
-**Domain-specific influences:** Not specified.
+**Working ruler name:** Sultan Iskandar Dlamini. User-directed Shaka Zulu-inspired military sovereign educated at a Swiss-style aristocratic court. The previous predominantly gentle protector characterization is superseded. Full revised character, political tensions and illustrative scene appear in [REALM_RULERS.md](REALM_RULERS.md). The latest user direction supersedes incompatible earlier persona suggestions; new exact names and opening ages remain revisable proposals. National cultural foundations remain in force.
 
-**Government and succession:** Not specified.
+**Canonical map anchor — matched:** Northwestern continent, **landlocked interior territory identified as Swiss**. The user establishes that this is **the only landlocked sovereign realm in the entire 39-realm world**, not merely the only one on this continent. It reaches from **southern shrublands to very high mountains**; original borders remain authoritative. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
-**Language, religion, and social customs:** Not specified.
+**User-established foundation:** **Acehnese / Zulu / Swiss** references. An **African, Zulu-inspired population**, a **long-established hereditary martial sultanate**, and **Swiss-influenced highland aristocratic culture**, within the northwestern system of sultanates. It is comparatively small and respected, with strong defensive advantages.
 
-**Geography and economy:** Not specified.
+#### Society, monarchy and cultural atmosphere
 
-**Shared ancestry and relations to other realms:** Not specified.
+**Zulu ethnic foundation:** The people are **Zulu-inspired ethnically**, with their own long-developed national identity. The description does not prescribe imported Zulu history, a society frozen before industrialization, or uniform racial/cultural traits across the continent.
 
-**Ruler and individual inspirations:** Not specified.
+**Martial sovereign:** The user's **“warlord-style monarchy”** (a martial sultanate in this regional context) means a crown strongly associated with military authority, martial leadership and the ability to defend its people. It remains a **durable hereditary kingdom**, not a temporary militia fief or a failed state. Specific royal titles, command institutions and succession rules are open.
 
-**Explicit exclusions / do-not-infer:** None specified.
+**Swiss aristocratic influence:** The user emphasizes **high European-style aristocratic traditions**, formal prestige and a refined highland royal/noble atmosphere. This does not establish a Swiss republic, mandatory neutrality, a banking economy, cantonal federalism or imported European noble families. Those institutional and economic details remain unchosen.
 
-**User's description:** Not yet provided.
+**Sultanate context:** The continent-wide **Acehnese/Indonesian Muslim sultanate tradition** also applies here. Its combination with martial kingship and aristocratic life should be developed through specific local institutions later. No named ruler or dynasty is assigned.
 
-### 09B — The Wayfinder Sultanate
+#### Geography, security and historical continuity
 
-**Canonical map anchor — matched:** Northwestern continent: **Norwegian–Maldivian–Acehnese**, territory BELOW the Oman–Danish kingdom (09C); user confirmed by 'Norway'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Two environmental extremes:** The country extends from **southern shrublands into tall mountain country**. The exact altitudes, passes, cities and balance of population between regions remain unchosen.
 
-**Reference inspirations (not weighted):** Acehnese; Maldivian; Norwegian
+**Difficult to conquer:** High elevations, difficult approaches and a **strong martial tradition** have helped preserve the sultanate's security. It is considered relatively safe and defensible. This is a historical advantage, not invulnerability; supply, competence and political cohesion still matter.
 
-**Overall cultural influence:** Not specified.
+**Long crown, changing frontiers:** The sultanate has existed for a **very long time**, while its borders have repeatedly shifted. Continuity belongs to the sultanate and its political identity, not to an unchanging line on the map. Exact founding date and territorial episodes remain open.
 
-**Domain-specific influences:** Not specified.
+**Frequent skirmishing:** It has fought **the Chinese realm to the north**, **Nordic-associated powers**, and **Persian-associated desert powers** attempting encroachment. Exact counterpart states, routes and campaigns remain unassigned except for the identified Chinese connection. The Persian reference does not establish direct adjacency to the offshore Persian–Sinhala kingdom (01B), move that island inland or invent another sovereign realm.
 
-**Government and succession:** Not specified.
+#### Modern capability and strategic limits
 
-**Language, religion, and social customs:** Not specified.
+Its army can be **especially formidable in some historical periods**, particularly on defense. It is **rarely an offensive great power**, though not without military initiative or border conflict. No particular troop types, equipment, manpower figures or fixed military ranking are established. Its martial traditions operate within the modern circa-1940/1942 technological setting.
 
-**Geography and economy:** Not specified.
+As the world's only landlocked sovereign power, it has no sovereign coastline or indigenous oceanic naval base. **Assistant implication, not a settled treaty:** access to overseas goods would require transit through another crown or other negotiated arrangements. No existing transit agreement, foreign dependency, overseas port concession or resource specialization is presumed.
 
-**Shared ancestry and relations to other realms:** Not specified.
+**Core characterization:** A **Zulu-ethnic, Swiss-aristocratic highland sultanate**, extending between shrublands and extreme mountains, whose enduring hereditary crown is closely tied to military leadership. It is a comparatively small but difficult opponent with long institutional continuity, shifting frontiers and an exceptional place as the world's **sole landlocked realm**.
 
-**Ruler and individual inspirations:** Not specified.
+**Still open:** Proper name; ruler and dynasty; administrative and aristocratic institutions; economic base; transit arrangements; specific border wars; exact Persian/Nordic counterparts; and the military's relationship to civilian government.
 
-**Explicit exclusions / do-not-infer:** None specified.
 
-**User's description:** Not yet provided.
+### 09B — Veyland — Norwegian–Maldivian Forest-and-Fjord Sultanate (formerly The Wayfinder Sultanate)
 
-### 09C — The Sea-Law Sultanate
+**Country name — selected by the user:** **Veyland**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
-**Canonical map anchor — matched:** Northwestern continent: **Omani–Danish–Acehnese**, the TOP-RIGHT territory; user confirmed by 'Oman'. Norwegian–Maldivian (09B) lies immediately below. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Sultanate governance and court identity — user clarification:** This state is a **hereditary sultanate**, governed through a **sultanic court, royal household, ministers/viziers and associated officials**, within the region's **Indonesian Muslim / Malay–Bruneian–Acehnese court tradition**. The sovereign is a **sultan or sultanah**, with regency where established. Formal audiences, dynastic patronage, court etiquette and the relationship between the sovereign and senior officeholders should express that sultanate identity. Other cultural references shape a distinctive local version of this court; they do not replace it with a European royal court, Norse kingship or a separate warlord regime. Exact institutions may differ among the nine, and unchosen ruler identities remain open.
 
-**Reference inspirations (not weighted):** Acehnese; Omani; Danish
+**Canonical map anchor — matched:** Northwestern continent, **below the Omani–Danish kingdom (09C)**. The country extends from **northern fjords and enormous temperate forests through milder latitudes to tropical southern forests and a jungle island archipelago**. The user establishes important access through **large southern straits**; exact channels and territorial outlines follow the original drawing. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
-**Overall cultural influence:** Not specified.
+**User-established foundation:** **Acehnese / Maldivian / Norwegian** references. A **hereditary sultanate and substantial naval power**, culturally Norwegian-inflected within the wider Indonesian Muslim sultanate region, with Maldivian influence still to be expressed in detail.
 
-**Domain-specific influences:** Not specified.
+#### People and cultural direction
 
-**Government and succession:** Not specified.
+**Fictional ancestry:** The user imagines **a dark-skinned population combining Indian/South Asian-inspired and African-inspired ancestry**, related broadly to the other northern Black populations without a precise migration history. This records an original fictional design, not a racial classification or claim about the real population of the Maldives. Exact ancestral sources, proportions and physical traits remain unchosen.
 
-**Language, religion, and social customs:** Not specified.
+**Norwegian architectural and maritime strand:** **Wooden construction, stave-church-like forms, northern seafaring and great forest landscapes** are central images. Stave-inspired rooflines, joinery and carved timber can inform this sultanate's buildings; the architectural reference does not automatically establish Christian state religion or actual churches. Specific sacred and civic building functions remain to be designed.
 
-**Geography and economy:** Not specified.
+**Maldivian strand:** The user wants a recognizable Maldivian component but has not selected its domains. **Assistant possibilities, not established customs:** island boatbuilding, fishing knowledge, local navigation, coastal settlement patterns and southern island craft traditions could provide a substantial living contribution alongside Norwegian forest/fjord culture. Do not automatically prescribe atolls, coral construction or particular crops without local geography.
 
-**Shared ancestry and relations to other realms:** Not specified.
+**Sailing tradition and modernity:** The country shares the user's **lateen/northern sail aesthetic** and historical seafaring character. Modern naval power remains compatible with working sailing craft and inherited boat traditions. No sail-only military fleet or exclusion of modern technology is established.
 
-**Ruler and individual inspirations:** Not specified.
+#### A long climatic and ecological range
 
-**Explicit exclusions / do-not-infer:** None specified.
+**Northern country:** Deep, dramatic **inland-reaching fjords**, enormous forests and abundant timber architecture. Exact fjord depths, navigability, mountain ranges and harbor sites remain unchosen.
 
-**User's description:** Not yet provided.
+**Middle latitudes:** **Temperate rainforest and milder California-like conditions**, conceived loosely through a **United States West Coast-style north-to-south environmental progression**. This is a landscape/climate analogy, not imported American culture, precise real-world latitudes or a settled atmospheric model.
+
+**Southern country and islands:** The forests transition into **tropical jungle**, including the user's desired image of **exceptionally tall trees** and a southern **jungle archipelago**. Some communities **may live in treehouse-style settlements**; this is a tentative possibility, not a fixed separate ethnicity or an assumption of technological primitiveness. Those communities would belong to the same modern world and need their own concrete design.
+
+#### Power, history and royal government
+
+**Regional high-water mark analogy:** The user invokes **Sweden under Gustavus Adolphus** as an analogy for **a period of unusually strong regional influence that did not become permanent dominance**. The sultanate remains Norwegian/Maldivian-inspired rather than Swedish. No historical battles, rulers or campaigns are imported, and the exact chronology of its own ascent and loss of predominance remains open.
+
+**Naval position:** A serious maritime power with important access through **giant straits in the south**, alongside the shelter and complexity of its northern fjords. Which waterways it holds, whether it controls both banks, formal access rights and how much traffic it can influence require map-level design. It does not automatically control every southern passage.
+
+**Hereditary sultanate:** Part of the continent's **Indonesian Muslim royal tradition**, with exact succession, councils, ministries, provincial arrangements and ruler unchosen. Regional cultural variety does not yet establish separatism or a constitutional federation.
+
+**Core characterization:** A **dark-skinned South Asian/African-inspired Norwegian–Maldivian naval sultanate**, spanning enormous fjord forests, temperate rainforest and tall tropical jungle islands. It has experienced consequential regional influence without securing lasting supremacy. Its architectural and seafaring identity should remain unmistakable across its environmental diversity.
+
+**Still open:** Proper name; ruler and dynasty; precise Maldivian cultural contribution; ancestry and migrations; economic structure; north–south political integration; detailed naval history; southern strait geography; and whether treehouse communities are adopted.
+
+
+### 09C — Omarvik — Omani–Danish Strait Sultanate (formerly The Sea-Law Sultanate)
+
+**Country name — selected by the user:** **Omarvik**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
+
+**Sultanate governance and court identity — user clarification:** This state is a **hereditary sultanate**, governed through a **sultanic court, royal household, ministers/viziers and associated officials**, within the region's **Indonesian Muslim / Malay–Bruneian–Acehnese court tradition**. The sovereign is a **sultan or sultanah**, with regency where established. Formal audiences, dynastic patronage, court etiquette and the relationship between the sovereign and senior officeholders should express that sultanate identity. Other cultural references shape a distinctive local version of this court; they do not replace it with a European royal court, Norse kingship or a separate warlord regime. Exact institutions may differ among the nine, and unchosen ruler identities remain open.
+
+**Canonical map anchor — matched:** Northwestern continent, **top-right Omani–Danish territory**, with the **Norwegian–Maldivian kingdom (09B) immediately below**. The user establishes an **important strait** and influence on trade around the **Northern Passage**; exact channels, islands and shoreline ownership require later tracing on the canonical drawing. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+
+**User-established foundation:** **Acehnese / Omani / Danish** references. A **maritime hereditary sultanate**, somewhat larger than the Mandinka–Icelandic kingdom, with a respected regional role. It is not the largest northwestern power, but its navy, position and diplomatic reach make it a country others must reckon with.
+
+#### Population, culture and royal character
+
+**Ethnicity:** An **African-inspired, Black population**, with **some blond-haired, blue-eyed people**, similar to the user's northern Mandinka kingdom in this aspect of fictional appearance. The exact African ancestral source is not assigned; do not automatically make it specifically Mandinka, ethnically Danish or a European settler society.
+
+**Omani maritime influence:** **Coastal fortresses, longstanding ocean voyaging, port life, trade-route management and seafaring prestige** are prominent. The user's visual motif of **lateen sails** combines with northern maritime traditions. This can remain a living sailing and heritage tradition within the modern world; it does not specify that the battle fleet uses sailing warships.
+
+**Danish royal influence:** The desired political atmosphere is **the Kingdom of Denmark at a high point of regional royal influence**: occasionally central to major regional events, enduringly consequential, but rarely the dominant power. This is a scale and historical-role analogy, not a requirement to import actual Danish kings, wars or territories.
+
+**Shared sultanate setting:** **Acehnese/Indonesian Muslim sultanate forms** coexist with Omani and Danish inspiration. The country has its own hereditary crown and court. Detailed ceremonies, legal schools, domestic architecture and everyday customs are not yet assigned.
+
+#### Strategic geography, trade and history
+
+**Strait power:** The sultanate holds an **important strait** and manages trade connected with the **Northern Passage**. Coastal fortresses and naval capacity support its position. Exact tolls, treaty rights, whether it controls both banks, alternative passages and the military enforceability of access remain open. An important strait is not automatically an unbreakable world-trade monopoly.
+
+**Long voyaging tradition:** Its people have crossed seas for a long time and developed a durable maritime power. Specific voyages, founding migrations, overseas dependencies and dates remain unchosen.
+
+**Northern island conflict:** There is a history of **skirmishing with the Mandinka–Icelandic kingdom (04A) over northern islands**. The dispute may be developed without changing established mainland borders or assigning unselected island ownership.
+
+**Regional relationships:** The Norwegian–Maldivian kingdom shares a northern seafaring atmosphere and is directly south. Cultural resemblance does not yet establish an alliance, a shared royal house or a specific bilateral war.
+
+#### Government and international weight
+
+A **hereditary sultanate** with a substantial maritime capability, coastal defenses and an economy in which trade-route access matters. It holds its own without dominating the continent. Specific councils, ministries, taxation, army organization, fleet numbers and current monarch remain unchosen.
+
+**Core characterization:** A **Black African-inspired Omani–Danish maritime sultanate**, with northern sail traditions, coastal fortresses and an important strait position. It has the durable regional relevance of an influential Danish-style crown and the seafaring orientation of the Omani reference, within the continent's Indonesian Muslim royal tradition.
+
+**Still open:** Proper name; dynasty and ruler; exact ancestry; strait location and access rules; extent of northern holdings; economic sectors beyond maritime trade; and specific institutions and historical campaigns.
+
 
 ## 10. Ponorogo City
 
-### 10A — The Caravan Court
+### 10A — Taluyr — Uyghur–Irish Northern Highland Crown (formerly The Caravan Court)
 
-**Canonical map anchor — matched:** Upper-right continent at its FAR NORTHERN crest: slender/vertical 'Uyghur / Irish' territory, north/east of 'Timurid / Armenian' and west of 'Manchu / Bone'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Country name — selected by the user:** **Taluyr**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
-**Reference inspirations (not weighted):** Balinese; Uyghur; Irish
+**Canonical map anchor — matched:** The slender far-northern crest of the northeastern continent, north/east of Timurid–Armenian country and west of Manchu–Bone. References: **Balinese / Uyghur / Irish**.
 
-**Overall cultural influence:** Not specified.
+**Development authority:** The regional history and ruling Kairan princely house below are the approved current development direction; older provisional biographies and kingly titles are superseded. Detailed origins appear in the Khoradai successor-states chapter and the current ruler roster.
 
-**Domain-specific influences:** Not specified.
+**User foundation:** One distinct society within the continuous northern continental/highland cultural zone, combining Uyghur-associated and Celtic/highland inspirations. It is **not designed as the largest power** in this group.
 
-**Government and succession:** Not specified.
+**Culture:** Uyghur-inspired town, garden, textile, market and musical traditions coexist with Irish-inspired literary performance, district genealogies, communal festivities and an influential oral-to-written historical tradition. Balinese references contribute ceremonial ensemble music, carved timber ornament and performance at the royal court. This is a coherent modern national culture; neither an imported religious conflict nor a literal Celtic–Uyghur ethnic relationship is assumed.
 
-**Language, religion, and social customs:** Not specified.
+**Landscape and settlement:** The working geography combines highland districts, sheltered cultivated valleys and connecting market corridors. Exact climate, plateaus and mountain heights await map-level design. The narrow-looking territory can sustain substantial towns and regional influence; its map shape does not make it a tiny state or landlocked, and no canonical coastline is removed.
 
-**Geography and economy:** Not specified.
+**Government:** A **hereditary sovereign principality** whose highest royal style is **Prince**, never King, with a council of districts and chartered towns. Prince **Ciaran Kairan** (approximately 76 in 1940) remains sovereign; his son **Prince Arslan II Kairan** (approximately 32) exercises most daily governing power with his father's approval. Local landholding houses and market institutions have a recognized role in tax negotiation, while royal courts oversee inter-district law, defense and major infrastructure. The court prizes formal public speech, written agreements and performance, without converting the monarchy into an elected chiefship.
 
-**Shared ancestry and relations to other realms:** Not specified.
+**History:** The ancient Taluyri valleys resisted durable administration by Khoradai (notably c. **975–989** and **1134–1146**) and later Samarvan (c. **1689–1702**), despite foreign victories and periods of occupation, through difficult terrain, local alliances, chartered autonomy and costly garrisons. They were also politically fragmented and sometimes allied with outsiders. **Prince Arslan I Kairan** created the modern unified principality through the **Charter of the High Valleys (1836)**, joining older towns and hereditary houses. Highland districts and market towns united under a dynasty able to arbitrate route access and mobilize common defense. Pressure from larger neighbors later strengthened the treasury and standing forces. Modern road, communications and educational reforms reduced some hereditary intermediaries' influence while increasing dependence on the central state. Disputes over who pays for frontier defense persist.
 
-**Ruler and individual inspirations:** Not specified.
+**Capacity:** Cultivated districts, livestock, textiles, food processing, transit commerce and selected mineral industries support credible modern land forces and public institutions. Difficult terrain favors prepared defense but does not confer invulnerability. Its international weight comes from organization, diplomacy and regional connections rather than demographic dominance.
 
-**Explicit exclusions / do-not-infer:** None specified.
+**Relations:** Governing Prince Arslan II's conspicuous red hair, provocative McGregor-like public bravado, ordinary-rank infantry service, real political preparation and strong filial bond with Prince Ciaran make his diplomacy a contrast with the older regional monarchies. Manchu–Bone is a major neighbor and market; Timurid–Armenian country is an important connecting power with a distinct ancestry. Korean–Scottish and other northern societies share literary and martial exchanges. The crown guards its bargaining position among larger partners without a predetermined alliance or permanent neutral status.
 
-**User's description:** Not yet provided.
 
-### 10B — The Illuminators' Court
+### 10B — Samarvan — Timurid–Armenian Crossroads Crown (formerly The Illuminators' Court)
 
-**Canonical map anchor — matched:** Upper-right continent, LONG NORTH-CENTRAL territory 'Timurid / Armenian', between 'Germany / Egypt' and 'Uyghur / Irish', north of 'Tibet / Ethiopia' and 'Brazil / Mongolia'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Country name — selected by the user:** **Samarvan**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
-**Reference inspirations (not weighted):** Balinese; Timurid; Armenian
+**Canonical map anchor — matched:** Northeastern continent's long north-central territory, between German–Egyptian and Uyghur–Irish regions, north of Tibetan–Ethiopian and Brazilian–Mongolian country. References: **Balinese / Timurid / Armenian**.
 
-**Map and regional role (new discussion):** The user specifically places the **Timurid–Armenian** realm in **mountainous country** adjacent to or near the ancient German–Egyptian–Javanese lowland kingdom. It is part of the highland-versus-fertile-basin contrast and could have a different historical trajectory from the old river empire. The user tentatively envisages such upland countries as historically less developed as centralized regional powers, with importance growing in the modern period. No specific imperial subordination, trade relationship, political system, or exact mountain chain is yet established.
+**Development authority:** The user delegated national culture, history, institutions and relationships. The following specific institutional and historical designs are **assistant-authored working canon**, subject to revision. **No individual rulers, named dynasties, personal biographies or succession candidates are created.** Proper sovereign names remain open.
 
-**Overall cultural influence:** Not specified.
+**User foundation:** A **powerful Caucasus/Central Asian-style crossroads civilization**, culturally and ethnically distinct from both the African-associated river societies and the northern East Asian-associated populations. It has **a Samarkand-like city** and a historical **Timur-like conqueror**, whose biography is intentionally not designed.
 
-**Domain-specific influences:** Not specified.
+**Culture:** Armenian-inspired urban craft, literary, household and upland traditions blend with a Timurid-inspired courtly world of tiled monumental spaces, gardens, scholarship, geometric decoration and sophisticated metropolitan patronage. Balinese influence remains meaningful in court textiles, performance and selected timber ceremonial structures rather than imposing one architectural template on every city.
 
-**Government and succession:** Not specified.
+**The great city:** An inland metropolis with monumental squares, tiled halls, academies, workshops and extensive commercial neighborhoods embodies the user's Samarkand reference. It is a living industrial-era city as well as a prestigious old center. Its proper name, exact site and population remain unchosen. No imported historical religion or real city's monuments are copied wholesale.
 
-**Language, religion, and social customs:** Not specified.
+**Historical arc:** An unnamed conqueror brought regional cities and upland houses under a large imperial project in the distant past. That imperial reach later fragmented, leaving this crown a wealthy and institutionally durable core rather than perpetual command of its old conquests. Scholarship, skilled urban production and route networks outlasted the empire. The precise dates, borders and the conqueror's personal identity are open.
 
-**Geography and economy:** Not specified.
+**Government:** A **hereditary monarchy with provincial governors, a substantial civil bureaucracy and a crown council balancing metropolitan, military and upland interests**. The crown regulates customs and major transport concessions; urban guilds and provincial nobles possess bargaining power without separate sovereign foreign policies. A common law and tax framework coexists with recognized local arrangements.
 
-**Shared ancestry and relations to other realms:** Not specified.
+**Modern power:** Agriculture in suitable basins, textiles, metallurgy, machine production, engineering and interregional commerce support a substantial army and influential diplomacy. Military routes and commercial routes overlap, giving infrastructure policy immediate strategic significance. Existing coastal access is preserved; no assumption of landlocked status is made.
 
-**Ruler and individual inspirations:** Not specified.
+**Relations and tension:** It connects German–Egyptian/Tibetan–Ethiopian river politics with Uyghur–Irish, Manchu-associated and Brazilian–Mongolian networks. Its royal court resists becoming merely a corridor through which others extract wealth. The tension between restoring an imperial sphere and earning influence through stable commerce remains a national political debate, not an individual ruler's assigned ambition.
 
-**Explicit exclusions / do-not-infer:** None specified.
 
-**User's description:** Not yet provided.
+### 10C — Yaxara — Vietnamese–Mexican Jungle Kingdom (formerly The Mandarin Court)
 
-### 10C — Vietnamese–Mexican Jungle Kingdom (formerly The Mandarin Court)
+**Country name — selected by the user:** **Yaxara**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
+
+#### Latest ruler direction — user revision
+
+**Working ruler name:** King Itzam Kaan Tran. User changes the ruler to a secretive, religious, severe king inspired by the Maya Snake Kings. The full name is a new fictional proposal, not a claimed historical title or translated authentic Maya construction. Full revised character, political tensions and illustrative scene appear in [REALM_RULERS.md](REALM_RULERS.md). The latest user direction supersedes incompatible earlier persona suggestions; new exact names and opening ages remain revisable proposals. National cultural foundations remain in force.
 
 **Canonical map anchor — matched:** Upper-right continent's SOUTH-PROJECTING PENINSULA immediately above the 'Cham / Melanesian' strait; tiny faint label 'Mex / Viet' (read as Mexican/Vietnamese). NOT on the bottom-right island cluster. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -1286,111 +2096,169 @@ Final kingdom name, royal house and person; exact Vietnamese/Maya/Balinese cultu
 
 **Core characterization:** A **modern but extraordinarily rural, flat, dense-jungle Viet–Mayan-inspired kingdom**, occupying a land between **two straits**, with recognized cities, roads and a navy but great stretches of hard-to-access forest inhabited by scattered communities. A **unifying monarchy rules imperfectly over rebellious lesser lords and locally powerful houses**. **Repeated Cham incursions from the south and Brazilian–Mongolian incursions from the north** have made its borders and political geography complicated. Unlike any other nearby realm, it is **familiar at its cities and roads, but often little known once outsiders enter the interior**.
 
-## 11. The Kenyah League
+**Character development boundary — user correction:** The proposed individual rulers and named dynasties for **11A, 11B, 11C and 13A** have been removed. Their identities, ages, personalities, relatives, accessions and personal storylines are unchosen. Retain the national histories, cultures and governing structures; develop individual rulers separately when requested.
 
-### 11A — The Convoy League
+## 11. Southeastern Continental Kingdoms (legacy roster family: The Kenyah League)
 
-**Canonical map anchor — matched:** Far SOUTHEAST (bottom-right) island cluster, southwestern/southern part of the eastern big island: 'Spain / Swahili'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Provenance and authority:** The user expressly delegated the histories, cultures and political dynamics of **11A Spanish–Swahili, 11B Somali–Polish and 11C Andean–Yemeni** to the assistant. The following country names, events, institutions and economic designs are **assistant-authored working canon under that delegation**, subject to later user revision. Approximate dates are relative to the circa-1940 game opening. Existing drawn borders remain authoritative; proposed terrain and city sites require eventual reconciliation with the original map.
 
-**Reference inspirations (not weighted):** Fijian; Swahili; Spanish
+**User-established regional foundation:** All three are **African-inspired in ethnic ancestry**, descended from the southeastern region's native peoples, with their other reference cultures expressed through their own evolving societies. They are **substantial hereditary monarchies able to stand on the global stage**, although none belongs to the very strongest tier of world powers. **11A is the larger regional power** and has a **long Britain–France-like rivalry with Burma**, a geopolitical analogy that adds no French domestic culture. All three have conflicts with one another as well as reasons to cooperate. The roster's old Fijian labels do not override the user's newer African ethnic foundation or establish a separate Fijian population.
 
-**Overall cultural influence:** Not specified.
+**Shared regional history — assistant design:** Ancient coastal and inland societies developed related but distinct peoples before the modern crowns. Around **six centuries before the opening**, several royal houses created the **Compact of Three Seals**: mutual recognition of inheritance and reciprocal access for merchants. It was a limited diplomatic settlement, never a unified empire. Later wars repeatedly breached it, but each kingdom still invokes its original seal to defend its own version of legitimate regional order. They share kinship, commercial and literary connections without forming one ethnicity or a permanent alliance.
 
-**Domain-specific influences:** Not specified.
+### 11A — Savarene — Kingdom (Spanish–Swahili; formerly The Convoy League)
 
-**Government and succession:** Not specified.
+**Country name — selected by the user:** **Savarene**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
-**Language, religion, and social customs:** Not specified.
+#### Latest ruler direction — user revision
 
-**Geography and economy:** Not specified.
+**Working ruler name:** Queen Marisol Mwana. User-directed Isabella of Spain/Civilization V visual and sovereign inspiration: a great beauty with a Swahili/African identity. Age remains a revisable working choice. Full revised character, political tensions and illustrative scene appear in [REALM_RULERS.md](REALM_RULERS.md). The latest user direction supersedes incompatible earlier persona suggestions; new exact names and opening ages remain revisable proposals. National cultural foundations remain in force.
 
-**Shared ancestry and relations to other realms:** Not specified.
+**Canonical map anchor — matched:** Far SOUTHEAST island cluster, southwestern/southern part of the eastern large island/continent, labeled **Spain / Swahili**. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
-**Ruler and individual inspirations:** Not specified.
+**Identity and atmosphere:** **Savarene** is the user-selected country name. A populous **African, predominantly Swahili-inspired society**, with Spanish influence in royal ceremony, civic institutions, architectural composition and public performance. Its character is **ocean-facing royal cities, crowded markets, grand civic squares, shipyards and a proud, argumentative public life**. No Spanish settler caste or imported colonial conquest explains these cultural references. The monarchy is the largest aggregate economic and military power of these three, but its neighbors are consequential states.
 
-**Explicit exclusions / do-not-infer:** None specified.
+**Culture — assistant design:** Coastal towns have masonry courtyard houses, carved doors, shaded galleries and painted plaster. Royal squares and arcaded administrative buildings introduce Spanish-inspired proportions within this local architectural tradition; materials vary with climate. Public dress combines long tailored tunics, wrapped cloth, embroidered jackets and substantial outer garments for the cold south. Swahili-inspired poetic contests and sung histories coexist with guitar-like string ensembles and formal court dances. Family houses sponsor libraries, burial grounds, charitable kitchens and civic festivals. Ocean fish, grain dishes, beans, spiced stews and preserved foods give city cuisine substance; no particular tropical crop is guaranteed.
 
-**User's description:** Not yet provided.
+**Language and belief:** A Swahili-inspired national language with regional speech and court registers; exact vocabulary and names remain design work. The crown protects household and community religious establishments. A specific real-world religion, clergy or sectarian divide is not assigned.
 
-### 11B — The Clan Diet
+**History — assistant design:**
+- **About 500 years ago — the Harbor Inheritance:** A royal marriage joined the strongest farming crown to a dynasty with extensive coastal rights. The crown retained municipal charters in exchange for customs revenues and royal naval service. This created a durable crown whose wealth rested on farms and cities together.
+- **About 320 years ago — the disputed succession:** Two royal cousins sought the crown. Burmese rulers backed one claimant with money, ships and diplomatic recognition. The other prevailed with provincial and city support. Burma did not create Savarene's monarchy, but its intervention made foreign influence in royal succession an enduring national grievance.
+- **The following two centuries — the Western Sea Wars:** Several separate wars with Burma concerned naval access, rival commercial partners and influence over nearby islands. Both crowns won campaigns and suffered expensive reversals. Neither permanently subdued the other. Exact overseas holdings await map design; this history creates no newly drawn colony.
+- **About 90 years ago — the Bread and Charter Settlement:** Harvest failures, war taxation and a blockade provoked city strikes and provincial tax resistance. The crown survived by accepting regular provincial tax grants and public accounting of extraordinary war expenditure. The resulting **Assembly of Estates and Cities** constrains the purse while the monarch retains executive authority.
+- **About 35 years ago — the Arsenal Settlement:** The monarchy expanded shipbuilding, rail workshops and technical education, financing them through negotiated city and estate contributions. This produced a modern state with persistent disputes over who pays for royal ambition.
 
-**Canonical map anchor — matched:** Far SOUTHEAST (bottom-right) island cluster, eastern/northeastern large sector: 'Somali / Polish'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Government:** The hereditary sovereign appoints ministers and commands the armed forces. The Assembly represents provinces, chartered cities and established occupational bodies; it is not a fully democratic parliament. **Current ruler and dynasty remain unchosen.**
 
-**Reference inspirations (not weighted):** Fijian; Somali; Polish
+**Economy and military:** Broad agriculture, fisheries, manufacturing, major port commerce and heavy shipbuilding support a large population and sustained armed forces. The crown has a balanced army and navy, with sufficient industry to replace losses over time. Its fleet can contest its own region and undertake foreign deployments; it cannot assume global sea control. Food costs, provincial taxation and imported industrial inputs limit endurance.
 
-**Overall cultural influence:** Not specified.
+**Relationships:** Burma is the great historical maritime rival: the **Britain–France dynamic** describes recurring strategic competition, mutual cultural awareness and occasional cooperation, not French ethnicity or institutions. Savarene and Daranow compete over prestige and regional leadership; Savarene and Maravia dispute industrial contracts and old claims to royal precedence. Savarene recognizes both neighboring crowns as sovereign.
 
-**Domain-specific influences:** Not specified.
+### 11B — Daranow — Kingdom (Somali–Polish; formerly The Clan Diet)
 
-**Government and succession:** Not specified.
+**Country name — selected by the user:** **Daranow**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
-**Language, religion, and social customs:** Not specified.
+#### Latest ruler direction — user revision
 
-**Geography and economy:** Not specified.
+**Working ruler name:** King Jan Warsame. User changes the ruler to a king. The original Jan Warsame name is restored as a proposal; the patient poet-negotiator character is retained. Full revised character, political tensions and illustrative scene appear in [REALM_RULERS.md](REALM_RULERS.md). The latest user direction supersedes incompatible earlier persona suggestions; new exact names and opening ages remain revisable proposals. National cultural foundations remain in force.
 
-**Shared ancestry and relations to other realms:** Not specified.
+**Canonical map anchor — matched:** Far SOUTHEAST island cluster, eastern/northeastern large sector of the eastern island/continent, labeled **Somali / Polish**. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
-**Ruler and individual inspirations:** Not specified.
+**Identity and atmosphere:** **Daranow** is the user-selected country name. Its people are **African and predominantly Somali-inspired**, with Polish influence in aristocratic political culture, urban design, military ceremony and literary romanticism. The national image is **a vigorous society of trading towns, substantial provincial estates, public argument and intensely remembered obligations**. Neither pastoralism nor clan identity makes its population uniformly nomadic or its modern state incapable.
 
-**Explicit exclusions / do-not-infer:** None specified.
+**Culture — assistant design:** Family genealogies, negotiated compensation and oral poetry remain influential alongside mass literacy, newspapers, universities and commercial law. Poetry is political: election speeches for provincial offices, weddings and royal occasions can all become competitive performances. Layered cloth, embroidered waistcoats and long cold-weather coats appear beside modern working clothes. Buildings range from courtyard townhouses to plastered market halls and steep-roofed civic buildings. Somali-inspired seafaring and household hospitality combine with Polish-inspired literary salons, choral traditions and elaborate noble processions. Fermented dairy, breads, fish, meat and grain dishes connect town and countryside.
 
-**User's description:** Not yet provided.
+**History — assistant design:**
+- **About 450 years ago — the Oath of Nine Houses:** Powerful provincial houses accepted a hereditary royal line after a ruinous sequence of succession feuds. The crown gained a common treasury and foreign policy; the houses retained extensive local authority. Their assembly could confirm an eligible dynastic heir but could not freely elect an unrelated king.
+- **About 240 years ago — the Empty Crown Crisis:** An underage sovereign and feuding regents allowed provincial commanders to withhold troops and taxes during war with Savarene. Daranow lost the campaign. The experience generated two competing memories: royalists blame fragmentation; provincial nobles blame ministers who started a war without consent.
+- **About 150 years ago — the Restoration of Service:** A queen negotiated regular army service and national taxation in exchange for enforceable provincial rights. This was a reconstruction of state capacity, not a change from republic to monarchy.
+- **About 70 years ago — the Officers' Petition:** After a costly frontier campaign against Maravia, serving officers and town delegates demanded standardized supply, salaried administration and military promotion beyond the great houses. The crown adopted much of the program. Traditional family networks survived inside a more capable professional state.
+- **About 20 years ago — the Settlement of the Registers:** A national census and land-registration campaign improved revenue but exposed unequal ownership, disputed grazing rights and old debts. Its unfinished litigation still shapes domestic politics.
 
-### 11C — The Ridge-Drum Highlands
+**Government:** The hereditary sovereign rules with a powerful **Council of Houses and Towns**. Succession is hereditary within the royal dynasty, with confirmation procedures intended to resolve disputed eligibility. Legislation and taxation require negotiated support, but the army has a unified royal command. **Current ruler and dynasty remain unchosen.**
 
-**Canonical map anchor — matched:** Far SOUTHEAST (bottom-right) island cluster, small central/southeast strip between 'Spain / Swahili' and 'Somali / Polish': 'Andean / Yemeni' (hand lettering faint, but both cultural labels distinguish it). The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Economy and military:** An extensive agricultural and livestock economy, fisheries, commercial ports, textiles, metalworking and railway industry support substantial cities and a large modern army. The state is especially strong in trained reserves, mobile ground forces and logistical organization. Cavalry traditions persist ceremonially and in suitable terrain, but its army also requires artillery, trucks, rail supply and competent infantry. Its navy is credible and regionally useful, smaller than Savarene's. Uneven provincial investment and bargaining over revenue constrain mobilization.
 
-**Reference inspirations (not weighted):** Fijian; Andean; Yemeni
+**Relationships:** Daranow has fought Savarene over regional leadership and Maravia over border jurisdictions and access, without gaining permanent domination over either. It sometimes trades with Burma to balance Savarene, but remembers that accepting foreign assistance can turn commercial partners into political patrons. Its diplomacy is independent rather than membership in a fixed Burmese bloc.
 
-**Overall cultural influence:** Not specified.
+### 11C — Maravia — Kingdom (African-rooted, Andean–Yemeni culture; formerly The Ridge-Drum Highlands)
 
-**Domain-specific influences:** Not specified.
+**Country name — selected by the user:** **Maravia**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
-**Government and succession:** Not specified.
+**Canonical map anchor — matched:** Far SOUTHEAST island cluster, the comparatively narrow central/southeastern territory between Spain–Swahili and Somali–Polish, labeled **Andean / Yemeni**. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md). Its smaller map footprint does not establish a tiny population or negligible power.
 
-**Language, religion, and social customs:** Not specified.
+**Identity and atmosphere:** **Maravia** is the user-selected country name. Its population descends from **the region's African native peoples**, without an invented separate Andean or Yemeni settler caste. **Andean and Yemeni inspirations shape living culture:** community labor traditions, textiles, terraced cultivation, tower-house towns, water stewardship, civic bargaining and a richly layered court. Its distinctive atmosphere is **dense, vertical towns, intensely cultivated districts and industrial valleys under an old, politically inventive crown**.
 
-**Geography and economy:** Not specified.
+**Terrain and culture — assistant design:** A settled upland belt and productive valleys provide a working explanation for terracing and vertical architecture; precise elevations and river courses await map verification. This is a cold southern highland interpretation, not a tropical desert state. Thick woven garments, patterned shawls, fitted jackets and silverwork complement tall masonry houses with decorated plaster surrounds. Terraces, communal storehouses and neighborhood water associations combine with schools, hospitals, rail engineering and modern municipal administration. Festivals use processional drums and pipe ensembles alongside sung verse and public recitations of local obligations. Terraced grains, hardy root crops, pulses and preserved foods underpin cuisine; exact crop species remain undecided.
 
-**Shared ancestry and relations to other realms:** Not specified.
+**History — assistant design:**
+- **About 550 years ago — the Covenant of Storehouses:** A royal house gained durable recognition by coordinating food reserves and adjudicating water rights among previously independent districts. The sovereign became **Keeper of the Measures**, an office promising fair allocation rather than ownership of all water.
+- **About 300 years ago — the Two Interventions:** Savarene and Daranow separately intervened in Maravia's disputed succession, each supporting a royal branch. The wars ended with neither neighbor retaining control. The surviving monarch accepted a **Council of Valleys**, giving districts a binding role in taxation and infrastructure. This was a difficult political settlement, not a miraculous victory by invincible mountain defenders.
+- **About 130 years ago — the Surveyor's Reforms:** Standard measures, paid engineering services and connected roads expanded agricultural output and royal revenue. Communal labor obligations gradually became a mixture of paid public service, taxes and narrowly limited local duties.
+- **About 65 years ago — the Mines Settlement:** Industrial mining and metalworking expanded. The crown protected district water rights and required royalties and local investment, while granting long leases to private firms. The bargain helped finance technical schools and transport but left lasting conflict over pollution and company influence.
+- **About 25 years ago — the Blackwater Inquiry:** A mining accident contaminated a farming district's water supply. A public royal commission exposed both company negligence and official concealment. Compensation and inspection reforms followed. Whether the system now enforces its own laws is an active political issue.
 
-**Ruler and individual inspirations:** Not specified.
+**Government:** The hereditary sovereign holds substantial executive powers. A **Council of Valleys and Cities** approves major taxes and shared water works. Royal engineers and judges have high prestige but can be challenged through established petitions and courts. **Current ruler and dynasty remain unchosen.**
 
-**Explicit exclusions / do-not-infer:** None specified.
+**Economy and military:** Dense cultivation, textiles, mining, metallurgy, precision workshops, public engineering and technical exports sustain a substantial population and state. Its power does not rest on a single pass, an unbeatable toll or a miraculous mineral monopoly. It has modern infantry, artillery, fortifications and sophisticated military engineering; it can defend its territory, support allies and supply foreign contracts. It has the smallest navy of the three, sufficient for coastal defense and limited deployments. Imported fuel and some bulk commodities create vulnerabilities without making it helpless.
 
-**User's description:** Not yet provided.
+**Relationships:** Maravia trades and competes with both larger neighbors and remembers their succession interventions. It refuses permanent dependence on either. Arms and engineering contracts with Burma can earn money while alarming Savarene; contracts with Savarene can alienate Daranow. Its room for maneuver comes from capable institutions, production and diplomacy, not universal affection or automatic neutrality.
+
+### The southeastern balance — assistant-authored shared political dynamic
+
+**Three overlapping contests:** Savarene seeks maritime security and regional leadership; Daranow wants equal standing and freedom from Savarene's predominance; Maravia protects its political autonomy while selling indispensable-but-replaceable industrial expertise. None can cheaply absorb another. Their populations, production, armed forces, foreign partners and resistance to occupation make conquest a serious undertaking.
+
+**The most recent common war:** About **45 years before the opening**, a Maravia succession dispute drew competing Savarene and Daranow interventions. Maravia factions themselves invited help, so this was not simply innocent unity against foreigners. The resulting **Three Crowns War** exhausted the participants without extinguishing any crown. The **Peace of Three Seals** renewed mutual recognition and ended claims to impose a sovereign on a neighbor. Demobilization, compensation disputes and veterans' memories remain politically consequential. Exact territorial adjustments are unassigned.
+
+**Burma's role:** Burma has at different times supported different regional partners to prevent Savarene from predominating. Its long rivalry with Savarene can produce limited cooperation with Daranow or Maravia, but neither accepts permanent client status. Savarene and Burma have also cooperated when disorder threatened shipping or a third power threatened both. Historical rivalry does not require permanent war.
+
+**Regional political tensions:** Naval expenditure, provincial taxation, land ownership, industrial development and water rights create interests that foreign courts can exploit. Royal marriages and cousinly ties can cross national rivalries, but no individual royal relatives are defined. No inevitable war, secret alliance or fixed campaign outcome is established. The western Taiwanese–Caribbean crown has its own independent interests.
+
 
 ## 12. Apayao
 
-### 12A — The Raider Coast-Watch
+### 12A — Aravela — Burmese Island Kingdom (British–Tausug–Burmese; formerly The Raider Coast-Watch)
+
+**Country name — selected by the user:** **Aravela**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
+
+#### Latest ruler direction — user revision
+
+**Working ruler name:** King Edward Thiridhamma. New regal naming proposal: Edward as a British-inflected regnal name and House Thiridhamma as the Burmese-inspired dynasty. This replaces Thiri Min; it does not imply British ancestry, colonization or a foreign-installed crown. Full revised character, political tensions and illustrative scene appear in [REALM_RULERS.md](REALM_RULERS.md). The latest user direction supersedes incompatible earlier persona suggestions; new exact names and opening ages remain revisable proposals. National cultural foundations remain in force.
 
 **Canonical map anchor — matched:** Far southeastern island cluster: **Burma** is the **main large home island** plus **the small archipelago directly to its NORTH** within the user's hand-drawn red outline. Both are existing sovereign territory of the **British–Tausug–Burmese (Apayao A)** kingdom. The user is interested in possibly adding **an overseas colonial possession in the future**, but has **not selected or designated any colonial location**. Source: the original full-world pencil map and authoritative detail photo saved in Library as `/PacificCommand/Maps/Annotated_Burma_Territory.jpeg`. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Confirmed territory and recent user addition:** This is a **hereditary kingdom of Burma** whose domain comprises a **large home island in the southeastern island cluster** and **a small cluster of islands immediately to its north**, rather than simply the home island alone. The user's red outline on `Annotated_Burma_Territory.jpeg` is the authoritative territorial reference. The user would **like to consider granting this country a further colonial possession**, but has explicitly **not decided where**, so this must remain a possible future expansion, **not a mapped existing colony**. Neither the character of a colonial administration nor a target region has been established.
 
-**Original source and cultural status:** The legacy cultural inspirations are **British / Tausug / Burmese**, with **'Burma' now confirmed as the map identification**. A hereditary monarch exists under the general 39-kingdom model; the court, national economy, history, navy, ruler and external relationships remain largely undeveloped. The original 'Raider Coast-Watch' name is a legacy persona motif, not fixed canon.
+**Status and nomenclature:** Corresponds to **Apayao A / 12A** in the original roster. **Burma** is the user's map shorthand, not a finalized sovereign name. The original **British / Tausug / Burmese** reference triad remains an identifier; the legacy *Raider Coast-Watch* persona motif does not establish national history or a raiding economy.
 
-**Reference inspirations (not weighted):** British; Tausug; Burmese
+#### Core cultural identity — user's direction (8 November 2026)
 
-**Overall cultural influence:** Not specified.
+- **Burmese people and core culture:** The population is **Burmese in ethnic inspiration**, and Burmese culture defines **architecture, clothing, fashion, food and everyday cultural life**, as well as the hereditary royal identity. This is the dominant foundation, not one equally weighted component of a three-way blend. No numerical proportions are assigned.
+- **British institutional influence:** The reference is the **governing institutional aesthetic of colonial-era British Burma**, reimagined as this kingdom's own sovereign system. British-inspired governmental forms and selected public cultural elements coexist with a Burmese society and built environment. The reference does not establish British architectural dominance or replace Burmese dress and food.
+- **Entirely self-sovereign:** This is an **independent hereditary Burmese monarchy**, with **no British people, settler ruling caste or British colonial conquerors**. The British-Burma comparison is a design reference, not a history of foreign occupation or independence from Britain.
+- **Tausug remains unassigned:** The original Tausug inspiration is retained, but the user has not defined its role. Do not invent a separate Tausug ethnic population, maritime caste, religion or raiding tradition from the old label.
 
-**Domain-specific influences:** Not specified.
+#### Ancestral origins in the southeastern region — user clarification
 
-**Government and succession:** Not specified.
+The **Burmese-inspired population's ancestors came from the Southeast Asian/Polynesian-associated continent to the north**. This is an in-world migration connection that distinguishes Burma ethnically from the **African-rooted native peoples of the three eastern continental kingdoms**; exact parent realm, migration date, settlement process and dynastic relationship remain open. It does not require replacing the current Burmese ethnicity or inventing a recent colonial conquest.
 
-**Language, religion, and social customs:** Not specified.
+The user **tentatively** also connects the western **Taiwanese–Caribbean kingdom (12C)** to the region's native peoples. Its precise ancestral relationship is therefore open; retain its newly established Taiwanese ethnic/cultural inspiration rather than silently replacing it with an exclusively African identity. Burma is the region's conspicuous population-origin exception in the user's intended regional design.
 
-**Geography and economy:** Not specified.
+#### Government, crown and institutions
 
-**Shared ancestry and relations to other realms:** Not specified.
+**Confirmed:** A **hereditary Burmese sovereign** governs a kingdom with **British-inspired governmental systems and institutional character**. The crown belongs to the society it governs; it is not a foreign dynasty installed by a colonial administration.
 
-**Ruler and individual inspirations:** Not specified.
+**Parliament — possible, undecided:** The user floated a parliament without choosing it. Neither the existence of a legislature nor a parliamentary/constitutional monarchy is established. The monarch's actual powers, ministerial accountability, franchise, chambers, legal system, succession rules, dynasty and current ruler remain open. British institutional inspiration alone does not decide any of these.
 
-**Explicit exclusions / do-not-infer:** None specified.
+#### Geography, climate and territorial scope
 
-**User's description:** Not yet provided.
+- **Existing territory:** The confirmed **large home island and small northern offshore archipelago** remain one sovereign realm, governed by the original map and red-outlined detail photograph.
+- **Colder southern setting:** The user places the kingdom at a **colder southern latitude in the Southern Hemisphere**. This is an explicit setting choice, not a climate inferred solely from the hemisphere or the drawing. Exact latitude, seasons, rainfall, vegetation and ocean currents remain unspecified.
+- **Possible additional possession:** An overseas colonial possession is still only a possibility, with **location and acquisition history TBD**. The northern isles are already national territory, not this proposed extra colony. The western Formosan–Caribbean island is not automatically the colony.
+- **Economy and armed forces:** Economic scale, industries, trade routes, fleet strength and naval standing are not yet established. The island setting and British analogy do not automatically grant it Britain's historical empire or naval supremacy.
 
-### 12B — Ternate–Thai Independent Peninsula Kingdom (formerly The Spice Jetty)
+#### Regional relationships — user's direction
+
+**Eastern rivals:** The kingdom has a **rivalry with the realms on the larger island/continental landmass to its east**, the user's “mainland” in quotation marks. The geography index identifies the eastern regional group as **11A Spain–Swahili, 11B Somali–Polish and 11C Andean–Yemeni**. This locates the intended neighborhood; it does not establish identical bilateral hostility toward every crown, a united enemy bloc, particular wars, alliances or territorial claims.
+
+**Western island:** The distinct **Formosan–Caribbean island (Apayao C / 12C)** immediately west/southwest has a **complex Britain–Ireland-style relationship** with the Burmese kingdom. Apayao A occupies the Britain-like role in this analogy. Preserve 12C's distinct identity and the world's sovereign-realm framework: the comparison alone does **not** establish annexation, colonial ownership, a shared crown, partition, religious conflict, rebellion or a literal copy of Irish history. The balance of intimacy, rivalry, influence and political friction remains to be developed.
+
+#### Development possibilities — assistant interpretation, not canon
+
+The combination suggests an island crown whose familiar Burmese royal and everyday culture operates through formal, British-inspired public institutions. A professional civil service, royal ministries or ceremonial parliamentary procedures could make that distinction tangible, but their specific forms require later decisions. Parliament need not be chosen to make the institutional influence recognizable.
+
+The eastern rivalry and western relationship provide two different story pressures: competition with neighboring mainland crowns, and a more intimate, complicated relationship with a culturally distinct nearby island. Naval access, commerce and royal diplomacy could connect those pressures without assuming a vast empire. Colder-weather adaptations of Burmese clothing and buildings could give the country a distinctive visual identity while retaining its cultural foundation; particular materials and designs are not yet fixed.
+
+#### Decisions still open
+
+Proper kingdom name; dynasty and ruler; succession details; royal powers; whether parliament exists and how it operates; particular British-inspired institutions; language and religion; the role of Tausug influence; detailed climate and adaptation; economy and military/naval scale; history and individual eastern rivalries; precise western-island relationship; and whether, where and how any additional colonial possession is acquired.
+
+**User's description — summary:** “Britain, but if Britain was Burmese”: Burmese people, architecture, clothing, food and core culture; a sovereign hereditary Burmese crown with British-Burma-inspired governing institutions; a colder southern island setting; eastern mainland rivalries and a Britain–Ireland-like relationship with the distinct western island. Parliament remains a possibility.
+
+### 12B — Rakhthai — Ternate–Thai Independent Peninsula Kingdom (formerly The Spice Jetty)
+
+**Country name — selected by the user:** **Rakhthai**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
 **Canonical map anchor — matched:** Central-eastern LOWER continent: southern small peninsula/cape labeled 'Ternate / Thai', below the 'Malagasy / Khmer' and 'Srivijaya / Micronesian' territories. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -1444,107 +2312,164 @@ Proper kingdom and dynasty names; monarch's identity; exact peninsula/islet outl
 
 **Core characterization:** A **small, long-independent, refined Ternate–Thai hereditary palace kingdom**, occupying a **peninsula/islet-like territory with a southern range of moderate mountains and valuable rice fields**. It has a **distinguished Thai-style monarch and sophisticated traditional court**, a **stout, genuinely effective defensive military** that has repelled incursions across its traversable mountain approaches, and a **historically skilled diplomatic tradition** that together have preserved the kingdom's **centuries of independence**. It maintains a relatively reserved foreign policy, is **not a backwater**, and does not need great continental size or an enormous overseas empire to be militarily respected. Particular past victories, monarchs, treaties and dynastic names remain open.
 
-### 12C — The Penal Settlement
+### 12C — Tharawa — Taiwanese–Caribbean Island Kingdom (formerly The Penal Settlement)
 
-**Canonical map anchor — matched:** Far SOUTHEAST island cluster, western small island labeled 'Formosan / Caribbean', immediately west/southwest of 'Burma'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Country name — selected by the user:** **Tharawa**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
-**Reference inspirations (not weighted):** British; Formosan; Caribbean
+**Canonical map anchor — matched:** Far SOUTHEAST island cluster, western island labeled **Formosan / Caribbean**, immediately west/southwest of **Burma (Apayao A / 12A)**. The user additionally establishes **outlying islands** belonging to this kingdom; their exact locations and boundaries remain to be identified on the original drawing. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
-**Overall cultural influence:** Not specified.
+**Status and identifiers:** **Apayao C / 12C**, an **older, independent hereditary kingdom**. The proper national name, dynasty, ruler and succession details remain unchosen. The legacy title *The Penal Settlement* is not its established national identity and does not imply a penal colony or a history of transported prisoners.
 
-**Domain-specific influences:** Not specified.
+#### Cultural identity — user's direction
 
-**Government and succession:** Not specified.
+- **Taiwanese foundation:** The people are **Taiwanese-inspired ethnically, culturally and in their broad historical character**. The older **Formosan** label remains a roster/map identifier. The user has not specified which Taiwanese communities, historical periods, languages or traditions supply the detailed inspiration; do not automatically narrow this to exclusively Indigenous Formosan or exclusively Han Taiwanese ancestry.
+- **Caribbean elements:** **Caribbean cultural influences** are a recognizable part of national life alongside the Taiwanese foundation. Particular islands or traditions, food, music, clothing, festivals, architectural forms and their relative prominence have not yet been selected.
+- **Cold Caribbean atmosphere:** The country lies **far south in a cold Southern Hemisphere setting**, giving its Caribbean elements an unusual climatic context. This cold climate is explicitly user-established. Exact temperatures, rainfall, seasonal conditions and cold-weather adaptations remain open; tropical crops and beach scenery should not be presumed from the cultural label.
+- **Relative state character:** It is **less martial and less institutionally oriented than the Burmese–British kingdom** to its east. This is a relative contrast, not a decision that it lacks functioning government, armed forces, towns or sophisticated culture.
+- **Legacy British inspiration:** The old source triad was **British / Formosan / Caribbean**. The newly described British connection is principally the analogy for relations with Burma. No separate British population, specific British domestic institutions or colonial origin is established.
 
-**Language, religion, and social customs:** Not specified.
+#### Geography and society
 
-**Geography and economy:** Not specified.
+**Territorial character:** A principal western island with **some outlying islands**, plus **remote communities in the interior/backcountry**. Their identities, relationship to the crown and degree of integration are undecided. Remoteness does not establish a separate ethnicity, political rebellion or a particular mountain/jungle landscape.
 
-**Shared ancestry and relations to other realms:** Not specified.
+**Regional ancestry — tentative user addition:** The user suggests this people may also belong to the southeastern region's older native population history, alongside the three African-rooted eastern kingdoms. How that ancestry relates to the established Taiwanese-inspired identity is unchosen. Preserve both directions pending further development; do not impose an exclusively African or exclusively northern-migrant origin.
 
-**Ruler and individual inspirations:** Not specified.
+**Older kingdom:** The monarchy has a long-standing historical identity of its own. Its politics and society cannot be reduced to a recently created refuge from Burma. No founding date, named royal house, capital, population, economic specialization or military scale has yet been assigned.
 
-**Explicit exclusions / do-not-infer:** None specified.
+#### Independence and the Burmese relationship — central political foundation
 
-**User's description:** Not yet provided.
+**National unity as a condition of survival:** The kingdom **holds together because unity is necessary to maintain independence from the more martial, more institutionally organized Burmese kingdom to the east**. This external pressure is a central reason for political cohesion beneath the hereditary crown. It does not mean all communities agree on domestic policy or that unity requires a particular constitution.
+
+**Two relationship analogies:** The user combines **Ireland in relation to Britain** with **Taiwan in relation to China** to express a nearby island society whose distinct identity, independence and political choices are deeply affected by a stronger neighboring power. These are structural and atmospheric references. They do not import real-world parties, legal claims, ethnic relationships, religious divisions, civil-war origins or current international recognition disputes.
+
+**Long, complicated history:** The kingdoms have had a **long and consequential relationship involving pressure on the western kingdom's autonomy**. The user considered **conquest and reconquest on several occasions**, then qualified that description. **Repeated occupation is therefore a tentative historical possibility, not a settled sequence of invasions.** Particular conquests, periods of subordination, restorations, treaties, border changes and dates remain open.
+
+**Present political focus:** The relationship with Burma **dominates the western kingdom's politics**. Preserving independence is a major organizing concern for the monarchy and national community. Particular factions, degrees of Burmese influence, commercial dependence, alliances and military guarantees have not been defined. The kingdom remains a distinct sovereign realm in the current world framework.
+
+#### Development possibilities — assistant interpretation, not canon
+
+This foundation could support a monarchy whose strongest claim to loyalty is its ability to keep island communities together under external pressure. Local interests might differ over how much accommodation with Burma preserves peace and how much compromises autonomy. Such disagreements could create court and provincial politics without inventing named factions or a current constitutional crisis.
+
+The cold Taiwanese–Caribbean cultural combination offers a distinctive everyday atmosphere. Food, festivities, waterfront settlements and clothing can be developed around the user's cultural direction once particular traditions and local climate are chosen. These are opportunities for later design, not fixed customs.
+
+#### Decisions still open
+
+Kingdom and dynasty names; ruler and accession; detailed Taiwanese and Caribbean inspirations; language and religion; particular customs and architecture; climate and economy; outlying-island locations; interior communities; governing institutions and defenses; actual past occupations or other forms of Burmese influence; and current political divisions or diplomatic arrangements.
+
+**Core characterization:** An **older, cold southern Taiwanese-inspired hereditary island kingdom with Caribbean cultural elements**, outlying islands and remote interior communities. **Less martial and institutionally oriented than Burma**, it depends on internal unity to preserve independence from its powerful eastern neighbor. Their long and complicated relationship dominates national politics; a history of repeated conquest remains tentative.
 
 ## 13. Besuki
 
-### 13A — The Clove-and-Frangipani Station
+### 13A — Vairao — Kingdom (Tidore–Tahitian; formerly The Clove-and-Frangipani Station)
 
-**Canonical map anchor — matched:** Central-eastern region, western offshore island group SW of 'Ainu / Tonga' and 'Malagasy / Khmer', labeled 'Tidore / Tahitian'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Country name — selected by the user:** **Vairao**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
-**Reference inspirations (not weighted):** Dutch; Tidore; Tahitian
+**Canonical map anchor — matched:** Central-eastern region, western offshore island group SW of **Ainu / Tonga** and **Malagasy / Khmer**, labeled **Tidore / Tahitian**. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md). Specific harbors, settlement sites and terrain below are assistant design directions to reconcile with the existing island outlines.
 
-**Overall cultural influence:** Not specified.
+**User-established foundation and provenance:** **Besuki A / 13A**, an independent hereditary kingdom, **one of the smallest of the 39**, with a **Tahitian-style royal court**. The user explicitly delegated further development to the assistant. The following working name, history, institutions, customs and economy are **assistant-authored working canon under that delegation**, revisable by the user. Earlier speculation that it may have the smallest population remains a relative possibility, not a measured ranking. Small scale is relative to this world's substantial international powers.
 
-**Domain-specific influences:** Not specified.
+**Working name:** **Vairao** is the user-selected country name, developed through Tahitian-inspired naming; it is not a claim to reproduce the history of any actual place bearing that name. The old *Clove-and-Frangipani Station* title does not establish colonial status.
 
-**Government and succession:** Not specified.
+#### National atmosphere and cultural identity
 
-**Language, religion, and social customs:** Not specified.
+**A court that must continually earn the right to receive:** A sea-facing royal household with open ceremonial halls, woven screens, carved posts, layered textiles, flower and leaf ornaments, choral welcomes, formal oratory and carefully ordered gifts. The court is elegant, politically alert and conspicuously hospitable. Ceremony records obligations: who provides food, who receives royal recognition, whose petition is heard, and whether the sovereign has returned the generosity expected of the crown.
 
-**Geography and economy:** Not specified.
+**Tahitian foundation:** Tahitian-inspired chiefly genealogy, kinship, speech-making, dance, textiles and hospitality give the royal court and much of everyday society their strongest character. The royal family belongs to the island people; it is not a foreign court ruling a decorative tropical population. Designs are original fictional interpretations rather than purported reproductions of particular sacred ceremonies.
 
-**Shared ancestry and relations to other realms:** Not specified.
+**Tidore component:** Tidore-inspired maritime court traditions, relationships between principal and outlying islands, hereditary local dignitaries and the prestige of carefully managed valuable produce give the kingdom a second substantial cultural layer. Formal envoys, ceremonial boats and the negotiation of island obligations matter as much as palace spectacle. This does not automatically assign an Islamic sultanate, real Tidore's dynasties or its historical wars.
 
-**Ruler and individual inspirations:** Not specified.
+**Dutch component:** Practical harbor engineering, cadastral records, municipal accounting, commercial courts and professional public works supply a restrained Dutch-inspired institutional layer. These are the kingdom's own institutions, developed within its sovereign history. No Dutch settlers or colonial administrators are required.
 
-**Explicit exclusions / do-not-infer:** None specified.
+**Population and shared ancestry:** A predominantly Polynesian/Tahitian-inspired island population with Tidore-inspired cultural connections. Precise ancestry and language relationships with the Ainu–Tongan homeland are unassigned; proximity does not make it the same people or a dependent offshoot. No cultural percentages or ethnically segregated island castes are fixed.
 
-**User's description:** Not yet provided.
+**Everyday culture:** Public life extends beyond royal performances: market associations, boat crews, school choirs, neighborhood kitchens and sporting clubs have their own prestige. Fish, cultivated roots, fruit, preserved produce and ceremonial shared meals sit alongside modern urban food markets. Woven garments and patterned cloth coexist with tailored workwear and officers' uniforms. Local languages, religion and exact crop varieties remain open.
 
-### 13B — The Reef Station
+#### A smaller kingdom with real resources
 
-**Canonical map anchor — matched:** FAR WEST lone islands at the latitude of the southwest continent, west of Natalia's continental coast: 'Gowa / Torres St'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+The crown governs a developed archipelago with productive settled islands, substantial port towns and an educated population. It is less populous and has less heavy industry than most major continental crowns, but it has sufficient revenue, infrastructure and trained personnel to conduct independent diplomacy and military operations.
 
-**Reference inspirations (not weighted):** Dutch; Gowa; Torres Strait
+Its economy combines **agriculture and fisheries, high-value aromatic produce, food processing, ship repair, merchant shipping and marine engineering**. The valuable produce evokes the Tidore spice connection; no one commodity, exclusive world monopoly or single natural resource explains national survival. Specific exports should eventually follow local ecology.
 
-**Overall cultural influence:** Not specified.
+Public works emphasize freshwater storage, sanitation, harbor maintenance and inter-island transport. Much of its fuel and heavy equipment is imported, so foreign relationships matter. That dependence creates choices and vulnerabilities, not automatic subordination.
 
-**Domain-specific influences:** Not specified.
+The working visual setting is a warm maritime archipelago. Exact latitude, rainfall, currents, volcanic origins and reef geography are not established by the cultural labels or the map shorthand.
 
-**Government and succession:** Not specified.
+#### Historical development — assistant-authored
 
-**Language, religion, and social customs:** Not specified.
+**About 480 years ago — the Joining of the Hearths:** Several island chiefly houses recognized one hereditary royal line after repeated struggles over inheritance and landing rights. The new sovereign received regular contributions and command of joint defense. In return, the crown guaranteed local inheritance, adjudicated inter-island disputes and maintained shared food reserves. This was a negotiated unification with lasting dissent, not unanimous timeless harmony.
 
-**Geography and economy:** Not specified.
+**About 330 years ago — the Closed Granaries:** A severe harvest failure exposed a royal household that continued demanding lavish ceremonial contributions while provincial stores emptied. Local chiefs withheld tribute; some royal officers attempted seizures. The crisis ended when the heir displaced the reigning monarch with support from both chiefs and town leaders. The resulting **Covenant of Returning Gifts** required the crown to publish its island levies and maintain emergency reserves. The same dynasty survived, but its legitimacy became tied to reciprocal service.
 
-**Shared ancestry and relations to other realms:** Not specified.
+**About 210 years ago — the Company Leases:** Foreign merchants obtained long warehouse and provisioning leases. Some chiefs profited while the treasury lost control over customs. A later monarch purchased or allowed those leases to expire, replacing them with regulated contracts and a national commercial court. The kingdom remained sovereign throughout. Particular foreign crowns and exact leased sites are not assigned.
 
-**Ruler and individual inspirations:** Not specified.
+**About 100 years ago — the Harbor Reforms:** The crown financed modern quays, technical schools, shipyards and scheduled inter-island services through a negotiated customs settlement. Engineers and salaried officials became an influential class alongside hereditary chiefly houses. The kingdom acquired its reputation for well-maintained maritime services rather than sheer fleet size.
 
-**Explicit exclusions / do-not-infer:** None specified.
+**About 40 years ago — the Outer Islands Dispute:** Dockworkers and outlying-island councils resisted new levies funding a grand royal waterfront. The government first suppressed protests, then accepted an inquiry after deaths in a confrontation. A settlement redirected funds to provincial transport, gave town delegates seats on the national council and limited compulsory ceremonial contributions. The memory remains painful: the present court's reputation for listening was learned through failure.
 
-**User's description:** Not yet provided.
+#### Crown and council
 
-### 13C — The Boat-Builders' Station
+The hereditary sovereign appoints ministers, directs diplomacy and commands the armed forces. A **Council of Islands and Towns** includes hereditary island chiefs and delegates chosen through differing municipal arrangements. Major taxation, long foreign leases and extraordinary royal expenditure require its consent. This is a mixed hereditary monarchy, not an elective crown or a uniform modern parliamentary democracy. **Current ruler, dynasty and accession remain unchosen.**
 
-**Canonical map anchor — matched:** Upper-right continent: the mainland territory which the user calls **Sudan / Chamorro** includes **its southern offshore archipelago extending directly below the mainland**, exactly as marked by the user's red territorial outline. This resolves the previously probable geographic anchor for **Besuki C (Dutch–Sundanese–Chamorro in the older cultural roster)**. **Sudan** is the user's current map shorthand; whether the fictional population's cultural inspiration is actually Sudanese instead of the older Sundanese remains **unconfirmed** and should not be silently changed. Source: `/PacificCommand/Maps/Annotated_Sudan_Chamorro_Territory.jpeg`. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+Chiefly genealogies and ceremonial precedence remain politically important, but neither ancestry nor royal hospitality substitutes for a budget, law or professional administration.
 
-**Confirmed territory and recent user addition:** The country **called 'Sudan' in the user's voice note and labeled 'Sudan / Chamorro' on the original drawing** is a **narrow north–south mainland coastal realm on the southeastern portion of the upper-right continent**. It ALSO owns **the offshore island chain immediately SOUTH of its mainland** shown in the red outline of `Annotated_Sudan_Chamorro_Territory.jpeg`. These islands are part of the sovereign national territory, **not separate minor realms, a guessed colonial territory or islands belonging to its neighbors**.
+#### Military position and international relationships
 
-**Cultural source ambiguity:** The original 39-realm list pairs **Dutch / Sundanese / Chamorro** for Besuki C, while the handwritten map label and user call the location **Sudan**. **Geographic location and island ownership are user-confirmed**. Whether 'Sudan' was intended as a new Sudanese-inspired culture or was an abbreviated/ambiguous spelling of Sundanese is **not decided**; do not automatically rewrite the country's ethnic ancestry or its whole culture. The old 'Boat-Builders' Station' political title is not binding under the all-hereditary-kingdom setting.
+The kingdom maintains **a professional fleet, escorts, patrol vessels, coastal artillery and well-trained naval infantry**, supported by repair yards and a merchant marine. It can protect its approaches, contribute a useful overseas expedition or sustain an allied squadron. Its smaller industrial base makes prolonged attritional war dangerous. Capital-ship numbers and fleet composition remain unassigned. There are no aircraft under the world setting.
 
-**Reference inspirations (not weighted):** Dutch; Sundanese; Chamorro
+The larger **Khmer–Malagasy crown** is a major market and an important diplomatic neighbor, but Vairao is not its tributary. The **Ainu–Tongan homeland** is a nearby royal counterpart with distinct institutions and ancestry still to be worked out. Srivijaya's commercial networks offer investment and competition; actual company concessions in Vairao remain unassigned. No automatic ethnic kinship, common religion, military alliance or maritime choke-point monopoly follows from these relationships.
 
-**Overall cultural influence:** Not specified.
+Its independent weight comes from the combination of national revenue, functioning institutions, fleet competence, commercial connections and the cost of attacking a defended archipelago. It is not kept alive solely by a larger power's benevolence.
 
-**Domain-specific influences:** Not specified.
+**Core characterization:** One of the smaller substantial crowns: a **Tahitian-inspired royal archipelago with Tidore maritime court traditions and Dutch-inspired practical administration**, where the hereditary monarch's legitimacy rests on **reciprocity, public provision and keeping island communities politically connected**. Its warm ceremonial life accompanies a modern state, a serious maritime economy and a capable fleet. Its defining political question is whether the crown can preserve reciprocal obligations as commercial wealth and modern institutions change who holds power.
 
-**Government and succession:** Not specified.
 
-**Language, religion, and social customs:** Not specified.
+### 13B — Walaroa — Gowa–Torres Strait Ocean Crown (formerly The Reef Station)
 
-**Geography and economy:** Not specified.
+**Country name — selected by the user:** **Walaroa**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
 
-**Shared ancestry and relations to other realms:** Not specified.
+**Canonical map anchor — matched:** Far-west islands west of Natalia's continent, labeled **Gowa / Torres Strait**. References: **Dutch / Gowa / Torres Strait**. The label does not create the real Torres Strait's geography on this map.
 
-**Ruler and individual inspirations:** Not specified.
+**Development authority:** The user delegated national culture, history, institutions and relationships. The following specific institutional and historical designs are **assistant-authored working canon**, subject to revision. **No individual rulers, named dynasties, personal biographies or succession candidates are created.** Proper sovereign names remain open.
 
-**Explicit exclusions / do-not-infer:** None specified.
+**Culture and population:** An island society with **Torres Strait-inspired Pacific ancestry, maritime knowledge, ceremonial performance and community life**, and **Gowa-inspired royal, commercial and naval traditions**. Its ancestors belong to the broad Pacific migration world, but this state is not automatically the original homeland of every Polynesian or Ainu-associated people. Dutch influence contributes practical harbor works, written commercial law, technical education and municipal administration.
 
-**User's description:** Not yet provided.
+**Court:** A **hereditary maritime crown** with a Gowa-inflected audience court, recognized island dignitaries and Pacific-inspired ceremonial welcomes and exchange. Whether the sovereign formally uses a sultanic title remains open; this is outside the nine northwest sultanates. Religion is not assigned by the Gowa reference alone.
+
+**History:** Independent island communities and port houses joined under a royal line able to coordinate maritime defense and arbitrate commercial disputes. The crown later tightened customs collection and standardized port law while recognizing island land and fishing rights. Industrial-era transport and schooling increased national cohesion but also concentrated opportunity in larger harbors. It has an old history of maritime contact rather than a recent discovery by continental powers.
+
+**Government:** A **Council of Islands and Ports** brings hereditary community authorities, commercial municipalities and royal ministers into decisions on major taxation, basing rights and infrastructure. National defense and diplomacy belong to the crown. The legislature's exact composition and electoral rules remain open.
+
+**Economy and military:** Fisheries, productive settled islands, maritime processing, repair yards, shipbuilding and long-range transport support a substantial state with a capable professional fleet. Imported heavy machinery and fuel matter. It is neither a remote primitive outpost nor an implausible monopoly over every western ocean route.
+
+**Relations:** Natalia's enormous continental economy offers markets and investment, but the crown avoids becoming its auxiliary port system. Relations with the Portuguese–Levantine–Hawaiian and other Pacific-associated crowns provide additional commercial and diplomatic options; shared ancestry does not imply a common ruler or permanent alliance.
+
+**National tension:** Communities want national security and improved connections while resisting commercial leases that restrict established access to land and sea. Royal policy must reconcile those rights with industrial investment. No personal royal scandal or named current political figure is invented.
+
+
+### 13C — Nalaru — Sudanese–Chamorro River-and-Archipelago Crown (formerly The Boat-Builders' Station)
+
+**Country name — selected by the user:** **Nalaru**. This is the approved common country name. Earlier unchosen-name statements or provisional country-name wording in this entry are superseded; other unresolved details remain open.
+
+**Canonical map anchor — matched:** Northeastern continent's narrow southern/southeastern mainland coastal realm, **including its archipelago directly south**, exactly as confirmed in the user's red outline. Source: `/PacificCommand/Maps/Annotated_Sudan_Chamorro_Territory.jpeg`. Its maritime neighborhood links the northern continent to the southern continental block. References now **Dutch / Sudanese / Chamorro**.
+
+**Development authority:** The user delegated national culture, history, institutions and relationships. The following specific institutional and historical designs are **assistant-authored working canon**, subject to revision. **No individual rulers, named dynasties, personal biographies or succession candidates are created.** Proper sovereign names remain open.
+
+**User correction — Sudanese is confirmed:** The original roster said **Sundanese**, but the user explicitly intends **Sudanese**. This is no longer unresolved. Retain Sundanese only as a historical record of the old label, not the active cultural direction.
+
+**User foundation:** A **smaller substantial regional crown**, combining an **African river-country society** with a **Pacific/Chamorro-associated archipelago society**, in a **Mediterranean-like connecting-sea atmosphere**. It is not one of the region's largest continental powers. Chamorro is retained as a specific Pacific cultural inspiration, not silently equated with a single generic Polynesian ethnicity.
+
+**Culture:** Sudanese-inspired river settlements, farming, market towns and royal traditions coexist with Chamorro-inspired island kinship, boat traditions, ceremonial exchange and village life. Long intermarriage and commerce connect these populations without erasing their distinct regional identities. Dutch influence appears in port engineering, commercial administration and shipyard organization. The connecting-sea analogy informs maritime exchange and urban atmosphere; exact local temperatures, rainfall and vegetation remain open.
+
+**Government:** A **hereditary crown with a River and Islands Council**, provincial administrations and recognized island authorities. Representation and taxation must account for two different geographies: river districts contribute agricultural revenues and land forces, while island towns contribute customs, sailors and maritime services. National law protects reciprocal access and limits unilateral provincial foreign agreements.
+
+**History:** The mainland and islands became joined through dynastic and commercial consolidation, with periods of conflict rather than an eternal voluntary union. Earlier German–Egyptian imperial influence affected river institutions and local political claims, but does not establish continuous occupation of every island. In the modern era the crown expanded port works and standardized revenue sharing to keep mainland expenditures from consuming all island customs.
+
+**The great river:** This realm contains an **upstream segment/catchment of the enormous river system that runs through Tibetan–Ethiopian country into the German–Egyptian valley and out to sea**. It also has its own coastal drainage and island waters. No requirement is imposed that every drop in its territory flow inland; exact divides, headwaters and channels await geographic design.
+
+**Economy and military:** Irrigated agriculture where appropriate, fisheries, coastal commerce, food processing and ship repair sustain a consequential but comparatively smaller state. A useful navy, coastal defenses and professional land forces protect its archipelago and mainland approaches. It cannot assume control over the entire sea between continents.
+
+**Relations and tension:** It negotiates river infrastructure with Tibetan–Ethiopian and German–Egyptian courts while maintaining sea links toward the southern Khmer/Srivijaya/Cham region. Its recurring political argument is the fair division of national investment between mainland districts and island communities. It is a connecting power with its own interests, not simply a bridge other countries own.
+
 
 ## Future scoring methodology
 
