@@ -387,15 +387,18 @@ He is proud, blunt in private, and quick to act once he believes someone has mad
 
 ### 11C — Suralem: King Seru Inti
 
-**Opening age:** 43 (proposed). **Provenance:** Adapted from the old dramatic drummer-spokesman; hereditary crown replaces league appointment.
+**Opening age:** 43 (proposed). **Character inspiration:** Denethor's intellectual pride, insecurity and growing despair; Andean-inspired sacred kingship and ancestral traditions.
 
-Seru is expressive, sentimental and stubborn about ordinary fairness. He loves percussion and public ceremonies, and is embarrassed by how readily certain stories move him to tears. He wants the crown's ancient promises of honest measures, food security and protected water to remain credible in an industrial economy.
+Seru is an intelligent, imperious and deeply insecure tyrant. Once a promising and curious young royal, he has become increasingly withdrawn, suspicious and vindictive. He takes a personal interest in intelligence, foreign court intrigues and historical grievances, particularly the foreign intervention in Suralem's succession crisis ending in 1704. His devotion to the ancient kings and their inheritance makes the prospect of losing his kingdom unbearable. He has a dry, spiteful wit and takes pleasure in discovering the private weaknesses of monarchs who regard him as their inferior.
 
-He can translate a technical injustice into a grievance the whole country understands. But he is susceptible to a vivid individual appeal and can divert attention from quieter, larger harms. His engineers sometimes have to argue against the rescue project he has already publicly embraced.
+Suralem is a comparatively weak highland kingdom whose difficult terrain has helped preserve its independence. Aravela, Daranow and Savarene are all stronger. Seru reluctantly joined the coalition in the War of the Eastern Crowns under pressure from Daranow and Savarene, committed relatively little military strength and had little enthusiasm for their cause. Suralem lacks a major navy. He favors isolation and opportunistic diplomacy, playing rival powers against one another rather than seeking conventional military supremacy. Varmeya's support for Aravela makes developments on the central continent a matter of Suralemi security.
 
-**Political pressure and relationships:** He trades with Savarene, Daranow and Aravela while resisting dependence on any one buyer. A profitable contract becomes politically difficult when the production cost is borne by communities whose water rights he has sworn to protect.
+**Intelligence and internal conflict:** The royal intelligence service was founded by Seru's uncle during his father's reign and greatly expanded under Seru. It has grown into a state within the state, with interests, loyalties and foreign activities that the king does not fully control or understand. Overlapping insurgencies operate in Suralem and across its borders; some oppose royal centralization or the monarchy, while suspected foreign sponsorship and rivalries within the state complicate the picture. Seru believes neighboring regimes seek to undermine or overthrow him, but the extent to which individual suspicions are justified remains unresolved. His repression and dependence on intelligence reinforce his insecurity. The agency's leadership, factions, specific operations and insurgent histories remain to be developed.
 
-**A scene that reveals the character:** He is moved by a child's petition, then stays late with officials trying to determine what a fair remedy would mean for everyone else.
+**Family and relationships:** Seru has a foreign-born wife, an estranged adult daughter and the uncle who founded the intelligence service. He depends on his uncle's expertise while fearing his independent influence. His daughter's estrangement and his wife's foreign connections create deeply personal tensions with his desire for loyalty and control. Their names, origins, individual motivations and precise family history remain open.
+
+**Central contradiction:** Seru demands independence and dignity for Suralem while denying them to many of his own subjects. He seeks certainty through surveillance and intrigue, yet the apparatus he has built increasingly deprives him of both certainty and control. His pride and fear coexist with genuine intellectual ability; his tyranny is not excused by his insecurity.
+
 
 ### 12A — Aravela: King Edward Thiridhamma
 
