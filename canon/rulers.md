@@ -459,6 +459,8 @@ He understands operational risk and will cancel an unsafe voyage despite pressur
 
 ### 13C — Nalaru: Princess Nahla Taitano, Queen-Regent
 
+**Official portrait:** User-approved painterly oil portrait of Nahla dancing in gold coin headdress, floral leis and blue-and-gold attire, with attendants in a colorful Nalaruan courtyard. Original saved in ChatGPT Library at `/PacificCommand/Portraits/PC_NahlaTaitano.png`. Intended repository asset: `assets/personas/PC_NahlaTaitano.png` (binary upload pending).
+
 **Opening age:** 30. Her younger brother, aged 15, is the promising royal heir and has not reached his majority. Nahla governs as regent. The precise succession law, her formal sovereign title, her brother's name and the circumstances that necessitated the regency remain open. Her court may replace her political authority when he comes of age; neither outcome nor a civil war is predetermined.
 
 Nahla is a beautiful, fashion-conscious royal woman, an accomplished dancer and a genuine patron of art, architecture, jewelry and textiles. Marie Antoinette is a character inspiration, not a fixed historical destiny. She is playful, theatrical, socially intuitive, occasionally vain, aloof and irritating. Her artistic judgment is real; she is not an industrialist. She understands the power of a beautiful public occasion better than the obligations of routine administration.
