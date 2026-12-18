@@ -1518,15 +1518,23 @@ Proper kingdom and dynasty names; monarch's identity; exact peninsula/islet outl
 
 **User's description:** Not yet provided.
 
-### 13C — The Boat-Builders' Station
+### 13C — Nalaru: The Unfinished Union
+
+**Current national direction — Nalaru, the unfinished union (December 2026):** Sudanese/Nubian mainland and Chamorro-inspired Halumai island traditions are the selected cultural foundations, superseding the older Sundanese ambiguity. The independent island kingdom of Halumai (working dates c. 1050–1582) and the mainland crown entered a marriage and succession settlement following the 1574 maritime dispute. The 1582 union preserved the dignity of two formerly sovereign crowns rather than annexing the islands. The island charter and customs-revenue disputes remain central to modern politics.
+
+The national story is not a restoration empire or an industrialization campaign: it is the continuing negotiation of a common identity without erasing either inheritance. A proposed historical development is that centuries of intermarriage, commerce and shared royal ceremony produced a distinctive common culture while regional institutions and fiscal interests persisted. Industrial-era investment exposes the difference between shared identity and shared consent. Island customs financing mainland irrigation is the established example; reciprocal investment and representation arrangements remain to be developed. Nalaru's equal port rules in the Two Straits War, river mediation in 1920–1923 and cooperation with Doramet during the Peninsular War remain intact.
+
+Visual synthesis draws on the user's references: vivid Nubian painted architecture and geometric borders, elaborate Sudanese gold coin jewelry and facial ornaments, Chamorro latte-supported steep thatched structures, shell ornaments, weaving and dance. These are artistic inspirations, not claims that the real-world traditions are interchangeable. Nahla's cultural patronage embodies the union's promise and its limitations. At thirty she serves as regent for her fifteen-year-old promising brother; his approaching majority exposes competing visions of royal authority. See canon/rulers.md for the current biography. Specific new historical dates, charter clauses and faction affiliations remain open.
+
+
 
 **Canonical map anchor — matched:** Upper-right continent: the mainland territory which the user calls **Sudan / Chamorro** includes **its southern offshore archipelago extending directly below the mainland**, exactly as marked by the user's red territorial outline. This resolves the previously probable geographic anchor for **Besuki C (Dutch–Sundanese–Chamorro in the older cultural roster)**. **Sudan** is the user's current map shorthand; whether the fictional population's cultural inspiration is actually Sudanese instead of the older Sundanese remains **unconfirmed** and should not be silently changed. Source: `/PacificCommand/Maps/Annotated_Sudan_Chamorro_Territory.jpeg`. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Confirmed territory and recent user addition:** The country **called 'Sudan' in the user's voice note and labeled 'Sudan / Chamorro' on the original drawing** is a **narrow north–south mainland coastal realm on the southeastern portion of the upper-right continent**. It ALSO owns **the offshore island chain immediately SOUTH of its mainland** shown in the red outline of `Annotated_Sudan_Chamorro_Territory.jpeg`. These islands are part of the sovereign national territory, **not separate minor realms, a guessed colonial territory or islands belonging to its neighbors**.
 
-**Cultural source ambiguity:** The original 39-realm list pairs **Dutch / Sundanese / Chamorro** for Besuki C, while the handwritten map label and user call the location **Sudan**. **Geographic location and island ownership are user-confirmed**. Whether 'Sudan' was intended as a new Sudanese-inspired culture or was an abbreviated/ambiguous spelling of Sundanese is **not decided**; do not automatically rewrite the country's ethnic ancestry or its whole culture. The old 'Boat-Builders' Station' political title is not binding under the all-hereditary-kingdom setting.
+**Superseded historical cultural source ambiguity:** The original 39-realm list pairs **Dutch / Sundanese / Chamorro** for Besuki C, while the handwritten map label and user call the location **Sudan**. **Geographic location and island ownership are user-confirmed**. Whether 'Sudan' was intended as a new Sudanese-inspired culture or was an abbreviated/ambiguous spelling of Sundanese is **not decided**; do not automatically rewrite the country's ethnic ancestry or its whole culture. The old 'Boat-Builders' Station' political title is not binding under the all-hereditary-kingdom setting.
 
-**Reference inspirations (not weighted):** Dutch; Sundanese; Chamorro
+**Reference inspirations (current):** Sudanese/Nubian; Chamorro
 
 **Overall cultural influence:** Not specified.
 
