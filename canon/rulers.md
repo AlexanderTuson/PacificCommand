@@ -55,7 +55,7 @@ The existing Cultural Atlas governs national foundations. The roster's proposed 
 | 12C | Tharawa | King Jian Pan | Working design; 46 |
 | 13A | Vairao | Queen Mareva Nuku | Working design; 54 |
 | 13B | Walaroa | King Daeng Mabo | Working design; 51 |
-| 13C | Nalaru | Queen Nahla Taitano | Working design; 36 |
+| 13C | Nalaru | Nahla Taitano, regent | User-established; 30; brother 15 |
 
 ## Character profiles
 
@@ -457,23 +457,27 @@ He understands operational risk and will cancel an unsafe voyage despite pressur
 
 **A scene that reveals the character:** He refuses a prestigious visitor permission to sail in dangerous conditions, then has to hear why a local fishing community disputes the regulations he considers self-evidently sensible.
 
-### 13C — Nalaru: Queen Nahla Taitano
+### 13C — Nalaru: Princess Nahla Taitano, Queen-Regent
 
-**Opening age:** 36 (proposed). **Provenance:** New ruler reusing the old boat-builder's inventiveness and commercial curiosity; Sundanese identity and colonial appointment discarded.
+**Opening age:** 30. Her younger brother, aged 15, is the promising royal heir and has not reached his majority. Nahla governs as regent. The precise succession law, her formal sovereign title, her brother's name and the circumstances that necessitated the regency remain open. Her court may replace her political authority when he comes of age; neither outcome nor a civil war is predetermined.
 
-Nahla is lively, curious and happiest when someone shows her a half-built machine. She enjoys workshop arguments and remembers the names of mechanics. She wants her river-and-island kingdom to manufacture more of what it needs and negotiate as a producer with choices.
+Nahla is a beautiful, fashion-conscious royal woman, an accomplished dancer and a genuine patron of art, architecture, jewelry and textiles. Marie Antoinette is a character inspiration, not a fixed historical destiny. She is playful, theatrical, socially intuitive, occasionally vain, aloof and irritating. Her artistic judgment is real; she is not an industrialist. She understands the power of a beautiful public occasion better than the obligations of routine administration.
 
-She can connect skilled people with money and royal attention. Her weakness is an attraction to the next promising project before the last one is finished. Courtiers learn that a working prototype may win her attention faster than an unglamorous maintenance request.
+Her brother is widely regarded as a promising future ruler. A proposed personal dynamic is that she loves him sincerely, remembers him as a little boy and takes pride in his achievements, yet increasingly resents the comparison between his promise and her actual record. His success threatens her position without requiring him to be malicious. The court's growing preference for him forces her to confront whether she wants the crown, merely the freedom and admiration associated with it, or a meaningful place in his future reign.
 
-**Political pressure and relationships:** She must divide investment between mainland river districts and island ports, while negotiating with Doramet and Merekhet about shared waterways. A successful shipyard program can still produce a national political failure if inland taxpayers see nothing in return.
+**National narrative — the unfinished union:** The mainland and Halumai entered a dynastic union in 1582 but retain distinct political traditions and interests. Nahla seeks shared pride through fashion, dance, architecture and cultural patronage. Her weakness is confusing a convincing image of unity with actual consent. Celebrating island culture does not resolve island charter rights or revenue disputes. Her artistic gifts may become genuine instruments of reconciliation if she learns to listen; alternatively, extravagant spectacle and avoidance may deepen distrust.
 
-**A scene that reveals the character:** At a launch ceremony, she notices an improved engine fitting and begins asking questions; her treasurer waits to explain why three provincial clinics remain unfinished.
+**Visual direction:** Sudanese/Nubian and Chamorro influences: elaborate gold coin headdresses and facial jewelry, shell crescents and woven textiles, vivid cobalt and geometric painted courtyards, steep thatched pavilions on latte-inspired stone supports. A dancing portrait rather than a conventional throne pose is a working art direction.
+
+**Political pressure:** Her brother's approaching majority creates a deadline. Court factions may favor an orderly transfer, continued influence for Nahla, or a different succession settlement. Their precise membership and legal claims are not yet established. Her personal development is open to player choice; she need not become a tyrant or abandon art to become responsible.
+
+**Illustrative scene (not an established event):** At a union festival she has designed, her brother delivers a short, thoughtful speech acknowledging both crowns' obligations. The applause is warmer than she expected. She is proud of him, then realizes that some courtiers are watching her reaction rather than his speech.
 
 ## Ensemble principles
 
 These people do not all share the same story of concealed genius, sudden accession, threatened legitimacy or personal reform. They include gifted negotiators, scrupulous institutionalists, public performers, paternalists, an aesthete comfortable with delegation, severe authoritarians and well-intentioned rulers whose habits become dangerous under pressure. Some can be admirable and good at governing at the same time. Others can be personally appealing while causing real harm.
 
-Different characters respond differently to the same pressure. Hassan seeks public language that creates momentum; Jan and Zainal seek a settlement that survives scrutiny. Rodrigo and Iskandar demand discipline through different political and military traditions; Hamzah worries whether careful stewardship has replaced his youthful purpose. Nuku searches for an exit through negotiation; Tamati accepts hardship to avoid dependence. Nahla starts a project; Mele asks whose authority it will displace. None of these responses automatically wins.
+Different characters respond differently to the same pressure. Hassan seeks public language that creates momentum; Jan and Zainal seek a settlement that survives scrutiny. Rodrigo and Iskandar demand discipline through different political and military traditions; Hamzah worries whether careful stewardship has replaced his youthful purpose. Nuku searches for an exit through negotiation; Tamati accepts hardship to avoid dependence. Nahla stages a cultural celebration; Mele asks whose authority it will displace. None of these responses automatically wins.
 
 The inherited state remains more than its current sovereign. Ministers, officers, workers, farmers, merchants, local authorities and royal families have independent motives. A ruler's personality creates opportunities and obstacles rather than determining the outcome of every national story. Any realm's path to wider power depends on institutions, resources, choices and international circumstances as well as its monarch.
 
