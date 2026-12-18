@@ -71,7 +71,7 @@ Except where expressly stated, years below are arithmetic estimates from opening
 | 1899 | Merekhet | Arya Daniel Hassan-Sukarta | D/W |
 | 1900 | Oravento | Sonny Batbold-Alcantara | D/W |
 | 1902 | Yaxara | Itzam Kaan Traan | D/W |
-| 1904 | Nalaru | Nahla Taitano | D/W |
+| c. 1910 | Nalaru | Nahla Taitano | D |
 | 1906 | Doramet | Tenzin Sekar | D/W |
 | 1911 | Malvik | Safiyya Didi | D/W |
 | 1915 | Seyakara | Akihiro Kurozade | D (established opening age 25) |
@@ -129,7 +129,7 @@ Events are undated unless noted. Present ambitions are not completed historical 
 | Tharawa | U: Jian's personal wartime role not established | Grievances over Eastern Crowns coalition and Aravelan privilege |
 | Vairao | U: Mareva's formative milestones undated | Personal diplomacy and costly generosity |
 | Walaroa | W: Daeng's royal education and maritime expertise | Operational safety versus local autonomy |
-| Nalaru | U: Nahla's formative milestones undated | Technological experimentation and unfinished projects |
+| Nalaru | c. 1925: younger brother born; by 1940 Nahla is regent | Unfinished union, cultural patronage and approaching royal majority |
 
 ## VII. Legacy campaign chronology — separate continuity
 README.md dates the original game campaign from 1 March 1942. AFTER_ACTION.md, CAMPAIGN_REPORT.txt, WAR_IN_THE_INNER_PASSAGES.md and SPIRIT_OF_MOLOKAI_DOCUMENTARY.md document older game scenarios. The documentary places the Hawaiian–Samoan War in March 1942–February 1944, with Spirit of Molokai commissioned 18 May 1943 and the narrative ending in late February 1944 without a winner. These are not automatically events in the modern 39-realm canon. Do not map legacy factions to modern realms without explicit approval. PERSONAS.md contains older dated accessions and careers, many superseded by hereditary-monarchy redesign; none are silently imported here.
