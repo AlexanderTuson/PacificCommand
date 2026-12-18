@@ -1,0 +1,58 @@
+[
+  {
+    "realm_id": "02A",
+    "previous_name": "Banilao",
+    "previous_adjective": "Banilan",
+    "name": "Vardburg",
+    "adjective": "Vardish",
+    "status": "user_confirmed"
+  },
+  {
+    "realm_id": "04A",
+    "previous_name": "Sambrek",
+    "previous_adjective": "Sambreki",
+    "name": "Farvik",
+    "adjective": "Farvikan",
+    "status": "user_confirmed"
+  },
+  {
+    "realm_id": "04C",
+    "previous_name": "Neravon",
+    "previous_adjective": "Neravonian",
+    "name": "Ner",
+    "adjective": "Neri",
+    "status": "user_confirmed"
+  },
+  {
+    "realm_id": "12A",
+    "previous_name": "Tharawa",
+    "previous_adjective": "Tharawan",
+    "name": "Aravela",
+    "adjective": "Aravelan",
+    "status": "user_confirmed"
+  },
+  {
+    "realm_id": "12B",
+    "previous_name": "Rakthai",
+    "previous_adjective": "Rakthai",
+    "name": "Rakhthai",
+    "adjective": "Rakhthai",
+    "status": "user_confirmed"
+  },
+  {
+    "realm_id": "12C",
+    "previous_name": "Aravela",
+    "previous_adjective": "Aravelan",
+    "name": "Tharawa",
+    "adjective": "Tharawan",
+    "status": "user_confirmed"
+  },
+  {
+    "realm_id": "06A",
+    "previous_name": "Varamoa",
+    "previous_adjective": "Varamoan",
+    "name": "Varmeya",
+    "adjective": "Varmeyen",
+    "status": "user_confirmed"
+  }
+]
