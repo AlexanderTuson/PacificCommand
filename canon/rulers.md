@@ -339,17 +339,33 @@ He is excellent at lowering tension and building connections that survive formal
 
 **A scene that reveals the character:** He keeps a conversation warm through an entire supper, then must decide whether to tell a friend that the requested treaty will not be signed.
 
-### 10B — Samarvan: King Timur Hakkobian
+### 10B — Samarvan: King Timur Hakobyan
 
-**Opening age:** Mid-to-late fifties. **Provenance:** Adapted from the old melancholy illuminator-prince; miniature stagnant state replaced by current powerful crossroads realm.
+**Opening age:** Elderly; exact age unresolved (previously mid-to-late fifties). **Character inspirations:** Grand Admiral Thrawn, Ulugh Beg, enlightened absolutism.
 
-Timur is soft-spoken, melancholy and deeply responsive to beautiful work. He can discuss a manuscript with a restorer for hours and remember what was said months later. He wants his country recognized as the author of a regional order, with its own intellectual and political center.
+Timur Hakobyan is an elderly, exceptionally well-read monarch, economist, industrialist and student of civilization. He possesses a remarkably comprehensive understanding of history, culture, economics and international politics. Soft-spoken, courteous and intellectually formidable, he takes genuine pleasure in intelligent conversation, particularly with those capable of challenging his assumptions. He studies foreign civilizations not merely out of scholarly curiosity, but because he believes that understanding a people's history, literature and culture is essential to understanding their political behavior.
 
-He cultivates talented people and can envision projects beyond immediate returns. His danger is possessiveness: a living neighboring culture can become, in his imagination, a lost fragment of an inheritance his crown should restore. His genuine patronage and his imperial temptation grow from the same attachment.
+Timur regards the former Samarvani Empire, remembered as the **Empire of the Four Roads**, as the noblest experiment in state-building in recorded history. To him, it represented an age of enlightenment in which commerce, scholarship, scientific advancement and cultural exchange flourished across a politically integrated civilization. He considers its disintegration one of history's greatest tragedies, not simply because Samarvan lost territory, but because humanity lost something extraordinary.
 
-**Political pressure and relationships:** Rodrigo recognizes the ambition beneath the courtesy. Arslan hopes commerce can satisfy it. Neither should assume Timur will always choose influence through agreement over coercion.
+He is an enlightened despot, although not an aggressive reformer. He understands that institutions, economies and societies develop over generations and that even well-intentioned reforms can have disastrous consequences when imposed prematurely. He administers his kingdom with patience, encouraging industrial development, intellectual achievement and economic prosperity without feeling compelled to constantly reshape society.
 
-**A scene that reveals the character:** He funds the restoration of an archive abroad, then asks whether the oldest documents support a present-day frontier claim.
+His greatest concern, however, extends far beyond Samarvan.
+
+Timur believes the world is approaching a period of unprecedented destruction. He sees the recent regional wars not as isolated conflicts, but as symptoms of a deteriorating international order. Industrialization has given sovereign nations destructive capabilities that their ancestors could scarcely have imagined, while historical grievances, dynastic rivalries, territorial ambitions and economic competition remain unresolved. He fears that the world's increasingly interconnected conflicts will eventually converge into a single, catastrophic global war.
+
+He watches the consequences of the Peninsular War, the relative decline of Nurakai's historical predominance, and the ambitions of emerging industrial powers with considerable apprehension. Where other monarchs see opportunities for territorial expansion or diplomatic advantage, Timur sees developments within a much larger historical process.
+
+His ambition is to prevent that catastrophe. He believes that the political and economic integration of nations, beginning with the civilizations surrounding Samarvan, may be humanity's best means of avoiding it. The restoration of Samarvani influence is therefore both a personal aspiration and an instrument of a much grander geopolitical vision.
+
+Timur holds particular affection and admiration for the Kairen dynasty of Taluyr, especially Arslan II, whose diplomatic intelligence and personal qualities he considers exceptional. He hopes to arrange a marriage between Arslan and one of his granddaughters, strengthening the relationship between their royal houses. His affection for Arslan is sincere, even as it exists alongside his belief that Taluyr's separation from the old Samarvani imperial order was a historical tragedy.
+
+Timur is neither sentimental enough to disregard political necessity nor ruthless enough to be indifferent to human suffering. He is capable of making cold, calculated decisions in pursuit of objectives that he sincerely believes will benefit future generations. His greatest danger lies in his conviction that he understands the direction of history better than his contemporaries, and that this understanding gives him the authority to determine the future of peoples other than his own.
+
+As an aging monarch, Timur is increasingly conscious that he may not live to witness either the catastrophe he predicts or the realization of the order he hopes to establish. He must therefore find individuals, institutions and dynastic relationships capable of carrying his vision beyond his lifetime.
+
+He is a man attempting to prevent a world war who may, through the pursuit of that very ambition, help bring one about.
+
+**Open details:** Formal historical name of the empire; exact age; Arslan's marital status and the identity of Timur's granddaughter. Hakobyan is the latest user-approved spelling; older files use Hakkobian or Hakobian.
 
 ### 10C — Yaxara: King Itzam Kaan Traan
 
