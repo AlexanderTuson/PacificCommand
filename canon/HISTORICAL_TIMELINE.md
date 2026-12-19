@@ -107,7 +107,7 @@ Except where expressly stated, years below are arithmetic estimates from opening
 | 1891 | Daranow | Jan Warsame | D |
 | 1892 | Farvik | Hamzah Keita | D/W |
 | 1892 | Savarene | Marisol de Valmontoya | D/W |
-| 1893 | Nurakai | Rodrigo Aisin | D/W |
+| Unknown | Nurakai | Mappalarang Aisingkara (earlier draft age not reconfirmed) | U |
 | 1894 | Tharawa | Jian Pan | D/W |
 | 1894 | Walim | Samira Lacoste | D/W |
 | 1895 | Isandlmarke | Iskandar Dlamini | D/W |

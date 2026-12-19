@@ -84,7 +84,7 @@ The Vetrovin family descends from imperial administrators and landowners who sup
 
 Tenriwana replaces the discarded working name Lantoro with a distinctly Bone/Bugis-inspired fictional dynastic name. The house descends from a collateral branch of Lethain's wealthy former coastal royal family. The 1526 dynastic marriage and inheritance of both crowns in 1549 establish the inland–maritime foundations of modern Nurakai; the collateral line retains elite standing without holding a separate crown.
 
-The family generally favors naval expansion and the protection of maritime commerce, but can oppose King Rodrigo Aisin's centralization where it threatens historical Lethaini charters and provincial rights. Its wealth, overseas relationships and personnel networks give it an international influence that does not depend on seeking secession.
+The family generally favors naval expansion and the protection of maritime commerce, but can oppose centralizing pressures under King Mappalarang Aisingkara where it threatens historical Lethaini charters and provincial rights. Its wealth, overseas relationships and personnel networks give it an international influence that does not depend on seeking secession.
 
 ### House Hulan — Inland military aristocracy
 
@@ -92,7 +92,7 @@ The family generally favors naval expansion and the protection of maritime comme
 
 **Seat / base:** Hoton, Khoradai (historic inland heartland).
 
-Manchu-inspired family of generals and administrators associated with the old inland military establishment. Broadly sympathetic to centralization and continental strength under Rodrigo Aisin. Contrasts with Tenriwana's maritime networks and provincial privileges; both interests can be patriotic.
+Manchu-inspired family of generals and administrators associated with the old inland military establishment. Broadly sympathetic to centralization and continental strength under Mappalarang Aisingkara. Contrasts with Tenriwana's maritime networks and provincial privileges; both interests can be patriotic.
 
 ## Aravela
 
