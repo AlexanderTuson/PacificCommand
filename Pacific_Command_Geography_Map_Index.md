@@ -76,7 +76,11 @@ Updated digital atlas: `Pacific Command - 1942 - Southern History.atlas.json` (L
 | Eshavara (07B-02) | Indigenous coastal kingdom incorporated through 1604 dynastic union with Indravai. |
 | Azel Tazra, Tazranuq (05B-01) | Tamaruq's ancient inland commercial and scholarly center, c. 900–1500. |
 
-## All 39 geographic anchors
+## Current 1942 digital map — revised roster
+
+The current digital atlas export (Library ID `libfile_d448d8500f6881918e3643018eb8e85d`) has 38 sovereign realms, 265 territorial pieces, 214 province records and 89 geographic features. It supersedes all earlier exports for the revised world; earlier physical-map anchors below apply only to surviving realms.
+
+## All 38 geographic anchors
 
 | Realm | Confidence | Current identification on the original map |
 |---|---|---|
@@ -96,7 +100,6 @@ Updated digital atlas: `Pacific Command - 1942 - Southern History.atlas.json` (L
 | **05B** | matched | Southwest continent, immense SOUTHERN territory marked 'Tuareg / Inuit', below 'Nepal / Cossack' and the separate 'Bedouin' label; includes the far-southern coastline. |
 | **05C** | matched | Southwest continent, WESTERN/SOUTHWESTERN mountain-and-steppe territory labeled 'Nepal / Cossack'; directly south of Natalia's land and west/northwest of the southern 'Tuareg / Inuit' territory. The hand-drawn mountains cluster along its eastern and northeastern margins. |
 | **06A** | matched | Central-eastern, LOWER mainland (under the upper-right continent): large middle territory labeled 'Malagasy / Khmer'; southeast of 'Ainu / Tonga', west of 'Srivijaya / Micronesian', north of 'Ternate / Thai'. |
-| **06B** | matched | Far-west island group LEFT OF THE UNLABELED NORTHWESTERN CONTINENT: label 'Hawaii / Levantine'. This is the Portuguese–Levantine–Hawaiian roster realm; do not identify it with the unrelated Hawaiian homeland unless confirmed. |
 | **06C** | matched | Upper-right continental complex, far northeastern mainland: large 'Manchu / Bone' coastal territory, above 'Korea / Scottish'. |
 | **07A** | matched | Southwest continent, NORTHERN-WESTERN region marked 'Russia / France / Bengal', immediately west of 'India / Samoa' and north of the mountain belt and the narrow 'Maguindanao' label. |
 | **07B** | matched | Southwest continent, NORTHERN-EASTERN region marked 'India / Samoa', directly east of Natalia's country, north of the narrow 'Maguindanao' label, and on the east-facing ocean coast. |
@@ -163,7 +166,6 @@ The original coastal outline and the curved/connected region on the photograph g
 3. **Southwest (Natalia's and the southern realms):** The **Russia/France/Bengal** and **India/Samoa** kingdoms occupy the northern edge; a **single continuous coastal peninsular state, French–Bedouin–Maguindanao (07C)**, curves from the northern **forest-associated Maguindanao region** into the larger **desert-associated Bedouin region**. **Two distinct major peoples share one paramount hereditary crown.** **Nepal/Cossack** occupies western highlands, and the huge **Tuareg/Inuit** kingdom is farther south. **Ryukyu/Basque** islands lie off the east and **Gowa/Torres St** islands far west.
 4. **Central-eastern (Khmer/Cham/Srivijaya block):** Northwest **Ainu/Tonga**, central **Malagasy/Khmer**, eastern/southeastern **Srivijaya/Micronesian**, far-eastern **Cham/Melanesian**, southern **Ternate/Thai** peninsula, western offshore **Tidore/Tahitian**. Mainland and island outlines matter for trade and defensibility.
 5. **Far southeast (southern island cluster):** Western **Formosan/Caribbean** island, centrally located **Burma** main island **and its northern small archipelago**, southwest of easternmost island **Spain/Swahili**, a small middle **Andean/Yemeni** strip, and far-eastern **Somali/Polish**. The political map's divisions rather than the country's cultural family names determine adjacency. Burma's possible additional overseas colony is not yet located.
-6. **Far west separate island:** **Hawaii/Levantine** islands west of the northwestern sultanate continent.
 
 ## Corrections to earlier assumptions
 

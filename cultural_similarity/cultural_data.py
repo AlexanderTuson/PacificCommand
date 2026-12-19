@@ -1,4 +1,4 @@
-"""Hand-coded cultural profiles for the 39 personas in PERSONAS.md.
+"""Hand-coded cultural profiles for the 38 personas in PERSONAS.md.
 
 Edit the tag strings below to change the model; build_similarity.py reads this
 module and nothing else. Tags are space-separated and drawn from a loose shared
@@ -140,11 +140,6 @@ add("BEN-A", "Kingdom of Benguet", "Terrace-and-Flood Kingdom", "Portuguese", ("
     "piety mourning_dead ritual_year",
     "terraces hydraulic_works stone_church",
     "rice_irrigation cash_crops scale_middle")
-add("BEN-B", "Kingdom of Benguet", "Relic Kingdom", "Portuguese", ("Levantine", "Hawaiian"), "kingdom",
-    "kingdom hereditary_throne parliament church_state rank_system",
-    "piety omens_seers ancestry_lineage ritual_year",
-    "stone_church",
-    "cash_crops scale_middle")
 add("BEN-C", "Kingdom of Benguet", "Banner Kingdom", "Portuguese", ("Manchu", "Bone"), "kingdom",
     "kingdom hereditary_throne parliament order_military banner_system",
     "honour_code stoicism martial_sport poetry_oratory",
@@ -270,4 +265,4 @@ add("BES-C", "Besuki", "Boat-Builders' Station", "Dutch", ("Sundanese", "Chamorr
     "boatcraft",
     "shipbuilding harbour_port scale_city")
 
-assert len(P) == 39
+assert len(P) == 38
