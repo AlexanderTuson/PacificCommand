@@ -2,6 +2,8 @@
 
 Design draft, third pass. Nothing here is wired into the game yet.
 
+**Legacy continuity note (11C):** The Ridge-Drum Highlands persona is retained as original prototype design, not the modern Maravian monarchy. The current cultural identity, royal character and house politics are governed by [canon/MARAVIA.md](canon/MARAVIA.md).
+
 ## The rules
 
 1. **Thirteen powers**, as in `POWERS.md`. Belitung is the Banyumas Republic

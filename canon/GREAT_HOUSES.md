@@ -1,6 +1,6 @@
 # Pacific Command — Great Houses and Non-Sovereign Powers, 1942
 
-**Status:** Approved register of 70 major and regional non-sovereign houses, incorporating the founding register and the second approved expansion. Maravia's proposed houses and all proposed new political marriages are deliberately excluded pending separate discussion. The newly selected replacement name **Tenriwana** and additional name **Athelwyn** are editorial working names pending any further naming preference. Named individuals, titles, exact holdings and offices are open unless specified. This is a political and narrative reference, not an additional sovereign roster or a change to opening military totals.
+**Status:** Approved register of 73 major and regional non-sovereign houses, incorporating the founding register and the second approved expansion. Maravia's three revised houses are included; all proposed new political marriages remain excluded. The newly selected replacement name **Tenriwana** and additional name **Athelwyn** are editorial working names pending any further naming preference. Named individuals, titles, exact holdings and offices are open unless specified. This is a political and narrative reference, not an additional sovereign roster or a change to opening military totals.
 
 Companion references: [World History Timeline](../WORLD_HISTORY_TIMELINE.md), [Cultural Atlas](../Pacific_Command_Cultural_Atlas.md), [Rulers](rulers.md), [1942 Force Establishments](FORCE_ESTABLISHMENTS_1942.md).
 
@@ -540,6 +540,28 @@ Established island nobility with interests in maritime infrastructure, trade and
 
 Gowa-inspired coastal aristocracy with significant commercial and harbor interests.
 
+## Maravia
+
+### House Radanović — old nobility and intellectual opposition
+
+**Power:** Estates, industrial interests, publishing, education and intellectual networks.
+
+The family develops from old noble origins into nineteenth-century commercial and intellectual influence. Its traditionalist, constitutional-reformist and radical members need not agree about monarchy. Their wealth and social position complicate Seru's response to criticism. This house supersedes the earlier independent Red Dawn movement; no separate revolutionary organization, particular acts or party offices are established.
+
+### House Vunarewa — Vanuan chiefly dynasty
+
+**Power:** Inherited chiefly legitimacy, cultural institutions and cross-border kinship.
+
+The Vunarewas represent an ancient Vanuan lineage whose communities and relatives span Maravia, Savarene and Daranow. Individual members may favor integration, cultural recognition, autonomy or independence, without all Vanuans belonging to or supporting the house. They replace the old standalone Vanuan nationalist front; no foreign sponsors, secession or independent government is established.
+
+### House Vesković — traditional mountain nobility
+
+**Power:** Ancient highland estates, hereditary standing and military and public service.
+
+The Veskovićs are traditional royalists whose loyalty to Maravia and the institution of monarchy need not imply unqualified support for Seru's government. They may defend inherited local rights and become important in a future political or succession dispute, but no fixed affiliation with the estranged royal daughter, rebel faction or claimant is established. They are ordinary noble interests, not a replacement confederation.
+
+The royal intelligence service is led by the reigning dynasty; it is a state institution, not a fourth house. See [Maravia](MARAVIA.md).
+
 ## International significance and game-design direction
 
 The houses especially suited to worldwide political developments are Temirzhan, Volchenne, Tenriwana, Vayathiri, Suryawan, Dharanai, Shen–Senaris, Vardanyan, de Monteluz and Salinaw. Others, including Athelwyn and the newly approved second-wave houses, can become globally important as events develop; the list is the original priority guide, not a fixed ranking. Jayawardane, al-Mansuri, Darveshan, Skeldar, Hulan, Seong, Bataran, de Alvarenga, Sovannareth, Belskarin, Balam and the other additions deepen the world through domestic politics and transnational relationships. Not every family needs the same gameplay complexity.
@@ -550,6 +572,6 @@ Suggested initial character-development focus: Temirzhan, Tenriwana, Vayathiri a
 
 - Final confirmation of the two newly coined spellings, Tenriwana and Athelwyn, if different names are preferred.
 - Current heads, family trees, personal relationships, offices, titles, heraldry, exact estates, branch seats and corporate holdings. No new political marriages have been established; the historical 1865 union in Naviraya is pre-existing canon.
-- Maravia: no non-sovereign houses are added in this expansion. Its insurgencies, intelligence service, court and provincial political interests are reserved for a separate discussion.
+- Maravian royal genealogy, intelligence leadership and the family heads are open; see [Maravia](MARAVIA.md). No separate intelligence house or insurgency roster is established.
 - Realm-specific legal powers, rights of taxation, local military obligations and implementation of house influence in gameplay.
 - Settlement names previously proposed in settlement registers remain subject to the authoritative map; Ner Zhen is explicitly user-confirmed here. This register changes no map geometry or province ownership.

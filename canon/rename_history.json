@@ -62,5 +62,13 @@
     "name": "Isandlmarke",
     "adjective": "Isandlan",
     "status": "user_confirmed"
+  },
+  {
+    "realm_id": "11C",
+    "previous_name": "Suralem",
+    "previous_adjective": "Suralemi",
+    "name": "Maravia",
+    "adjective": "Maravian",
+    "status": "user_confirmed"
   }
 ]
