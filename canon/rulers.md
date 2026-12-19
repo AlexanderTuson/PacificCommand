@@ -189,6 +189,8 @@ Confirmed exact personal name and monarchical role. Intended to have been the de
 
 ### 05B — Tamaruq: King Tu Anuk
 
+**Historical context (confirmed):** Azel Tazra's ancient commercial and scholarly golden age c. 900–1500 predates the consolidated kingdom (c. 1738); modern geographic isolation is not absence of rich history.
+
 **Opening age:** 54 (proposed). **Provenance:** Adapted from the old blind speaker; hereditary sovereignty replaces election and recall. Prophetic claims do not establish magic.
 
 Tu lost his sight as a young adult, before inheriting. He is sociable with intimates, enjoys irreverent jokes and travels with accessible papers, readers and staff rather than being confined to the palace. He wants the distant desert, grassland and polar communities to belong to a state that can recognize their different needs.
@@ -200,6 +202,8 @@ He is experienced at bringing rival delegations into practical agreement. He dis
 **A scene that reveals the character:** He laughs at a very bad imitation of his own formal speeches, then asks his aide why a district's unedited petition was absent from the briefing.
 
 ### 05C — Koralen: King Tamati Gurung
+
+**Historical context (confirmed):** The five founding crowns of Koralen (Torghan, Devakora, Te Awanek, Zoryava and Raukai) once fought beside Kezh-Orda and Belavanne in the Seven Standards coalition; after the latter crowns' conquests, unification and modernization sustain indigenous sovereignty.
 
 **Opening age:** 52 (proposed). **Provenance:** Adapted from the legacy war-speaker's name and military professionalism; elected mercenary-chief origins discarded.
 
@@ -249,13 +253,15 @@ He can mobilize effort and hold corrupt grandees accountable. He also distrusts 
 
 ### 07A — Navarisse: Empress Natalia Naporov
 
-**Historical context (confirmed):** Navarisse arose from northern colonial settlements (750–1150) and independent successor polities from c. 1220; it has now surpassed its ancestral Nerian and Suravenan civilizations.
+**Historical context (confirmed):** Sarukai is an early likely colonial landing region; Belavanne is the southern holdout lost in 1837, and Kezh-Orda was annexed in 1781. The later Koralen War demonstrates the limits of imperial expansion.
+
+**Historical context (confirmed):** Navarisse arose from Kesarine imperial colonial settlements (960–1150) and independent successor polities from c. 1220; it has now surpassed its ancestral Nerian and Suravenan civilizations.
 
 Confirmed House Naporov. Capable, authoritative and deeply sheltered by a lavish court; rules an exceptionally populous, wealthy, modern and militarily formidable empire. Her problem is managing competing interests and understanding ordinary lives, not rescuing a generally failing state. Original age 39 remains provisional.
 
 ### 07B — Indravai: Emperor Auguste Rao
 
-**Historical context (confirmed):** Indravai interweaves ancient Samoan-inspired settlement with Nerian/Suravenan and Kesarine colonial settlement (750–1150), followed by independent state formation from c. 1220.
+**Historical context (confirmed):** Indravai interweaves ancient Samoan-inspired settlement with Kesarine imperial colonial settlement (960–1150), followed by independent state formation from c. 1220.
 
 **Opening age:** 49 (proposed). **Provenance:** Adapted from the old gentle aesthete; independent national stature retained.
 
@@ -268,6 +274,8 @@ He delegates intelligently, tolerates disagreement and can hold to a decision wi
 **A scene that reveals the character:** He notices that a young performer has stopped receiving invitations and asks a question that an influential patron would rather he had not asked.
 
 ### 07C — Walim: Queen Samira Lacoste
+
+**Historical context (confirmed):** Walim descends from the indigenous Darumara–Qashir union of 1544, not Iramu as a royal founder. Cooperation with northern powers preserves autonomy but complicates relationships with Koralen.
 
 **Opening age:** 46 (proposed). **Provenance:** New ruler using the legacy dynasty-name and equestrian interest; old duelist-emperor biography discarded.
 

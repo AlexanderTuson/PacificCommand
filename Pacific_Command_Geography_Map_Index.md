@@ -60,6 +60,22 @@ The revised digital map `Pacific Command - 1942 - Rukhane History.atlas.json` (L
 
 The traditional Rukhane imperial extent (c. 520 BCE–500 CE) includes all Isandlmarke, Sivane, Farvik, Omarvik, northern Veyland through Raavik, Kalven and Nahravan. The extent is semi-legendary, not a precisely mapped frontier. The Avarni ethnic-cultural crescent runs from Kalven up through Veyland, Omarvik and Farvik; it is not a single political state. Veyland is the map name of realm 09B; Malvik is an older roster variant.
 
+## Southern continent — historical geography
+
+Updated digital atlas: `Pacific Command - 1942 - Southern History.atlas.json` (Library ID `libfile_db28ac5b63548191bf8491f1f14c0aa2`), based on the preceding Rukhane History export, changes historical province notes only. All 270 territorial pieces and 218 province IDs, modern names, ownership and geography are preserved.
+
+| Present province / city | Historical association |
+|---|---|
+| Sarukai (07A-03) | Likely early Kesarine-descendant colonial landing and river settlement; **not** the independent southern holdout. |
+| Belavanne (07A-06) | Indigenous frontier kingdom; War of Seven Standards (1684–1696), Belavannian Succession and Conquest (1822–1837), rebellion in 1864. |
+| Darumara (07C-06) | Leading indigenous Walimi founding kingdom, inland exchange hub; united with Qashir in 1544. |
+| Iramu (07C-01) | Historic coastal province; not the founding crown of the Walimi union. |
+| Qashir (07C-05) | Dryland founding kingdom of Walim, united with Darumara in 1544. |
+| Torghan, Devakora, Te Awanek, Zoryava, Raukai | Five former Seven Standards crowns that consolidate into modern Koralen, 1818–1867. |
+| Kezh-Orda (07A-02) | Indigenous cavalry/plains kingdom conquered by Navarisse in 1781. |
+| Eshavara (07B-02) | Indigenous coastal kingdom incorporated through 1604 dynastic union with Indravai. |
+| Azel Tazra, Tazranuq (05B-01) | Tamaruq's ancient inland commercial and scholarly center, c. 900–1500. |
+
 ## All 39 geographic anchors
 
 | Realm | Confidence | Current identification on the original map |

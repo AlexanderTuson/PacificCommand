@@ -15,6 +15,9 @@ User-approved 19 December 2026. Use the map spellings and existing national adje
 | Lian | 1442–1657 | Zhaoreni successor kingdom; split in 1602, southern remnant unites with Ner in 1657 |
 | Lian Marches | 1602 onward | Northern Lian; current Zhaoren province |
 | Lian's Gate | 1602 onward | Southern Lian, natural gorge of the Zhen River and current Ner province |
+| Belavanne | until 1837 | Independent southern frontier kingdom annexed by Navarisse; replaces the former historical Sarukai holdout |
+| Darumara | c. 1090–1544 | Founding Walimi kingdom, united with Qashir in 1544; Iramu remains a province |
+| Southern Frontier Wars | c. 1450–1929 | Series of conflicts between colonial-descendant and indigenous southern crowns; indigenous alternative: Wars of the Lost Crowns |
 
 The approved name **Kesarine Empire** supersedes Navaratine Empire and the earlier rejected label “Crown of the Two Classical Courts.” Other names floated in brainstorming are not separate empires. “Nerian” can denote the wider historical civilization; **Neri** remains the established national adjective.
 
@@ -41,5 +44,7 @@ The approved name **Kesarine Empire** supersedes Navaratine Empire and the earli
 | Kalven | Calvin, Caledon |
 | Tyrun | Tirun (old map spelling) |
 | Qingluo | Qinglo, Chinglo |
+| Belavanne | Belavan; Belavannian Succession and Conquest (formerly Sarukaian historical conflict) |
+| Darumara | replaces Iramu only as founding Walimi kingdom, not as province name |
 
 Use current files as spelling authority unless the user explicitly renames an entity.
