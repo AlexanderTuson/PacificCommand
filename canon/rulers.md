@@ -33,7 +33,7 @@ The existing Cultural Atlas governs national foundations. The roster's proposed 
 | 05B | Tamaruq | King Tu Anuk | Working design; 54 |
 | 05C | Koralen | King Tamati Gurung | Working design; 52 |
 | 06A | Varmeya | Queen Isabela Varman | Established, extended; 21 |
-| 06C | Nurakai | King Rodrigo Aisin | Working design; 47 |
+| 06C | Nurakai | King Mappalarang Aisingkara | User-confirmed name and characterization; age to reconfirm |
 | 07A | Navarisse | Empress Natalia Naporov | Retained; see profile |
 | 07B | Indravai | Emperor Auguste Rao | Working design; 49 |
 | 07C | Walim | Queen Samira Lacoste | Working design; 46 |
@@ -226,17 +226,17 @@ Her kindness encourages honesty in some advisers and protective concealment in o
 
 **A scene that reveals the character:** She asks an engineer to explain a water allocation, understands the answer, and then discovers that implementing it requires overruling someone she genuinely admires.
 
-### 06C — Nurakai: King Rodrigo Aisin
+### 06C — Nurakai: King Mappalarang Aisingkara
 
-**Opening age:** 47 (proposed). **Provenance:** Adapted from the old banner king; national superiority claims and colonial origins discarded.
+**Opening age:** Previously proposed as 47; exact age not yet reconfirmed for this revised character. **Official portrait:** [PC_MappalarangAisingkara.png](../Portraits/PC_MappalarangAisingkara.png).
 
-Rodrigo is austere, formal and intensely purposeful. He maintains demanding personal habits and expects ministers and nobles to justify their privileges through service. He wants his already substantial kingdom to become a power that nobody can threaten or casually exclude.
+Mappalarang is passionate, expressive and theatrical, not the austere disciplinarian of the superseded Rodrigo Aisin draft. He embodies a popular Boné-inspired cultural renaissance centered on the maritime inheritance of Lethain, alongside renewed pride in the Manchu- and Sinic-inspired imperial inheritance of Khoradai. His court combines these traditions rather than treating one as foreign to Nurakai. His approved portrait places him in an imperial opera house amid theatrical lighting and a standing ovation.
 
-He can mobilize effort and hold corrupt grandees accountable. He also distrusts dissent and interprets public hesitation as a failure of duty. His personal probity coexists with punishments that can be disproportionate, and with officials who conceal bad news to avoid appearing disloyal.
+Nurakai is experiencing mass industrialization, fervent nationalism, expansionist sentiment and nostalgia for Khoradai's old reach. Mappalarang is the charismatic embodiment of this movement, not its sole architect. Its momentum comes from wider society and institutions; his enthusiasm can amplify aspirations that he cannot necessarily control. The old Khoradai order fragmented in 1420–1480, and the 1549 union with the Lethaini coastal crown established the modern inland–maritime foundation. The recent Peninsular War (1934–1937) belongs to the geopolitical context of this resurgence.
 
-**Political pressure and relationships:** He respects Timur of Samarvan's abilities but dislikes his attractive language about regional partnership. Both want influence over the same wider networks, and neither wishes to be the junior partner.
+**Political pressure and relationships:** Lethaini maritime elites and inland military aristocrats can both champion the renaissance while disagreeing over its priorities, provincial charters and foreign policy. The former Khoradai sphere encompassed the ancestral political world of Taluyr, Dunseol and northern Oravento as well as Nurakai; modern nationalism may regard these legacies as significant without making territorial claims or future wars automatic. Nurakai supported Oravento in a limited late intervention in the War of the Two Straits, not as a founding belligerent. Its overseas holdings and commercial networks are central to its modern power.
 
-**A scene that reveals the character:** He dismisses an influential relative for misconduct and then punishes the newspaper that exposed the affair for undermining confidence in the crown.
+The exact genealogy, family members, marriage and policy decisions at the opening of 1942 are separate from this recovered characterization.
 
 ### 07A — Navarisse: Empress Natalia Naporov
 
@@ -523,7 +523,7 @@ Her brother is widely regarded as a promising future ruler. A proposed personal 
 
 These people do not all share the same story of concealed genius, sudden accession, threatened legitimacy or personal reform. They include gifted negotiators, scrupulous institutionalists, public performers, paternalists, an aesthete comfortable with delegation, severe authoritarians and well-intentioned rulers whose habits become dangerous under pressure. Some can be admirable and good at governing at the same time. Others can be personally appealing while causing real harm.
 
-Different characters respond differently to the same pressure. Hassan seeks public language that creates momentum; Jan and Zainal seek a settlement that survives scrutiny. Rodrigo and Iskandar demand discipline through different political and military traditions; Hamzah worries whether careful stewardship has replaced his youthful purpose. Nuku searches for an exit through negotiation; Tamati accepts hardship to avoid dependence. Nahla stages a cultural celebration; Mele asks whose authority it will displace. None of these responses automatically wins.
+Different characters respond differently to the same pressure. Hassan seeks public language that creates momentum; Jan and Zainal seek a settlement that survives scrutiny. Mappalarang embodies Nurakai's nationalist renaissance while Iskandar draws on a different martial tradition; Hamzah worries whether careful stewardship has replaced his youthful purpose. Nuku searches for an exit through negotiation; Tamati accepts hardship to avoid dependence. Nahla stages a cultural celebration; Mele asks whose authority it will displace. None of these responses automatically wins.
 
 The inherited state remains more than its current sovereign. Ministers, officers, workers, farmers, merchants, local authorities and royal families have independent motives. A ruler's personality creates opportunities and obstacles rather than determining the outcome of every national story. Any realm's path to wider power depends on institutions, resources, choices and international circumstances as well as its monarch.
 
