@@ -10,10 +10,34 @@ The modern setting is approximately 1940. For conversion of relative dates and r
 - W/U — Cossack-associated communities inhabit the southern plains of what becomes Navarisse before later northern migration; relationship to Koralen's steppe communities remains open.
 - C/U — Merekhet develops an exceptionally ancient river civilization, centralized institutions, agricultural wealth and imperial traditions. Doramet and other upland realms occupy neighboring watershed regions.
 - C/U — Varmeya develops a wealthy ancient hydraulic and agricultural civilization, monumental architecture and regional prestige. Specific founding monarchs and dates are unknown.
-- W/U — Ancestors of Navarisse's Bengali-associated population migrate south from older northern civilizations. Suravena and Ner are possible ancestral connections, not confirmed exact source states.
-- W/U — Indian-associated migrants reach Indravai and intermingle with earlier Polynesian-associated settlers; a distinct society develops.
+- C — The later colonial development of Navarisse and Indravai is dated below; indigenous societies predate the northern colonists.
 
 ## II. Imperial and dynastic eras — dates mostly unknown
+
+### Approved northwestern and southwestern chronology (19 December 2026)
+
+- C — Before 550 CE: independent Nerian city-states (Kallipura, Ponya, Keraklyon, Buthesatha, Daryakon, Sangavel) and Suravenan kingdoms.
+- C — 550–780 CE: Meziran Empire (Dar Mezir) conquers Ner and Suravena; unsuccessful Isandlan campaign c. 590; fragmentation restores the western kingdoms' independence.
+- C — 750–960: Nerian and Suravenan kingdoms launch overseas colonial settlements in the future Navarisse and Indravai.
+- C — 780–900: Navarati unifies southern kingdoms; the Navaratine Empire emerges. Zhaoren's First Unification begins in 780.
+- C — 850–1010: Erzamaran Empire (Erzamara), a second Mazherani dynasty; unable to reconquer all Ner and Suravena.
+- C — 900–960: Navaratine imperial consolidation and intervention in Nerian rivalries; 960–1100 conquest of all Ner. 960–1150: imperial-sponsored overseas colonies.
+- C — 1050–1862: Nahravani Empire (Nahravan); distinct from earlier Mazherani dynasties.
+- C — c. 1100–1180: brief Navaratine authority over Sinhala-inspired Naviraya; independent again after 1180.
+- C — 1100–1220: Navaratine golden age; 1220–1440 imperial contraction and colonial autonomy; Suravena survives in 1440, while Ner fragments into sovereign city-states.
+- C — 1274: Nahravani conquest of Kalven; 1518: annexation of Darsala; c. 1530: conquest of Naviraya, thereafter a peripheral possession.
+- C — 1425–1672: Zhaoreni Warring States, including Beiyang, Shanlu and Lian (1442–1657).
+- C — c. 1550: Kallipura and Sangavel form early Kingdom of Ner; other Nerian states remain sovereign.
+- C — 1587–1602: War of the Three Granaries; early Ner and Keraklyon aid Lian, Ponya neutral. Peace of 1602 grants northern Lian to Shanlu (Lian Marches); southern Lian (Lian's Gate) remains independent under Nerian protection.
+- C — 1657: southern Lian unites with Ner; 1672: Beiyang reunifies Zhaoren but inherits only northern Lian. The mixed heritage of Lian's Gate persists.
+- C — 1450–1630: independent Navarisse and Indravai expand into southern indigenous states; Eshavaran Succession 1586–1604, War of Seven Standards 1684–1696, Kezh-Ordan War 1768–1781, Sarukaian Conquest 1822–1837.
+- C — 1856–1862: Mazherani Civil War; Nahravani dynasty flees to Naviraya in 1862, establishing a sovereign exile-led kingdom. Modern Mazheran's Moroccan-associated dynasty takes power; 1865 marriage into island aristocracy.
+- C — 1860s: final Nerian national unification, including the old independent city-states.
+- C — 1915: Ner–Zhaoren frontier crisis; 1917–1929: Koralen War continues the long history of conflict between independent colonial-descendant crowns and indigenous southern kingdoms.
+
+See [the integrated chronicle](../WORLD_HISTORY_TIMELINE.md) for the detailed sequence and historical context.
+
+### Other imperial histories
 - C/U — Merekhet's former empire controls the Seyakaran archipelago and adjacent northern peninsula. Possible reach toward Vardburg remains provisional.
 - C/D c.1240 — Japanese-associated Kurozade founders arrive across the sea and establish the Seyakaran dynasty, approximately seven centuries before the modern opening. Exact origin, founder and conquest dates are not fixed in the repository.
 - C/U — Repeated wars between Merekhet and Seyakara reshape the region. Merekhet loses the archipelago and northern peninsula tip; Seyakara holds the latter by the opening.
