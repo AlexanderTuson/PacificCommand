@@ -52,7 +52,7 @@ The map also contains empty legacy province records (including Chavaran's Paleva
 | **08A** | matched | Central-eastern LOWER continent: coastal territory 'Srivijaya / Micronesian' east of 'Malagasy / Khmer', west of 'Cham / Melanesian', north of 'Ternate / Thai'. |
 | **08B** | matched | Central-eastern LOWER continent, northwest: compact 'Ainu / Tonga' territory, west/northwest of 'Malagasy / Khmer'. |
 | **08C** | matched | Central-eastern LOWER continent, far EAST coast/tip: 'Cham / Melanesian' territory east of 'Srivijaya / Micronesian', directly across water from the south-projecting Viet/Mexican peninsula of the upper-right continent. |
-| **09A** | matched | Northwestern continent: **Swiss–Zulu–Acehnese**, the LANDLOCKED interior territory; user confirmed by 'Swiss'. |
+| **09A** | matched | **Isandlmarke** (Isandlan): Northwestern continent, Swiss–Zulu–Acehnese, the only LANDLOCKED sovereign. Qingluo (historic Sivane) borders its Mahlberg and Ntavarek provinces but remains Zhaoreni territory. |
 | **09B** | matched | Northwestern continent: **Norwegian–Maldivian–Acehnese**, territory BELOW the Oman–Danish kingdom (09C); user confirmed by 'Norway'. |
 | **09C** | matched | Northwestern continent: **Omani–Danish–Acehnese**, the TOP-RIGHT territory; user confirmed by 'Oman'. Norwegian–Maldivian (09B) lies immediately below. |
 | **10A** | matched | Upper-right continent at its FAR NORTHERN crest: slender/vertical 'Uyghur / Irish' territory, north/east of 'Timurid / Armenian' and west of 'Manchu / Bone'. |
@@ -83,7 +83,7 @@ The map also contains empty legacy province records (including Chavaran's Paleva
 | Below Oman | Norway | **09B** | Acehnese–Norwegian–Maldivian |
 | Island off the coast | Sinhala | **01B** | Malay–Persian–Sinhala |
 | Large central country | Finland | **01C** | Malay–Finnish–Moroccan |
-| Landlocked kingdom | Swiss | **09A** | Acehnese–Swiss–Zulu |
+| Isandlmarke (landlocked kingdom) | Swiss | **09A** | Acehnese–Swiss–Zulu |
 | Top center | Iceland | **04A** | Bruneian–Mandinka–Icelandic |
 
 **Interpretation:** These are now **confirmed relative positions and sovereign assignments**, not guessed placements based on the discarded AI reconstruction. Continue to use the original hand-drawn coastlines and internal borders. The labels do not themselves finalize capital sites, names, alliances or demographic distribution.

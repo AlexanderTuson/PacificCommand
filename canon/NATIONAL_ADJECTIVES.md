@@ -28,7 +28,7 @@ All 39 country names and national adjectives are established. Names identify sta
 | 08A | Talumara | Talumaran | Srivijaya–Micronesian–Dutch |
 | 08B | Aruhanga | Aruhangan | Ainu–Tongan |
 | 08C | Chavaran | Chavari | Cham–Melanesian |
-| 09A | Ndalek | Ndaleki | Zulu–Swiss–Acehnese |
+| 09A | Isandlmarke | Isandlan | Zulu–Swiss–Acehnese |
 | 09B | Malvik | Malvikan | Norwegian–Maldivian |
 | 09C | Omarvik | Omarvikan | Omani–Danish–Acehnese |
 | 10A | Taluyr | Taluyri | Uyghur–Irish–Balinese |

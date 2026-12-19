@@ -382,6 +382,8 @@ There is an important difference between **declining relative power** and **outr
 
 ### 04B — Greater Marudu B: The Gold-Stool Court
 
+**Modern territorial history — Qingluo:** Originally the African-inspired port of Sivane, allied with and incorporated into ancestral Isandlmarke. The Great Imperial Age of Zhaoren conquered it during the 1200s (not the First Unification); it subsequently changed hands and was retaken at the 1811 reunification. Qingluo is a distinctly Zhaoreni name and the city is predominantly Zhaoreni in 1942, although Isandlan historical usage preserves Sivane. Current ownership is unchanged.
+
 **Canonical map anchor — matched:** Northwestern continent: **Chinese–Ashanti–Bruneian**, the NORTHEASTERNMOST territory; user confirmed by 'China'. The Greek realm (04C) lies immediately south. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Status:** In development — cultural hierarchy and political foundation confirmed; percentages unassigned.
@@ -1133,7 +1135,9 @@ Proper realm name; title and ruling house; balance between coastal and inland el
 
 ## 09. The Kelantan Sultanate
 
-### 09A — The Chiefs' Sultanate
+### 09A — Isandlmarke (formerly The Chiefs' Sultanate)
+
+**Current canon:** Isandlmarke, national adjective **Isandlan**, is the only landlocked sovereign. Its Zulu-inspired highland identity, Swiss-inspired aristocracy and Acehnese-inspired sultanate institutions remain unchanged. Its historic gateway to the sea was the African coastal kingdom and port of **Sivane**, incorporated into the ancestral Isandlan realm before the Zhaoreni conquest of the 1200s. Qingluo is the distinct Zhaoreni name; the city repeatedly changed hands during Zhaoren's later dynastic fragmentation and reunification, finally returning to Zhaoreni sovereignty in 1811. The present city is predominantly Zhaoreni, while Isandlan sources preserve the name Sivane. No 1942 ownership changes are made. See [the world history timeline](WORLD_HISTORY_TIMELINE.md).
 
 **Canonical map anchor — matched:** Northwestern continent: **Swiss–Zulu–Acehnese**, the LANDLOCKED interior territory; user confirmed by 'Swiss'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
