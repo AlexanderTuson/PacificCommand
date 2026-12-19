@@ -1372,72 +1372,27 @@ Final kingdom name, royal house and person; exact Vietnamese/Maya/Balinese cultu
 
 **User's description:** Not yet provided.
 
-### 11C — Suralem (formerly The Ridge-Drum Highlands)
+### 11C — Maravia (historical working name Suralem)
 
-**Official approved portrait — King Seru Inti:** [PC_SeruInti.png](Portraits/PC_SeruInti.png). The approved portrait reimagines Seru as a Balkan-inspired mountain monarch with dark graying hair, a narrow gold circlet, charcoal tunic and restrained burgundy cloak. He slumps in an ordinary council chair at the head of a working table, absently holding a grape while an elderly attendant offers a tray of grapes and ministers study papers. The rough dark fortress masonry, single carved double-headed eagle and mountain capital beyond the arches frame the 1942 scene in visible oil brushwork. This establishes the new Balkan-inspired visual direction; the wider cultural-history rewrite and any renaming remain separate from portrait approval.
+**Current canon:** [Maravia consolidated dossier](canon/MARAVIA.md); [great houses](canon/GREAT_HOUSES.md); [ruler biography](canon/rulers.md).
 
-**Canonical map anchor — matched:** Far southeastern island cluster, central/southeastern strip between Savarene (11A) and Daranow (11B). Existing borders remain unchanged; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Official approved portrait — King Seru Inti:** [PC_SeruInti.png](Portraits/PC_SeruInti.png). A Balkan-inspired mountain monarch in a small gold circlet, charcoal tunic and restrained burgundy cloak, slumped at an ordinary council table holding a grape, with an elderly attendant offering grapes. Dark fortress masonry and the mountain capital frame the oil-painted scene. This is the established visual direction, not finalized national heraldry.
 
-**Reference inspirations:** Andean (especially Inca); Yemeni; Fijian. The African-rooted and southern Arabian-inspired indigenous population is distinct from the later Melanesian diaspora. These are fictional peoples and cultural inspirations, not literal Earth populations.
+**Canonical map anchor — matched:** Far southeastern archipelago, central/southeastern strip between Savarene and Daranow. Original hand-drawn cultural shorthand is archived in the map index; 11C remains the same territory.
 
-**Culture and government:** A hereditary highland monarchy with Andean-inspired sacred royal authority, ancestral veneration, communal land and water traditions, monumental stonework, terraces and administrative recordkeeping; Yemeni-inspired fortified mountain settlements and regional traditions. The Fijian-inspired Vanuan minority retains a distinct language, kinship and chiefly traditions. Exact demographic proportions, religious institutions and language names remain open.
+**Reference inspirations:** Mountain Balkan majority; distinct Melanesian/Fijian-inspired Vanuan minority. The majority's older Andean and Yemeni characterization is superseded; the related European-inspired regional redesign does not imply literal migration from Earth. Exact religious institutions, language, population proportions and ancient dynasties remain open.
 
-**Geography and economy:** Mountainous, difficult to conquer, and comparatively weak beside Aravela, Savarene and Daranow. Suralem has no major navy. Its independence rests partly on terrain and balancing stronger neighbors. Its reluctant participation in the War of the Eastern Crowns (1927–1932) followed pressure from Savarene and Daranow; it committed relatively little military strength.
+**Culture and government:** Hereditary highland monarchy with ancient provincial estates, local councils, stone fortifications and dynastic court traditions. Vanuan kinship, language and chiefly institutions remain distinct, with different levels of integration into Maravian society.
 
-**Ruler:** King Seru Inti, an intellectually capable, proud, paranoid tyrant inspired by Denethor. His uncle founded the intelligence service during his father's reign; Seru expanded it until it became partly autonomous. His foreign-born wife and estranged adult daughter complicate his personal and political fears. See [ruler biography](canon/rulers.md). His resentment of the 1704 intervention, fear of foreign domination and desire for certainty drive his intrigue. The intelligence establishment has independent interests and foreign relationships; responsibility for particular actions is not always clear even to Seru.
+**Geography and economy:** Mountainous, difficult to conquer and weaker than its major neighbors. The 1942 establishment is 7 million inhabitants, 60,000 standing army personnel, four opening map divisions and a small fleet of one light cruiser and five destroyers; no major naval force. Mountain geography, diplomatic balancing and domestic cohesion remain vital to its sovereignty.
 
-#### Southeastern demographic history and migrations
+**History:** Maravia remains independent through foreign intervention in the 1696–1704 succession crisis; provincial councils gain taxation and infrastructure rights. An earlier 1392–1401 succession dispute remains a separate working proposal. Industrialization and centralization in the nineteenth century create competing interests in provincial privileges, industry and political reform. During the War of the Eastern Crowns (1927–1932), Maravia reluctantly joins Savarene, Daranow and Tharawa against Aravela, committing relatively little military strength. It retains sovereignty without territorial change in the settlement.
 
-The following regional framework is approved in concept; dates are working chronology pending reconciliation with the global timeline. Migrations refer to ancestral populations from regions now occupied by named kingdoms, not necessarily those modern states. Settlement, intermarriage and cultural integration occurred over long periods rather than implying wholesale population replacement.
+**Vanuan heritage:** A distinct ancestral maritime diaspora from the region of present-day Chavaran (working date c. 1800–800 BCE) establishes Vanuan communities across the southeastern archipelago. The largest concentration is in Maravia, with significant communities in Savarene and Daranow and smaller communities in Aravela and Tharawa. Their old chiefly institutions, gradual incorporation into neighboring crowns and cultural revival around 1876 remain working historical foundations. Chavaran has an ancestral connection, not an established modern claim or confirmed sponsorship. Other southeastern migration histories require their own reconciliation; no new demographic claims are made for neighboring states here.
 
-| Period | Development |
-|---|---|
-| Before 2500 BCE | Indigenous African-rooted and southern Arabian-inspired populations establish the demographic foundation of the southeast, including ancestors of Suralemi, Savareni and Daranow peoples. |
-| 1800–800 BCE | Melanesian maritime migration from the region of present-day Chavaran establishes Fijian-inspired communities throughout the southeast. This is another branch of the wider Pacific peoples diaspora. |
-| 400–1100 CE | Later eastern maritime migrations contribute the ancestral Burmese–Tausug-inspired Aravelan and Taiwanese-inspired Tharawan populations, languages and institutions. |
-| 1400–1700 CE | Varmeyan colonial expansion and dynastic consolidation add European-inspired aristocratic, administrative and maritime institutions, especially in Aravela. Existing specific Varmeya–Aravela history takes precedence over this broad date range. |
+**Ruler:** Seru Inti, an intellectually capable, proud, increasingly suspicious tyrant with a foreign-born wife and estranged adult daughter. His name and hereditary dynasty designation may be revisited; he remains the same established character. His uncle, a member of the reigning dynasty, founded the royal intelligence service during his father's reign. Seru expanded the agency, which remains dynastically led but has developed professional and institutional autonomy. Its formal title, leadership and specific activities are open.
 
-The Vanuans descend from the ancient Chavaran-region diaspora but have developed their own identity over millennia. Their largest concentration is in Suralem's highlands; significant historic communities also exist in Savarene and Daranow, with smaller, often assimilated or coastal communities in Aravela and Tharawa. Their homeland predates modern borders. Shared ancestry gives Chavaran a potential cultural and diplomatic interest in the Vanuan question; actual intervention is not established. The later eastern migrations are distinct from the Melanesian diaspora. Aravela's Eastern royal identity and subsequent Varmeyan institutional influence coexist. This regional framework supplements the existing national histories without changing mapped territory.
-
-#### The southeastern insurgencies
-
-Suralem is the principal hotbed of three distinct, overlapping regional movements, not the exclusive territory of any of them. Their grievances predate Seru; his repression, weak state capacity in remote districts, and increasingly autonomous intelligence establishment aggravate the conflict. Names and dated milestones below are working historical canon for further development; precise locations, leaders, casualties, foreign sponsors and outcomes remain open.
-
-**Ayllu Confederation:** Traditionalist highland movement rooted in communal institutions, provincial rights and ancestral obligations. It recognizes the historical legitimacy of monarchy but opposes Seru's centralization and seeks regional autonomy. Related communities and sympathizers exist beyond Suralem.
-
-| Date | Event |
-|---|---|
-| 1696–1704 | Succession crisis and foreign intervention; district councils gain stronger taxation and infrastructure rights. |
-| 1840s–1880s | Industrialization and royal centralization erode traditional privileges. |
-| 1908 | Highland councils establish the Ayllu Confederation. |
-| 1928 | Wartime requisitions provoke an armed uprising. |
-| 1940 | Confederation remains active in the southeastern highlands. |
-
-**Red Dawn:** Cross-border socialist and anti-monarchist movement, ideological rather than ethnic. It seeks abolition of hereditary monarchy and has support in Suralem, Savarene and Daranow, with sympathizers elsewhere.
-
-| Date | Event |
-|---|---|
-| 1890s | Socialist literature circulates among industrial workers. |
-| 1912 | Red Dawn founded as an international workers' movement. |
-| 1927–1932 | Wartime deprivation and economic disruption radicalize sections of the movement. |
-| 1934 | Political schism produces an armed revolutionary wing. |
-| 1940 | Regional movement persists, with Suralem a major center of conflict. |
-
-**Vanuan National Front:** Ethnonationalist movement of the Fijian-inspired diaspora. Its members disagree over autonomy, independence and reunification. The Vanuan population is not synonymous with the Front; some chiefly families and ordinary citizens remain loyal to their respective crowns.
-
-| Date | Event |
-|---|---|
-| Before 1500 | Vanuan communities governed by hereditary chiefs. |
-| 1500–1700 | Neighboring crowns gradually incorporate Vanuan territories. |
-| 1704 | Succession settlement leaves their homeland politically divided; exact territorial history remains open and does not alter the existing map. |
-| 1876 | Vanuan cultural revival. |
-| 1919 | Vanuan National Front founded. |
-| 1933 | Postwar demands for self-determination intensify. |
-| 1940 | Movement divided over autonomy, independence and reunification. |
-
-**Regional political dynamics:** The Ayllu Confederation may oppose separatism; Red Dawn rejects hereditary rule; the Vanuan Front prioritizes its people's political future. Savarene, Daranow and Aravela have competing interests in Suralem's stability, while Chavaran has an ancestral connection to the Vanuans and Varmeya's alignment with Aravela gives Seru reason to follow central-continent affairs. Suspected foreign sponsorship, intelligence-service rivalries and inconsistent government policies create uncertainty. No specific foreign regime's sponsorship is confirmed. The intelligence service is not itself one of the three insurgencies.
-
-**Explicit exclusions / do-not-infer:** No new borders, annexations, confirmed foreign sponsorship, fixed population percentages or specific family origins are established here. The regional migration and insurgency dates should be reconciled with the master timeline before treating every date as final.
+**Political houses:** House Radanović (landed and industrial nobility with traditionalist, reformist and radical currents), House Vunarewa (Vanuan chiefly dynasty, with varied political views and cross-border cultural connections), and House Vesković (old mountain nobility, military tradition and loyalty to the institution of monarchy). The intelligence agency is a royal institution, not another house. These families replace the older standalone insurgency framework; no independent insurgent organization, foreign sponsorship or fixed armed conflict is established. Provincial councils, labor interests, military officials and the civil administration also remain consequential institutions. The detailed dossier records retained history and superseded concepts.
 
 
 ## 12. Apayao

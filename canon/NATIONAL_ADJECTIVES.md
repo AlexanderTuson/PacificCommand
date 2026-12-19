@@ -1,6 +1,6 @@
 # National Adjectives
 
-All 39 country names and national adjectives are established. Names identify states; adjectives do not define ethnicities or languages. Nurakai and Rakhthai are invariant. Ner is pronounced “nair,” one syllable. Vardburg uses **Vardish**. Aravela is Burmese–British; Tharawa is Taiwanese–Caribbean. Nouns for inhabitants remain unassigned. Veyland is the current map name for 09B; the older roster name Malvik is superseded in current references, but its newly preferred national adjective remains open.
+All 38 country names and national adjectives are established. Names identify states; adjectives do not define ethnicities or languages. Nurakai and Rakhthai are invariant. Ner is pronounced “nair,” one syllable. Vardburg uses **Vardish**. Aravela is Burmese–British; Tharawa is Taiwanese–Caribbean. Nouns for inhabitants remain unassigned. Veyland is the current map name for 09B; the older roster name Malvik is superseded in current references, but its newly preferred national adjective remains open.
 
 | ID | Country | Adjective | Cultural identifier |
 |---|---|---|---|
@@ -35,7 +35,7 @@ All 39 country names and national adjectives are established. Names identify sta
 | 10C | Yaxara | Yaxaran | Viet–Mayan–Balinese |
 | 11A | Savarene | Savareni | Spanish–Swahili |
 | 11B | Daromir | Daromiri | Somali–Polish |
-| 11C | Suralem | Suralemi | Andean–Yemeni African-rooted |
+| 11C | Maravia | Maravian | Mountain Balkan; Melanesian/Fijian-inspired Vanuan minority |
 | 12A | Aravela | Aravelan | Burmese–British–Tausug |
 | 12B | Rakhthai | Rakhthai | Ternate–Thai |
 | 12C | Tharawa | Tharawan | Taiwanese–Caribbean |

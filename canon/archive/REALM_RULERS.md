@@ -1,6 +1,6 @@
 # Pacific Command — Rulers of the 38 Realms
 
-This is the current ruler-development roster. It preserves the seven portrait characters, develops the other thirty-two entries (including an extension of established Queen Isabela), and supersedes obsolete elected or colonial career origins where explicitly adapted below. Every realm remains a sovereign hereditary monarchy. Zhaoren is ruled on behalf of its infant hereditary sultan by his mother as regent.
+**Archived roster:** This is a preserved earlier ruler-development roster; for current canon see [rulers.md](../rulers.md). Realm 11C is now Maravia; see [MARAVIA.md](../MARAVIA.md). It preserves the seven portrait characters, develops the other thirty-two entries (including an extension of established Queen Isabela), and supersedes obsolete elected or colonial career origins where explicitly adapted below. Every realm remains a sovereign hereditary monarchy. Zhaoren is ruled on behalf of its infant hereditary sultan by his mother as regent.
 
 ## Status and use
 

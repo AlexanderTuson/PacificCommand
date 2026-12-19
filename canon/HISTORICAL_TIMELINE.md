@@ -112,7 +112,7 @@ Except where expressly stated, years below are arithmetic estimates from opening
 | 1894 | Walim | Samira Lacoste | D/W |
 | 1895 | Isandlmarke | Iskandar Dlamini | D/W |
 | 1896 | Aravela | Edward Thiridhamma | D/W |
-| 1897 | Suralem | Seru Inti | D/W |
+| 1897 | Maravia | Seru Inti | D/W |
 | 1898 | Ner | Hassan Kyriakos | D/W |
 | 1899 | Merekhet | Arya Daniel Hassan-Sukarta | D/W |
 | 1900 | Oravento | Sonny Batbold-Alcantara | D/W |
@@ -168,13 +168,25 @@ Events are undated unless noted. Present ambitions are not completed historical 
 | Yaxara | C: Itzam raised within sacred kingship; court manipulation and inability to understand strait conflict established in broad outline | Divine pretensions and isolation collide with strategic geography |
 | Savarene | U: Marisol's formative milestones undated | Naval rivalry and coalition legacy |
 | Daranow | C: Jan serves in Eastern Crowns war; recommends fleet withdrawal | Disputed loyalty and veterans' claims |
-| Suralem | U: Seru's formative milestones undated | Water rights and industrial fairness |
+| Maravia | C/W: royal uncle founds intelligence service during father's reign; Seru expands it; precise dates open | Dynastically led intelligence, institutional autonomy, constitutional tensions and royal insecurity |
 | Aravela | C: Edward is married; wife's name and marriage date unknown | Naval rivalry with Savarene |
 | Rakhthai | U: Nuku's formative milestones undated | Diplomacy and defensive independence |
 | Tharawa | U: Jian's personal wartime role not established | Grievances over Eastern Crowns coalition and Aravelan privilege |
 | Vairao | U: Mareva's formative milestones undated | Personal diplomacy and costly generosity |
 | Walaroa | W: Daeng's royal education and maritime expertise | Operational safety versus local autonomy |
 | Nalaru | c. 1925: younger brother born; by 1940 Nahla is regent | Unfinished union, cultural patronage and approaching royal majority |
+
+### Maravian continuity (11C)
+
+- W — c. 1800–800 BCE: Vanuan ancestral diaspora; distinct chiefly communities survive into later regional states.
+- W — 1392–1401: earlier dynastic dispute, separate and provisional.
+- C/W — 1696–1704: foreign intervention in a Maravian succession crisis; kingdom retains independence and district councils gain stronger rights.
+- W — 1840s–1880s: industrialization and centralization strain provincial privileges; c. 1876 Vanuan cultural revival.
+- C/W — During Seru's father's reign, a member of the reigning dynasty founds the royal intelligence service. Seru later expands it.
+- C/W — 1927–1932: Maravia reluctantly participates in the War of the Eastern Crowns, with limited military commitment; retains sovereignty.
+- C — Opening political framework: Radanović, Vunarewa and Vesković houses; dynasty-led intelligence agency; superseded standalone insurgencies are not historical events in the revised canon.
+
+See [Maravia](MARAVIA.md) for the consolidated status and exclusions.
 
 ## VII. Legacy campaign chronology — separate continuity
 README.md dates the original game campaign from 1 March 1942. AFTER_ACTION.md, CAMPAIGN_REPORT.txt, WAR_IN_THE_INNER_PASSAGES.md and SPIRIT_OF_MOLOKAI_DOCUMENTARY.md document older game scenarios. The documentary places the Hawaiian–Samoan War in March 1942–February 1944, with Spirit of Molokai commissioned 18 May 1943 and the narrative ending in late February 1944 without a winner. These are not automatically events in the modern 38-realm canon. Do not map legacy factions to modern realms without explicit approval. PERSONAS.md contains older dated accessions and careers, many superseded by hereditary-monarchy redesign; none are silently imported here.
