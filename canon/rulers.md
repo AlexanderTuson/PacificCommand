@@ -41,7 +41,7 @@ The existing Cultural Atlas governs national foundations. The roster's proposed 
 | 08A | Talumara | Willem, hereditary monarch | Retained; see profile |
 | 08B | Aruhanga | Queen Mele Kamui | Working design; 63 |
 | 08C | Chavaran | King Pieter Kila | Working design; 25 |
-| 09A | Ndalek | Sultan Iskandar Dlamini | Working design; 45 |
+| 09A | Isandlmarke | Sultan Iskandar Dlamini | Working design; 45 |
 | 09B | Malvik | Sultanah Safiyya Didi | Working design; 29 |
 | 09C | Omarvik | Sultan Mansur Syah | Working design; 62 |
 | 10A | Taluyr | King Arslan Kairen | Working design; 47 |
@@ -291,15 +291,15 @@ The recent policy trend has lowered onerous tolls, welcomed wider commercial par
 
 **A scene that reveals the character:** He rejects a personal gift from a shipping magnate, then asks his cabinet why foreign vessels should enjoy such favorable passage while inland districts lack public investment.
 
-### 09A — Ndalek: Sultan Iskandar Dlamini
+### 09A — Isandlmarke: Sultan Iskandar Dlamini
 
 **Opening age:** 45 (proposed). **Provenance:** User-directed Shaka Zulu-inspired military sovereign educated at a Swiss-style aristocratic court. The previous predominantly gentle protector characterization is superseded.
 
-Iskandar is commanding, intensely disciplined and strategically ambitious, with polished manners acquired at a Swiss-inspired court. He can move from an exquisitely formal dinner to a searching examination of a military exercise without changing his composure. He wants to turn Ndalek's defensive strength into an instrument of national consolidation and wider diplomatic weight.
+Iskandar is commanding, intensely disciplined and strategically ambitious, with polished manners acquired at a Swiss-inspired court. He can move from an exquisitely formal dinner to a searching examination of a military exercise without changing his composure. He wants to turn Isandlmarke's defensive strength into an instrument of national consolidation and wider diplomatic weight.
 
 He insists on rigorous training, reliable logistics and commanders who earn authority through results. He can inspire formidable loyalty, but his pursuit of discipline can become coercive and severe. He expects institutions and local dignitaries to yield when he judges national strength to require it. The historical analogy supplies martial intensity and transformative ambition without copying campaigns, atrocities or assuming an invincible army.
 
-**Political pressure and relationships:** He remains a sultan within the regional Acehnese/Indonesian court tradition; Swiss education adds elite polish rather than changing the state's form. Ndalek is landlocked, so transit agreements and neighbors' reactions constrain every larger military ambition.
+**Political pressure and relationships:** He remains a sultan within the regional Acehnese/Indonesian court tradition; Swiss education adds elite polish rather than changing the state's form. Isandlmarke is landlocked, so transit agreements and neighbors' reactions constrain every larger military ambition. The historic port of Sivane, now the predominantly Zhaoreni city of Qingluo, is a lasting Isandlan national aspiration; Iskandar sees sovereign maritime access as strategically transformative. His precise policy and any future action remain open.
 
 **A scene that reveals the character:** He receives a foreign envoy with impeccable courtesy, then turns to an aristocratic commander and calmly explains why lineage will not excuse the regiment's poor performance.
 

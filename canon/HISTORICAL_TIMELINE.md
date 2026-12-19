@@ -31,6 +31,17 @@ The modern setting is approximately 1940. For conversion of relative dates and r
 - W/D c.1790–1900 — Royal Code and Ministerial Century: consolidation of royal administration and shared institutions.
 - W c.1940 — Modernizing peninsula; shared monarchy retains distinct forest and dryland communities. These era labels and relative dates originate in the atlas, not a recovered independent timeline.
 
+## IIIa. Sivane (Qingluo) and Isandlmarke — accepted historical outline
+
+- C/U — Sivane, an older African-inspired coastal kingdom with close ties to the Isandlan highlands, becomes part of ancestral Isandlmarke before 1200; exact annexation or dynastic mechanism is open.
+- C 780–1120 — Zhaoren's First Unification does not include Sivane.
+- C 1200s — Zhaoren conquers Sivane during its Great Imperial Age; it bears the distinct Zhaoreni name Qingluo after conquest. Isandlmarke loses sovereign access to the ocean.
+- C 1425–1672 — During Zhaoren's Warring States era, Isandlmarke recovers the port; it loses it again following Zhaoreni reunification in the late 1600s.
+- C 1756–1811 — Renewed Zhaoreni fragmentation permits another temporary Isandlan recovery; Zhaoren retakes the city upon reunification in 1811.
+- C 1942 — Qingluo is predominantly Zhaoreni and under Zhaoreni sovereignty. Isandlan usage preserves the older name Sivane; recovery of maritime access remains a historic aspiration. Exact war dates, battle names and earlier boundaries remain open.
+
+See [the integrated world chronicle](../WORLD_HISTORY_TIMELINE.md). Isandlmarke (09A) is the sole landlocked sovereign; **Isandlan** is its approved adjective.
+
 ## IV. Modern wars and transformations
 - C 1906–1913 — **War of the Two Straits / Seven Years' War.** Industrializing Chavaran attacks from its Yaxaran outposts at Tirasen and Vinh Saran, allied Oravento invades Bac Canh. Varmeya enters first to preserve open passage; Talumara joins about a month later, fighting the bloodiest front in eastern Velasora without capturing Talungri or the capital. Varmeya defeats the Chavari armies in Yaxara, captures Hon Xan and invades southern Oravento with limited Aravelan naval help. Nurakai enters late on a limited scale for Oravento and threatens larger intervention; a brief Tash Daire railway-access skirmish with Taluyr does not become a separate war. Savarene provides material/economic aid to Chavaran without belligerency; Rakhthai mediates. Peace: Yaxara regains mainland outposts; Talumara receives Vijaraya and Kautharan Archipelago; Varmeya retains Hon Xan and Vitoria (Sanavay enclave west of the Yara) and becomes Custodian of the Straits. Ilha Brava remains Nurakai. All crowns survive. See [the full accepted history](../WORLD_HISTORY_TIMELINE.md#war-of-the-two-straits-19061913--the-seven-years-war).
 - C/U before opening — War of the Eastern Crowns. Jan Warsame serves as a Darnic army officer and allied naval liaison, initially advocates coalition participation and later recommends returning Daranow's ships to defend its coast. Tharawa remembers facing Aravela without those ships; Savarene remembers Jan's original advocacy. Wartime promises to Darnic veterans remain contested. Dates and full belligerent list unknown.
@@ -64,7 +75,7 @@ Except where expressly stated, years below are arithmetic estimates from opening
 | 1893 | Nurakai | Rodrigo Aisin | D/W |
 | 1894 | Tharawa | Jian Pan | D/W |
 | 1894 | Walim | Samira Lacoste | D/W |
-| 1895 | Ndalek | Iskandar Dlamini | D/W |
+| 1895 | Isandlmarke | Iskandar Dlamini | D/W |
 | 1896 | Aravela | Edward Thiridhamma | D/W |
 | 1897 | Suralem | Seru Inti | D/W |
 | 1898 | Ner | Hassan Kyriakos | D/W |
@@ -115,7 +126,7 @@ Events are undated unless noted. Present ambitions are not completed historical 
 | Talumara | W: Willem's engineering orientation established in design | Crown-directed commercial and engineering development |
 | Aruhanga | U: Mele's formative milestones undated | Protecting ancestral maritime heritage amid development |
 | Chavaran | C: Pieter born 1915 after strait war; graduates naval academy; upland upbringing | Seeks renewed maritime leverage |
-| Ndalek | C/W: Iskandar educated at Swiss-inspired aristocratic court | Military discipline and transformative ambition |
+| Isandlmarke | C/W: Iskandar educated at Swiss-inspired aristocratic court | Military discipline and transformative ambition |
 | Malvik | W: Safiyya undertakes real maritime service | Technical confidence and limits of personal experience |
 | Omarvik | U: Mansur's formative milestones undated | Consistent sea-law diplomacy |
 | Taluyr | C: Arslan serves in ordinary infantry, approximately age 16; father remains king | Crown prince's defiance, competence and troop loyalty |

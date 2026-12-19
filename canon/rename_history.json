@@ -54,5 +54,13 @@
     "name": "Varmeya",
     "adjective": "Varmeyen",
     "status": "user_confirmed"
+  },
+  {
+    "realm_id": "09A",
+    "previous_name": "Ndalek",
+    "previous_adjective": "Ndaleki",
+    "name": "Isandlmarke",
+    "adjective": "Isandlan",
+    "status": "user_confirmed"
   }
 ]
