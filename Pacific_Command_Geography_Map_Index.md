@@ -39,9 +39,26 @@ The user-supplied latest digital map `Pacific Command - 1942.atlas (6).json` (Li
 | Ner | Keraklyon | 141059325a4642 | Independent island naval kingdom; supports Lian in 1587–1602. |
 | Ner | Buthesatha | c48adeec20af41 | Lower Dren religious and intellectual center; small historical principality. |
 
-The original Nerian city-states lose independence to both the Meziran and later Navaratine empires and ultimately join modern unified Ner in the 1860s.
+The original Nerian city-states lose independence to both the Meziran and later Kesarine empires and ultimately join modern unified Ner in the 1860s.
 
-Dar Mezir, Erzamara and Nahravan are the respective geographical origins of the Meziran (550–780 CE), Erzamaran (850–1010) and Nahravani (1050–1862) empires. Navarati is the founding city of the Navaratine Empire, whose golden age spans 1100–1220. Exact historical borders remain to be mapped.
+Dar Mezir, Erzamara and Nahravan are the respective geographical origins of the Meziran (550–780 CE), Erzamaran (850–1010) and Nahravani (1050–1862) empires. Navarati is the founding capital of the Kesarine Empire (named for Kesarava), whose golden age spans 1100–1220. Exact historical borders remain to be mapped.
+
+## Eastern northwestern continent — 19 December 2026
+
+The revised digital map `Pacific Command - 1942 - Rukhane History.atlas.json` (Library ID `libfile_7a88fff071e881918a04473d53844d65`) updates the (6) source export with accepted spellings and historical province notes. It preserves all 270 territorial pieces, 218 province records, province IDs, and modern sovereign boundaries.
+
+| Map entity | Accepted historical association |
+|---|---|
+| Kwandara (09A-01; formerly KwaNdara) | Isandli resistance halts Meziran forces c. 590; the Isandli name inspires the unified Isandlmarke of the 1750s. |
+| Isavelu (09A-04) | Conquered by Meziran expansion c. 550–590; independent after Meziran collapse c. 780. |
+| Qingluo (04B-05) | Historical Sivane, a remembered Rukhane imperial territory, briefly recovered by an independent highland kingdom other than the Kwandaran Isandli in the Zhaoreni Warring States era. Unified Isandlmarke has never owned it. |
+| Nahravan (01C-04) / Tyrun River | Ancient Rukhane-influenced valley; Meziran conquest and later Nahravani dynastic origin. Tyrun is the confirmed spelling (older digital map: Tirun). |
+| Kalven (01C-07) | Distinct Finnish-inspired Avarni forest polity, independent c. 830–1274; conquered by Nahravani Empire. |
+| Nianfara / Farsholm (Farvik) | Older African heritage and later Farvikan royal maritime center. |
+| Veyhavn, Raavik, Nordveir (Veyland) | Independent northern kingdoms, temporarily conquered in whole or part by Omarvik c. 1264–1278; unite c. 1300–1500. |
+| Dhonarvik, Maavelu, Karaveli (Veyland) | Southern peninsula and island possessions absorbed during Veyland's unification and expansion. |
+
+The traditional Rukhane imperial extent (c. 520 BCE–500 CE) includes all Isandlmarke, Sivane, Farvik, Omarvik, northern Veyland through Raavik, Kalven and Nahravan. The extent is semi-legendary, not a precisely mapped frontier. The Avarni ethnic-cultural crescent runs from Kalven up through Veyland, Omarvik and Farvik; it is not a single political state. Veyland is the map name of realm 09B; Malvik is an older roster variant.
 
 ## All 39 geographic anchors
 

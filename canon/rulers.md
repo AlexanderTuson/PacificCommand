@@ -42,7 +42,7 @@ The existing Cultural Atlas governs national foundations. The roster's proposed 
 | 08B | Aruhanga | Queen Mele Kamui | Working design; 63 |
 | 08C | Chavaran | King Pieter Kila | Working design; 25 |
 | 09A | Isandlmarke | Sultan Iskandar Dlamini | Working design; 45 |
-| 09B | Malvik | Sultanah Safiyya Didi | Working design; 29 |
+| 09B | Veyland | Sultanah Safiyya Didi | Working design; 29 |
 | 09C | Omarvik | Sultan Mansur Syah | Working design; 62 |
 | 10A | Taluyr | King Arslan Kairen | Working design; 47 |
 | 10B | Samarvan | King Timur Hakkobian | Working design; mid-to-late fifties |
@@ -61,7 +61,7 @@ The existing Cultural Atlas governs national foundations. The roster's proposed 
 
 ### 01A — Suravena: Sultan Zainal Abidin Hang Rakai
 
-**Historical context (confirmed):** Zainal governs the diminished successor of the Navaratine Empire; imperial legal traditions and the 1532 aristocratic tax revolt underlie his reform difficulties.
+**Historical context (confirmed):** Zainal governs the diminished successor of the Kesarine Empire; imperial legal traditions and the 1532 aristocratic tax revolt underlie his reform difficulties.
 
 **Opening age:** 51 (proposed). **Provenance:** Adapted from the old contract-law sultan.
 
@@ -150,6 +150,8 @@ He can understand a military or administrative failure with painful clarity. Imp
 **A scene that reveals the character:** He corrects an exercise report down to the last missing wagon, then signs a promotion for the well-connected general responsible.
 
 ### 04A — Farvik: Sultan Hamzah Keita
+
+**Historical context (confirmed):** Farvik's Avarni–Rukhane ancestry and c. 640 maritime crown distinguish its Mandinka–Icelandic traditions from the highland Isandlan civilization.
 
 **Opening age:** 48 (proposed). **Provenance:** User-established revision replaces dominant wounded-prestige politics with a governing-focused ruler who has largely relinquished his youthful great-power ambitions.
 
@@ -253,7 +255,7 @@ Confirmed House Naporov. Capable, authoritative and deeply sheltered by a lavish
 
 ### 07B — Indravai: Emperor Auguste Rao
 
-**Historical context (confirmed):** Indravai interweaves ancient Samoan-inspired settlement with Nerian/Suravenan and Navaratine colonial settlement (750–1150), followed by independent state formation from c. 1220.
+**Historical context (confirmed):** Indravai interweaves ancient Samoan-inspired settlement with Nerian/Suravenan and Kesarine colonial settlement (750–1150), followed by independent state formation from c. 1220.
 
 **Opening age:** 49 (proposed). **Provenance:** Adapted from the old gentle aesthete; independent national stature retained.
 
@@ -307,17 +309,21 @@ The recent policy trend has lowered onerous tolls, welcomed wider commercial par
 
 ### 09A — Isandlmarke: Sultan Iskandar Dlamini
 
+**Historical context (confirmed):** The Isandli halt Meziran expansion at Kwandara c. 590; unified Isandlmarke forms only in the 1750s. Its Sivane claim derives from remembered Rukhane ancestry; the unified state never held it.
+
 **Opening age:** 45 (proposed). **Provenance:** User-directed Shaka Zulu-inspired military sovereign educated at a Swiss-style aristocratic court. The previous predominantly gentle protector characterization is superseded.
 
 Iskandar is commanding, intensely disciplined and strategically ambitious, with polished manners acquired at a Swiss-inspired court. He can move from an exquisitely formal dinner to a searching examination of a military exercise without changing his composure. He wants to turn Isandlmarke's defensive strength into an instrument of national consolidation and wider diplomatic weight.
 
 He insists on rigorous training, reliable logistics and commanders who earn authority through results. He can inspire formidable loyalty, but his pursuit of discipline can become coercive and severe. He expects institutions and local dignitaries to yield when he judges national strength to require it. The historical analogy supplies martial intensity and transformative ambition without copying campaigns, atrocities or assuming an invincible army.
 
-**Political pressure and relationships:** He remains a sultan within the regional Acehnese/Indonesian court tradition; Swiss education adds elite polish rather than changing the state's form. Isandlmarke is landlocked, so transit agreements and neighbors' reactions constrain every larger military ambition. The historic port of Sivane, now the predominantly Zhaoreni city of Qingluo, is a lasting Isandlan national aspiration; Iskandar sees sovereign maritime access as strategically transformative. His precise policy and any future action remain open.
+**Political pressure and relationships:** He remains a sultan within the regional Acehnese/Indonesian court tradition; Swiss education adds elite polish rather than changing the state's form. Isandlmarke is landlocked, so transit agreements and neighbors' reactions constrain every larger military ambition. The ancestral port of Sivane (Qingluo) is a national aspiration based on Rukhane heritage, not former possession of unified Isandlmarke. The unified state dates to the 1750s and has never controlled the port.
 
 **A scene that reveals the character:** He receives a foreign envoy with impeccable courtesy, then turns to an aristocratic commander and calmly explains why lineage will not excuse the regiment's poor performance.
 
-### 09B — Malvik: Sultanah Safiyya Didi
+### 09B — Veyland: Sultanah Safiyya Didi
+
+**Historical context (confirmed):** Veyland (same realm as older Malvik roster) is an Avarni–Rukhane maritime successor, united c. 1300–1500 following the reversal of Omarvikan conquest; later southern expansion explains its mixed northern and island heritage.
 
 **Opening age:** 29 (proposed). **Provenance:** Adapted from the navigator-sultanah; real service retained without making her an infallible pilot.
 
@@ -325,11 +331,13 @@ Safiyya is taciturn with courtiers, lively among mariners and impatient with exa
 
 Her technical confidence and willingness to expose herself to difficulty earn genuine respect. But she overvalues direct experience and finds it hard to trust abstractions: sound statistical advice may seem less persuasive than the voyage she personally made. A single determined ruler cannot inspect an entire state.
 
-**Political pressure and relationships:** She shares maritime interests with Mansur but dislikes his slow bargaining. Expanding Malvikan influence is tempting, yet shipbuilding, commercial traffic and distant commitments all compete for the same resources.
+**Political pressure and relationships:** She shares maritime interests with Mansur but dislikes his slow bargaining. Expanding Veyland's influence is tempting, yet shipbuilding, commercial traffic and distant commitments all compete for the same resources.
 
 **A scene that reveals the character:** She spots a harbor defect during an inspection, then has to decide whether to approve a nationwide program based on surveys she cannot personally repeat.
 
 ### 09C — Omarvik: Sultan Mansur Syah
+
+**Historical context (confirmed):** Omarvik's Avarni–Rukhane maritime heritage and the unnamed warrior-king's temporary conquests c. 1264–1278 underpin its old rivalry with Veyland.
 
 **Opening age:** 62 (proposed). **Provenance:** Adapted from the old sea-law sultan; credible power replaces the harmless small-port premise.
 

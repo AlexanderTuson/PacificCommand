@@ -17,15 +17,21 @@ The modern setting is approximately 1940. For conversion of relative dates and r
 ### Approved northwestern and southwestern chronology (19 December 2026)
 
 - C — Before 550 CE: independent Nerian city-states (Kallipura, Ponya, Keraklyon, Buthesatha, Daryakon, Sangavel) and Suravenan kingdoms.
-- C — 550–780 CE: Meziran Empire (Dar Mezir) conquers Ner and Suravena; unsuccessful Isandlan campaign c. 590; fragmentation restores the western kingdoms' independence.
+- C — Traditional c. 520 BCE–500 CE: semi-legendary Rukhane Empire unites highland tribes and extends its tributary sphere from Sivane and Farvik through Omarvik and northern Veyland to Kalven and Nahravan. Rukhane and Avarni cultures intermix; precise extent and collapse remain uncertain.
+- C — 550–780 CE: Meziran Empire (Dar Mezir) conquers Nahravan, Isavelu, Ner and Suravena; the Isandli halt the advance at Kwandara c. 590; Isavelu recovers independence following collapse.
+- C — c. 640: independent Farvikan hereditary crown; other Avarni successor kingdoms separately consolidate.
 - C — 750–960: Nerian and Suravenan kingdoms launch overseas colonial settlements in the future Navarisse and Indravai.
-- C — 780–900: Navarati unifies southern kingdoms; the Navaratine Empire emerges. Zhaoren's First Unification begins in 780.
+- C — 780–900: Navarati unifies southern kingdoms; the Kesarine Empire emerges. Zhaoren's First Unification begins in 780.
 - C — 850–1010: Erzamaran Empire (Erzamara), a second Mazherani dynasty; unable to reconquer all Ner and Suravena.
-- C — 900–960: Navaratine imperial consolidation and intervention in Nerian rivalries; 960–1100 conquest of all Ner. 960–1150: imperial-sponsored overseas colonies.
-- C — 1050–1862: Nahravani Empire (Nahravan); distinct from earlier Mazherani dynasties.
-- C — c. 1100–1180: brief Navaratine authority over Sinhala-inspired Naviraya; independent again after 1180.
-- C — 1100–1220: Navaratine golden age; 1220–1440 imperial contraction and colonial autonomy; Suravena survives in 1440, while Ner fragments into sovereign city-states.
-- C — 1274: Nahravani conquest of Kalven; 1518: annexation of Darsala; c. 1530: conquest of Naviraya, thereafter a peripheral possession.
+- C — 900–960: Kesarine imperial consolidation and intervention in Nerian rivalries; 960–1100 conquest of all Ner. 960–1150: imperial-sponsored overseas colonies.
+- C — 1050–1862: Nahravani Empire (Nahravan, Tyrun Valley); reunifies southern Mazherani kingdoms, expands west and north; distinct from earlier Mazherani dynasties.
+- C — c. 1100–1180: brief Kesarine authority over Sinhala-inspired Naviraya; independent again after 1180.
+- C — 1100–1220: Kesarine golden age; 1220–1440 imperial contraction and colonial autonomy; Suravena survives in 1440, while Ner fragments into sovereign city-states.
+- C — 1262–1274: Nahravani conquest of Kalven, the Finnish-inspired Avarni forest crown established c. 830; 1318 dynastic marriage embeds its old aristocracy.
+- C — c. 1264–1278: Omarvikan warrior-king conquers Veyhavn, Raavik and parts of Nordveir; his death precipitates the reversal of those conquests.
+- C — c. 1300–1500: Veyland unites Veyhavn, Nordveir and Raavik; later conquers and renames Dhonarvik and incorporates Maavelu and Karaveli.
+- C — 1518: annexation of Darsala; c. 1530: Nahravani conquest of Naviraya, thereafter a peripheral possession.
+- C — 1750s: independent highland kingdoms consolidate as Isandlmarke, named for the Isandli; unified Isandlmarke never controls Sivane.
 - C — 1425–1672: Zhaoreni Warring States, including Beiyang, Shanlu and Lian (1442–1657).
 - C — c. 1550: Kallipura and Sangavel form early Kingdom of Ner; other Nerian states remain sovereign.
 - C — 1587–1602: War of the Three Granaries; early Ner and Keraklyon aid Lian, Ponya neutral. Peace of 1602 grants northern Lian to Shanlu (Lian Marches); southern Lian (Lian's Gate) remains independent under Nerian protection.
@@ -57,14 +63,15 @@ See [the integrated chronicle](../WORLD_HISTORY_TIMELINE.md) for the detailed se
 
 ## IIIa. Sivane (Qingluo) and Isandlmarke — accepted historical outline
 
-- C/U — Sivane, an older African-inspired coastal kingdom with close ties to the Isandlan highlands, becomes part of ancestral Isandlmarke before 1200; exact annexation or dynastic mechanism is open.
+- C/U — Sivane is an ancient African-inspired coastal kingdom traditionally within the legendary Rukhane imperial sphere; exact early boundaries and nature of sovereignty uncertain.
 - C 780–1120 — Zhaoren's First Unification does not include Sivane.
-- C 1200s — Zhaoren conquers Sivane during its Great Imperial Age; it bears the distinct Zhaoreni name Qingluo after conquest. Isandlmarke loses sovereign access to the ocean.
-- C 1425–1672 — During Zhaoren's Warring States era, Isandlmarke recovers the port; it loses it again following Zhaoreni reunification in the late 1600s.
-- C 1756–1811 — Renewed Zhaoreni fragmentation permits another temporary Isandlan recovery; Zhaoren retakes the city upon reunification in 1811.
-- C 1942 — Qingluo is predominantly Zhaoreni and under Zhaoreni sovereignty. Isandlan usage preserves the older name Sivane; recovery of maritime access remains a historic aspiration. Exact war dates, battle names and earlier boundaries remain open.
+- C 1200s — Zhaoren conquers Sivane during the Great Imperial Age, giving it the distinct name Qingluo.
+- C 1425–1672 — An independent ancestral highland kingdom other than the Kwandaran Isandli temporarily recovers Sivane; Zhaoren recovers it in the late 1600s.
+- C 1750s — Formation of unified Isandlmarke. The unified state has never held Sivane; no Isandlan occupation in the Three Courts Period is part of canon.
+- C 1811 — Restored Zhaoren consolidates Qingluo.
+- C 1942 — Qingluo remains predominantly Zhaoreni and sovereign Zhaoreni territory. Isandlmarke's maritime aspiration is based on ancestral Rukhane connections, not a former national border; exact details of the independent kingdom's recovery remain open.
 
-See [the integrated world chronicle](../WORLD_HISTORY_TIMELINE.md). Isandlmarke (09A) is the sole landlocked sovereign; **Isandlan** is its approved adjective.
+See [the integrated world chronicle](../WORLD_HISTORY_TIMELINE.md). Isandlmarke (09A) remains the sole landlocked sovereign; **Isandlan** is its approved adjective.
 
 ## IV. Modern wars and transformations
 - C 1906–1913 — **War of the Two Straits / Seven Years' War.** Industrializing Chavaran attacks from its Yaxaran outposts at Tirasen and Vinh Saran, allied Oravento invades Bac Canh. Varmeya enters first to preserve open passage; Talumara joins about a month later, fighting the bloodiest front in eastern Velasora without capturing Talungri or the capital. Varmeya defeats the Chavari armies in Yaxara, captures Hon Xan and invades southern Oravento with limited Aravelan naval help. Nurakai enters late on a limited scale for Oravento and threatens larger intervention; a brief Tash Daire railway-access skirmish with Taluyr does not become a separate war. Savarene provides material/economic aid to Chavaran without belligerency; Rakhthai mediates. Peace: Yaxara regains mainland outposts; Talumara receives Vijaraya and Kautharan Archipelago; Varmeya retains Hon Xan and Vitoria (Sanavay enclave west of the Yara) and becomes Custodian of the Straits. Ilha Brava remains Nurakai. All crowns survive. See [the full accepted history](../WORLD_HISTORY_TIMELINE.md#war-of-the-two-straits-19061913--the-seven-years-war).
@@ -108,7 +115,7 @@ Except where expressly stated, years below are arithmetic estimates from opening
 | 1902 | Yaxara | Itzam Kaan Traan | D/W |
 | c. 1910 | Nalaru | Nahla Taitano | D |
 | 1906 | Doramet | Tenzin Sekar | D/W |
-| 1911 | Malvik | Safiyya Didi | D/W |
+| 1911 | Veyland | Safiyya Didi | D/W |
 | 1915 | Seyakara | Akihiro Kurozade | D (established opening age 25) |
 | 1915 | Chavaran | Pieter Kila | C (explicit birth year) |
 | 1919 | Varmeya | Isabela Varman | D (established opening age 21) |
