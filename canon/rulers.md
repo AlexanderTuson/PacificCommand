@@ -431,6 +431,8 @@ Jan served as a Darnic army officer and liaison to the allied naval command duri
 
 He is proud, blunt in private, and quick to act once he believes someone has made a promise. He remembers what his allies owe Daranow more clearly than what Daranow owes them. Marisol wants to know whether he will stand alongside Savarene again. Edward can offer terms that would let him keep his fleet at home. Darnic veterans are citing the crown's wartime promises in land disputes the new registers were supposed to settle.
 
+**Official portrait:** [PC_JanWarsame.png](../Portraits/PC_JanWarsame.png), approved 19 December 2026. A mature Central European-inspired appearance, dark swept-back hair graying at the temples, a mustache and wire-frame spectacles; a charcoal military greatcoat over an olive officer's uniform with medals. He reads a veteran's letter on the railway platform beside the royal train, with gold falcon heraldry and visible oil brushwork. This supersedes the earlier portrait.
+
 **Portrait scene:** A veteran hands Jan an old promise at a railway station. The royal train is ready, but Jan stops to read it.
 
 ### 11C — Suralem: King Seru Inti

@@ -66,3 +66,7 @@ The initial organized colonization of Navarisse and Indravai is Kesarine imperia
 ## Savarene — Queen Marisol's official portrait (19 December 2026)
 
 User approved the revised original oil-painted portrait, `Portraits/PC_MarisolDeValmontoya.png`: Mediterranean European-inspired appearance, warm olive complexion, natural freckles, chestnut updo, no scarf, ornate ivory/blue/gold bodice, teal velvet mantle and the existing coastal palace and warship setting. This supersedes the older character portrait and visual provenance. Her queenly character, name, age and rivalries are otherwise retained; broader southeastern history is a separate discussion.
+
+## Daranow — King Jan Warsame's official portrait (19 December 2026)
+
+User approved the revised oil-painted portrait, `Portraits/PC_JanWarsame.png`. A mature Central European-inspired appearance, dark swept-back hair graying at the temples, a mustache and wire-frame spectacles; a charcoal military greatcoat over an olive officer's uniform with medals. He reads a veteran's letter on the railway platform beside the royal train, with gold falcon heraldry and visible oil brushwork. Jan's name, age, characterization and established history are unchanged; broader southeastern cultural-history changes are separate.

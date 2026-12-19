@@ -1372,6 +1372,8 @@ Final kingdom name, royal house and person; exact Vietnamese/Maya/Balinese cultu
 
 ### 11B — The Clan Diet
 
+**Official approved portrait — King Jan Warsame:** [PC_JanWarsame.png](Portraits/PC_JanWarsame.png). A mature Central European-inspired appearance, dark swept-back hair graying at the temples, a mustache and wire-frame spectacles; a charcoal military greatcoat over an olive officer's uniform with medals. He reads a veteran's letter on the railway platform beside the royal train, with gold falcon heraldry and visible oil brushwork. The portrait replaces the older visual design; broader regional cultural-history restructuring is separate from portrait approval.
+
 **Canonical map anchor — matched:** Far SOUTHEAST (bottom-right) island cluster, eastern/northeastern large sector: 'Somali / Polish'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Reference inspirations (not weighted):** Fijian; Somali; Polish
