@@ -1,6 +1,6 @@
 # Pacific Command — Great Houses and Non-Sovereign Powers, 1942
 
-**Status:** Approved founding register of major non-sovereign houses, incorporating the user's revisions. The newly selected replacement name **Tenriwana** and additional name **Athelwyn** are editorial working names pending any further naming preference. Named individuals, titles, exact holdings and offices are open unless specified. This is a political and narrative reference, not an additional sovereign roster or a change to opening military totals.
+**Status:** Approved register of 70 major and regional non-sovereign houses, incorporating the founding register and the second approved expansion. Maravia's proposed houses and all proposed new political marriages are deliberately excluded pending separate discussion. The newly selected replacement name **Tenriwana** and additional name **Athelwyn** are editorial working names pending any further naming preference. Named individuals, titles, exact holdings and offices are open unless specified. This is a political and narrative reference, not an additional sovereign roster or a change to opening military totals.
 
 Companion references: [World History Timeline](../WORLD_HISTORY_TIMELINE.md), [Cultural Atlas](../Pacific_Command_Cultural_Atlas.md), [Rulers](rulers.md), [1942 Force Establishments](FORCE_ESTABLISHMENTS_1942.md).
 
@@ -32,6 +32,24 @@ A comparatively recently ennobled industrial dynasty, the Volchennes owe their p
 
 The Devran monarchy falls in the Belavannian Succession and Conquest (1822–1837). The rebellion of 1864 and subsequent compromise on provincial privileges help preserve a distinct aristocratic interest. The Devrans are comparatively aloof from the imperial court, with old connections toward Koralen and Indravai. They are not automatically allied with the Temirzhans: the two lost crowns have distinct local concerns and histories. Their cooperation or disagreement matters for the southern frontier.
 
+### House Belskarin — Ancient imperial nobility
+
+**Realm:** Navarisse.
+
+Russian-inspired aristocracy closely associated with the Naporov consolidation of 1668. Estates in the imperial heartland and generations of generals and governors underpin its prestige. Distinguishes itself from recently ennobled industrial families and incorporated former royal houses.
+
+### House de Varenne — Court aristocracy
+
+**Realm:** Navarisse.
+
+French-inspired dynasty renowned for diplomacy, education and access to the imperial court. Wealth is more modest than Volchenne's, but its connections, experience in foreign service and social standing are exceptional.
+
+### House Choudharen — Agricultural magnates
+
+**Realm:** Navarisse.
+
+Bengali-inspired landed family from the productive imperial heartland. Agricultural enterprises, food exports and influence over domestic markets provide substantial political power.
+
 ## Nurakai
 
 ### House Tenriwana — the Lethaini maritime aristocracy
@@ -41,6 +59,12 @@ The Devran monarchy falls in the Belavannian Succession and Conquest (1822–183
 Tenriwana replaces the discarded working name Lantoro with a distinctly Bone/Bugis-inspired fictional dynastic name. The house descends from a collateral branch of Lethain's wealthy former coastal royal family. The 1526 dynastic marriage and inheritance of both crowns in 1549 establish the inland–maritime foundations of modern Nurakai; the collateral line retains elite standing without holding a separate crown.
 
 The family generally favors naval expansion and the protection of maritime commerce, but can oppose King Rodrigo Aisin's centralization where it threatens historical Lethaini charters and provincial rights. Its wealth, overseas relationships and personnel networks give it an international influence that does not depend on seeking secession.
+
+### House Hulan — Inland military aristocracy
+
+**Realm:** Nurakai.
+
+Manchu-inspired family of generals and administrators associated with the old inland military establishment. Broadly sympathetic to centralization and continental strength under Rodrigo Aisin. Contrasts with Tenriwana's maritime networks and provincial privileges; both interests can be patriotic.
 
 ## Aravela
 
@@ -62,6 +86,12 @@ The family intermarriages and local roots develop over centuries. It joins the A
 
 The Athelwyn–Vayathiri distinction gives Aravela two different kinds of old aristocratic legitimacy: native precolonial royalty and the colonial-descended nobility that subsequently became Aravelan in its own right. They may cooperate as patriots or differ over policy, particularly the relationship with Varmeya.
 
+### House Wetherell — Naval nobility
+
+**Realm:** Aravela.
+
+Native English-inspired service aristocracy distinct from Athelwyn and Vayathiri. Rose to prominence through naval service and Aravela's expansion after 1843. Some members may favor greater strategic independence from Varmeya, in contrast to Vayathiri's older connections.
+
 ## Varmeya
 
 ### House Viraseth — the mountain princes of Kadamar
@@ -71,6 +101,18 @@ The Athelwyn–Vayathiri distinction gives Aravela two different kinds of old ar
 The Viraseths descend from the sovereign mountain crown that Varmeya absorbs in 1602 after the War of the Mountain Gates (1593–1602). Talumara had supplied and financed Kadamari resistance. Its historic relationship with Kadamar survives as remembered kinship and commercial ties, though the house is now Varmeyen.
 
 Queen Isabela Varman must negotiate inherited rights when investing in roads, railways and mountain routes, rather than treating Kadamar as an ordinary administrative district. A young woman of the old line, informally known as the mountain princess of Kadamar, is a promising future character: she is descended from sovereign royalty but is not herself a reigning monarch. Her name, age, rank and personal ambitions remain open.
+
+### House Sovannareth — Old court nobility
+
+**Realm:** Varmeya.
+
+An ancient family close to the Varmeyan monarchy, with generations of governors, counselors, administrators and patrons of religious institutions. Exceptional court prestige and an important domestic aristocratic interest during Isabela Varman's young reign.
+
+### House Ravelo — Agricultural magnates
+
+**Realm:** Varmeya.
+
+Malagasy-inspired family of extensive agricultural estates, food production and export businesses. Enormous wealth but less inherited prestige than Viraseth or Sovannareth; seeks social recognition and a place in the highest circles of the monarchy.
 
 ## Talumara
 
@@ -82,6 +124,18 @@ The Suryawans rise from commercial rather than ancient sovereign origins, benefi
 
 The house may support maritime strength and resist Varmeyan dominance while simultaneously opposing the economic disruption of a renewed war. Its influence comes from the ability to finance and sustain trade and infrastructure, not a hereditary private navy.
 
+### House Wiratama — Service aristocracy
+
+**Realm:** Talumara.
+
+An established dynasty of naval officers, diplomats and senior administrators. Prestige derives primarily from national service rather than business ownership. May question Suryawan's transnational commercial interests when they conflict with national maritime policy.
+
+### House Velasarin — Dispossessed coastal royalty
+
+**Realm:** Talumara.
+
+Descended from the former kings of Velasora, whose independent crown fell in 1638. The region's later division and the 1913 cession of Vijaraya produce divergent family histories and loyalties. Some branches may be firmly Talumaran, others attached to Chavaran or Velasoran identity. The earlier western territorial transition remains open.
+
 ## Chavaran
 
 ### House Dharanai — shipbuilding and former colonial interests
@@ -91,6 +145,12 @@ The house may support maritime strength and resist Varmeyan dominance while simu
 The Dharanais' interests once extended across Chavaran's overseas possessions and the southern strait. The 1913 settlement of the War of the Two Straits destroys or weakens important parts of that network. Their yards and businesses at home remain substantial.
 
 Pieter Kila's rearmament offers lucrative contracts and the possibility of national recovery, but aggressive strait policies risk disrupting the modern commercial relationships on which the family depends. A proposed internal contrast is a senior patriarch favoring rearmament and an eldest daughter managing commercial affairs who is more wary of war. Personal names and exact offices remain open.
+
+### House Ramai — Old military nobility
+
+**Realm:** Chavaran.
+
+Cham-inspired landed and military aristocracy predating industrialization. Strongly affected by the losses and social costs of the War of the Two Straits. A potential base for Pieter Kila's restorationism, emphasizing national prestige over the Dharanais' industrial and commercial concerns.
 
 ## Zhaoren and Ner
 
@@ -102,6 +162,24 @@ The Shen and Senaris lines share descent from the former royal house of Lian (14
 
 By 1942 the northern branch retains the Zhaoreni name **Shen**, while the Nerianized southern branch is known as **Senaris**. The paired name is a genealogical convenience, not a single legal family exercising jurisdiction in two countries. Both branches may be loyal to their respective sovereigns, while relatives retain shared ancestry, commercial ties and connections along the Zhen. The 1915 frontier crisis demonstrates why those ties are at once useful and suspect. Neither branch automatically seeks to transfer territory or restore the medieval kingdom. Ner Zhen is the current city name in Lian's Gate, replacing the earlier working name Nerion.
 
+### House Argyrenos — Peninsula aristocracy
+
+**Realm:** Ner.
+
+Based in Ponya, descended from its independent political establishment before Nerian unification. Extensive coastal estates, naval officers and diplomatic connections. Patriotic toward modern Ner while preserving Ponya's distinct political memory and regional identity.
+
+### House Sarakidis — Seafaring oligarchy
+
+**Realm:** Ner.
+
+Descended from Keraklyon's old merchant oligarchy. Ancestors supported the Lian coalition in the War of the Three Granaries. Modern interests include shipping, maritime insurance and Zhaoreni and Farvikan trade. More commercially cautious about war than the Argyrenos family.
+
+### House Lu — Scholarly landed aristocracy
+
+**Realm:** Zhaoren.
+
+An ancient family prominent in Shanlu during the Warring States period. Survives successive reunifications and dynastic changes through agricultural wealth, education and civil administration. A potentially consequential source of legitimacy and administrative support during Yao Weitian's regency.
+
 ## Mazheran
 
 ### House Rautanen — former royal family of Kalven
@@ -111,6 +189,18 @@ By 1942 the northern branch retains the Zhaoreni name **Shen**, while the Nerian
 The Rautanens descend from the Finnish-inspired Kalveni crown conquered by the Nahravani Empire in 1274. The 1318 dynastic marriage embeds the older royal line in imperial service; local culture and hereditary charter privileges survive. The house adapts through the 1856–1862 civil war and modern dynastic transition.
 
 Its Avarni heritage and links with northern maritime societies, notably Veyland, give its members a wider regional role. The family may be loyal to Mazheran and its institutions without necessarily endorsing every policy of the current dynasty. Its long history gives it political standing independent of commercial wealth.
+
+### House al-Mansuri — Modern dynastic kingmakers
+
+**Realm:** Mazheran.
+
+A Moroccan-inspired family instrumental in the victorious coalition of the Mazherani Civil War (1856–1862), providing officers, finance and political backing. Regards itself as an architect of the modern state, and its sense of indispensability may put it at odds with the reigning dynasty.
+
+### House Darveshan — Persian old guard
+
+**Realm:** Mazheran.
+
+Descended from the former Darsalan royal aristocracy incorporated into the Nahravani Empire in 1518. Remained on the mainland after the civil war, retaining Persian-inspired culture and old estates while accepting the new monarchy. Some members have discreet Navirayan connections; that does not establish disloyalty. The historic footprint of Darsala remains open.
 
 ## Vardburg
 
@@ -130,6 +220,12 @@ An old commercial family whose heritage reaches back to the Empire of the Four R
 
 King Timur Hakobyan's vision of a renewed integrated commercial and intellectual order finds a powerful ally in this house. The Vardanyans are particularly interested in rebuilding economic integration through trade, infrastructure and capital rather than military reconquest of the former empire. Their international reach makes them influential even in countries where they possess no political office.
 
+### House Aramyan — Imperial officer aristocracy
+
+**Realm:** Samarvan.
+
+Armenian-inspired descendants of governors and commanders of the Empire of the Four Roads. Emphasizes the old empire's political and military achievements, whereas Vardanyan favors commerce and intellectual exchange. Both admire Timur but may differ in their preferred approach to integration.
+
 ## Indravai
 
 ### House Senavira — former kings of Eshavara
@@ -140,6 +236,18 @@ The Senaviras are descended from the indigenous maritime crown whose disputed su
 
 Rather than being merely the family of a conquered province, they represent a founding partner in the later Indravan political order. They may defend Eshavaran interests and preserve Indravai's independence of Navarissian influence while remaining loyal to their own emperor. Different members may understand the 1604 union differently.
 
+### House Venkataran — Administrative nobility
+
+**Realm:** Indravai.
+
+Indian-inspired lineage dating to early independent, Kesarine-descended Indravan communities. Distinguished in government, finance and education. Loyal to Indravai and wary of excessive Navarissian influence.
+
+### House Talavasa — Indigenous maritime nobility
+
+**Realm:** Indravai.
+
+Samoan-inspired chiefly family with deep ancestral roots predating Kesarine settlement. Standing rests on chiefly authority, maritime relationships and navigation, not necessarily descent from a major territorial sovereign. Preserves indigenous institutions distinct from Senavira's former royal line.
+
 ## Koralen
 
 ### House Khoravan — military and landed aristocracy
@@ -149,6 +257,18 @@ Rather than being merely the family of a conquered province, they represent a fo
 The Khoravans' standing is grounded in the resistance and consolidation of the southern indigenous kingdoms. They maintain relationships with displaced or surviving Kezh-Ordan aristocrats, including branches of the Temirzhans, and are strongly committed to Koraleni sovereignty.
 
 They support King Tamati Gurung and the defense modernization that made Koralen a formidable opponent of Navarisse, yet may oppose concessions to the empire even where the king judges compromise prudent. Their exact ancestral constituent kingdom, estates and current offices remain open.
+
+### House Te Raukura — Maritime nobility
+
+**Realm:** Koralen.
+
+Māori-inspired aristocratic family associated with the former coastal crown of Raukai. Fisheries, coastal commerce, marine industries and naval administration sustain its power. Advocates maritime development alongside the defense of Koraleni sovereignty.
+
+### House Thaparan — Mountain aristocracy
+
+**Realm:** Koralen.
+
+Nepalese-inspired house of the former mountain kingdom of Torghan. Highland estates, military service and historic defense of indigenous sovereignty provide national prestige, especially among veterans.
 
 ## Walim
 
@@ -178,6 +298,12 @@ The family's cross-border property, commercial connections and inherited rights 
 
 It may support Queen Marisol de Valmontoya's naval rebuilding whilst debating its cost, trade risks and the strategic dangers of another confrontation with Aravela.
 
+### House de Valcázar — Old landed aristocracy
+
+**Realm:** Savarene.
+
+European-inspired dynasty of estates and long court service, more traditional than de Monteluz. Defends national independence, military prestige and ancient institutions, and may strongly support Marisol's resistance to Aravelan predominance.
+
 ## Tharawa and Aravela
 
 ### House Salinaw — the divided Westeran aristocracy
@@ -187,6 +313,12 @@ It may support Queen Marisol de Valmontoya's naval rebuilding whilst debating it
 The family's ancestral island crown joins Tharawa in 1723. The War of the Eastern Crowns (1927–1932) transfers parts of the old Westeran island area to Aravela, leaving extended families on opposite sides of a new international frontier. Some members favor Tharawan reunification, others accept Aravelan administration provided their traditional rights are respected, and some emphasize Westeran autonomy.
 
 They are a longstanding local family with divided modern loyalties, not one faction secretly controlling both states. Their precise branch seats and legal status on either side of the border remain open.
+
+### House Lin — Commercial aristocracy
+
+**Realm:** Tharawa.
+
+Taiwanese-inspired merchant dynasty with coastal trade, agriculture and overseas commerce. Supports Tharawan sovereignty but may prioritize pragmatic economic modernization over confrontation with Aravela, unlike branches of the Salinaw family associated with territorial loss.
 
 ## Nalaru
 
@@ -198,15 +330,226 @@ The Matanais preserve the traditions of Halumai's formerly independent island mo
 
 They support the young heir and may cooperate with Regent Nahla Taitano, yet expect the mainland government to respect island rights and the allocation of customs revenue. Their political role is rooted in the dignity of a voluntarily united crown, not a predetermined desire for independence.
 
+### House al-Nuri — Mainland aristocracy
+
+**Realm:** Nalaru.
+
+Mainland noble family with agricultural estates, administrative experience and traditional political standing. A counterpart to the island interests of House Matanai in Nalaru's unfinished union.
+
+## Suravena
+
+### House Bellavari — Old imperial aristocracy
+
+**Realm:** Suravena.
+
+An ancient family descended from the Kesarine imperial establishment, with generations of governors, judges, scholars and ambassadors. Historical pedigree and court standing exceed its present economic weight. Preserves the classical imperial inheritance and enjoys prestige in foreign courts.
+
+### House Vardesh — Eastern merchant aristocracy
+
+**Realm:** Suravena.
+
+Gujarati-inspired commercial nobility with fortunes originating in Kesarine imperial commerce. Maintains historical commercial and familial connections in Indravai, including distant descendants of imperial-era settlers. Its power rests on continuing international business as well as ancestry.
+
+## Naviraya
+
+### House Jayawardane — Native island aristocracy
+
+**Realm:** Naviraya.
+
+Descended from the Sinhala-inspired aristocracy that survived the period of Nahravani rule. Associated with the already established 1865 dynastic union that legitimized the exiled Farrokhzad line among the native population. Their ancestral homeland is Naviraya itself, in contrast to any exile nostalgia for the lost mainland empire.
+
+## Isandlmarke
+
+### House Mvelani — Highland guardians of Kwandara
+
+**Realm:** Isandlmarke.
+
+An old highland lineage associated with Isandli resistance to the Meziran Empire, and with the eighteenth-century consolidation of Isandlmarke. Cultural prestige and military leadership are central to its standing. Supports restoring access to the sea and the ancestral claim to Sivane, though its approach may differ from the crown's.
+
+## Farvik
+
+### House Sissokar — Rukhane–Avarni aristocracy
+
+**Realm:** Farvik.
+
+Old Nianfaran nobility with Rukhane and Avarni heritage, influential through agriculture and maritime commerce.
+
+## Veyland
+
+### House Haldorsen — Naval aristocracy
+
+**Realm:** Veyland.
+
+Descended from the old northern coastal kingdoms, with generations of admirals, shipowners and maritime-service interests.
+
+## Omarvik
+
+### House al-Bahri — Maritime nobility
+
+**Realm:** Omarvik.
+
+Prestigious family with commercial interests and private relationships throughout the northern passages.
+
+## Northern maritime kingdoms
+
+### House Skeldar — Former Solvaran royal dynasty
+
+**Realm:** Northern maritime kingdoms.
+
+Descendants of the former island crown partitioned in 1762. Extended branches survive across the northern kingdoms, retaining historical rights and kinship networks. They need not seek restoration; exact residences, current claims and branches remain open.
+
+## Dunseol
+
+### House Seong — Former kings of Aserun
+
+**Realm:** Dunseol.
+
+Descended from the independent highland crown incorporated by succession in 1712. Influential in the border districts through old estates and inherited constitutional privileges. Historic relations with Nurakai make its position sensitive.
+
+### House Yun — Court aristocracy
+
+**Realm:** Dunseol.
+
+Korean-inspired family of ministers, scholars, legal and administrative officials. Influence through generations of government service rather than military strength. Essential expertise for Kang Seong-jun, who wants to preserve royal authority without permitting aristocratic capture of the state.
+
+## Oravento
+
+### House Bataran — Northern military aristocracy
+
+**Realm:** Oravento.
+
+Descended from the military nobility of the former kingdom of Esvaran, with Khoradai-associated cultural and cavalry traditions, frontier estates and officer networks. Some members consider the War of the Two Straits a national humiliation requiring reversal.
+
+### House de Alvarenga — Southern river aristocracy
+
+**Realm:** Oravento.
+
+Brazilian-inspired family of agricultural estates, river enterprises and maritime trade. Resents the loss of Vitoria but may favor commercially profitable relations with Varmeya over military recovery. A counterweight to Bataran, especially as Sonny delegates government.
+
+## Taluyr
+
+### House Qarayel — Guardians of the passes
+
+**Realm:** Taluyr.
+
+Old highland aristocracy with cultural and genealogical connections to the Khoradai period. Strategic mountain estates and ties in Nurakai and Samarvan. Champions Taluyr's independence and may be skeptical of Timur Hakobyan's regional integration ambitions.
+
+## Seyakara
+
+### House Kanzaki — Naval aristocracy
+
+**Realm:** Seyakara.
+
+Japanese-inspired family of naval officers, engineers and military educators, whose prestige grew during the Peninsular War. Modernization-minded and closely associated with the modern naval establishment.
+
+### House Saruhan — Old provincial nobility
+
+**Realm:** Seyakara.
+
+Ottoman-inspired family of large estates and historic administrative responsibilities. Supports modernization but is watchful of the increasingly dominant technical and military establishment.
+
+## Merekhet
+
+### House al-Nasiri — River aristocracy
+
+**Realm:** Merekhet.
+
+Old nobility associated with the Lower River Empire. Agricultural land, irrigation administration and historic court service sustain its standing. Ancestral prestige exceeds current international influence; members may criticize the contemporary monarchy's stewardship of that inheritance.
+
+## Doramet
+
+### House Gebrenat — Former rulers of Thesara
+
+**Realm:** Doramet.
+
+Descended from the middle-river kingdom incorporated in the 1496 independence settlement. Productive agricultural estates, river commerce and water administration make it a counterweight and partner to the highland establishment. Potential ally of Tenzin Sekar in balancing modernization with historical rights.
+
+## Yaxara
+
+### House Balam — Former kings of Tirasen
+
+**Realm:** Yaxara.
+
+Descends from the Tiraseni royal line displaced by the Chavari conquest in 1616. Ancestors fled inland and joined the Yaxaran nobility; recovery of Yaxaran territory in 1913 renewed their standing. Their historic legitimacy need not lead to any desire to restore a separate crown.
+
+### House Xul — Agricultural nobility
+
+**Realm:** Yaxara.
+
+Maya-inspired noble lineage with productive estates, religious and civic ties and influence over provincial administration. A domestic aristocratic interest independent of the former colonial occupation.
+
+## Rakhthai
+
+### House Sirivong — Diplomatic aristocracy
+
+**Realm:** Rakhthai.
+
+Thai-inspired family of ambassadors, negotiators and royal counselors. Its reputation reflects Rakhthai's long tradition of military preparedness and diplomacy. Possible participation by members in the 1913 mediation remains to be specified.
+
+## Tamaruq
+
+### House Kel Azaran — Ancient merchant nobility
+
+**Realm:** Tamaruq.
+
+Tuareg-inspired family associated with the historic wealth and scholarship of Azel Tazra. The decline of older inland trade routes diminished its economic weight without erasing its prestige. Supports education, historical research, infrastructure and commercial renewal rather than conquest.
+
+## Daranow
+
+### House Zaleski — Military aristocracy
+
+**Realm:** Daranow.
+
+Polish-inspired noble family of rural estates and generations of army service. Commands respect among Darnic veterans. May support Jan Warsame personally while questioning his conduct of the coalition against Aravela.
+
+### House Wierzbicki — Industrial aristocracy
+
+**Realm:** Daranow.
+
+Industrial family whose wealth and influence grew during the nineteenth century. More interested in modernization, production and commerce than in historic antagonisms with Savarene.
+
+## Aruhanga
+
+### House Vakalani — Ancient chiefly nobility
+
+**Realm:** Aruhanga.
+
+Old chiefly lineage with seafaring traditions and customary prestige, influential in the historic relationship between local communities and the crown.
+
+## Orunaka
+
+### House Arakachi — Maritime nobility
+
+**Realm:** Orunaka.
+
+Aristocratic family prominent in navigation, naval service and overseas commerce, reflecting Orunaka's established maritime identity.
+
+## Vairao
+
+### House Tevarii — Island aristocracy
+
+**Realm:** Vairao.
+
+Established island nobility with interests in maritime infrastructure, trade and traditional leadership.
+
+## Walaroa
+
+### House Lantara — Coastal nobility
+
+**Realm:** Walaroa.
+
+Gowa-inspired coastal aristocracy with significant commercial and harbor interests.
+
 ## International significance and game-design direction
 
-The houses especially suited to worldwide political developments are Temirzhan, Volchenne, Tenriwana, Vayathiri, Suryawan, Dharanai, Shen–Senaris, Vardanyan, de Monteluz and Salinaw. Others, including Athelwyn, can become globally important as events develop; the list is a priority guide, not a fixed ranking.
+The houses especially suited to worldwide political developments are Temirzhan, Volchenne, Tenriwana, Vayathiri, Suryawan, Dharanai, Shen–Senaris, Vardanyan, de Monteluz and Salinaw. Others, including Athelwyn and the newly approved second-wave houses, can become globally important as events develop; the list is the original priority guide, not a fixed ranking. Jayawardane, al-Mansuri, Darveshan, Skeldar, Hulan, Seong, Bataran, de Alvarenga, Sovannareth, Belskarin, Balam and the other additions deepen the world through domestic politics and transnational relationships. Not every family needs the same gameplay complexity.
 
 Suggested initial character-development focus: Temirzhan, Tenriwana, Vayathiri and Vardanyan. Great-house politics should affect diplomacy, credit, investment, economic distribution, military procurement, officer appointments, local rights and succession disputes where appropriate. A player's national government remains the principal playable entity. There is no requirement to administer every family or province as a separate faction, and no exhaustive house roster is implied.
 
 ## Open details
 
 - Final confirmation of the two newly coined spellings, Tenriwana and Athelwyn, if different names are preferred.
-- Current heads, family trees, personal relationships, offices, titles, heraldry, exact estates, branch seats and corporate holdings.
+- Current heads, family trees, personal relationships, offices, titles, heraldry, exact estates, branch seats and corporate holdings. No new political marriages have been established; the historical 1865 union in Naviraya is pre-existing canon.
+- Maravia: no non-sovereign houses are added in this expansion. Its insurgencies, intelligence service, court and provincial political interests are reserved for a separate discussion.
 - Realm-specific legal powers, rights of taxation, local military obligations and implementation of house influence in gameplay.
 - Settlement names previously proposed in settlement registers remain subject to the authoritative map; Ner Zhen is explicitly user-confirmed here. This register changes no map geometry or province ownership.
