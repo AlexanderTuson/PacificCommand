@@ -97,7 +97,6 @@ Except where expressly stated, years below are arithmetic estimates from opening
 | 1878 | Omarvik | Mansur Syah | D/W |
 | 1883 | Rakhthai | Nuku Siraya | D/W |
 | c.1881–1885 | Samarvan | Timur Hakkobian | D/W |
-| 1885 | Levanua | Sebastiao Haddad | D/W |
 | 1886 | Tamaruq | Tu Anuk | D/W |
 | 1886 | Vairao | Mareva Nuku | D/W |
 | 1887 | Dunseol | Kang Seong-jun | D/W |
@@ -154,7 +153,6 @@ Events are undated unless noted. Present ambitions are not completed historical 
 | Tamaruq | W: Tu loses sight as young adult before inheriting | Accessible governance and distant communities |
 | Koralen | W: Tamati's military professionalism and family obligations shape him | Independence versus foreign investment |
 | Varmeya | C/W: Isabela inherits as late father's only child | Young queen learning independent judgment |
-| Levanua | U: Sebastiao's formative milestones undated | Personal faith, promises and maritime community |
 | Nurakai | U: Rodrigo's formative milestones undated | Discipline, anticorruption and intolerance of dissent |
 | Navarisse | U: Natalia's upbringing and accession need dating | Privileged imperial sovereign governs major power |
 | Indravai | U: Auguste's formative milestones undated | Cultural patronage and independence from Navarisse |
@@ -179,7 +177,7 @@ Events are undated unless noted. Present ambitions are not completed historical 
 | Nalaru | c. 1925: younger brother born; by 1940 Nahla is regent | Unfinished union, cultural patronage and approaching royal majority |
 
 ## VII. Legacy campaign chronology — separate continuity
-README.md dates the original game campaign from 1 March 1942. AFTER_ACTION.md, CAMPAIGN_REPORT.txt, WAR_IN_THE_INNER_PASSAGES.md and SPIRIT_OF_MOLOKAI_DOCUMENTARY.md document older game scenarios. The documentary places the Hawaiian–Samoan War in March 1942–February 1944, with Spirit of Molokai commissioned 18 May 1943 and the narrative ending in late February 1944 without a winner. These are not automatically events in the modern 39-realm canon. Do not map legacy factions to modern realms without explicit approval. PERSONAS.md contains older dated accessions and careers, many superseded by hereditary-monarchy redesign; none are silently imported here.
+README.md dates the original game campaign from 1 March 1942. AFTER_ACTION.md, CAMPAIGN_REPORT.txt, WAR_IN_THE_INNER_PASSAGES.md and SPIRIT_OF_MOLOKAI_DOCUMENTARY.md document older game scenarios. The documentary places the Hawaiian–Samoan War in March 1942–February 1944, with Spirit of Molokai commissioned 18 May 1943 and the narrative ending in late February 1944 without a winner. These are not automatically events in the modern 38-realm canon. Do not map legacy factions to modern realms without explicit approval. PERSONAS.md contains older dated accessions and careers, many superseded by hereditary-monarchy redesign; none are silently imported here.
 
 ## VIII. Research and reconciliation queue
 1. Recover or establish exact dates of Kurozade founding, Merekhet–Seyakara wars, Taluyr independence and Eastern Crowns War; the Two Straits War is now established as 1906–1913.

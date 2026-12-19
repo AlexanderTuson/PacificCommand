@@ -415,22 +415,6 @@ prevent, which she is determined not to repeat. She inspects the dams in
 person. Setting: a flooded terrace beside a stone chapel, a parasol over the
 queen and an engineer waiting with a map.
 
-### B. The Relic Kingdom (+ Levantine, Hawaiian)
-**King Dom Sebastiao Haddad**, 55. He has reigned since 1925 and is the most
-conspicuously devout monarch in the sector. The Portuguese root is the crown,
-the Cortes, the army and a church that has been established for centuries.
-Levantine influence is a church with monasteries in the hills, patriarchs and
-a Christian community with its own schools, printing presses and newspapers.
-Hawaiian influence is a chiefly culture of rank and lineage, in which a
-genealogy is carried as carefully as a title. The king keeps the great feast
-days, takes part in the processions in which the church's relics are carried
-through the streets, and reads omens in everything from the weather to the
-harvest. He is not a fool: he runs a competent civil service and a loyal army,
-and the Church supplies him with information from every parish. He is a tall,
-stooped man in a plain uniform who attends mass daily and consults his
-confessor about the budget. Setting: a stone chapel on a volcanic outcrop, in
-humid heat, with a radio set tuned to the evening mass.
-
 ### C. The Banner Kingdom (+ Manchu, Bone)
 **King Dom Rodrigo Aisin**, 47. He is the Grand Master of the kingdom's
 military order, and the army is organised in territorial banners, each with a
@@ -848,7 +832,7 @@ chalked drawing on the shed wall and a radio playing.
 
 ## Check
 
-Validated by script: 39 personas, 78 extras, all distinct, none a root
+Validated by script: 38 personas, 76 extras, all distinct, none a root
 culture, and every persona's root plus two extras fall in three different
 neighbourhoods, with one deliberate exception (Abra's Exile Empire: French
 and Russian are both European, offset by Bengali).

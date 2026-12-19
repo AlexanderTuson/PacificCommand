@@ -1,4 +1,4 @@
-"""Build the 39 x 39 cultural similarity matrix and cluster it.
+"""Build the 38 x 38 cultural similarity matrix and cluster it.
 
 Run:  python cultural_similarity/build_similarity.py
 Writes to output/cultural_similarity/.
@@ -160,7 +160,7 @@ ax.set_xticks(range(n)); ax.set_yticks(range(n))
 ax.set_xticklabels([label[i] for i in oid], rotation=90, fontsize=7)
 ax.set_yticklabels([label[i] for i in oid], fontsize=7)
 fig.colorbar(im, ax=ax, shrink=0.7, label="similarity (0-100)")
-ax.set_title("Cultural similarity, 39 realms (ordered by clustering)")
+ax.set_title("Cultural similarity, 38 realms (ordered by clustering)")
 fig.tight_layout()
 fig.savefig(os.path.join(OUT, "heatmap.png"), dpi=140)
 plt.close(fig)
@@ -200,7 +200,7 @@ fig.savefig(os.path.join(OUT, "power_affinity.png"), dpi=140)
 plt.close(fig)
 
 # report
-lines = ["# Cultural similarity: 39 realms", "",
+lines = ["# Cultural similarity: 38 realms", "",
          "Weights: " + ", ".join(f"{k} {int(v * 100)}%" for k, v in WEIGHTS.items()),
          "", "Files: `similarity_matrix.csv`, `dim_*.csv`, `cluster_stability.csv`, "
          "`heatmap.png`, `dendrogram.png`, `power_affinity.png`.", "",

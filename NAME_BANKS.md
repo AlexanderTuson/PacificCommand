@@ -1,6 +1,6 @@
 # Name banks: status and review list
 
-All 39 personas (13 powers x 3) now have officer and ship name data. Nothing is
+All 38 personas (13 legacy power groups) now have officer and ship name data. Nothing is
 connected to the game yet.
 
 ## Where things are
@@ -17,7 +17,7 @@ connected to the game yet.
 
   It prints 24 sample officers, the ship lists, an audit result, and a
   400-officer stress test.
-- Current state: 39 personas, 90 cultures, every persona audits clean and fills
+- Current state: 38 personas, 88 cultures, every persona audits clean and fills
   a 400-officer navy with an even mix of fused, short, single-culture and
   dual-culture names.
 
@@ -32,7 +32,7 @@ connected to the game yet.
 | tayabas_a | instruments | tayabas_b | trees | tayabas_c | beasts |
 | marudu_a | beasts | marudu_b | drums | marudu_c | virtues |
 | kelabit_a | trees | kelabit_b | moons | kelabit_c | beasts |
-| benguet_a | stars | benguet_b | virtues | benguet_c | arrows |
+| benguet_a | stars | — | — | benguet_c | arrows |
 | kelantan_a | beasts | kelantan_b | fish | kelantan_c | trees |
 | ponorogo_a | trees | ponorogo_b | stars | ponorogo_c | virtues |
 | kenyah_a | fish | kenyah_b | beasts | kenyah_c | drums |

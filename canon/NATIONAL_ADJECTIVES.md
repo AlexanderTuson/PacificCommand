@@ -20,7 +20,6 @@ All 39 country names and national adjectives are established. Names identify sta
 | 05B | Tamaruq | Tamaruqi | Māori–Inuit–Tuareg |
 | 05C | Koralen | Koraleni | Māori–Nepali–Cossack |
 | 06A | Varmeya | Varmeyen | Khmer–Malagasy–Portuguese |
-| 06B | Levanua | Levanuan | Portuguese–Levantine–Hawaiian |
 | 06C | Nurakai | Nurakai | Manchu–Bone–Portuguese |
 | 07A | Navarisse | Navarissian | French–Russian–Bengali |
 | 07B | Indravai | Indravan | French–Indian–Samoan |

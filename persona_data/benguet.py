@@ -1,12 +1,10 @@
 """The Kingdom of Benguet (root: Portuguese). Wet lowland, a devout stiff kingdom.
 
 Persona A, The Terrace-and-Flood Kingdom (+ Khmer, Malagasy)   stars
-Persona B, The Relic Kingdom             (+ Levantine, Hawaiian) virtues
 Persona C, The Banner Kingdom            (+ Manchu, Bone)        arrows
 
-Portuguese, Khmer, Hawaiian and Bone (Bugis) officers come from
-`officer_names`; their ship names are written below. Malagasy, Levantine and
-Manchu are new.
+Portuguese, Khmer and Bone (Bugis) officers come from
+`officer_names`; their ship names are written below. Malagasy and Manchu are new.
 """
 
 CULTURES = {
@@ -92,57 +90,6 @@ CULTURES = {
   },
  },
 
- 'levantine': {
-  'given_m':
-    'Elias Georges Antoine Youssef Michel Farid Samir Nabil Walid Tarek Rami Ziad Karim Fadi Hani '
-    'Bassam Maroun Charbel Joseph Khalil Jamil Nadim Rafic Salim Anis Camille Fouad Wadih Habib Amin '
-    'Ghassan Marwan Boutros Issam',
-  'given_f':
-    'Layla Mariam Nadia Rima Hala Dalal Samira Jumana Rania Zeina Nour Salma Yasmin Hind Mona Leila',
-  'short_m': 'Elias Farid Samir Nabil Rami Ziad Karim Fadi Hani Salim Anis Amin Habib Issam',
-  'short_f': 'Layla Nadia Rima Hala Dalal Nour Hind Mona Zeina',
-  'surnames':
-    'Haddad Khoury Nassar Saliba Sleiman Aoun Chehab Maalouf Zahar Karam Fakhoury Daher Atallah '
-    'Hayek Abboud Sabbagh Najjar Khalil Mansour Issa Boutros Shammas Tannous Jabbour Rizk Sarkis '
-    'Azar Bitar Hakim Kassab Bechara Frem Gebran Nakhle Moussa Hanna Yazbek Tawil Hamdan Zein '
-    'Hajjar Hamadeh Safadi Dagher Samaha Salameh Rahme Antoun Saad Kanaan Harb Matar Shehadeh '
-    'Touma Younes Zaidan Qassis Hourani Asfour Baroudi Bustani Mazloum Sayegh Tabet Tarazi '
-    'Zakhem Ghanem Salloum Awad Eid Dib',
-  'BB':
-    'Phoenicia Lebanon Syria Canaan Baalbek Palmyra Ugarit Ebla Mari Krak~des~Chevaliers Hermon '
-    'Sannine Qurnat~as~Sawda',
-  'CA':
-    'Damascus Aleppo Homs Hama Zahle Idlib Tripoli Baabda Deir~ez~Zor Daraa Orontes Litani Barada '
-    'Euphrates Qalamoun Beirut Bekaa',
-  'CL':
-    'Hiram Elissa Khalil~Gibran Mikhail~Naimy Ameen~Rihani Abu~al~Ala~al~Maarri Ibn~al~Shatir '
-    'Fakhr~al~Din Sayf~al~Dawla Abu~Firas Nizar~Qabbani Fairuz Ibn~al~Nafis',
-  'harbours':
-    'Tartus Jableh Banias Arwad Batroun Jounieh Sidon Tyre Byblos Latakia',
-  'themes': {
-    'virtues': 'Sabr Wafa Karam Adl Hikma Amana Iman Rahma Sidq',
-  },
- },
-
- 'hawaiian': {
-  'officers': 'hawaiian',
-  'BB':
-    'Hawaii Mauna~Loa Haleakala Hualalai Kohala Waianae Koolau Nuuanu Iolani Kauai '
-    'Oahu Maui Niihau Kamehameha~Rock Diamond~Head',
-  'CA':
-    'Honolulu Hilo Kailua Lahaina Wailuku Lihue Kaneohe Waikiki Kaunakakai Waimea Hanalei Waipio '
-    'Puna Kau Hamakua Kapaa Ewa',
-  'CL':
-    'Kamehameha~I Kaahumanu Liliuokalani Kalakaua Kapiolani Kamehameha~III Queen~Emma '
-    'Duke~Kahanamoku Keopuolani David~Malo Samuel~Kamakau Kuhio Pauahi',
-  'harbours':
-    'Pearl~Harbor Kawaihae Kealakekua Nawiliwili Kahului Honokohau Port~Allen Hana Kaumalapau '
-    'Mahukona Kikiaola',
-  'themes': {
-    'virtues': 'Pono Aloha Malama Lokahi Ahonui Kuleana Kokua Laulima',
-  },
- },
-
  'manchu': {
   'given_m':
     'Ajige Daisan Fiyanggu Ebilun Eidu Hooge Jirgalang Manggultai Songgotu Tulisen Arigun Sabu '
@@ -217,28 +164,6 @@ PERSONAS = {
   'fused_right': 'ana oly rith vong ndra sara iko ony',
   'fused_given_left': 'Joao Pedr Tiag Nun Rafa Vasc Duar Manu Andr Raj Tojo Fen Sok Rith Chan Vann',
   'fused_given_right': 'o an ith ony iko ra el',
- },
-
- 'benguet_b': {
-  'power': 'Kingdom of Benguet',
-  'title': 'Benguet B, The Relic Kingdom',
-  'leader': 'King Dom Sebastiao Haddad',
-  'root': 'portuguese',
-  'extras': ['levantine', 'hawaiian'],
-  'dd_theme': 'virtues',
-  'fused_given_m':
-    'Eliakoa Joaonoa Jorgeo Georgelo Antoloa Michalo Nunoalo Pauloka Sebaloa Duartela Tiagoali '
-    'Josefaka Marounlo Kalimaro Youssefo Rafaloa Kaianto Faridoa Samirloa Habibalo Anisokai Nabilolo',
-  'fused_given_f':
-    'Mariamoa Laylalani Isabelani Teresalei Nadialani Rimakai Halamoa Luzianoa Dalalani',
-  'fused_surnames':
-    'Haddalo Saliboa Nassarao Khoukoa De~Haddad Sleimano Maalokai Silvakoa Chehaloa Karamalo',
-  'fused_left':
-    'Hadd Sali Nass Khour Aoun Sleim Zaha Karam Daher Hayek Abbo Silva Costa Pereir Mend Alme '
-    'Kala Kame Keol Mahoe',
-  'fused_right': 'oa alo ano ika oni aka eno ali',
-  'fused_given_left': 'Joao Pedr Tiag Nun Rafa Elia Geor Sebas Anto Fari Sami Kala Kai Mal Lok',
-  'fused_given_right': 'o an alo oa ika ali',
  },
 
  'benguet_c': {

@@ -8,7 +8,7 @@
 
 **Use this source, not an AI-remade map:** The true geographic reference is the user's **unaltered original pencil-and-ink political world map**, uploaded in the conversation and stored in the ChatGPT Library at `/PacificCommand/Maps/Canonical_Original_Handdrawn_World_Map.png`. The old `borderless_hand_drawn_fantasy_world_map.png` file was **an AI recreation with errors** and is **not** authoritative.
 
-**[Geographical index for all 39 realms](Pacific_Command_Geography_Map_Index.md)** records each realm's visible handwritten anchor or unresolved status. **All 39 realms have now been geographically anchored**, either through legible cultural shorthand, the user's direct explanations, or user-supplied red-outlined regional close-ups. The two last uncertain placements, **Burma (12A)** and **Sudan–Chamorro (13C)**, have been clarified with their respective NORTHERN and SOUTHERN island chains. This does **not** finalize the cultural interpretation of the handwritten 'Sudan' label, nor does it establish the possible additional overseas colony Burma may receive. Confirmed user corrections outrank earlier assistant geography assumptions.
+**[Geographical index for all 38 realms](Pacific_Command_Geography_Map_Index.md)** records each realm's visible handwritten anchor or unresolved status. **All 38 realms have now been geographically anchored**, either through legible cultural shorthand, the user's direct explanations, or user-supplied red-outlined regional close-ups. The two last uncertain placements, **Burma (12A)** and **Sudan–Chamorro (13C)**, have been clarified with their respective NORTHERN and SOUTHERN island chains. This does **not** finalize the cultural interpretation of the handwritten 'Sudan' label, nor does it establish the possible additional overseas colony Burma may receive. Confirmed user corrections outrank earlier assistant geography assumptions.
 
 **Precedence rule:** The actual drawn coastlines, borders, mountain symbols and relative positions override assistant-invented map interpretations, earlier generative renditions and unwarranted transit-route or neighboring-country guesses. **Do not delete valid user-authored national/cultural histories simply because a geographical aspect requires clarification**. Geography from voice notes can add features not explicitly sketched (such as mountains); only actual conflicts need follow-up. When a realm's identity is unresolved, retain its broad regional connection and ask the user for the precise polygon.
 
@@ -26,9 +26,9 @@
 
 ## World setting and political framework — working canon (6 November 2026)
 
-**Premise:** An original, self-contained maritime world of **39 sovereign realms**, set at a technological level centered on **circa 1940**. The user wants the intimacy, rivalries, political maneuvering, dynastic marriages and feudal power dynamics of *Game of Thrones*, **without a single superior king or emperor ruling the entire world**. Every realm is sovereign; sovereignty does **not** imply identical size, population, prestige, naval power or economic strength. Comparing and establishing those differences is a major purpose of developing the atlas.
+**Premise:** An original, self-contained maritime world of **38 sovereign realms**, set at a technological level centered on **circa 1940**. The user wants the intimacy, rivalries, political maneuvering, dynastic marriages and feudal power dynamics of *Game of Thrones*, **without a single superior king or emperor ruling the entire world**. Every realm is sovereign; sovereignty does **not** imply identical size, population, prestige, naval power or economic strength. Comparing and establishing those differences is a major purpose of developing the atlas.
 
-**Government:** The intended direction is that all 39 realms have **hereditary monarchies**, though their actual political systems can differ radically: ancient bureaucratic kingdoms, aristocratic courts, princes, sultanates and other inherited crowns. Some early PERSONAS.md draft entries call states republics, leagues or assemblies; those labels are legacy drafts and must not override the later all-hereditary-monarchies decision without an explicit user revision. Feudal social relationships and hereditary nobility coexist with industrialization and sophisticated administration.
+**Government:** The intended direction is that all 38 realms have **hereditary monarchies**, though their actual political systems can differ radically: ancient bureaucratic kingdoms, aristocratic courts, princes, sultanates and other inherited crowns. Some early PERSONAS.md draft entries call states republics, leagues or assemblies; those labels are legacy drafts and must not override the later all-hereditary-monarchies decision without an explicit user revision. Feudal social relationships and hereditary nobility coexist with industrialization and sophisticated administration.
 
 **Technology and warfare:** Battleships, cruisers, destroyers, modern navies, heavy artillery and approximately Great War-era land-and-sea warfare, existing in a broadly 1940-era setting. **There are no aircraft/airplanes in the game world as currently designed.** This is a deliberate design constraint and part of its military flavor, not an invitation to infer historical air forces or air superiority. Other technologies, industries and weapons need to be established realm by realm rather than presumed solely from the date.
 
@@ -358,7 +358,7 @@ There is an important difference between **declining relative power** and **outr
 
 **Working hypotheses / not yet canonized:** Detailed provincial administration, extent and period of old imperial occupation, how current borders emerged, economic output, military capability or rank, precise watershed, religious practices, spoken language, class-ethnic relationships, precise cultural influence percentages, named historical wars, any modern grievances over the peninsula, whether particular institutions actively resist reforms, and the revised monarch's identity.
 
-**Guiding design constraint:** Establish its distinctive original fictional culture and geography; real-world references are analogies, not histories to paste onto the 39-realm world.
+**Guiding design constraint:** Establish its distinctive original fictional culture and geography; real-world references are analogies, not histories to paste onto the 38-realm world.
 
 ## 04. Greater Marudu
 
@@ -683,30 +683,6 @@ Whether "Battalia Sands" names Kelabit B or a separate ancestral homeland; true 
 Final realm name; exact dynastic history; capital; shape and political division of the agricultural basin; temples, faiths and festival institutions; court hierarchy; military composition; precise Portuguese architectural and Malagasy attire details; maritime doctrine and former fleet; whether Isabela has senior advisors, siblings by marriage, or a surviving mother; precise date of succession; present alliances and rivalries.
 
 **Core characterization:** An **ancient, predominantly Khmer, equatorial agricultural and architectural great kingdom**, immensely wealthy in water-engineered farmland and monumental blue-and-white Khmer/Portuguese temple-palaces. **Continentally dominant, militarily formidable, culturally prestigious, but not the main holder of overseas islands.** Its new queen, **21-year-old Isabela Varman**, is kind and capable yet politically inexperienced after inheriting from her father as his only child.
-
-### 06B — The Relic Kingdom
-
-**Canonical map anchor — matched:** Far-west island group LEFT OF THE UNLABELED NORTHWESTERN CONTINENT: label 'Hawaii / Levantine'. This is the Portuguese–Levantine–Hawaiian roster realm; do not identify it with the unrelated Hawaiian homeland unless confirmed. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
-
-**Reference inspirations (not weighted):** Portuguese; Levantine; Hawaiian
-
-**Overall cultural influence:** Not specified.
-
-**Domain-specific influences:** Not specified.
-
-**Government and succession:** Not specified.
-
-**Language, religion, and social customs:** Not specified.
-
-**Geography and economy:** Not specified.
-
-**Shared ancestry and relations to other realms:** Not specified.
-
-**Ruler and individual inspirations:** Not specified.
-
-**Explicit exclusions / do-not-infer:** None specified.
-
-**User's description:** Not yet provided.
 
 ### 06C — The Banner Kingdom
 
@@ -1476,7 +1452,7 @@ Suralem is the principal hotbed of three distinct, overlapping regional movement
 
 **Confirmed territory and recent user addition:** This is a **hereditary kingdom of Burma** whose domain comprises a **large home island in the southeastern island cluster** and **a small cluster of islands immediately to its north**, rather than simply the home island alone. The user's red outline on `Annotated_Burma_Territory.jpeg` is the authoritative territorial reference. The user would **like to consider granting this country a further colonial possession**, but has explicitly **not decided where**, so this must remain a possible future expansion, **not a mapped existing colony**. Neither the character of a colonial administration nor a target region has been established.
 
-**Original source and cultural status:** The legacy cultural inspirations are **British / Tausug / Burmese**, with **'Burma' now confirmed as the map identification**. A hereditary monarch exists under the general 39-kingdom model; the court, national economy, history, navy, ruler and external relationships remain largely undeveloped. The original 'Raider Coast-Watch' name is a legacy persona motif, not fixed canon.
+**Original source and cultural status:** The legacy cultural inspirations are **British / Tausug / Burmese**, with **'Burma' now confirmed as the map identification**. A hereditary monarch exists under the general 38-kingdom model; the court, national economy, history, navy, ruler and external relationships remain largely undeveloped. The original 'Raider Coast-Watch' name is a legacy persona motif, not fixed canon.
 
 **Reference inspirations (not weighted):** British; Tausug; Burmese
 

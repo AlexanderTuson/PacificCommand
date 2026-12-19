@@ -1,4 +1,4 @@
-# Pacific Command — Rulers of the 39 Realms
+# Pacific Command — Rulers of the 38 Realms
 
 This is the current ruler-development roster. It preserves the seven portrait characters, develops the other thirty-two entries (including an extension of established Queen Isabela), and supersedes obsolete elected or colonial career origins where explicitly adapted below. Every realm remains a sovereign hereditary monarchy. Zhaoren is ruled on behalf of its infant hereditary sultan by his mother as regent.
 
@@ -33,7 +33,6 @@ The existing Cultural Atlas governs national foundations. The roster's proposed 
 | 05B | Tamaruq | King Tu Anuk | Working design; 54 |
 | 05C | Koralen | King Tamati Gurung | Working design; 52 |
 | 06A | Varmeya | Queen Isabela Varman | Established, extended; 21 |
-| 06B | Levanua | King Sebastiao Haddad | Working design; 55 |
 | 06C | Nurakai | King Rodrigo Aisin | Working design; 47 |
 | 07A | Navarisse | Empress Natalia Naporov | Retained; see profile |
 | 07B | Indravai | Emperor Auguste Rao | Working design; 49 |
@@ -226,18 +225,6 @@ Her kindness encourages honesty in some advisers and protective concealment in o
 **Political pressure and relationships:** Willem's practical confidence can initially impress her; her generals remind her that Talumara's rise also changes the regional balance. She must learn to respect a foreign ruler while negotiating firmly against his interests.
 
 **A scene that reveals the character:** She asks an engineer to explain a water allocation, understands the answer, and then discovers that implementing it requires overruling someone she genuinely admires.
-
-### 06B — Levanua: King Sebastiao Haddad
-
-**Opening age:** 55 (proposed). **Provenance:** Adapted from the old devout king; personal faith retained without assigning a national religion or church.
-
-Sebastiao is earnest, hospitable and occasionally awkward. He is personally devout, keeps private observances and believes rulers will be judged for what happens to vulnerable people under their protection. He wants Levanua's many ports and islands to remain a community rather than a collection of profitable transactions.
-
-He is reliable in a crisis and unusually willing to bear a financial cost for a promise. But he can treat compromises as tests of personal conscience when they are actually questions on which honorable people disagree. His advisers struggle when he gives his word before consulting them.
-
-**Political pressure and relationships:** Long commercial connections with both Naviraya and Mazheran let him offer useful mediation. They also make an apparently humane offer of harbor or refuge politically explosive.
-
-**A scene that reveals the character:** He offers immediate shelter to a distressed vessel, then quietly tells the treasury that the royal household will meet part of the expense.
 
 ### 06C — Nurakai: King Rodrigo Aisin
 
