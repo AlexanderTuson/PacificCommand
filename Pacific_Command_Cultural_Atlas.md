@@ -12,6 +12,8 @@
 
 **Precedence rule:** The actual drawn coastlines, borders, mountain symbols and relative positions override assistant-invented map interpretations, earlier generative renditions and unwarranted transit-route or neighboring-country guesses. **Do not delete valid user-authored national/cultural histories simply because a geographical aspect requires clarification**. Geography from voice notes can add features not explicitly sketched (such as mountains); only actual conflicts need follow-up. When a realm's identity is unresolved, retain its broad regional connection and ask the user for the precise polygon.
 
+**Current geographic authority (18 December 2026):** The user's digital `Pacific Command - 1942.atlas (5).json` is the controlling 1942 political map wherever it differs from the original drawing and old province notes. Specifically the War of the Two Straits settlement places Vijaraya and Kautharan Archipelago under Talumara, Hon Xan and Vitoria under Varmeya, and Ilha Brava under Nurakai. See [the revised historical timeline](WORLD_HISTORY_TIMELINE.md#war-of-the-two-straits-19061913--the-seven-years-war) and [map reconciliation](Pacific_Command_Geography_Map_Index.md).
+
 ## Editing rules
 
 - The original persona names and cultural source labels are identifiers, not assertions about a realm's history.
@@ -54,6 +56,14 @@
 - **Repeated wars:** The continental river kingdom and the Japanese–Ottoman–Javanese island principality have waged a **long series of wars**, rather than a single exceptional war. The modern Calayan foothold at the peninsula tip and its independent archipelago exist within that long contest. Dates, outcomes and legal basis of individual territorial changes are undecided.
 - **Asymmetric prestige:** The older continental kingdom remains important and culturally prestigious, but politically and administratively less adaptable; its island rival is in a rapid Meiji-like modernization period. The **older China versus modernizing Japan** comparison is an analogy for the relationship, while Egypt and the Ottoman Empire are additional analogies for a declining ancient center—not a literal imported historical sequence.
 - **Upland/lowland distinction:** The Tibetan–Ethiopian and Timurid–Armenian neighbors are mountainous kingdoms, in contrast to the productive lowlands. The user imagines them as historically less developed as centralized great states, with their modern significance changing; their internal cultures, exact institutions and military abilities are **not** thereby decided.
+
+## Recent geopolitical history — the War of the Two Straits (1906–1913)
+
+The user approved the seven-year chronology and outcomes on 18 December 2026. The [full historical account and territorial settlement](WORLD_HISTORY_TIMELINE.md#war-of-the-two-straits-19061913--the-seven-years-war) controls over outdated open questions in early cultural profiles.
+
+Chavaran, an increasingly industrialized nineteenth-century maritime empire, held Hon Xan, outposts in Tirasen and Vinh Saran, eastern Velasora (Vijaraya), and the Kautharan Archipelago. Its 1906 invasion of southern Yaxara and subsequent alliance with Oravento, which attacked Bac Canh, threatened control of both straits. Varmeya entered first to defend open passage and Talumara followed about a month later, as allies of necessity. Their complementary campaigns made Velasora the bloodiest front while Varmeya liberated Yaxara, captured Hon Xan, and invaded southern Oravento with limited Aravelan naval support. Nurakai intervened late on a limited scale for Oravento and threatened larger intervention; its attempted railway transit through Taluyr's Tash Daire ended in a brief skirmish, not a separate war. Savarene supported Chavaran commercially without formally fighting. Rakhthai mediated the 1913 peace.
+
+Yaxara recovered its occupied mainland; Talumara annexed Vijaraya and Kautharan; Varmeya retained Hon Xan and the small Vitoria enclave on the west bank of the Yara River, carved out of Sanavay. Varmeya became Custodian of the Straits, guaranteeing maritime passage and gaining enormous leverage. Nurakai retained Ilha Brava. The settlement preserves all crowns, transforms Talumara into a stronger rival of Varmeya, and informs the revanchism of Pieter Kila. No additional belligerents, exact battle dates, casualty figures or treaty provisions are invented.
 
 ## Realm profiles
 
@@ -195,6 +205,8 @@
 **User's description:** Not yet provided.
 
 ### 02C — The Frontier Captaincy
+
+**Modern history — Oravento:** Allied with Chavaran in 1906 and invaded Bac Canh. Varmeya's successful southern invasion and Nurakai's limited pro-Oraventine intervention led to a 1913 settlement preserving Oravento's sovereignty but ceding Vitoria, a small western-Yara coastal enclave of Sanavay, to Varmeya.
 
 **Canonical map anchor — matched:** Upper-right continental complex, central/eastern territory: 'Brazil / Mongolia', below 'Timurid / Armenian' and between 'Tibet / Ethiopia' and 'Korea / Scottish'. Its maritime strait relationship to Viet/Mexico should be checked from the drawn coastlines. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -603,6 +615,8 @@ Whether "Battalia Sands" names Kelabit B or a separate ancestral homeland; true 
 
 ### 06A — The Khmer–Portuguese–Malagasy Great Kingdom (formerly The Terrace-and-Flood Kingdom)
 
+**Modern history — Varmeya:** First major foreign power to enter the War of the Two Straits in 1906, primarily to keep the waterways open. Its expeditionary army liberated Yaxara and invaded southern Oravento with limited Aravelan naval support. The 1913 settlement granted Hon Xan and Vitoria; Varmeya assumed custodianship of the straits. Talumara, its wartime partner of necessity, increasingly challenges its leverage.
+
 **Canonical map anchor — matched:** Central-eastern, LOWER mainland (under the upper-right continent): large middle territory labeled 'Malagasy / Khmer'; southeast of 'Ainu / Tonga', west of 'Srivijaya / Micronesian', north of 'Ternate / Thai'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Development status and naming:** **Benguet A** in the older 39-persona roster, but now located and described primarily as the **Malagasy / Khmer** territory on the new continent-wide map. The final **country name has not been chosen**. Its historical personage and regional status have been substantially reimagined by the user; the old roster's smaller-scale "Terrace-and-Flood Kingdom" concept and its former ruler **Queen Dona Isabel Rasoa, 32** are **superseded as active canon**, although their underlying Khmer irrigation motif remains appropriate.
@@ -627,7 +641,7 @@ Whether "Battalia Sands" names Kelabit B or a separate ancestral homeland; true 
 
 #### Maritime power and limitations on dominance
 
-**Cham resistance to Khmer dominance (new regional relation):** The **Cham–Melanesian kingdom at the continental tip** has a longstanding interest in **resisting Khmer–Malagasy control or subordination**. Although its military cannot defeat the great Khmer state in a straightforward war, its defensible coastal geography, independent maritime wealth and command of shipping routes help preserve its political autonomy. The full history of Khmer–Cham clashes, treaties and possible periods of suzerainty is **not yet fixed**. Khmer might dominate the continent without directly owning Cham's toll-collecting strait.
+**Cham resistance to Khmer dominance (new regional relation):** The **Cham–Melanesian kingdom at the continental tip** has a longstanding interest in **resisting Khmer–Malagasy control or subordination**. Although its military cannot defeat the great Khmer state in a straightforward war, its defensible coastal geography, independent maritime wealth and command of shipping routes help preserve its political autonomy. Earlier Varmeyen–Chavari clashes and possible periods of suzerainty remain open. Varmeya's 1913 acquisition of Hon Xan and Vitoria and custodianship of both straits are established.
 
 - **Dominates its continental heartland, not necessarily the overseas islands:** The user specifically distinguishes this realm's **continental cultural, economic and military predominance** from its relatively **limited overseas possessions**. Its naval or continental historical power does **not** mean it directly controls the many archipelagos around the continent.
 - **Other maritime kingdoms are more expansionary overseas:** The **Cham–Melanesian** and **Srivijaya–Micronesian** realms, and to a different degree the **Ainu–Tongan** navigators, are major dispersers of voyagers and peoples into surrounding islands. The Cham and Srivijaya states have **possessions in an eastern offshore archipelago and/or southern island groups**, whereas this Khmer realm is **not the principal overseas colonial holder**.
@@ -679,6 +693,8 @@ Final realm name; exact dynastic history; capital; shape and political division 
 **User's description:** Not yet provided.
 
 ### 06C — The Banner Kingdom
+
+**Modern history — Nurakai:** Initially stayed outside the War of the Two Straits, later supporting Oravento against Varmeyen expansion with a limited intervention and threat of escalation. Attempted railway transit through Tash Daire led to a brief skirmish with Taluyr but no declared war between them. Ilha Brava remained Nurakai territory through the settlement. Its prior acquisition history is open.
 
 **Canonical map anchor — matched:** Upper-right continental complex, far northeastern mainland: large 'Manchu / Bone' coastal territory, above 'Korea / Scottish'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -904,6 +920,8 @@ The Maguindanao inspiration can borrow the **economics of riverine port societie
 
 ### 08A — Srivijaya–Micronesian Mercantile Kingdom (formerly The Guild-and-Stone Republic)
 
+**Modern history — Talumara:** Joined Varmeya approximately one month after its intervention in 1906. The Velasoran Front against Chavaran was the bloodiest theatre, but Talungri and the Chavari capital were not conquered. In 1913 Talumara received eastern Velasora (Vijaraya) and the Kautharan Archipelago, which was largely spared major fighting. It resented Varmeya's postwar custodianship despite its own substantial gains.
+
 **Canonical map anchor — matched:** Central-eastern LOWER continent: coastal territory 'Srivijaya / Micronesian' east of 'Malagasy / Khmer', west of 'Cham / Melanesian', north of 'Ternate / Thai'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Status, identifier and succession:** The realm labeled **Srivijaya / Micronesia** on the latest drawn map, formerly **Banyumas A** in the 39-persona roster, is now firmly imagined as an **independent, longstanding hereditary kingdom**. The final national name, ruling family and royal title are **not decided**. The older *Guild-and-Stone Republic* and Chairman Willem Sailendra of PERSONAS.md are superseded as active government/character canon; motifs of canals, engineering, guilds and trade may be reused where they fit. The user is clear that the kingdom has **always been a kingdom** in its own history, **not** a republic that recently became monarchical.
@@ -938,7 +956,7 @@ The Maguindanao inspiration can borrow the **economics of riverine port societie
 - **Economic orientation:** **Trade-centered and mercantile**, with increasing wealth from commerce as well as reclaimed agriculture. The kingdom imports foreign goods, maintains **long-range trade relations with many kingdoms around the known world**, and reaches **distant markets** rather than trading only with neighbors.
 - **Rising commercial and naval power:** In recent years it has been **rapidly expanding maritime trade** and **building up a substantial navy**. The user pictures it as **on the rise**—increasingly important, but **not yet as powerful as the largest military states** or necessarily as influential as the Khmer–Malagasy kingdom on the mainland. No ship count, tonnage, naval ranking, budget or named admiral is yet assigned.
 - **Southern ocean waystations:** It has **trading colonies and waystations for its fleet in the southern ocean**, helping sustain longer voyages, supply ships, facilitate imports/exports and connect distant ports. The user also previously mentioned **holdings in the far eastern archipelago** and some **southern possessions**; do not assume all are equivalent. A **trading post, resupply station, colonial settlement, treaty port and directly ruled island** can be different types of holdings. Exact locations and sovereignty are not fixed.
-- **Strategic need for access:** Cham–Melanesian's historic **blockades, tolls and manipulation of sea lanes** have been significant problems for this realm's merchants. As a **rival mercantile kingdom**, it tries to **keep routes open and ensure it can trade**, using political bargaining, its growing navy, overseas stations and potentially alternative channels. The user has not chosen the chronology of clashes, the presence or absence of open war, or any trade treaties.
+- **Strategic need for access:** Cham–Melanesian's historic **blockades, tolls and manipulation of sea lanes** have been significant problems for this realm's merchants. As a **rival mercantile kingdom**, it tries to **keep routes open and ensure it can trade**, using political bargaining, its growing navy, overseas stations and potentially alternative channels. The 1906–1913 War of the Two Straits establishes the decisive modern clash and Varmeyen custodianship; specific treaty articles and earlier clashes remain open.
 - **Overseas expansion character:** It is an **expanding networked trade-and-fleet kingdom** rather than necessarily an empire built around mainland territorial conquest. Its ocean-going tradition joins the region's broader Srivijaya, Cham and Ainu–Tongan voyaging inheritance, though its *modern* national specialization is **commercial logistics, reclamation engineering, and increasingly capable sea power**.
 - **Royal trading company now part of the national model:** Overseas trade is organized in substantial part through a **crown-controlled chartered company with limited armed/paramilitary capacity**, generating profits for the royal treasury and complementing—but not replacing—the **king's own navy**. The company is an instrument of royal mercantilism, not a merchant oligarchy or parallel sovereign. Exact financing and leadership remain to be determined.
 
@@ -963,7 +981,7 @@ The Maguindanao inspiration can borrow the **economics of riverine port societie
 #### Regional political position and long-term rivalries
 
 - **Khmer–Malagasy (Benguet A):** The dominant **continental, agricultural and cultural great power** remains a serious **border threat**. The Srivijaya realm is not safely insulated: its western mountain range is a **partial barrier**, not a complete shield, and it must account for the larger Khmer kingdom's economic and military reach. This does not fix any current war or tributary relationship.
-- **Cham–Melanesian (Banyumas C):** **Longstanding regional commercial rival**, especially over **blockades, toll collection, trade routes, and access to the open sea**. Srivijaya's merchants want passage; Cham's rulers have made a fortune enforcing strait tolls. Their interests can clash even when direct conquest is not at issue. The user has not specified the outcome of any war, whether Srivijaya refuses tolls, or its precise stance on either of Cham's two straits.
+- **Cham–Melanesian (Banyumas C):** **Longstanding regional commercial rival**, especially over **blockades, toll collection, trade routes, and access to the open sea**. Srivijaya's merchants want passage; Cham's rulers have made a fortune enforcing strait tolls. Their interests can clash even when direct conquest is not at issue. The 1913 settlement awarded Talumara Vijaraya and Kautharan, but placed the straits under Varmeyen custodianship. Detailed toll rules remain open.
 - **Ainu–Tongan (Banyumas B):** A culturally related but much less militarily expansive **ancestral homeland of navigators**, whereas Srivijaya is a modern **merchant-engineering naval riser**. Similar deep oceanic roots, different political character and ambitions.
 - **Ternate–Thai (Apayao B):** Nearby and comparatively isolated. The user now sees Ternate–Thai as a **small, long-independent but cultivated and militarily tough Thai-style monarchy** with significant Ternate influence, valuable rice fields, a **southern mountain range of moderate height**, and somewhat limited foreign engagement. The mountains partly explain its historical independence, but the more important institutional explanation remains open. Whether the range separates it directly from Srivijaya is still to be checked on the map.
 - **Southern and eastern island powers:** The kingdom's **southern naval waystations** and **far-eastern archipelago interests** may bring it into contact or competition with several distant maritime realms. It was previously described as one of the major claimants to the eastern archipelago alongside Cham. Actual borders, settlements, indigenous populations, dynastic treaties and political rights await development.
@@ -1044,6 +1062,8 @@ National name; state name versus ancestral homeland name; **name and lineage of 
 
 ### 08C — Cham–Melanesian Strait Kingdom (formerly The Highland Republic)
 
+**Modern history — Chavaran:** Nineteenth-century industrial and naval growth followed centuries of commerce and colonial wealth. Its 1906 invasion of Yaxara and subsequent alliance with Oravento drove the Seven Years' War. In 1913 it relinquished outposts in Tirasen and Vinh Saran, Hon Xan to Varmeya, and Vijaraya and Kautharan to Talumara. The capital in Talungri on the Lior River remained Chavari. No ownership of the former Palevau/Kautharan islands remains Chavari in 1942; see modern map. Pieter Kila's aspirations draw on this defeat.
+
 **Canonical map anchor — matched:** Central-eastern LOWER continent, far EAST coast/tip: 'Cham / Melanesian' territory east of 'Srivijaya / Micronesian', directly across water from the south-projecting Viet/Mexican peninsula of the upper-right continent. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Development status / identification:** **Banyumas C** is its roster identifier; the **Cham / Melanesia** realm appears at the **tip of the continent** on the user's new map. It is now to be developed as a **hereditary monarchy**, not the old \`PERSONAS.md\` Dutch-rooted republic. No proper realm name, king/queen or dynasty has been chosen. The old draft "Highland Republic" and Chairman Pieter Kila are **not fixed current canon**.
@@ -1059,27 +1079,27 @@ National name; state name versus ancestral homeland name; **name and lineage of 
 
 **Two-strait geography — newly established:** There are **two distinct maritime straits** around the Vietnamese–Mexican territory. The **southern strait** separates the **Cham–Melanesian** realm from the **Vietnamese–Mexican** (Balinese–Vietnamese–Mexican, Ponorogo C) land. The **northern strait** lies **between Vietnamese–Mexican and Brazilian–Mongolian** territory (the latter corresponds to Filipino–Brazilian–Mongolian, Tayabas C). They form a strategically connected chokepoint system rather than a single passage. Exact distances, deepwater routes, reefs and alternatives still need tracing from the original photographs.
 
-**Cham attempts to control both routes:** Cham's historical commercial objective is to **monopolize sea passage, tax ships and prevent traders bypassing its southern tolls by the northern strait**. Cham rulers have therefore repeatedly **tried to fortify or control positions farther north**. Whether they ever successfully occupied the north passage's coast or currently command it remains undecided. The kingdom's immediate southern strait may remain very profitable even when northern routes exist, depending on navigation and shipping geography.
+**Cham attempts to control both routes:** Cham's historical commercial objective is to **monopolize sea passage, tax ships and prevent traders bypassing its southern tolls by the northern strait**. Cham rulers have therefore repeatedly **tried to fortify or control positions farther north**. Any earlier direct occupation of the northern passage remains undecided; the 1913 settlement establishes Varmeyen custodianship of both straits. The kingdom's immediate southern strait may remain very profitable even when northern routes exist, depending on navigation and shipping geography.
 
 - **Position:** At the **tip of the same continent** whose interior/heartland is dominated by the **Portuguese–Khmer–Malagasy kingdom (Benguet A)**. Its tip occupies a **striking maritime choke point** on the new map.
 - **Crucial waterway:** A **strait separates Cham–Melanesian territory from the Mexican–Vietnamese-influenced country** across the water (the **Balinese–Vietnamese–Mexican / Ponorogo C** reference in the roster). The user's map makes this a **major route for trade between adjoining seas**.
 - **Why the terrain matters:** Geographic control and familiarity with difficult local passages help explain why a kingdom that is **smaller than the Khmer great power** can still be **hard to conquer, administer or dislodge**. The precise distribution of islands, reefs, safe channels, batteries and ports still requires working directly from the drawn map.
-- **Possible secondary holdings:** The user mentions a **far-off eastern archipelago** and additional **southern island groups**. Exact islands, overseas borders, garrison arrangements and locations are not yet fixed.
+- **Former secondary holdings:** Chavaran formerly held the Kautharan Archipelago in the east, ceded to Talumara in 1913. Earlier southern island holdings remain to be reconciled with historical maps.
 
 #### Historical source of power and present economy
 
 **Historical fortune from enforced tolls:** Cham has **made a fortune** from controlling and enforcing tolls in the southern strait over centuries. Its **navy exists in large part to secure trade lanes, stop traffic and defend toll collection**, rather than challenge the Khmer–Malagasy great power in open fleet combat. The user considers it possible for Cham to **deny passage and levy tolls from just its own side** of the strait even when it does not hold the other bank; a merchant may have to **pay both shoreline powers**. The exact military practicality depends on the width and channels of the strait, coastal gunnery, patrols and alternate approaches, none yet mapped; this is the strategic intent, not a guarantee of an impenetrable blockade.
 
-**Former overseas conquest of the opposite bank:** Cham has repeatedly **possessed the far, Vietnamese–Mexican side of the southern strait** and **established colonies and territorial holdings there**. Those were **historical possessions**; at the game's present date Cham **no longer owns them**. This loss is distinct from the kingdom's **current holdings in some southern islands** and its **competition for possessions in the eastern offshore archipelago**. No precise war sequence, peace treaty or dates are fixed.
+**Former overseas conquest of the opposite bank:** Cham has repeatedly **possessed the far, Vietnamese–Mexican side of the southern strait** and **established colonies and territorial holdings there**. Those were **historical possessions**; at the game's present date Cham **no longer owns them**. The War of the Two Straits (1906–1913) explains the final expulsion from Yaxara and loss of Hon Xan, Vijaraya and Kautharan. The detailed sequence is recorded in the world timeline; earlier colonial boundaries and treaties remain open.
 
 - **Rise to regional significance:** The Cham kingdom **came to power in antiquity through monopolizing or tightly controlling trade routes** along this critical passage. Its great historic advantage was **position and maritime organization**, **not necessarily overwhelming fleet tonnage or the ability to defeat the continent's largest kingdom in open war**.
 - **Tolls are its defining strength:** The country is particularly effective at **imposing and actually enforcing passage tolls**, port dues or equivalent trade controls on shipping using its strait. This is its main distinct source of international leverage and likely a major source of crown revenue. The user emphasizes the **ability to enforce tolls**, not simply announcing them.
 - **Tradition of overseas dispersal:** This is also an active **wayfinding and maritime-settlement kingdom** whose sailors, traders and migrants have spread culture and people through surrounding islands. It does not need to have been the homeland of all local ethnicities to be a significant participant in the maritime diaspora.
-- **Overseas sphere:** It **contends for island possessions in the distant eastern archipelago**; it also **has holdings in the south**. These are existing elements of the user's outline, though the precise form of each possession (royal colony, dependent chiefdom, port, garrison, settlement or protectorate) remains undecided.
+- **Overseas sphere:** Historically it contested eastern and southern island possessions. Its former Kautharan Archipelago was ceded to Talumara in 1913; do not assign modern overseas colonies contrary to the current map. Earlier holdings and legal forms remain open.
 - **Not a minor pushover:** It is **not** the regional hegemon and **cannot defeat Khmer–Malagasy in a straightforward one-on-one contest**, but is emphatically **not weak or irrelevant**. Its specialized geographic leverage and possessions allow it to exercise its will and resist political domination despite its smaller scale.
 - **Naval strength in perspective:** The kingdom may have capable local forces, traders, navigators and guards, but the user does **not** picture it as an unmatched giant fleet power. The distinction is between a **maritime toll/route power** and a **fleet-dominating thalassocracy**.
 
-**Commercial rivalry with the rising Srivijaya–Micronesian kingdom (new discussion):** Srivijaya is **more strongly Dutch-influenced and increasingly formidable in trade and naval organization**. Its long-distance merchants want open, predictable access to foreign markets and therefore have an enduring **commercial rivalry with Cham's tolls and occasional blockades**. Cham holds strategic sea-lane leverage; Srivijaya is building a larger trade network and navy. These interests can produce diplomatic disputes and strategic maneuvering even if no specific present war is fixed. Cham's southern and eastern holdings may overlap Srivijaya's offshore trade sphere; the precise colonies and treaties are still undecided.
+**Commercial rivalry with the rising Srivijaya–Micronesian kingdom (new discussion):** Srivijaya is **more strongly Dutch-influenced and increasingly formidable in trade and naval organization**. Its long-distance merchants want open, predictable access to foreign markets and therefore have an enduring **commercial rivalry with Cham's tolls and occasional blockades**. Chavaran historically held strategic sea-lane leverage; Talumara developed a larger trade network and navy. Their competition culminated in the 1906–1913 war; the settlement gave Talumara Vijaraya and Kautharan and Varmeya custodianship of both straits.
 
 #### Relative regional strength and neighbors
 
@@ -1088,7 +1108,7 @@ National name; state name versus ancestral homeland name; **name and lineage of 
 **The Vietnamese–Mexican neighbor (limited preliminary impression only):** The user envisions the other side as **extraordinarily dense jungle, sparsely settled, remote, hard to occupy, and comparatively less cohesive/centrally organized as a state than Cham**—evoking the physical atmosphere of Vietnamese or Maya jungle territories. This is a description of proposed landscape and administration, **not** a value judgment about its culture or inhabitants. The user explicitly wants to develop this realm properly in a later dedicated discussion.
 
 - **Portuguese–Khmer–Malagasy (Benguet A):** The **major military and cultural power of the continent**, with deep agricultural wealth, monumental architecture and a formidable state. Cham **actively seeks to resist Khmer political or military domination** and historically has had to contend with this larger neighbor's pressure. It cannot defeat Khmer in a straightforward major war, but the straits, fortified coast and sea-lane expertise make it a difficult target to conquer and hold. The exact history of wars, tributary demands or actual Khmer occupation is not yet defined.
-- **Srivijaya–Micronesian (Banyumas A):** A notable **maritime diaspora, island possession and trading power**. Together with Cham–Melanesian, it has **overseas interests in the far eastern archipelago**; some holdings to the south are also associated with this maritime sphere. These realms could be trade partners, rivals, or both, but specific disputes and colonial borders have not been decided.
+- **Srivijaya–Micronesian (Banyumas A):** A notable **maritime diaspora, island possession and trading power**. The two kingdoms competed for overseas interests; their rivalry culminated in the transfer of Kautharan from Chavaran to Talumara in 1913. Earlier colonial boundaries remain open.
 - **Ainu–Tongan (Banyumas B):** Another ancient **wayfinding society**, much more an ancestral homeland than a major toll-collecting power. Their ocean-going roots form part of the wider seafaring cultural backdrop without requiring shared monarchs or identical contemporary identity.
 - **Mexican–Vietnamese / Balinese–Vietnamese–Mexican (Ponorogo C):** Cham's **main multigenerational historical enemy** across the southern strait; many wars, repeated Cham control of the far shore and past colonies there, **all lost in the present period**. The neighbor is tentatively imagined as a sparsely settled, thick-jungle and hard-to-govern territory. The northern strait on its other coast creates an alternative potential trade route. Full detail is deferred.
 - **Ternate–Thai (Apayao B):** The user envisions this nearby kingdom as a **somewhat isolated survivor**, a relatively small distinctive country whose historical survival has **not yet been explained**. It is not automatically a Cham vassal or former province.
@@ -1105,11 +1125,11 @@ National name; state name versus ancestral homeland name; **name and lineage of 
 
 #### Open decisions
 
-Especially important unresolved matters: **when and how Cham lost its colonies on the opposite bank**, whether present-day Vietnamese–Mexican authorities also charge tolls, past and present **Cham control of the northern strait**, the relative width/depth/navigability of both channels, whether one route is a genuine substitute for the other, and any treaties limiting toll enforcement. The historical rivalry and the desire to resist Khmer domination are established; specific named wars are not.
+Remaining questions include prewar colonial boundaries, earlier Chavari control of the northern strait, channel navigability and detailed treaty toll enforcement. The War of the Two Straits (1906–1913) establishes how Chavaran lost its mainland Yaxaran outposts and Hon Xan, and how Varmeya assumed custodianship.
 
 Proper realm name; title and ruling house; balance between coastal and inland elites; ownership of both shores of the strait and exact authority to levy tolls; specific shipping rates, exemptions and treaty regime; route topology and realistic alternate passages; precise eastern and southern possessions; whether this is a tributary past, independent island-colonial empire or compact peninsula monarchy; size and organization of fleet; diplomatic relationship with the Khmer monarchy and Vietnamese–Mexican realm; how Dutch influence manifests.
 
-**Core characterization:** A **predominantly Cham** kingdom at a **major strait at the tip of the continent**, with **deep Melanesian/oceanic wayfinding roots** and a legacy of overseas settlement. It grew powerful by **controlling and enforcing trade tolls** through the channel separating it from the **Mexican–Vietnamese** realm; it possesses southern islands and competes for far-eastern archipelago holdings. **Smaller than and militarily outmatched by the great Khmer–Malagasy kingdom, but resourceful, hard to conquer and capable of exerting significant maritime leverage**.
+**Core characterization:** A **predominantly Cham** kingdom at a **major strait at the tip of the continent**, with **deep Melanesian/oceanic wayfinding roots** and a legacy of overseas settlement. It grew powerful by **controlling and enforcing trade tolls** through the channel separating it from the **Mexican–Vietnamese** realm; its historical southern and far-eastern overseas ambitions suffered a major reversal in 1913, including the loss of Kautharan. **Smaller than and militarily outmatched by the great Khmer–Malagasy kingdom, but resourceful, hard to conquer and capable of exerting significant maritime leverage**.
 
 ## 09. The Kelantan Sultanate
 
@@ -1189,6 +1209,8 @@ Proper realm name; title and ruling house; balance between coastal and inland el
 
 ### 10A — The Caravan Court
 
+**Modern history — Taluyr:** During the War of the Two Straits, Taluyr refused Nurakai's attempt to move forces through the Tash Daire mountain railway. The resulting brief frontier skirmish did not become a separate war.
+
 **Canonical map anchor — matched:** Upper-right continent at its FAR NORTHERN crest: slender/vertical 'Uyghur / Irish' territory, north/east of 'Timurid / Armenian' and west of 'Manchu / Bone'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Reference inspirations (not weighted):** Balinese; Uyghur; Irish
@@ -1238,6 +1260,8 @@ Proper realm name; title and ruling house; balance between coastal and inland el
 **User's description:** Not yet provided.
 
 ### 10C — Vietnamese–Mexican Jungle Kingdom (formerly The Mandarin Court)
+
+**Modern history — Yaxara:** Chavaran advanced from southern outposts into Vinh Saran in 1906; Oravento invaded Bac Canh. Yaxara's small military could not repel both powers independently, and Varmeya did most of the expeditionary fighting. Yaxara recovered its occupied mainland in 1913, but Varmeya retained Hon Xan and assumed custodianship of both straits.
 
 **Canonical map anchor — matched:** Upper-right continent's SOUTH-PROJECTING PENINSULA immediately above the 'Cham / Melanesian' strait; tiny faint label 'Mex / Viet' (read as Mexican/Vietnamese). NOT on the bottom-right island cluster. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -1289,6 +1313,8 @@ Final kingdom name, royal house and person; exact Vietnamese/Maya/Balinese cultu
 ## 11. The Kenyah League
 
 ### 11A — The Convoy League
+
+**Modern history — Savarene:** Offered economic and material support to Chavaran during the War of the Two Straits, motivated partly by its longstanding rivalry with Aravela and concern about Varmeyen maritime supremacy. It remained outside formal belligerency.
 
 **Canonical map anchor — matched:** Far SOUTHEAST (bottom-right) island cluster, southwestern/southern part of the eastern big island: 'Spain / Swahili'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -1406,6 +1432,8 @@ Suralem is the principal hotbed of three distinct, overlapping regional movement
 
 ### 12A — The Raider Coast-Watch
 
+**Modern history — Aravela:** Limited naval assistance to its historic Varmeyen ally supported the amphibious invasion of southern Oravento during the War of the Two Straits. Aravela was not a full-scale land belligerent, and Savarene did not fight a separate naval war against it in this conflict.
+
 **Canonical map anchor — matched:** Far southeastern island cluster: **Burma** is the **main large home island** plus **the small archipelago directly to its NORTH** within the user's hand-drawn red outline. Both are existing sovereign territory of the **British–Tausug–Burmese (Apayao A)** kingdom. The user is interested in possibly adding **an overseas colonial possession in the future**, but has **not selected or designated any colonial location**. Source: the original full-world pencil map and authoritative detail photo saved in Library as `/PacificCommand/Maps/Annotated_Burma_Territory.jpeg`. See [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Confirmed territory and recent user addition:** This is a **hereditary kingdom of Burma** whose domain comprises a **large home island in the southeastern island cluster** and **a small cluster of islands immediately to its north**, rather than simply the home island alone. The user's red outline on `Annotated_Burma_Territory.jpeg` is the authoritative territorial reference. The user would **like to consider granting this country a further colonial possession**, but has explicitly **not decided where**, so this must remain a possible future expansion, **not a mapped existing colony**. Neither the character of a colonial administration nor a target region has been established.
@@ -1433,6 +1461,8 @@ Suralem is the principal hotbed of three distinct, overlapping regional movement
 **User's description:** Not yet provided.
 
 ### 12B — Ternate–Thai Independent Peninsula Kingdom (formerly The Spice Jetty)
+
+**Modern history — Rakhthai:** Remained neutral and mediated the 1913 end of the War of the Two Straits.
 
 **Canonical map anchor — matched:** Central-eastern LOWER continent: southern small peninsula/cape labeled 'Ternate / Thai', below the 'Malagasy / Khmer' and 'Srivijaya / Micronesian' territories. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 

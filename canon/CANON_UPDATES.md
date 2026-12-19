@@ -21,7 +21,7 @@ A serious naval and geopolitical rivalry is established between Aravela and Sava
 - rename_history.json records naming history.
 - The root Pacific_Command_Cultural_Atlas.md remains a historical and cultural reference, subject to newer corrections.
 - archive/ contains older snapshots, not competing current canon.
-- The comprehensive historical timeline and latest map and portrait assets still require import. Do not infer missing historical details.
+- The integrated historical timeline has been recovered at `WORLD_HISTORY_TIMELINE.md`; its accepted 18 December Two Straits revision and the latest user-supplied digital map take precedence for that war. Latest map JSON and additional portrait assets are external to this canon update. Do not infer missing historical details.
 
 ## Nalaru — Nahla Taitano and the unfinished union
 
@@ -32,3 +32,10 @@ The national story is not a restoration empire or an industrialization campaign:
 Visual synthesis draws on the user's references: vivid Nubian painted architecture and geometric borders, elaborate Sudanese gold coin jewelry and facial ornaments, Chamorro latte-supported steep thatched structures, shell ornaments, weaving and dance. These are artistic inspirations, not claims that the real-world traditions are interchangeable. Nahla's cultural patronage embodies the union's promise and its limitations. At thirty she serves as regent for her fifteen-year-old promising brother; his approaching majority exposes competing visions of royal authority. See canon/rulers.md for the current biography. Specific new historical dates, charter clauses and faction affiliations remain open.
 
 The former industrialist characterization and age 36 are superseded. Nahla is an artistic, fashionable dancer and patron, inspired by Marie Antoinette; her brother is a promising fifteen-year-old. Her possible displacement and response remain open. Proposed emotional dynamics are working biography, not fixed events.
+
+
+## War of the Two Straits — final revised history, 18 December 2026
+
+The user accepted the seven-year 1906–1913 war and requested its incorporation into the history atlas. The [revised integrated history](../WORLD_HISTORY_TIMELINE.md#war-of-the-two-straits-19061913--the-seven-years-war) supersedes the previous five-year war, abandoned ten-year version and earlier speculative alignments. Chavaran drives the initial 1906 invasion with Oravento as allied aggressor; Varmeya intervenes first, Talumara follows roughly a month later, the Velasoran Front is the bloodiest, and Varmeya liberates Yaxara and invades southern Oravento with limited Aravelan naval assistance. Nurakai supports Oravento in a limited late intervention, after the separate Tash Daire transit skirmish with Taluyr; Savarene assists Chavaran economically but never becomes a formal belligerent. Rakhthai mediates.
+
+The map `Pacific Command - 1942.atlas (5).json` is authoritative for the postwar geography: Talumara owns **Vijaraya** (eastern Velasora) and **Kautharan Archipelago** (formerly Palevau); Varmeya owns **Hon Xan** and **Vitoria**, the small enclave in Sanavay on the west side of the Yara River; Yaxara recovers its mainland outposts; Nurakai retains **Ilha Brava**. Varmeya is Custodian of the Straits; these gains create tensions with Talumara and grievances for Pieter Kila and Oravento. The exact prior history of western Velasora and Ilha Brava, treaty articles, dates of minor campaigns and identity of the Varmeyen commander are not fixed. Vardburg's suggested unification chronology and additional Seyakaran or Dunseoli assistance were not accepted as part of this update.

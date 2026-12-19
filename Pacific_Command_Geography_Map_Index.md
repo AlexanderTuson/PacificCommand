@@ -10,6 +10,20 @@
 
 **Map key:** NW = top-left cluster of nine unlabeled realms; NE = top-right mainland and western island chain; SW = bottom-left giant southern continent; central-eastern = the lower mainland west of the 'Mex / Viet' peninsula; far SE = bottom-right separate archipelago.
 
+## Current 1942 digital map — 18 December 2026
+
+The user supplied `Pacific Command - 1942.atlas (5).json` in ChatGPT Library (file ID `libfile_533f332e41988191b343bd38bf15c118`). It replaces the older hand-drawn photo as the authority on current territory, province boundaries and ownership; the original anchors below remain useful historical context. The active 1942 frame confirms the following settlement features:
+
+| Realm ID | Current province / territory | Province ID | Territorial pieces | History |
+|---|---|---|---|---|
+| 08A Talumara | Vijaraya | f7237ac7950b4a | 6ea446f3165f44 | Eastern Velasora annexed from Chavaran in 1913; distinct from remaining Talumaran Velasora (08A-04). |
+| 08A Talumara | Kautharan Archipelago | 05a555a90c664b | U110, U116, U118, U119, U124 | Former Chavari archipelago (Palevau in previous working map); ceded in 1913 with little fighting there. |
+| 06A Varmeya | Hon Xan | 214a4b864d674e | U088 | Former Chavari island off southern Yaxara; acquired in 1913. |
+| 06A Varmeya | Vitoria | 46d0b8e791d144 | a54e41426fd541 | Small enclave carved from Oravento's Sanavay province, west of the Yara River; acquired in 1913. |
+| 06C Nurakai | Ilha Brava | a7f84a9752644d | U120 | Retained throughout 1913 settlement; earlier acquisition history unresolved. |
+
+The map also contains empty legacy province records (including Chavaran's Palevau and an Oraventine Vitoria). They contain no territorial pieces and do not establish present sovereignty. The active piece ownership above controls. The map itself is unchanged by this historical update. See [the accepted war history](WORLD_HISTORY_TIMELINE.md#war-of-the-two-straits-19061913--the-seven-years-war).
+
 ## All 39 geographic anchors
 
 | Realm | Confidence | Current identification on the original map |
