@@ -20,10 +20,10 @@ The modern setting is approximately 1940. For conversion of relative dates and r
 - C — Traditional c. 520 BCE–500 CE: semi-legendary Rukhane Empire unites highland tribes and extends its tributary sphere from Sivane and Farvik through Omarvik and northern Veyland to Kalven and Nahravan. Rukhane and Avarni cultures intermix; precise extent and collapse remain uncertain.
 - C — 550–780 CE: Meziran Empire (Dar Mezir) conquers Nahravan, Isavelu, Ner and Suravena; the Isandli halt the advance at Kwandara c. 590; Isavelu recovers independence following collapse.
 - C — c. 640: independent Farvikan hereditary crown; other Avarni successor kingdoms separately consolidate.
-- C — 750–960: Nerian and Suravenan kingdoms launch overseas colonial settlements in the future Navarisse and Indravai.
+- C/U — Before 960: possible northern trade and exploration, not an independent Nerian or Suravenan colonial phase; Sarukai is likely an early landing region when Kesarine colonization actually begins.
 - C — 780–900: Navarati unifies southern kingdoms; the Kesarine Empire emerges. Zhaoren's First Unification begins in 780.
 - C — 850–1010: Erzamaran Empire (Erzamara), a second Mazherani dynasty; unable to reconquer all Ner and Suravena.
-- C — 900–960: Kesarine imperial consolidation and intervention in Nerian rivalries; 960–1100 conquest of all Ner. 960–1150: imperial-sponsored overseas colonies.
+- C — 900–960: Kesarine imperial consolidation and intervention in Nerian rivalries; 960–1100 conquest of all Ner. 960–1150: the Kesarine Empire sponsors the initial overseas colonial settlements of future Navarisse and Indravai.
 - C — 1050–1862: Nahravani Empire (Nahravan, Tyrun Valley); reunifies southern Mazherani kingdoms, expands west and north; distinct from earlier Mazherani dynasties.
 - C — c. 1100–1180: brief Kesarine authority over Sinhala-inspired Naviraya; independent again after 1180.
 - C — 1100–1220: Kesarine golden age; 1220–1440 imperial contraction and colonial autonomy; Suravena survives in 1440, while Ner fragments into sovereign city-states.
@@ -36,7 +36,12 @@ The modern setting is approximately 1940. For conversion of relative dates and r
 - C — c. 1550: Kallipura and Sangavel form early Kingdom of Ner; other Nerian states remain sovereign.
 - C — 1587–1602: War of the Three Granaries; early Ner and Keraklyon aid Lian, Ponya neutral. Peace of 1602 grants northern Lian to Shanlu (Lian Marches); southern Lian (Lian's Gate) remains independent under Nerian protection.
 - C — 1657: southern Lian unites with Ner; 1672: Beiyang reunifies Zhaoren but inherits only northern Lian. The mixed heritage of Lian's Gate persists.
-- C — 1450–1630: independent Navarisse and Indravai expand into southern indigenous states; Eshavaran Succession 1586–1604, War of Seven Standards 1684–1696, Kezh-Ordan War 1768–1781, Sarukaian Conquest 1822–1837.
+- C — 1450–1630: independent Navarisse and Indravai begin expansion into southern indigenous states, initiating the Southern Frontier Wars (indigenous alternative: Wars of the Lost Crowns).
+- C — 1531–1544: Crisis of the Two Harvests; 1543 Darumara–Qashir royal marriage and 1544 Pact of Wells and Harbors establish Walim.
+- C — 1586–1604: Eshavaran Succession and dynastic union with Indravai.
+- C — 1635: League of Seven Standards forms: Kezh-Orda, Belavanne, Torghan, Devakora, Te Awanek, Zoryava and Raukai. 1684–1696: coalition successfully resists Navarissian expansion toward Belavanne.
+- C — 1768–1781: Kezh-Ordan War and annexation; 1818–1867: surviving five League crowns unite as Koralen.
+- C — 1822–1837: Belavannian Succession and Conquest; Navarisse annexes Belavanne, followed by the 1864 rebellion and provincial compromise.
 - C — 1856–1862: Mazherani Civil War; Nahravani dynasty flees to Naviraya in 1862, establishing a sovereign exile-led kingdom. Modern Mazheran's Moroccan-associated dynasty takes power; 1865 marriage into island aristocracy.
 - C — 1860s: final Nerian national unification, including the old independent city-states.
 - C — 1915: Ner–Zhaoren frontier crisis; 1917–1929: Koralen War continues the long history of conflict between independent colonial-descendant crowns and indigenous southern kingdoms.
@@ -49,7 +54,7 @@ See [the integrated chronicle](../WORLD_HISTORY_TIMELINE.md) for the detailed se
 - C/U — Repeated wars between Merekhet and Seyakara reshape the region. Merekhet loses the archipelago and northern peninsula tip; Seyakara holds the latter by the opening.
 - C/U — Samarvan's former empire encompasses Taluyr; Taluyr subsequently becomes a frontier possession of Nurakai and later gains independence. Dates, mechanisms and treaties are unknown (CANON_UPDATES).
 - C/U — Koralen preserves independence against pressure from the much larger Navarissian empire; specific wars and treaties remain open.
-- C/U — Tamaruq's difficult terrain and low apparent taxable resources discourage foreign conquest. Clan unification chronology remains open.
+- C — Azel Tazra in present Tazranuq is an inland commercial and scholarly center c. 900–1500; its relative importance declines with maritime trade. Tamaruq consolidates around 1738 and preserves sovereignty through geography and diplomacy.
 - C/U — Rakhthai preserves its crown through centuries of effective defense of mountain approaches and skilled diplomacy.
 - C/U — Chavaran develops maritime settlement, toll collection and naval power. It repeatedly wars with Yaxara over the southern strait, at times holding both banks and establishing colonies across the passage; it subsequently loses the opposite shore. It resists domination by Varmeya.
 - C/U — Talumara's hereditary crown develops centuries of state-directed overseas commerce, eventually using a subordinate chartered trading corporation. Talumara and Chavaran develop overseas interests in eastern archipelagos.
