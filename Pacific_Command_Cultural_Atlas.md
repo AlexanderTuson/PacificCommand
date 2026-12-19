@@ -71,11 +71,11 @@ Yaxara recovered its occupied mainland; Talumara annexed Vijaraya and Kautharan;
 
 ### 01A — The Contract Empire
 
+**Confirmed historical identity — Suravena:** Italian–Gujarati–Malay civilization and principal dynastic/constitutional successor of the **Navaratine Empire**, founded at Navarati after 780. After Meziran rule, it unified by c. 900; intervened in Nerian affairs 900–960, conquered all Ner by 1100, briefly held Naviraya c. 1100–1180, and sponsored southern colonies 960–1150. Golden age 1100–1220; long decline 1220–1440. The surviving crown preserves Roman-inspired law, engineering, monumental architecture and administrative institutions, but does not match its former imperial power. The 1532 aristocratic tax revolt helps explain Zainal's fiscal reforms. Its colonial-descendant societies Navarisse and Indravai became independent and surpassed it. The former imperial name is Navaratine Empire.
+
 **Canonical map anchor — matched:** Northwestern continent: **Italian–Gujarati–Malay**, region directly SOUTH of the Greek–Punjabi realm (04C); user confirmed by the shorthand 'Italy'. Its exact coastline shape is preserved from the drawing. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
-**Review status:** Deferred at user request; revisit later.
-
-**Tentative future cross-reference (do not prematurely develop this realm):** The user describes Abran A, a powerful modern French–Russian–Bengali empire, as partly descended from **older northern Italian/Gujarati-like and Greek/Punjabi-like civilizations**, now less powerful than their southern successor. **Malay Sultanate A / Italian–Gujarati–Malay** is a plausible original-roster candidate for the Italian/Gujarati civilization, and the user tentatively considers that older Italian-inspired realm **to be in decline**. The match, cultural geography, direction of migrations and current political situation **are still unconfirmed**. Keep Malay A deferred until dedicated discussion.
+**Review status:** Historical framework confirmed; further cultural details remain open.
 
 **Reference inspirations (not weighted):** Malay; Italian; Gujarati
 
@@ -99,9 +99,11 @@ Yaxara recovered its occupied mainland; Talumara annexed Vijaraya and Kautharan;
 
 ### 01B — The Astronomers' Court
 
+**Confirmed historical identity — Naviraya:** Sinhala-inspired indigenous island civilization with strong continental ties; independent kingdoms predate 1000. Brief Navaratine rule c. 1100–1180, restored independence until c. 1530, then a peripheral, swampy/forested Nahravani possession with agriculture, modest ports and surviving native aristocracy. In 1862 the defeated Persian-associated imperial family and its small exile community flee there, establish independent Naviraya and strengthen state capacity. The 1865 dynastic marriage into the local line legitimizes the Farrokhzad dynasty without replacing the Sinhala majority. Former neglect and the civil war explain its modern security anxieties and rapid modernization.
+
 **Canonical map anchor — matched:** Northwestern continent: **Persian–Sinhala–Malay**, the ISLAND off the continent's coast; user confirmed by 'Sinhala'. Which specific offshore island is intended follows the original drawing and user's stated coastal-island anchor. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
-**Review status:** Deferred at user request; revisit later.
+**Review status:** Historical framework confirmed; further cultural details remain open.
 
 **Reference inspirations (not weighted):** Malay; Persian; Sinhala
 
@@ -125,9 +127,11 @@ Yaxara recovered its occupied mainland; Talumara annexed Vijaraya and Kautharan;
 
 ### 01C — The Mint-Tea Sultanate
 
+**Confirmed historical identity — Mazheran:** Ancient two-river civilization with multiple distinct imperial dynasties. The **Meziran Empire** (550–780 CE, Dar Mezir) conquers Ner and Suravena and unsuccessfully attacks Isandlmarke c. 590; the **Erzamaran Empire** (850–1010, Erzamara) reunifies much of the heartland but never recovers all Ner and Suravena; the **Nahravani Empire** (1050–1862, Nahravan) conquers Kalven in 1274, Darsala in 1518 and Naviraya c. 1530. The Moroccan-associated modern dynasty succeeds the Persian-associated Nahravani rulers in the 1856–1862 civil war, with the defeated line fleeing to Naviraya. The Finnish-associated Kalveni layer, Persian imperial inheritance, and present Moroccan-associated government remain distinct historical strata.
+
 **Canonical map anchor — matched:** Northwestern continent: **Finnish–Moroccan–Malay**, the LARGE CENTRAL CONTINENTAL territory; user confirmed by 'Finland'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
-**Review status:** Deferred at user request; revisit later.
+**Review status:** Historical framework confirmed; further cultural details remain open.
 
 **Reference inspirations (not weighted):** Malay; Finnish; Moroccan
 
@@ -382,6 +386,8 @@ There is an important difference between **declining relative power** and **outr
 
 ### 04B — Greater Marudu B: The Gold-Stool Court
 
+**Confirmed southern frontier history — Lian:** A distinct Zhaoreni commercial successor kingdom (1442–1657), dependent on trade through the Zhen River to Nerian ports. Lian's Gate is a natural river gorge between enormous rock formations. During the War of the Three Granaries (1587–1602), early Ner (Kallipura and Sangavel) and Keraklyon assist Lian; Ponya stays neutral. Shanlu annexes northern Lian in the Peace of 1602 (future Lian Marches); southern Lian remains independent under Nerian protection, then unites with Ner in 1657. Beiyang inherits northern Lian in 1672 but never takes Lian's Gate. In 1942 both provinces have intertwined histories and Lian's Gate a mixed Nerian–Zhaoreni cultural heritage. Zhaoreni interpretations of the union differ from Neri ones; the 1915 crisis reflects the old frontier.
+
 **Modern territorial history — Qingluo:** Originally the African-inspired port of Sivane, allied with and incorporated into ancestral Isandlmarke. The Great Imperial Age of Zhaoren conquered it during the 1200s (not the First Unification); it subsequently changed hands and was retaken at the 1811 reunification. Qingluo is a distinctly Zhaoreni name and the city is predominantly Zhaoreni in 1942, although Isandlan historical usage preserves Sivane. Current ownership is unchanged.
 
 **Canonical map anchor — matched:** Northwestern continent: **Chinese–Ashanti–Bruneian**, the NORTHEASTERNMOST territory; user confirmed by 'China'. The Greek realm (04C) lies immediately south. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
@@ -416,11 +422,11 @@ There is an important difference between **declining relative power** and **outr
 
 ### 04C — The Orators' Court
 
+**Confirmed historical identity — Ner:** Greek–Punjabi–Bruneian civilization; ancient city-states Kallipura (Zhen estuary commerce), Ponya (maritime rival), Keraklyon (independent island navy), Buthesatha (lower-Dren scholarly/religious center), Daryakon (agriculture and southern ties), Sangavel (eastern trade). Their relationships with Mazheran and one another are diverse; all are conquered by the Meziran Empire (550–780 CE), regain independence and are eventually conquered during Navaratine expansion (960–1100). Suravena's imperial decline restores city-state sovereignty by 1440. Kallipura and Sangavel form early Ner c. 1550, supporting Lian in 1587–1602 alongside Keraklyon while Ponya is neutral. The southern Lianese kingdom unites with Ner in 1657. Complete unification of the remaining Neri states occurs in the 1860s. The ancient culture and recent nation-state are distinct; Hassan Kyriakos invokes both. Nerian is used historically for the wider civilization, while Neri remains the established modern national adjective.
+
 **Canonical map anchor — matched:** Northwestern continent: **Greek–Punjabi–Bruneian**, immediately SOUTH of China (04B) and NORTH of Italy (01A); user confirmed by 'Greece'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Reference inspirations (not weighted):** Bruneian; Greek; Punjabi
-
-**Tentative ancestral cross-reference (from Abran A discussion):** The user imagines the **Bengali-majority French–Russian–Bengali Abran empire** as descended in part from older **northern Greek/Punjabi and Italian/Gujarati-like civilizations**, with a major southward migration sometime in the past. This **Bruneian–Greek–Punjabi (Greater Marudu C)** realm is a plausible match for the vaguely recalled Greek/Punjabi ancestor civilization, but the user has **not confirmed the precise modern realm or ethnicity match**. Abran A has surpassed its ancestral sources in population, economic output and military power; no exact relationship, former sovereignty or established migration date should be assumed. Develop this kingdom separately later.
 
 **Overall cultural influence:** Not specified.
 
@@ -724,9 +730,11 @@ Final realm name; exact dynastic history; capital; shape and political division 
 
 ### 07A — Natalia Naporov's French–Russian–Bengali Great Empire (formerly The Exile Empire)
 
+**Confirmed colonial origin — Navarisse:** Northern Nerian and Suravenan colonists establish coastal settlements 750–960, followed by state-sponsored Navaratine colonization 960–1150. Imperial settlements become independent from c. 1220, developing a predominantly Bengali-associated society alongside earlier indigenous southern peoples. Navarisse is not a modern dependency or direct continuation of Suravena. Expansion into indigenous states from c. 1450 leads to the Seven Standards, Kezh-Ordan and Sarukaian wars and the Koralen War (1917–1929). The independent modern empire exceeds its ancestral homelands in power.
+
 **Canonical map anchor — matched:** Southwest continent, NORTHERN-WESTERN region marked 'Russia / France / Bengal', immediately west of 'India / Samoa' and north of the mountain belt and the narrow 'Maguindanao' label. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
-**Status, identification and current ruler:** **Abran A** in the old 39-persona system; the French–Russian–Bengali realm on the newer map. The **actual national name** and exact royal styles remain open; *The Exile Empire* is a legacy draft title, **not** its present national narrative. **Empress Natalia Naporov**, **age 39** in the existing persona reference, is retained as the intended ruler and reimagined by the user as a **strong, very Catherine-the-Great-like imperial monarch**, rather than a tragic minor-state widow at a decaying court. The user has **not newly reconfirmed her precise age, path to accession, or original persona backstory**; preserve them as provisional rather than treating old draft events as unavoidable history.
+**Status, identification and current ruler:** **Abran A** in the old 39-persona system; the French–Russian–Bengali realm on the newer map. The established national name is **Navarisse**; exact additional royal styles remain open; *The Exile Empire* is a legacy draft title, **not** its present national narrative. **Empress Natalia Naporov**, **age 39** in the existing persona reference, is retained as the intended ruler and reimagined by the user as a **strong, very Catherine-the-Great-like imperial monarch**, rather than a tragic minor-state widow at a decaying court. The user has **not newly reconfirmed her precise age, path to accession, or original persona backstory**; preserve them as provisional rather than treating old draft events as unavoidable history.
 
 **Dynastic identity — corrected user canon:** **Naporov** is Natalia's **established hereditary ruling-dynasty name**, not a new usurper family or a recent political imposition. Her correct current name is **Empress Natalia Naporov**, of the **House of Naporov**. Earlier draft material using **"Natalia Sen"** and the voice-transcribed **"Natalia Naprav"** is superseded by this exact spelling. This is a **legitimate long-established dynasty**; the details of Natalia's personal accession and parental background are still to be determined.
 
@@ -749,7 +757,7 @@ Final realm name; exact dynastic history; capital; shape and political division 
 
 #### Northern origin, descent and distinctive sense of national destiny
 
-- **Migration from older northern societies:** The user envisages the ancestors of much of the modern Bengali-inspired population as originating in or closely related to peoples of **older kingdoms on the northern continent**, later **migrating south into this country's present territory**. That is a crucial link to the wider world's historical geography, but **exact migration dates and dynastic chronology** have not been set.
+- **Migration from older northern societies:** The user envisages the ancestors of much of the modern Bengali-inspired population as originating in or closely related to peoples of **older kingdoms on the northern continent**, later **migrating south into this country's present territory**. The confirmed colonial phases are 750–960 and 960–1150; independence develops from c. 1220.
 - **Possible related northern cultural realms:** The older roster contains a **Greek–Punjabi–Bruneian kingdom (Greater Marudu C, 04C)** and an **Italian–Gujarati–Malay kingdom (Malay Sultanate A, 01A)**. These match the user's imperfect recollection of "Greek Punjab" and "Italian ... Gujarat" connections. The user is **not certain which specific northern states are the ancestors**. Treat these as **likely reference candidates**, not confirmed exclusive parents or direct ethnic clones.
 - **Ancestry and philosophical inheritance:** This southern, newer civilization still recognizes old northern peoples, philosophies and institutions as part of its heritage, even though its own political culture has changed. The user analogized its origin consciousness to **the United States drawing on older European political and Enlightenment ideals**. That analogy expresses **a developed society inheriting and transforming older ideas**, not an actual democracy or independence war: **Natalia rules a strong hereditary monarchy**.
 - **Has surpassed its origin civilizations:** A defining international comparison is that **the newer Bengali-descended empire has outgrown the older northern kingdoms in wealth, productive capacity and military power**. Those ancestor societies remain culturally/historically important but are now **less internationally formidable**, and the user tentatively considers the **Italian-influenced northern realm** to be weakening or in decline. Details of northern realms will be developed **later in their own entries**; do not settle their whole political histories here.
@@ -790,9 +798,11 @@ How did Natalia come to the throne and how securely does she sit on it? What are
 
 ### 07B — French–Indian–Samoan Maritime Great Kingdom (formerly The Tea-and-Tattoo Court)
 
+**Confirmed colonial origin — Indravai:** Existing Samoan-inspired oceanic populations predate northern colonists. Independent Nerian and Suravenan kingdoms send colonists 750–960; the Navaratine Empire sponsors settlements 960–1150. From c. 1220 the colonial communities become independent, and Indian-associated traditions fuse with the enduring Samoan-inspired cultural layer. Later expansion c. 1450–1630, including Eshavara's 1586–1604 succession, occurs under independent Indravan rule. It is a sovereign power, not a dependency of Navarisse or Suravena; its limited involvement in the Koralen War remains established.
+
 **Canonical map anchor — matched:** Southwest continent, NORTHERN-EASTERN region marked 'India / Samoa', directly east of Natalia's country, north of the narrow 'Maguindanao' label, and on the east-facing ocean coast. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
-**Identity and position:** **Abran B**, a substantial hereditary kingdom in the **northern portion of the southern supercontinent**. On the original detailed hand-drawn map, it corresponds to the **India / Samoa** territory immediately **east of Empress Natalia Naporov's Russia / France / Bengal country**, opening to a vast ocean associated with early Ainu-speaking and Polynesian expansions. It is an **independently powerful, culturally rich, internationally important monarchy**, smaller in demographic/economic/military scale than Natalia's giant but **far from a minor, dependent or weak state**. The final name, reigning ruler, dynasty, and relative military ranking are undecided; **Emperor Auguste Rao, 49** is only a legacy PERSONAS.md proposal, not newly established.
+**Identity and position:** **Abran B**, a substantial hereditary kingdom in the **northern portion of the southern supercontinent**. On the original detailed hand-drawn map, it corresponds to the **India / Samoa** territory immediately **east of Empress Natalia Naporov's Russia / France / Bengal country**, opening to a vast ocean associated with early Ainu-speaking and Polynesian expansions. It is an **independently powerful, culturally rich, internationally important monarchy**, smaller in demographic/economic/military scale than Natalia's giant but **far from a minor, dependent or weak state**. The established national name is **Indravai**; remaining dynastic details and exact relative military ranking are undecided; **Emperor Auguste Rao, 49** is only a legacy PERSONAS.md proposal, not newly established.
 
 #### Ancestry, settlement history and living culture
 

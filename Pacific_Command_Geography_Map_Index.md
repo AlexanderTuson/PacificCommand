@@ -10,9 +10,9 @@
 
 **Map key:** NW = top-left cluster of nine unlabeled realms; NE = top-right mainland and western island chain; SW = bottom-left giant southern continent; central-eastern = the lower mainland west of the 'Mex / Viet' peninsula; far SE = bottom-right separate archipelago.
 
-## Current 1942 digital map — 18 December 2026
+## 1942 digital map — Two Straits settlement reference (18 December 2026)
 
-The user supplied `Pacific Command - 1942.atlas (5).json` in ChatGPT Library (file ID `libfile_533f332e41988191b343bd38bf15c118`). It replaces the older hand-drawn photo as the authority on current territory, province boundaries and ownership; the original anchors below remain useful historical context. The active 1942 frame confirms the following settlement features:
+The user supplied `Pacific Command - 1942.atlas (5).json` in ChatGPT Library (file ID `libfile_533f332e41988191b343bd38bf15c118`). It replaced the older hand-drawn photo as the authority on territory, province boundaries and ownership at that revision; the (6) export below is the later map; the original anchors below remain useful historical context. The active 1942 frame confirms the following settlement features:
 
 | Realm ID | Current province / territory | Province ID | Territorial pieces | History |
 |---|---|---|---|---|
@@ -23,6 +23,25 @@ The user supplied `Pacific Command - 1942.atlas (5).json` in ChatGPT Library (fi
 | 06C Nurakai | Ilha Brava | a7f84a9752644d | U120 | Retained throughout 1913 settlement; earlier acquisition history unresolved. |
 
 The map also contains empty legacy province records (including Chavaran's Palevau and an Oraventine Vitoria). They contain no territorial pieces and do not establish present sovereignty. The active piece ownership above controls. The map itself is unchanged by this historical update. See [the accepted war history](WORLD_HISTORY_TIMELINE.md#war-of-the-two-straits-19061913--the-seven-years-war).
+
+## Northwestern province history — 19 December 2026
+
+The user-supplied latest digital map `Pacific Command - 1942.atlas (6).json` (Library ID `libfile_827b4bfba31481919e84e553a83e43e4`) supersedes the (5) export for modern geography. These notes record its new divisions and the approved historical identities; no geometry or ownership is changed here.
+
+| Country | Province | Province ID | Historical role |
+|---|---|---|---|
+| Zhaoren | Lian Marches | 04B-06 | Former northern Lian, annexed by Shanlu in 1602 and inherited by Beiyang in 1672. |
+| Ner | Lian's Gate | 04C-02 | Zhen River gorge; southern Lian survives in 1602 under Nerian protection, unites with Ner in 1657; mixed Nerian–Zhaoreni heritage. |
+| Ner | Kallipura | 04C-01 | Ancient mercantile city-state at Zhen mouth; forms early Ner with Sangavel c. 1550. |
+| Ner | Sangavel | 04C-03 | Eastern trade-oriented kingdom; cofounder of early Ner. |
+| Ner | Daryakon | 04C-04 | Agricultural kingdom with strong Suravenan ties. |
+| Ner | Ponya | 26245848c42f4c | Peninsular maritime kingdom, formerly rival to Kallipura. |
+| Ner | Keraklyon | 141059325a4642 | Independent island naval kingdom; supports Lian in 1587–1602. |
+| Ner | Buthesatha | c48adeec20af41 | Lower Dren religious and intellectual center; small historical principality. |
+
+The original Nerian city-states lose independence to both the Meziran and later Navaratine empires and ultimately join modern unified Ner in the 1860s.
+
+Dar Mezir, Erzamara and Nahravan are the respective geographical origins of the Meziran (550–780 CE), Erzamaran (850–1010) and Nahravani (1050–1862) empires. Navarati is the founding city of the Navaratine Empire, whose golden age spans 1100–1220. Exact historical borders remain to be mapped.
 
 ## All 39 geographic anchors
 

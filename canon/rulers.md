@@ -61,6 +61,8 @@ The existing Cultural Atlas governs national foundations. The roster's proposed 
 
 ### 01A — Suravena: Sultan Zainal Abidin Hang Rakai
 
+**Historical context (confirmed):** Zainal governs the diminished successor of the Navaratine Empire; imperial legal traditions and the 1532 aristocratic tax revolt underlie his reform difficulties.
+
 **Opening age:** 51 (proposed). **Provenance:** Adapted from the old contract-law sultan.
 
 Patient, dryly funny and exacting, Zainal believes the law can rescue a state from its own inherited grandeur. He remembers the claims of small petitioners as carefully as those of great families. He wants to leave a functioning treasury and enforceable public obligations rather than another monument.
@@ -73,6 +75,8 @@ His strength is patient institutional repair. His weakness is offering one more 
 
 ### 01B — Naviraya: Sultan Vijaya Farrokhzad
 
+**Historical context (confirmed):** Vijaya's dynasty descends from the defeated Nahravani imperial court which escaped to the former peripheral possession of Naviraya in 1862; the 1865 marriage into its local aristocracy legitimizes the dynasty.
+
 **Opening age:** 67 (proposed). **Provenance:** Sinhala-inspired personal name Vijaya; Persian dynastic name Farrokhzad. New naming proposal. User-established direction replaces the astronomer-sultan with a Syngman Rhee-inspired hereditary security ruler.
 
 Vijaya is an aging, formidable nationalist who regards survival as the first duty of government. Alert, argumentative and tireless in bargaining with foreign powers, he has little patience for elegant distractions while a more powerful Mazheran stands across the sea. The court's dominant concerns are readiness, supplies, military loyalty and securing external support. Scientific work is valued for practical defense and production; astronomy is no longer his defining interest or royal project.
@@ -84,6 +88,8 @@ His resolve has helped sustain the island's independence. He increasingly equate
 **A scene that reveals the character:** He interrupts an argument about palace expenditure to ask how long the island's fuel reserves would last under blockade, then demands to know why a minister publicly questioned the mobilization plan.
 
 ### 01C — Mazheran: Sultan Rashid Makinen VII
+
+**Historical context (confirmed):** Rashid inherits the modern dynasty formed in 1862 after the Nahravani Empire's defeat. The Meziran, Erzamaran and Nahravani empires are distinct predecessors, not one continuous monarchy.
 
 Confirmed current ruler. Father Rashid Makinen VI was the naval veteran. VII means well but is indulgent and only moderately effective, governing a dimming realm that requires unusually strong leadership. Do not turn his comfort into concealed strategic genius. Age, accession date and petroleum output remain open.
 
@@ -157,9 +163,13 @@ He is experienced, conscientious and capable of quiet generosity. Yet he fears t
 
 ### 04B — Zhaoren: Dowager Sultanah Yao Weitian, regent for her infant son
 
+**Historical context (confirmed):** Weitian's Zhaoren retains Lian Marches, former northern Lian, but not the southern kingdom that joined early Ner in 1657. This historical frontier shapes the 1915 crisis and present tension.
+
 Confirmed age 19; the hereditary sovereign is her one-year-old son. Newly widowed, underestimated by experienced officials, and intent on exercising real power. No predetermined coup, son's name or late husband's death circumstances. Preserve selective Ashanti influence and the majority Chinese-inspired national foundation.
 
 ### 04C — Ner: Sultan Hassan Kyriakos
+
+**Historical context (confirmed):** Hassan's historical reference is the ancient Nerian civilization, twice subjected to external imperial rule and politically fragmented until final national unification in the 1860s; unification is still within living memory.
 
 **Opening age:** 42 (proposed). **Provenance:** User-directed fiery nationalist development supersedes the primarily charming conference-table poet.
 
@@ -237,9 +247,13 @@ He can mobilize effort and hold corrupt grandees accountable. He also distrusts 
 
 ### 07A — Navarisse: Empress Natalia Naporov
 
+**Historical context (confirmed):** Navarisse arose from northern colonial settlements (750–1150) and independent successor polities from c. 1220; it has now surpassed its ancestral Nerian and Suravenan civilizations.
+
 Confirmed House Naporov. Capable, authoritative and deeply sheltered by a lavish court; rules an exceptionally populous, wealthy, modern and militarily formidable empire. Her problem is managing competing interests and understanding ordinary lives, not rescuing a generally failing state. Original age 39 remains provisional.
 
 ### 07B — Indravai: Emperor Auguste Rao
+
+**Historical context (confirmed):** Indravai interweaves ancient Samoan-inspired settlement with Nerian/Suravenan and Navaratine colonial settlement (750–1150), followed by independent state formation from c. 1220.
 
 **Opening age:** 49 (proposed). **Provenance:** Adapted from the old gentle aesthete; independent national stature retained.
 
