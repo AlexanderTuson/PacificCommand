@@ -1,6 +1,6 @@
 # Pacific Command — 1942 populations and military establishments
 
-**Status:** Accepted opening-world design reference (19 December 2026), for the 38-realm digital atlas. The figures are rounded worldbuilding estimates, not exact censuses. This describes the intended expanded campaign, not the original thirteen-power prototype. It does not change live force generation, replace the original [opening forces](../OPENING_FORCES.md), establish individual hull names, or fix specific deployment locations.
+**Status:** Accepted opening-world design reference (19 December 2026), for the 38-realm digital atlas. The figures are rounded worldbuilding estimates, not exact censuses. This describes the intended expanded campaign, not the original thirteen-power prototype. It does not change live force generation, replace the original [opening forces](../OPENING_FORCES.md), or fix specific deployment locations. Individual battleship and cruiser names and commissioning years are recorded in the [1942 naval register](NAVAL_REGISTER_1942.md) and its [CSV roster](NAVAL_REGISTER_1942.csv).
 
 ## Definitions and playability
 
