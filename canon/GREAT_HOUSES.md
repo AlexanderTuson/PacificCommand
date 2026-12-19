@@ -935,7 +935,7 @@ A long-term working roster of several hundred aristocratic characters is possibl
 ## Open details
 
 - Final confirmation of the two newly coined spellings, Tenriwana and Athelwyn, if different names are preferred.
-- Current heads, family trees, personal relationships, offices, titles, heraldry, exact estates, branch seats and corporate holdings. No new political marriages have been established; the historical 1865 union in Naviraya is pre-existing canon.
+- Current heads not listed, precise offices, titles, heraldry, exact estates, branch seats and corporate holdings remain open. The approved sovereign genealogies, established political marriages and prospective matches are in [Royal Families and Dynastic Register](ROYAL_FAMILIES.md); the historical 1865 union in Naviraya remains pre-existing canon.
 - Maravian royal genealogy, intelligence leadership and the family heads are open; see [Maravia](MARAVIA.md). No separate intelligence house or insurgency roster is established.
 - Realm-specific legal powers, rights of taxation, local military obligations and implementation of house influence in gameplay.
 - Settlement names previously proposed in settlement registers remain subject to the authoritative map; Ner Zhen is explicitly user-confirmed here. This register changes no map geometry or province ownership.

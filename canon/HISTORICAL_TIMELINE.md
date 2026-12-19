@@ -97,7 +97,7 @@ Except where expressly stated, years below are arithmetic estimates from opening
 | 1878 | Omarvik | Mansur Syah | D/W |
 | 1883 | Rakhthai | Nuku Siraya | D/W |
 | c.1881–1885 | Samarvan | Timur Hakkobian | D/W |
-| 1886 | Tamaruq | Tu Anuk | D/W |
+| c. 1862 (1942 age 80) | Tamaruq | Tu Anuk | U |
 | 1886 | Vairao | Mareva Nuku | D/W |
 | 1887 | Dunseol | Kang Seong-jun | D/W |
 | 1888 | Koralen | Tamati Gurung | D/W |
@@ -114,7 +114,7 @@ Except where expressly stated, years below are arithmetic estimates from opening
 | 1896 | Aravela | Edward Thiridhamma | D/W |
 | 1897 | Maravia | Seru Inti | D/W |
 | 1898 | Ner | Hassan Kyriakos | D/W |
-| 1899 | Merekhet | Arya Daniel Hassan-Sukarta | D/W |
+| c. 1918 (1942 age 24) | Merekhet | Arya Daniel Hassan-Sukarta | U |
 | 1900 | Oravento | Sonny Batbold-Alcantara | D/W |
 | 1902 | Yaxara | Itzam Kaan Traan | D/W |
 | c. 1910 | Nalaru | Nahla Taitano | D |
@@ -130,7 +130,7 @@ Except where expressly stated, years below are arithmetic estimates from opening
 | Unknown | Orunaka | Rama Oyang | U |
 | Unknown | Navarisse | Natalia Naporov | U |
 | Unknown | Talumara | Willem | U |
-| Unknown | Taluyr | Crown Prince Arslan Kairen and his father | U |
+| Unknown; age 30 in 1942 | Taluyr | Crown Prince Arslan II Kairen; father King Arslan I remains sovereign | U |
 
 ## VI. Character life events and present-day historical consequences
 Events are undated unless noted. Present ambitions are not completed historical events. Proposed biographies retain W status.

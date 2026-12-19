@@ -13,6 +13,8 @@ The existing Cultural Atlas governs national foundations. The roster's proposed 
 
 **Latest user revisions:** Naviraya's ruler is now a Sinhala-named, Persian-dynasty security monarch under fear of the stronger Mazheran; Dunseol's ruler receives a Korean-sounding name; Sonny becomes a Robert Baratheon-like figure; Sekar is intensely pious; Keita is a governing-focused former great-power dreamer; Hassan is a fiery nationalist; Pieter favors recovering older strait leverage after a proposed accommodating policy turn; Dlamini combines Shaka-like martial ambition with Swiss-court education; Yaxara and Daranow have kings; Marisol's presence follows the user's Swahili Isabella reference; Aravela receives a grander British-inflected royal name. New full names remain working proposals.
 
+For the approved 1942 genealogies, political marriages and prospective matches, see [Royal Families and Dynastic Register](ROYAL_FAMILIES.md). That register supersedes older working family details.
+
 ## Roster
 
 | ID | Realm | Ruler | Status / proposed age |
@@ -25,12 +27,12 @@ The existing Cultural Atlas governs national foundations. The roster's proposed 
 | 02C | Oravento | King Sonny Batbold-Alcantara | Working design; 40 |
 | 03A | Seyakara | Prince Akihiro Kurozade | Retained; see profile |
 | 03B | Doramet | Queen Tenzin Sekar | Working design; 34 |
-| 03C | Merekhet | King Arya Daniel Hassan-Sukarta | Working design; 41 |
+| 03C | Merekhet | King Arya Daniel Hassan-Sukarta | User-confirmed; 24 |
 | 04A | Farvik | Sultan Hamzah Keita | Working design; 48 |
 | 04B | Zhaoren | Dowager Sultanah Yao Weitian, regent for her infant son | Retained; see profile |
 | 04C | Ner | Sultan Hassan Kyriakos | Working design; 42 |
 | 05A | Orunaka | Rama Oyang, hereditary monarch | Retained; see profile |
-| 05B | Tamaruq | King Tu Anuk | Working design; 54 |
+| 05B | Tamaruq | King Tu Anuk | User-confirmed; 80 |
 | 05C | Koralen | King Tamati Gurung | Working design; 52 |
 | 06A | Varmeya | Queen Isabela Varman | Established, extended; 21 |
 | 06C | Nurakai | King Mappalarang Aisingkara | User-confirmed name and characterization; age to reconfirm |
@@ -43,8 +45,8 @@ The existing Cultural Atlas governs national foundations. The roster's proposed 
 | 09A | Isandlmarke | Sultan Iskandar Dlamini | Working design; 45 |
 | 09B | Veyland | Sultanah Safiyya Didi | Working design; 29 |
 | 09C | Omarvik | Sultan Mansur Syah | Working design; 62 |
-| 10A | Taluyr | King Arslan Kairen | Working design; 47 |
-| 10B | Samarvan | King Timur Hakkobian | Working design; mid-to-late fifties |
+| 10A | Taluyr | King Arslan I Kairen; Crown Prince Arslan II | Elderly sovereign; crown prince 30 |
+| 10B | Samarvan | King Timur Hakobyan | Elderly; approximately 73 |
 | 10C | Yaxara | King Itzam Kaan Traan | Working design; 38 |
 | 11A | Savarene | Queen Marisol de Valmontoya | Working design; 48 |
 | 11B | Daranow | King Jan Warsame | Working design; 49 |
@@ -138,13 +140,13 @@ She can show remarkable courage when convinced a policy is morally wrong, and ta
 
 ### 03C — Merekhet: King Arya Daniel Hassan-Sukarta
 
-**Opening age:** 41 (proposed). **Provenance:** Adapted from the old prince-colonel; effortless modernization success replaced to fit current national canon.
+**Opening age:** 24 (user-confirmed), one year younger than Akihiro. **Provenance:** Adapted from the old prince-colonel; effortless modernization success replaced to fit current national canon.
 
 Arya is precise, ironic, conscientious and proud of his civilization. He admires professional excellence and dislikes inflated reports. He wants to recover national effectiveness without admitting that much of the establishment through which he governs obstructs it.
 
 He can understand a military or administrative failure with painful clarity. Implementing the remedy is harder: every bureau has a patron, every command a seniority claim, and many of those loyalties sustain his crown. He repeatedly accepts a technically inferior compromise to preserve the machinery needed for the next reform.
 
-**Political pressure and relationships:** Akihiro's progress infuriates him because it exposes possibilities that his own institutions cannot easily deliver. Their rivalry is sharpened by cultural familiarity and the weight of repeated wars, rather than personal ignorance of one another.
+**Political pressure and relationships:** Akihiro's progress infuriates him because it exposes possibilities that his own institutions cannot easily deliver. Their intense personal, intellectual, military and industrial rivalry is sharpened by cultural familiarity and the weight of repeated wars. Both were adolescents during the Peninsular War (1934–1937), and inherit its opposite national consequences.
 
 **A scene that reveals the character:** He corrects an exercise report down to the last missing wagon, then signs a promotion for the well-connected general responsible.
 
@@ -166,7 +168,7 @@ He is experienced, conscientious and capable of quiet generosity. Yet he fears t
 
 **Historical context (confirmed):** Weitian's Zhaoren retains Lian Marches, former northern Lian, but not the southern kingdom that joined early Ner in 1657. This historical frontier shapes the 1915 crisis and present tension.
 
-Confirmed age 19; the hereditary sovereign is her one-year-old son. Newly widowed, underestimated by experienced officials, and intent on exercising real power. No predetermined coup, son's name or late husband's death circumstances. Preserve selective Ashanti influence and the majority Chinese-inspired national foundation.
+Confirmed age 19; the hereditary sovereign is her one-year-old son. Newly widowed, underestimated by experienced officials, and intent on exercising real power. Her late husband was Sultan Li Zhenwei; her infant son, the sovereign, is Li Weiren. No predetermined coup or late husband's death circumstances. Preserve selective Ashanti influence and the majority Chinese-inspired national foundation.
 
 ### 04C — Ner: Sultan Hassan Kyriakos
 
@@ -190,7 +192,7 @@ Confirmed exact personal name and monarchical role. Intended to have been the de
 
 **Historical context (confirmed):** Azel Tazra's ancient commercial and scholarly golden age c. 900–1500 predates the consolidated kingdom (c. 1738); modern geographic isolation is not absence of rich history.
 
-**Opening age:** 54 (proposed). **Provenance:** Adapted from the old blind speaker; hereditary sovereignty replaces election and recall. Prophetic claims do not establish magic.
+**Opening age:** 80 (user-confirmed). **Provenance:** Adapted from the old blind speaker; hereditary sovereignty replaces election and recall. Prophetic claims do not establish magic.
 
 Tu lost his sight as a young adult, before inheriting. He is sociable with intimates, enjoys irreverent jokes and travels with accessible papers, readers and staff rather than being confined to the palace. He wants the distant desert, grassland and polar communities to belong to a state that can recognize their different needs.
 
@@ -236,7 +238,7 @@ Nurakai is experiencing mass industrialization, fervent nationalism, expansionis
 
 **Political pressure and relationships:** Lethaini maritime elites and inland military aristocrats can both champion the renaissance while disagreeing over its priorities, provincial charters and foreign policy. The former Khoradai sphere encompassed the ancestral political world of Taluyr, Dunseol and northern Oravento as well as Nurakai; modern nationalism may regard these legacies as significant without making territorial claims or future wars automatic. Nurakai supported Oravento in a limited late intervention in the War of the Two Straits, not as a founding belligerent. Its overseas holdings and commercial networks are central to its modern power.
 
-The exact genealogy, family members, marriage and policy decisions at the opening of 1942 are separate from this recovered characterization.
+The approved genealogy and Lethaini marriage, including the two daughters and brother's branch, are in [Royal Families](ROYAL_FAMILIES.md). Exact succession law and policy decisions remain open.
 
 ### 07A — Navarisse: Empress Natalia Naporov
 
@@ -262,17 +264,11 @@ He delegates intelligently, tolerates disagreement and can hold to a decision wi
 
 ### 07C — Walim: Queen Samira Lacoste
 
-**Historical context (confirmed):** Walim descends from the indigenous Darumara–Qashir union of 1544, not Iramu as a royal founder. Cooperation with northern powers preserves autonomy but complicates relationships with Koralen.
+**Historical context (confirmed):** Walim descends from the indigenous Darumara–Qashir union of 1544. Cooperation with northern powers preserves autonomy but complicates relationships with Koralen.
 
-**Opening age:** 46 (proposed). **Provenance:** New ruler using the legacy dynasty-name and equestrian interest; old duelist-emperor biography discarded.
+**Opening age:** 46 (working). Samira was born a commoner, married King Idris Lacoste, killed him, and now rules. Glamorous, fashion-forward and exceptionally cunning, intelligent, persuasive and diplomatic, she commands the loyalty of the elite royal guard. Her only child, Prince Aliksandar Lacoste, is six. Olympias is the character inspiration; the child's future is open. The precise circumstances and motive for the murder remain unresolved.
 
-Samira is direct, energetic and personally brave, with an irreverent humor that emerges on long journeys away from formal court. She spends substantial time among both the forest-coastal and dryland communities of her realm. She wants shared royal justice to mean something tangible to both.
-
-Her strength is a willingness to challenge the people closest to her. Her problem is that an honest personal judgment does not automatically make a durable national settlement. She can overrule an abusive local privilege successfully and still unsettle arrangements that protect other communities.
-
-**Political pressure and relationships:** Her governing support includes ministers, local dignitaries and subjects who value a traveling, accessible crown. She needs those relationships while deciding which customary exceptions must yield to common law.
-
-**A scene that reveals the character:** At a petition hearing, she recognizes an old riding companion among the landholders accused of blocking access to a well.
+The late king's brother, sister and uncle remain influential royal relatives. Her control of the court and guard protects her son, while the child's long minority and the prestige of born-royal relatives create political vulnerabilities. See [Royal Families](ROYAL_FAMILIES.md) for details.
 
 ### 08A — Talumara: Willem, hereditary monarch
 
@@ -344,21 +340,17 @@ He is a consistent negotiator whose guarantees carry weight. His weakness is rig
 
 **A scene that reveals the character:** He offers a visiting royal exactly the same port conditions as a small merchant, then discovers that one ostensibly equal charge has very unequal effects.
 
-### 10A — Taluyr: King Arslan Kairen
+### 10A — Taluyr: King Arslan I Kairen and Crown Prince Arslan II Kairen
 
-**Opening age:** 47 (proposed). **Provenance:** Adapted from the old hospitable caravan prince; defenseless miniature-court premises discarded.
+The elderly King Arslan I (approximately 72) remains sovereign. His wife Aylin Qarayel is approximately 55. Their four sons are Crown Prince Arslan II, 30, Kaya, 27, Temir, 24, and Selim, 21. See [Royal Families](ROYAL_FAMILIES.md).
 
-Arslan is expansive, funny and difficult to dislike. He remembers who was anxious at their first audience and asks after people without making it feel rehearsed. He wants Taluyr to be a place where bargains can be made without either side losing dignity.
+Arslan II entered the infantry as an ordinary enlisted soldier at approximately sixteen. He is explosive, theatrical, funny and confrontational, but genuinely competent, diplomatically intelligent and devoted to his troops. His public behavior is partly a deliberate performance. His father respects him and believes his temperament is necessary for national survival. Taluyr's history of subordination to Samarvan and Nurakai, independence and frontier fighting shapes his politics.
 
-He is excellent at lowering tension and building connections that survive formal disputes. He dislikes delivering an unambiguous refusal, however, and sometimes leaves two parties believing he has promised each of them the same thing. The resulting breach hurts precisely because they trusted him personally.
-
-**Political pressure and relationships:** He sees value in Timur's regional plans but resists becoming their charming public face. He maintains real defensive forces; hospitality is a diplomatic skill, not a substitute for national security.
-
-**A scene that reveals the character:** He keeps a conversation warm through an entire supper, then must decide whether to tell a friend that the requested treaty will not be signed.
+Timur Hakobyan sincerely admires Arslan II and hopes that he will marry his granddaughter Nare. Arslan is unmarried and childless; no engagement is established. His relationship with his three younger brothers remains open, not automatically a rivalry.
 
 ### 10B — Samarvan: King Timur Hakobyan
 
-**Opening age:** Elderly; exact age unresolved (previously mid-to-late fifties). **Character inspirations:** Grand Admiral Thrawn, Ulugh Beg, enlightened absolutism.
+**Opening age:** Elderly, approximately 73; exact age remains approximate. **Character inspirations:** Grand Admiral Thrawn, Ulugh Beg, enlightened absolutism.
 
 Timur Hakobyan is an elderly, exceptionally well-read monarch, economist, industrialist and student of civilization. He possesses a remarkably comprehensive understanding of history, culture, economics and international politics. Soft-spoken, courteous and intellectually formidable, he takes genuine pleasure in intelligent conversation, particularly with those capable of challenging his assumptions. He studies foreign civilizations not merely out of scholarly curiosity, but because he believes that understanding a people's history, literature and culture is essential to understanding their political behavior.
 
@@ -443,7 +435,7 @@ Maravia is a comparatively weak highland kingdom whose difficult terrain has hel
 
 **Opening age:** 44 (proposed). **Provenance:** New regal naming proposal: Edward as a British-inflected regnal name and House Thiridhamma as the Burmese-inspired dynasty. This replaces Thiri Min; it does not imply British ancestry, colonization or a foreign-installed crown.
 
-**Official portrait:** [PC_EdwardThiridhamma.png](../Portraits/PC_EdwardThiridhamma.png), approved 19 December 2026. Edward has a mixed European–Southeast Asian appearance, a small gold crown and a red military dress uniform. His queen retains her silver jewelry, traditional headdress and embroidered red-and-navy attire. The royal couple appears with their three children in birth order: an eldest daughter, a middle son and an infant daughter held by their mother. The full-length oil-painted family portrait retains the ornate palace terrace and visible brushwork. The children's names, exact ages and succession position remain open; the visual working ages are approximately ten, six and under one year, respectively. The updated visual identity does not establish a specific genealogy.
+**Official portrait:** [PC_EdwardThiridhamma.png](../Portraits/PC_EdwardThiridhamma.png), approved 19 December 2026. Edward has a mixed European–Southeast Asian appearance, a small gold crown and a red military dress uniform. His queen retains her silver jewelry, traditional headdress and embroidered red-and-navy attire. The royal couple appears with their three children in birth order: an eldest daughter, a middle son and an infant daughter held by their mother. The full-length oil-painted family portrait retains the ornate palace terrace and visible brushwork. The queen is May Thida Vayathiri, 33; children Charlotte (10), Arthur (6) and infant Amelia match the portrait. See [Royal Families](ROYAL_FAMILIES.md); exact succession law remains open.
 
 Edward is restrained, observant and punctiliously courteous. He has an understated wit and dislikes impromptu public declarations. He wants Aravela to remain secure, respected and capable of acting without requiring another power's permission. His proposed formal style is His Majesty King Edward of the House of Thiridhamma; a regnal number and native birth name remain open.
 
@@ -505,7 +497,7 @@ He understands operational risk and will cancel an unsafe voyage despite pressur
 
 **Official portrait:** User-approved painterly oil portrait of Nahla dancing in gold coin headdress, floral leis and blue-and-gold attire, with attendants in a colorful Nalaruan courtyard. Original saved in ChatGPT Library at `/PacificCommand/Portraits/PC_NahlaTaitano.png`. Intended repository asset: `assets/personas/PC_NahlaTaitano.png` (binary upload pending).
 
-**Opening age:** 30. Her younger brother, aged 15, is the promising royal heir and has not reached his majority. Nahla governs as regent. The precise succession law, her formal sovereign title, her brother's name and the circumstances that necessitated the regency remain open. Her court may replace her political authority when he comes of age; neither outcome nor a civil war is predetermined.
+**Opening age:** 30. Her younger brother Rafael Taitano, aged 15, is the promising royal heir and has not reached his majority. Nahla governs as regent. The precise succession law, her formal sovereign title and the circumstances that necessitated the regency remain open. Her court may replace her political authority when he comes of age; neither outcome nor a civil war is predetermined.
 
 Nahla is a beautiful, fashion-conscious royal woman, an accomplished dancer and a genuine patron of art, architecture, jewelry and textiles. Marie Antoinette is a character inspiration, not a fixed historical destiny. She is playful, theatrical, socially intuitive, occasionally vain, aloof and irritating. Her artistic judgment is real; she is not an industrialist. She understands the power of a beautiful public occasion better than the obligations of routine administration.
 

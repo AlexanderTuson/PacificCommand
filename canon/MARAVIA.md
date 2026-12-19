@@ -32,7 +32,7 @@ The older proposed founding dates of standalone insurgencies and their associate
 
 **King Seru Inti** (existing working name; opening age 43 in the ruler design) remains the established character. His possible Balkan-inspired replacement name and the formal name of his dynasty are not yet decided. His approved portrait is [PC_SeruInti.png](../Portraits/PC_SeruInti.png). He is intellectually capable, proud, increasingly withdrawn, suspicious and vindictive; not merely incompetent. His fear of foreign domination and devotion to the monarchy deepen his dependence on intelligence at the expense of his subjects' freedoms.
 
-Seru has a foreign-born wife, an estranged adult daughter and a royal uncle. The uncle founded the intelligence service during Seru's father's reign. The uncle belongs to the reigning dynasty, not to a separate noble house; his precise genealogical position, title and name remain open. The wife and daughter's names, origins, ages, succession rights and motives likewise remain open. The daughter may become a focus of constitutional reform or dynastic legitimacy, but no political affiliation or succession outcome is established.
+Seru has a foreign-born wife, Adriana de Valcázar of Savarene, 42; an estranged adult daughter, Milena, 20; a younger brother Stefan, 37; and paternal uncle Prince Vukadin, approximately 62. Vukadin founded the intelligence service during Seru's father's reign. The uncle belongs to the reigning dynasty, not to a separate noble house. Succession rights, exact titles beyond those indicated and personal motives remain open. See [Royal Families](ROYAL_FAMILIES.md). The daughter may become a focus of constitutional reform or dynastic legitimacy, but no political affiliation or succession outcome is established.
 
 ## Royal intelligence service
 
@@ -48,7 +48,7 @@ Three non-sovereign houses are established in the [great-house register](GREAT_H
 - **House Vunarewa:** A Vanuan chiefly dynasty with inherited cultural legitimacy and extended relationships across the southeastern archipelago. Members may favor recognition, integration, autonomy or (for some) independence. The house is not a representative of every Vanuan and does not itself constitute a nationalist front.
 - **House Vesković:** Ancient Maravian highland nobility with mountain estates and inherited traditions of military and public service. Generally loyal to Maravia and its monarchy, but capable of opposing Seru's centralization or personal conduct. Its attachment to the monarchy need not imply loyalty to every reigning monarch.
 
-Provincial councils, the armed forces, the civil administration, industrial and labor interests and the royal intelligence service remain important institutions without having to be assigned to a house. No separate intelligence aristocracy is established. No new marriages, named heads, affiliations of the royal daughter or private armies are fixed.
+Provincial councils, the armed forces, the civil administration, industrial and labor interests and the royal intelligence service remain important institutions without having to be assigned to a house. No separate intelligence aristocracy is established. Apart from royal family relationships recorded in [Royal Families](ROYAL_FAMILIES.md), named house heads, affiliations of the royal daughter and private armies are not fixed.
 
 ## Foreign relations and opening position
 
@@ -61,4 +61,4 @@ Maravia's major narrative tension is preserving sovereignty and monarchy while c
 - Former working realm name Suralem and its adjective Suralemi are superseded by Maravia and Maravian; the original map's cultural label and legacy prototype persona are archival rather than modern canon.
 - The Ayllu Confederation is discarded. Red Dawn and the Vanuan National Front are discarded as independent organizations; the relevant ideological and communal interests are reframed through Radanović and Vunarewa. Red Dawn may be revisited as a possible nickname for a publication or intellectual circle, but no such organization or dated founding is presently established.
 - House Dravović is rejected. The intelligence service is dynastically led.
-- Exact ancient chronology, dynastic name, proposed ruler renaming, religious institutions, demographic distributions, names and positions of the royal family, house genealogy and precise estate locations are open.
+- Exact ancient chronology, dynastic name, proposed ruler renaming, religious institutions, demographic distributions, unresolved royal offices and succession customs, further house genealogy and precise estate locations are open.
