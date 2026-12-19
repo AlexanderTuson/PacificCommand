@@ -1398,6 +1398,8 @@ Final kingdom name, royal house and person; exact Vietnamese/Maya/Balinese cultu
 
 ### 11C — Suralem (formerly The Ridge-Drum Highlands)
 
+**Official approved portrait — King Seru Inti:** [PC_SeruInti.png](Portraits/PC_SeruInti.png). The approved portrait reimagines Seru as a Balkan-inspired mountain monarch with dark graying hair, a narrow gold circlet, charcoal tunic and restrained burgundy cloak. He slumps in an ordinary council chair at the head of a working table, absently holding a grape while an elderly attendant offers a tray of grapes and ministers study papers. The rough dark fortress masonry, single carved double-headed eagle and mountain capital beyond the arches frame the 1942 scene in visible oil brushwork. This establishes the new Balkan-inspired visual direction; the wider cultural-history rewrite and any renaming remain separate from portrait approval.
+
 **Canonical map anchor — matched:** Far southeastern island cluster, central/southeastern strip between Savarene (11A) and Daranow (11B). Existing borders remain unchanged; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Reference inspirations:** Andean (especially Inca); Yemeni; Fijian. The African-rooted and southern Arabian-inspired indigenous population is distinct from the later Melanesian diaspora. These are fictional peoples and cultural inspirations, not literal Earth populations.
