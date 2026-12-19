@@ -411,9 +411,11 @@ He can be patient, observant and purposeful, but his severity makes frank counse
 
 ### 11A — Savarene: Queen Marisol de Valmontoya
 
-**Opening age:** 48 (proposed). **Provenance:** User-directed Isabella of Spain/Civilization V visual and sovereign inspiration: a great beauty with a Swahili/African identity. Age remains a revisable working choice.
+**Opening age:** 48 (proposed). **Provenance:** Isabella of Spain remains a loose sovereign inspiration; the approved portrait is an original Mediterranean European-inspired character rather than the older Swahili-inspired design. Age remains a revisable working choice.
 
-Marisol is a celebrated beauty with a composed, unmistakably royal presence. Her elegance is disciplined rather than frivolous: she understands how dress, ceremony and a carefully granted audience express authority. Her visual reference is the user's Isabella loading-screen image, reimagined with Swahili features and Savarene's own Spanish–Swahili court culture, not a European settler identity.
+**Official portrait:** [PC_MarisolDeValmontoya.png](../Portraits/PC_MarisolDeValmontoya.png), approved 19 December 2026. A warm olive complexion with natural freckles, dark chestnut royal updo, open gold crown, ivory-and-gold gown with blue embroidery and deep teal mantle. Expressive oil-paint brushwork in a sunlit coastal palace overlooking a warship. The headscarf is removed; this replaces the earlier portrait.
+
+Marisol is a celebrated beauty with a composed, unmistakably royal presence. Her elegance is disciplined rather than frivolous: she understands how dress, ceremony and a carefully granted audience express authority. Her approved visual identity has a mature Mediterranean European-inspired appearance, distinctive natural freckles and ornate teal-and-gold royal regalia; the portrait preserves her composed and authoritative character without copying the original historical visual reference.
 
 She is purposeful, politically capable and intent on sustaining a strong crown across the country's powerful cities and provinces. She can inspire devotion and exact considerable sacrifice. Her danger is certainty: once she identifies the crown's course with the national good, she finds principled opposition difficult to distinguish from obstruction. The analogy does not automatically import Spanish religion, the Inquisition, conquests or a dynastic-marriage biography.
 

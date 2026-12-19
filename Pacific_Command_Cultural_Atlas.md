@@ -1344,6 +1344,8 @@ Final kingdom name, royal house and person; exact Vietnamese/Maya/Balinese cultu
 
 ### 11A — The Convoy League
 
+**Official approved portrait — Queen Marisol de Valmontoya:** [PC_MarisolDeValmontoya.png](Portraits/PC_MarisolDeValmontoya.png). The newer original portrait depicts a mature Mediterranean European-inspired appearance, warm olive complexion and freckles, chestnut updo, gold crown, and richly embroidered ivory, blue, gold and teal regalia. This supersedes earlier visual references to Swahili features; further regional cultural-history restructuring is separate from portrait approval.
+
 **Modern history — Savarene:** Offered economic and material support to Chavaran during the War of the Two Straits, motivated partly by its longstanding rivalry with Aravela and concern about Varmeyen maritime supremacy. It remained outside formal belligerency.
 
 **Canonical map anchor — matched:** Far SOUTHEAST (bottom-right) island cluster, southwestern/southern part of the eastern big island: 'Spain / Swahili'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
