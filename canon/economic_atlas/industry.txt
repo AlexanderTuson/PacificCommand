@@ -1,0 +1,38 @@
+01A|Navarati:textiles3 food3 consumer2;Kesarava:luxury3 ceramics2;Selvaria:food4 fertilizer2;Porto Lurena:shipyard2;Marevanti:paper2
+01B|Vijesena:food3 luxury2;Kovilara:food3 textiles2 shipyard1;Shahnavel:ceramics2
+01C|Mezir:refined5 chemicals4 fertilizer3;Bandar Tirun:refined4 shipyard3;Daranesh:food4 textiles3;Nahravan:refined4 chemicals3;Erzamara:luxury3 machinery2;Merikallo:steel3 paper3
+02A|Kalivard:machinery4 military4 consumer3;Szent Vornay:steel4 machinery3;Aranyal:steel3 cement3;Szent Lira:food3 textiles2;Vornalaw:shipyard3 refined2
+02B|Taeryeon:steel3 machinery3 textiles3;Soryeong:steel2 military2;Hwayeon:shipyard3 consumer3;Haejin:food3
+02C|Ibarava:refined4 chemicals3 food4;Alvarim:refined5 shipyard2;Saran Baixo:refined3 paper3 food3;Aruun:food3;Porto Marave:shipyard1
+03A|Karajati:machinery4 steel3 military4 consumer3;Kasenli:shipyard5 refined3;Sendaruk:chemicals4 machinery3;Banyusar:shipyard3 food2;Tanjare:textiles3 ceramics3
+03B|Thesara:food3 textiles2 cement2;Teka Lhatse:food3;Rinchenat:machinery2;Debre Awan:food2
+03C|Khepra:shipyard3 refined3 textiles4;Sagara:food4 textiles4 fertilizer3;Westerhaven:refined2;Per Mara:fertilizer3 cement2;Adlerfurt:machinery2
+04A|Farsholm:textiles2 food2;Haldsey:food3 shipyard2
+04B|Jinpu:steel5 machinery4 military3;Shanyuan:steel4 consumer4;Wenlu:textiles5 ceramics4;Lushen:steel4 food4;Qingluo:shipyard4 refined3;Liangang:machinery3 paper2;Zhaojing:consumer3
+04C|Kallipura:food3 luxury3 ceramics2;Sangavel:cement3 luxury2;Daryakon:food3 textiles2;Ponya:shipyard2;Ner Zhen:paper2
+05A|Haruneta:shipyard4 machinery2;Mirisaki:food3;Utakoro:consumer3;Sayamori:paper3 shipyard2
+05B|Halivak:refined2 food2;Azel Tazra:refined2 cement1;Toruq:machinery1;Sikuvik:food1
+05C|Torghan:food3 textiles3 military3;Alenkot:steel3 machinery2;Koravar:shipyard1 food2;Koralpur:military3 cement2
+06A|Varmanapura:machinery5 consumer5 military4 textiles5;Kampong Rovel:shipyard5 refined4;Kampong Preal:food4 chemicals3;Vohilana:paper4 consumer3;Vohary:food4 textiles3;Banteay Arun:steel4 machinery3;Vitoria:shipyard2
+06C|Hoton:steel5 machinery5 military4;Gala Bira:steel5 machinery4 aluminum3;Urenkai:refined4 chemicals3;Lethain:shipyard5 refined4 consumer4;Bira Sunggai:shipyard4;Marewang:paper4 textiles3;Uren Sula:food4
+07A|Navarograd:steel5 machinery5 military5 consumer4;Kezh-Orda:food5 textiles4;Altunkesh:food4 luxury3;Montelune:steel5 machinery4 military4;Sonavan:refined3 food4;Port Sarain:shipyard5 refined3;Belavanne:food4 textiles3
+07B|Rajamanu:textiles5 food5 consumer3;Eshavara:textiles5 shipyard3 refined3;Iraveli:food4 luxury3 machinery3;Tafavai:food2
+07C|Darumara:machinery3 military2 cement3;Khoradan:food4 chemicals3;Lumawe:paper4 aluminum3;Ranatuma:food3 textiles2;Maradalan:shipyard2
+08A|Kalaputra:consumer5 textiles4 machinery4;Sulaya:shipyard5 refined4 chemicals4;Teluk Ramba:shipyard3 refined3;Sariva:chemicals4 aluminum3;Velasora:steel3 machinery3 food3;Palei Uma:food2
+08B|Tauhala:food3 consumer2;Kamuyotu:food3;Faleora:paper3 shipyard1
+08C|Amaravang:steel5 machinery5 military5;Palei Kram:steel5 chemicals4;Jalayun:food4 textiles4;Kandarai:machinery4 aluminum3;Valaun:shipyard5 refined4;Sarayun:shipyard3 consumer3
+09A|Kwandara:luxury3 machinery2 military2;Makhavela:steel2;Emavuni:cement2;Siberg:luxury2
+09B|Veyhavn:shipyard3 machinery3;Endenholt:paper5 steel3;Raavik:food3 consumer3;Berelhamn:paper4 chemicals3;Ilyrnes:food3 aluminum3
+09C|Askeborg:shipyard4 consumer3;Havnsund:food3 shipyard2;Saliholm:food3 luxury2;Endenborg:textiles2
+10A|Talinagh:machinery2 textiles2;Tamir:cement2 military2;Qara Bel:machinery2;Sarn:food2
+10B|Samarakand:machinery5 steel4 military4 consumer4;Sirvanak:machinery3 chemicals3;Nor Talar:steel4 military3;Samarkent:shipyard4 refined3;Samarburun:shipyard3;Ardavan:food4 textiles4
+10C|Thanh Yatai:food3 luxury3;Yaxb'alam:food3;Xulkaan:food3;Vinh Talo:shipyard1
+11A|Valmeria:food4 consumer4 textiles3;Salena:shipyard5 refined3;Puerto Savre:shipyard3;Mavuno:steel4 machinery3;San Varenzo:luxury3 food3
+11B|Warsam:machinery3 consumer3;Gubany:food4 textiles3;Darowice:shipyard3 steel3;Sahanow:steel3 cement3;Zlotyn:paper3 luxury2
+11C|Sujamara:machinery2 luxury2;Gradina:steel2 military2;Kantara:cement2;Hadra:food2;Primorac:shipyard1
+12A|Ashenford:steel5 machinery5 military4;Aravewaddy:shipyard5 refined4 consumer5;Avelwick:shipyard4 machinery4;Palein:steel4 paper4;Lumawadi:food4 textiles3;Thayawin:consumer4 luxury4;Thazin:chemicals3 shipyard2
+12B|Varen:food4 textiles4 luxury3;Pak Raka:food3;Seran:chemicals2;Dara:shipyard2
+12C|Manavira:textiles3 food3;Carena:shipyard2 consumer2;Luma:food2;Port Savi:shipyard2
+13A|Aoa Nui:machinery1;Vaihana:shipyard1
+13B|Batu Roa:food2 luxury1;Daru:paper1
+13C|Meret:food3 textiles2;Naitasi:shipyard2 food3;Halumai:luxury2;Nahrin:food2

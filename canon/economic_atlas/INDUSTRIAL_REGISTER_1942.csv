@@ -1,0 +1,346 @@
+id,realm_id,realm,province_id,province,city_id,city,commodity,capacity_tier,development,x,y,output_tonnes_year,inputs_tonnes_year,capacity_index
+I-0001,01A,Suravena,01A-01,Navarati,3bf22dff874f4f,Navarati,textiles,3,0.65,599.5,818.4101,133840.495,"{""cotton"":93688.347,""wool"":29444.909,""silk"":803.043,""chemicals"":6692.025}",6
+I-0002,01A,Suravena,01A-01,Navarati,3bf22dff874f4f,Navarati,food,3,0.65,599.5,818.4101,476511.454,"{""wheat"":157248.78,""rice"":119127.864,""livestock"":61946.489,""fish"":57181.375,""sugar"":47651.145,""fruit"":57181.375,""salt"":7147.672}",6
+I-0003,01A,Suravena,01A-01,Navarati,3bf22dff874f4f,Navarati,consumer,2,0.65,599.5,818.4101,42221.487,"{""steel"":9288.727,""aluminum"":2955.504,""textiles"":12666.446,""chemicals"":4222.149,""paper"":5066.578,""rubber"":1899.967,""tin"":337.772,""copper"":1477.752,""hardwood"":5488.793}",3
+I-0004,01A,Suravena,01A-04,Kesarava,705740ce99ab48,Kesarava,luxury,3,0.65,663.1196,927.0794,9199.453,"{""silk"":459.973,""hardwood"":2299.863,""textiles"":1747.896,""gold"":0.92,""silver"":18.399,""gems"":0.46,""pearls"":0.184,""furs"":91.995}",6
+I-0005,01A,Suravena,01A-04,Kesarava,705740ce99ab48,Kesarava,ceramics,2,0.65,663.1196,927.0794,69813.47,"{""coal"":16057.098,""chemicals"":2792.539}",3
+I-0006,01A,Suravena,01A-05,Mandavena,0944e139acaa4e,Selvaria,food,4,0.65,675.6519,1043.3038,953022.909,"{""wheat"":314497.56,""rice"":238255.727,""livestock"":123892.978,""fish"":114362.749,""sugar"":95302.291,""fruit"":114362.749,""salt"":14295.344}",12
+I-0007,01A,Suravena,01A-05,Mandavena,0944e139acaa4e,Selvaria,fertilizer,2,0.65,675.6519,1043.3038,1133280.304,"{""phosphates"":793296.213,""chemicals"":362649.697,""coal"":135993.636}",3
+I-0008,01A,Suravena,01A-07,Tessavara,6d3770e7e9e648,Porto Lurena,shipyard,2,0.65,830.9752,1080.5349,,{},3
+I-0009,01A,Suravena,01A-03,Ravapura,cbec8ab96ee24e,Marevanti,paper,2,0.65,562.2135,933.3558,109928.452,"{""timber"":252835.44,""chemicals"":8794.276}",3
+I-0010,01B,Naviraya,01B-01,Minuvera,5a83bdaaf1f04c,Vijesena,food,3,0.63,972.7941,1033.0282,461849.564,"{""wheat"":152410.356,""rice"":115462.391,""livestock"":60040.443,""fish"":55421.948,""sugar"":46184.956,""fruit"":55421.948,""salt"":6927.743}",6
+I-0011,01B,Naviraya,01B-01,Minuvera,5a83bdaaf1f04c,Vijesena,luxury,2,0.63,972.7941,1033.0282,4458.197,"{""silk"":222.91,""hardwood"":1114.549,""textiles"":847.057,""gold"":0.446,""silver"":8.916,""gems"":0.223,""pearls"":0.089,""furs"":44.582}",3
+I-0012,01B,Naviraya,01B-03,Kirilava,4f3a9c8110ad4d,Kovilara,food,3,0.63,1096.4154,1125.3846,461849.564,"{""wheat"":152410.356,""rice"":115462.391,""livestock"":60040.443,""fish"":55421.948,""sugar"":46184.956,""fruit"":55421.948,""salt"":6927.743}",6
+I-0013,01B,Naviraya,01B-03,Kirilava,4f3a9c8110ad4d,Kovilara,textiles,2,0.63,1096.4154,1125.3846,64861.163,"{""cotton"":45402.814,""wool"":14269.456,""silk"":389.167,""chemicals"":3243.058}",3
+I-0014,01B,Naviraya,01B-03,Kirilava,4f3a9c8110ad4d,Kovilara,shipyard,1,0.63,1096.4154,1125.3846,,{},1
+I-0015,01B,Naviraya,01B-04,Mehravela,aa1e8e2881d84c,Shahnavel,ceramics,2,0.63,1157.3086,1141.4886,67665.363,"{""coal"":15563.033,""chemicals"":2706.615}",3
+I-0016,01C,Mazheran,01C-01,Dar Mezir,37d24ee4211e41,Mezir,refined,5,0.78,931.6438,706.4897,6024235.04,"{""oil"":6747143.245}",24
+I-0017,01C,Mazheran,01C-01,Dar Mezir,37d24ee4211e41,Mezir,chemicals,4,0.78,931.6438,706.4897,870913.421,"{""oil"":191600.953,""sulfur"":165473.55,""salt"":261274.026,""coal"":209019.221}",12
+I-0018,01C,Mazheran,01C-01,Dar Mezir,37d24ee4211e41,Mezir,fertilizer,3,0.78,931.6438,706.4897,2719872.729,"{""phosphates"":1903910.91,""chemicals"":870359.273,""coal"":326384.727}",6
+I-0019,01C,Mazheran,01C-01,Dar Mezir,3cc0021afa9d47,Bandar Tirun,refined,4,0.78,950.9069,702.9412,3012117.52,"{""oil"":3373571.622}",12
+I-0020,01C,Mazheran,01C-01,Dar Mezir,3cc0021afa9d47,Bandar Tirun,shipyard,3,0.78,950.9069,702.9412,,{},6
+I-0021,01C,Mazheran,01C-02,Tazrimet,f4c1e209d2dc47,Daranesh,food,4,0.78,862.1951,582.2932,1143627.491,"{""wheat"":377397.072,""rice"":285906.873,""livestock"":148671.574,""fish"":137235.299,""sugar"":114362.749,""fruit"":137235.299,""salt"":17154.412}",12
+I-0022,01C,Mazheran,01C-02,Tazrimet,f4c1e209d2dc47,Daranesh,textiles,3,0.78,862.1951,582.2932,160608.594,"{""cotton"":112426.016,""wool"":35333.891,""silk"":963.652,""chemicals"":8030.43}",6
+I-0023,01C,Mazheran,01C-04,Nahravan,f7e9f2425c6249,Nahravan,refined,4,0.78,1070.5411,613.2156,3012117.52,"{""oil"":3373571.622}",12
+I-0024,01C,Mazheran,01C-04,Nahravan,f7e9f2425c6249,Nahravan,chemicals,3,0.78,1070.5411,613.2156,435456.711,"{""oil"":95800.476,""sulfur"":82736.775,""salt"":130637.013,""coal"":104509.611}",6
+I-0025,01C,Mazheran,01C-03,Erzamara,9aa0b96cf85746,Erzamara,luxury,3,0.78,807.9542,774.4176,11039.344,"{""silk"":551.967,""hardwood"":2759.836,""textiles"":2097.475,""gold"":1.104,""silver"":22.079,""gems"":0.552,""pearls"":0.221,""furs"":110.393}",6
+I-0026,01C,Mazheran,01C-03,Erzamara,9aa0b96cf85746,Erzamara,machinery,2,0.78,807.9542,774.4176,32006.835,"{""steel"":24325.195,""copper"":1920.41,""rubber"":1280.273,""nickel"":576.123,""tungsten"":128.027}",3
+I-0027,01C,Mazheran,01C-07,Kalven,51d91ea541bb4e,Merikallo,steel,3,0.78,1136.9481,833.7277,397652.679,"{""iron"":636244.286,""coal"":298239.509}",6
+I-0028,01C,Mazheran,01C-07,Kalven,51d91ea541bb4e,Merikallo,paper,3,0.78,1136.9481,833.7277,263828.285,"{""timber"":606805.056,""chemicals"":21106.263}",6
+I-0029,02A,Vardburg,02A-01,Kalivard,8c557057205549,Kalivard,machinery,4,0.82,2344.0268,1011.4827,134592.846,"{""steel"":102290.563,""copper"":8075.571,""rubber"":5383.714,""nickel"":2422.671,""tungsten"":538.371}",12
+I-0030,02A,Vardburg,02A-01,Kalivard,8c557057205549,Kalivard,military,4,0.82,2344.0268,1011.4827,36198.601,"{""steel"":23529.091,""machinery"":8325.678,""aluminum"":3257.874,""copper"":1809.93,""rubber"":1447.944,""tungsten"":108.596,""nickel"":651.575}",12
+I-0031,02A,Vardburg,02A-01,Kalivard,8c557057205549,Kalivard,consumer,3,0.82,2344.0268,1011.4827,106528.061,"{""steel"":23436.173,""aluminum"":7456.964,""textiles"":31958.418,""chemicals"":10652.806,""paper"":12783.367,""rubber"":4793.763,""tin"":852.224,""copper"":3728.482,""hardwood"":13848.648}",6
+I-0032,02A,Vardburg,02A-03,Szalavik,20a00ee194c24d,Szent Vornay,steel,4,0.82,2384.6811,956.8897,836090.248,"{""iron"":1337744.396,""coal"":627067.686}",12
+I-0033,02A,Vardburg,02A-03,Szalavik,20a00ee194c24d,Szent Vornay,machinery,3,0.82,2384.6811,956.8897,67296.423,"{""steel"":51145.282,""copper"":4037.785,""rubber"":2691.857,""nickel"":1211.336,""tungsten"":269.186}",6
+I-0034,02A,Vardburg,02A-02,Dangalon,5a345889931340,Aranyal,steel,3,0.82,2288.6595,951.4692,418045.124,"{""iron"":668872.198,""coal"":313533.843}",6
+I-0035,02A,Vardburg,02A-02,Dangalon,5a345889931340,Aranyal,cement,3,0.82,2288.6595,951.4692,7978925.755,"{""coal"":1276628.121}",6
+I-0036,02A,Vardburg,02A-04,Santalin,205f5270a36f46,Szent Lira,food,3,0.82,2290.5954,992.8979,601137.527,"{""wheat"":198375.384,""rice"":150284.382,""livestock"":78147.879,""fish"":72136.503,""sugar"":60113.753,""fruit"":72136.503,""salt"":9017.063}",6
+I-0037,02A,Vardburg,02A-04,Santalin,205f5270a36f46,Szent Lira,textiles,2,0.82,2290.5954,992.8979,84422.466,"{""cotton"":59095.726,""wool"":18572.943,""silk"":506.535,""chemicals"":4221.123}",3
+I-0038,02A,Vardburg,02A-06,Ilawen,b3123fe65a7643,Vornalaw,shipyard,3,0.82,2287.8851,1079.6271,,{},6
+I-0039,02A,Vardburg,02A-06,Ilawen,b3123fe65a7643,Vornalaw,refined,2,0.82,2287.8851,1079.6271,791646.271,"{""oil"":886643.824}",3
+I-0040,02B,Dunseol,02B-01,Seorun,923f7bf8fd0b42,Taeryeon,steel,3,0.76,2814.4507,816.8699,387456.456,"{""iron"":619930.33,""coal"":290592.342}",6
+I-0041,02B,Dunseol,02B-01,Seorun,923f7bf8fd0b42,Taeryeon,machinery,3,0.76,2814.4507,816.8699,62372.295,"{""steel"":47402.944,""copper"":3742.338,""rubber"":2494.892,""nickel"":1122.701,""tungsten"":249.489}",6
+I-0042,02B,Dunseol,02B-01,Seorun,923f7bf8fd0b42,Taeryeon,textiles,3,0.76,2814.4507,816.8699,156490.425,"{""cotton"":109543.298,""wool"":34427.894,""silk"":938.943,""chemicals"":7824.521}",6
+I-0043,02B,Dunseol,02B-02,Baekryeon,241b093f090049,Soryeong,steel,2,0.76,2912.8482,768.7547,193728.228,"{""iron"":309965.165,""coal"":145296.171}",3
+I-0044,02B,Dunseol,02B-02,Baekryeon,241b093f090049,Soryeong,military,2,0.76,2912.8482,768.7547,8387.481,"{""steel"":5451.862,""machinery"":1929.121,""aluminum"":754.873,""copper"":419.374,""rubber"":335.499,""tungsten"":25.162,""nickel"":150.975}",3
+I-0045,02B,Dunseol,02B-03,Dun Hwayeon,44f90ee8b6f44c,Hwayeon,shipyard,3,0.76,2936.6891,837.2429,,{},6
+I-0046,02B,Dunseol,02B-03,Dun Hwayeon,44f90ee8b6f44c,Hwayeon,consumer,3,0.76,2936.6891,837.2429,98733.325,"{""steel"":21721.331,""aluminum"":6911.333,""textiles"":29619.997,""chemicals"":9873.332,""paper"":11847.999,""rubber"":4443.0,""tin"":789.867,""copper"":3455.666,""hardwood"":12835.332}",6
+I-0047,02B,Dunseol,02B-04,Mireon,17ec5b56183548,Haejin,food,3,0.76,2963.1307,866.2854,557151.854,"{""wheat"":183860.112,""rice"":139287.964,""livestock"":72429.741,""fish"":66858.223,""sugar"":55715.185,""fruit"":66858.223,""salt"":8357.278}",6
+I-0048,02C,Oravento,02C-03,Ibarava,c9689ba6385048,Ibarava,refined,4,0.7,2687.4441,877.9891,2703182.39,"{""oil"":3027564.276}",12
+I-0049,02C,Oravento,02C-03,Ibarava,c9689ba6385048,Ibarava,chemicals,3,0.7,2687.4441,877.9891,390794.484,"{""oil"":85974.786,""sulfur"":74250.952,""salt"":117238.345,""coal"":93790.676}",6
+I-0050,02C,Oravento,02C-03,Ibarava,c9689ba6385048,Ibarava,food,4,0.7,2687.4441,877.9891,1026332.364,"{""wheat"":338689.68,""rice"":256583.091,""livestock"":133423.207,""fish"":123159.884,""sugar"":102633.236,""fruit"":123159.884,""salt"":15394.985}",12
+I-0051,02C,Oravento,02C-04,Porto Alvarim,f5b1bfbee11f44,Alvarim,refined,5,0.7,2723.422,1050.51,5406364.779,"{""oil"":6055128.553}",24
+I-0052,02C,Oravento,02C-04,Porto Alvarim,f5b1bfbee11f44,Alvarim,shipyard,2,0.7,2723.422,1050.51,,{},3
+I-0053,02C,Oravento,02C-05,Mata do Saran,2bf5d86a17bb49,Saran Baixo,refined,3,0.7,2840.8923,987.2234,1351591.195,"{""oil"":1513782.138}",6
+I-0054,02C,Oravento,02C-05,Mata do Saran,2bf5d86a17bb49,Saran Baixo,paper,3,0.7,2840.8923,987.2234,236768.974,"{""timber"":544568.64,""chemicals"":18941.518}",6
+I-0055,02C,Oravento,02C-05,Mata do Saran,2bf5d86a17bb49,Saran Baixo,food,3,0.7,2840.8923,987.2234,513166.182,"{""wheat"":169344.84,""rice"":128291.545,""livestock"":66711.604,""fish"":61579.942,""sugar"":51316.618,""fruit"":61579.942,""salt"":7697.493}",6
+I-0056,02C,Oravento,02C-01,Esvaran,9ee52364516c45,Aruun,food,3,0.7,2569.1068,882.7572,513166.182,"{""wheat"":169344.84,""rice"":128291.545,""livestock"":66711.604,""fish"":61579.942,""sugar"":51316.618,""fruit"":61579.942,""salt"":7697.493}",6
+I-0057,02C,Oravento,02C-06,Sanavay,1317646b06da41,Porto Marave,shipyard,1,0.7,2801.4465,1121.599,,{},1
+I-0058,03A,Seyakara,03A-02,Karajima,a844a4c40e034e,Karajati,machinery,4,0.83,1913.6834,656.8156,136234.223,"{""steel"":103538.009,""copper"":8174.053,""rubber"":5449.369,""nickel"":2452.216,""tungsten"":544.937}",12
+I-0059,03A,Seyakara,03A-02,Karajima,a844a4c40e034e,Karajati,steel,3,0.83,1913.6834,656.8156,423143.235,"{""iron"":677029.176,""coal"":317357.426}",6
+I-0060,03A,Seyakara,03A-02,Karajima,a844a4c40e034e,Karajati,military,4,0.83,1913.6834,656.8156,36640.048,"{""steel"":23816.031,""machinery"":8427.211,""aluminum"":3297.604,""copper"":1832.002,""rubber"":1465.602,""tungsten"":109.92,""nickel"":659.521}",12
+I-0061,03A,Seyakara,03A-02,Karajima,a844a4c40e034e,Karajati,consumer,3,0.83,1913.6834,656.8156,107827.183,"{""steel"":23721.98,""aluminum"":7547.903,""textiles"":32348.155,""chemicals"":10782.718,""paper"":12939.262,""rubber"":4852.223,""tin"":862.617,""copper"":3773.951,""hardwood"":14017.534}",6
+I-0062,03A,Seyakara,03A-05,Kurohama,00f67a7a9bfb4a,Kasenli,shipyard,5,0.83,1956.6707,759.5073,,{},24
+I-0063,03A,Seyakara,03A-05,Kurohama,00f67a7a9bfb4a,Kasenli,refined,3,0.83,1956.6707,759.5073,1602600.988,"{""oil"":1794913.107}",6
+I-0064,03A,Seyakara,03A-03,Sendara,bd06ba8a471a49,Sendaruk,chemicals,4,0.83,1894.6456,853.8851,926741.204,"{""oil"":203883.065,""sulfur"":176080.829,""salt"":278022.361,""coal"":222417.889}",12
+I-0065,03A,Seyakara,03A-03,Sendara,bd06ba8a471a49,Sendaruk,machinery,3,0.83,1894.6456,853.8851,68117.111,"{""steel"":51769.005,""copper"":4087.027,""rubber"":2724.684,""nickel"":1226.108,""tungsten"":272.468}",6
+I-0066,03A,Seyakara,03A-04,Balikesar,76e6b5d5b22849,Banyusar,shipyard,3,0.83,1961.447,940.2129,,{},6
+I-0067,03A,Seyakara,03A-04,Balikesar,76e6b5d5b22849,Banyusar,food,2,0.83,1961.447,940.2129,304234.236,"{""wheat"":100397.298,""rice"":76058.559,""livestock"":39550.451,""fish"":36508.108,""sugar"":30423.424,""fruit"":36508.108,""salt"":4563.514}",3
+I-0068,03A,Seyakara,03A-01,Tansehir,60dfe2c7418344,Tanjare,textiles,3,0.83,1875.5101,560.8376,170904.017,"{""cotton"":119632.812,""wool"":37598.884,""silk"":1025.424,""chemicals"":8545.201}",6
+I-0069,03A,Seyakara,03A-01,Tansehir,60dfe2c7418344,Tanjare,ceramics,3,0.83,1875.5101,560.8376,178292.861,"{""coal"":41007.358,""chemicals"":7131.714}",6
+I-0070,03B,Doramet,03B-01,Thesara,f17a3140c6c246,Thesara,food,3,0.48,2328.0978,794.7629,351885.382,"{""wheat"":116122.176,""rice"":87971.345,""livestock"":45745.1,""fish"":42226.246,""sugar"":35188.538,""fruit"":42226.246,""salt"":5278.281}",6
+I-0071,03B,Doramet,03B-01,Thesara,f17a3140c6c246,Thesara,textiles,2,0.48,2328.0978,794.7629,49418.029,"{""cotton"":34592.62,""wool"":10871.966,""silk"":296.508,""chemicals"":2470.901}",3
+I-0072,03B,Doramet,03B-01,Thesara,f17a3140c6c246,Thesara,cement,2,0.48,2328.0978,794.7629,2335295.343,"{""coal"":373647.255}",3
+I-0073,03B,Doramet,03B-04,Gondelat,8dc5e08c34d140,Teka Lhatse,food,3,0.48,2399.1869,913.1002,351885.382,"{""wheat"":116122.176,""rice"":87971.345,""livestock"":45745.1,""fish"":42226.246,""sugar"":35188.538,""fruit"":42226.246,""salt"":5278.281}",6
+I-0074,03B,Doramet,03B-03,Lhasemer,edaa996530fe46,Rinchenat,machinery,2,0.48,2518.8245,804.2993,19696.514,"{""steel"":14969.351,""copper"":1181.791,""rubber"":787.861,""nickel"":354.537,""tungsten"":78.786}",3
+I-0075,03B,Doramet,03B-05,Aderat,30554347f4eb4c,Debre Awan,food,2,0.48,2494.5502,853.2813,175942.691,"{""wheat"":58061.088,""rice"":43985.673,""livestock"":22872.55,""fish"":21113.123,""sugar"":17594.269,""fruit"":21113.123,""salt"":2639.14}",3
+I-0076,03C,Merekhet,03C-01,Bandar Kemet,299227ff876b41,Khepra,shipyard,3,0.61,2191.5549,516.9089,,{},6
+I-0077,03C,Merekhet,03C-01,Bandar Kemet,299227ff876b41,Khepra,refined,3,0.61,2191.5549,516.9089,1177815.184,"{""oil"":1319153.006}",6
+I-0078,03C,Merekhet,03C-01,Bandar Kemet,299227ff876b41,Khepra,textiles,4,0.61,2191.5549,516.9089,251208.314,"{""cotton"":175845.82,""wool"":55265.829,""silk"":1507.25,""chemicals"":12560.416}",12
+I-0079,03C,Merekhet,03C-02,Nahr Sagara,afbfb420513241,Sagara,food,4,0.61,2188.5206,657.7865,894375.345,"{""wheat"":295143.864,""rice"":223593.836,""livestock"":116268.795,""fish"":107325.041,""sugar"":89437.535,""fruit"":107325.041,""salt"":13415.63}",12
+I-0080,03C,Merekhet,03C-02,Nahr Sagara,afbfb420513241,Sagara,textiles,4,0.61,2188.5206,657.7865,251208.314,"{""cotton"":175845.82,""wool"":55265.829,""silk"":1507.25,""chemicals"":12560.416}",12
+I-0081,03C,Merekhet,03C-02,Nahr Sagara,afbfb420513241,Sagara,fertilizer,3,0.61,2188.5206,657.7865,2127079.954,"{""phosphates"":1488955.968,""chemicals"":680665.585,""coal"":255249.595}",6
+I-0082,03C,Merekhet,03C-03,Westermark,ab48dc1b9ecb4e,Westerhaven,refined,2,0.61,2050.6773,626.1433,588907.592,"{""oil"":659576.503}",3
+I-0083,03C,Merekhet,03C-04,Kom Kadar,99ad5617eada4a,Per Mara,fertilizer,3,0.61,2075.8185,708.936,2127079.954,"{""phosphates"":1488955.968,""chemicals"":680665.585,""coal"":255249.595}",6
+I-0084,03C,Merekhet,03C-04,Kom Kadar,99ad5617eada4a,Per Mara,cement,2,0.61,2075.8185,708.936,2967771.165,"{""coal"":474843.386}",3
+I-0085,03C,Merekhet,03C-05,Rheinad,9c21bcd481aa4b,Adlerfurt,machinery,2,0.61,2250.0733,758.3515,25030.987,"{""steel"":19023.55,""copper"":1501.859,""rubber"":1001.239,""nickel"":450.558,""tungsten"":100.124}",3
+I-0086,04A,Farvik,04A-01,Farsholm,85efc0409f0542,Farsholm,textiles,2,0.58,970.6363,362.2226,59713.452,"{""cotton"":41799.416,""wool"":13136.959,""silk"":358.281,""chemicals"":2985.673}",3
+I-0087,04A,Farvik,04A-01,Farsholm,85efc0409f0542,Farsholm,food,2,0.58,970.6363,362.2226,212597.418,"{""wheat"":70157.148,""rice"":53149.355,""livestock"":27637.664,""fish"":25511.69,""sugar"":21259.742,""fruit"":25511.69,""salt"":3188.961}",3
+I-0088,04A,Farvik,04A-02,Kaldey,d7cfeffc220d43,Haldsey,food,3,0.58,1047.2867,355.2859,425194.836,"{""wheat"":140314.296,""rice"":106298.709,""livestock"":55275.329,""fish"":51023.38,""sugar"":42519.484,""fruit"":51023.38,""salt"":6377.923}",6
+I-0089,04A,Farvik,04A-02,Kaldey,d7cfeffc220d43,Haldsey,shipyard,2,0.58,1047.2867,355.2859,,{},3
+I-0090,04B,Zhaoren,04B-01,Beiyang,d68ee6774d4343,Jinpu,steel,5,0.72,465.8038,355.8381,1468256.044,"{""iron"":2349209.671,""coal"":1101192.033}",24
+I-0091,04B,Zhaoren,04B-01,Beiyang,d68ee6774d4343,Jinpu,machinery,4,0.72,465.8038,355.8381,118179.085,"{""steel"":89816.104,""copper"":7090.745,""rubber"":4727.163,""nickel"":2127.224,""tungsten"":472.716}",12
+I-0092,04B,Zhaoren,04B-01,Beiyang,d68ee6774d4343,Jinpu,military,3,0.72,465.8038,355.8381,15892.069,"{""steel"":10329.845,""machinery"":3655.176,""aluminum"":1430.286,""copper"":794.603,""rubber"":635.683,""tungsten"":47.676,""nickel"":286.057}",6
+I-0093,04B,Zhaoren,04B-03,Shunyuan,d3cd976e22d941,Shanyuan,steel,4,0.72,645.1425,249.176,734128.022,"{""iron"":1174604.836,""coal"":550596.017}",12
+I-0094,04B,Zhaoren,04B-03,Shunyuan,d3cd976e22d941,Shanyuan,consumer,4,0.72,645.1425,249.176,187073.668,"{""steel"":41156.207,""aluminum"":13095.157,""textiles"":56122.1,""chemicals"":18707.367,""paper"":22448.84,""rubber"":8418.315,""tin"":1496.589,""copper"":6547.578,""hardwood"":24319.577}",12
+I-0095,04B,Zhaoren,04B-02,Lanyuan,f7a7a2f26ac148,Wenlu,textiles,5,0.72,556.7803,343.8124,593016.348,"{""cotton"":415111.444,""wool"":130463.597,""silk"":3558.098,""chemicals"":29650.817}",24
+I-0096,04B,Zhaoren,04B-02,Lanyuan,f7a7a2f26ac148,Wenlu,ceramics,4,0.72,556.7803,343.8124,309327.374,"{""coal"":71145.296,""chemicals"":12373.095}",12
+I-0097,04B,Zhaoren,04B-04,Shanlu,2ca2e7d2e35a47,Lushen,steel,4,0.72,733.118,355.8229,734128.022,"{""iron"":1174604.836,""coal"":550596.017}",12
+I-0098,04B,Zhaoren,04B-04,Shanlu,2ca2e7d2e35a47,Lushen,food,4,0.72,733.118,355.8229,1055656.145,"{""wheat"":348366.528,""rice"":263914.036,""livestock"":137235.299,""fish"":126678.737,""sugar"":105565.615,""fruit"":126678.737,""salt"":15834.842}",12
+I-0099,04B,Zhaoren,04B-05,Qingluo,d1bc7915b9b145,Qingluo,shipyard,4,0.72,831.2783,390.3464,,{},12
+I-0100,04B,Zhaoren,04B-05,Qingluo,d1bc7915b9b145,Qingluo,refined,3,0.72,831.2783,390.3464,1390208.086,"{""oil"":1557033.056}",6
+I-0101,04B,Zhaoren,04B-06,Lian Marches,54d8b8a8a2a14c,Liangang,machinery,3,0.72,603.8371,461.4545,59089.542,"{""steel"":44908.052,""copper"":3545.373,""rubber"":2363.582,""nickel"":1063.612,""tungsten"":236.358}",6
+I-0102,04B,Zhaoren,04B-06,Lian Marches,54d8b8a8a2a14c,Liangang,paper,2,0.72,603.8371,461.4545,121766.901,"{""timber"":280063.872,""chemicals"":9741.352}",3
+I-0103,04B,Zhaoren,04B-06,Lian Marches,b1b89b5d889547,Zhaojing,consumer,3,0.72,672.8537,469.8202,93536.834,"{""steel"":20578.103,""aluminum"":6547.578,""textiles"":28061.05,""chemicals"":9353.683,""paper"":11224.42,""rubber"":4209.158,""tin"":748.295,""copper"":3273.789,""hardwood"":12159.788}",6
+I-0104,04C,Ner,04C-01,Kallipura,c6f99bf093dc4a,Kallipura,food,3,0.65,612.7256,599.4878,476511.454,"{""wheat"":157248.78,""rice"":119127.864,""livestock"":61946.489,""fish"":57181.375,""sugar"":47651.145,""fruit"":57181.375,""salt"":7147.672}",6
+I-0105,04C,Ner,04C-01,Kallipura,c6f99bf093dc4a,Kallipura,luxury,3,0.65,612.7256,599.4878,9199.453,"{""silk"":459.973,""hardwood"":2299.863,""textiles"":1747.896,""gold"":0.92,""silver"":18.399,""gems"":0.46,""pearls"":0.184,""furs"":91.995}",6
+I-0106,04C,Ner,04C-01,Kallipura,c6f99bf093dc4a,Kallipura,ceramics,2,0.65,612.7256,599.4878,69813.47,"{""coal"":16057.098,""chemicals"":2792.539}",3
+I-0107,04C,Ner,04C-03,Sangavel,1a25a6cbc9ef43,Sangavel,cement,3,0.65,740.8247,560.7966,6324758.22,"{""coal"":1011961.315}",6
+I-0108,04C,Ner,04C-03,Sangavel,1a25a6cbc9ef43,Sangavel,luxury,2,0.65,740.8247,560.7966,4599.727,"{""silk"":229.986,""hardwood"":1149.932,""textiles"":873.948,""gold"":0.46,""silver"":9.199,""gems"":0.23,""pearls"":0.092,""furs"":45.997}",3
+I-0109,04C,Ner,04C-04,Daryakon,76c45f08611d45,Daryakon,food,3,0.65,665.011,706.6728,476511.454,"{""wheat"":157248.78,""rice"":119127.864,""livestock"":61946.489,""fish"":57181.375,""sugar"":47651.145,""fruit"":57181.375,""salt"":7147.672}",6
+I-0110,04C,Ner,04C-04,Daryakon,76c45f08611d45,Daryakon,textiles,2,0.65,665.011,706.6728,66920.248,"{""cotton"":46844.173,""wool"":14722.454,""silk"":401.521,""chemicals"":3346.012}",3
+I-0111,04C,Ner,26245848c42f4c,Ponya,7b56440896a44f,Ponya,shipyard,2,0.65,578.2173,569.6851,,{},3
+I-0112,04C,Ner,04C-02,Lian's Gate,bd0830584f3a46,Ner Zhen,paper,2,0.65,663.4424,523.674,109928.452,"{""timber"":252835.44,""chemicals"":8794.276}",3
+I-0113,05A,Orunaka,05A-02,Itsasava,c7fc53101ea74c,Haruneta,shipyard,4,0.74,1551.6796,1879.2107,,{},12
+I-0114,05A,Orunaka,05A-02,Itsasava,c7fc53101ea74c,Haruneta,machinery,2,0.74,1551.6796,1879.2107,30365.459,"{""steel"":23077.749,""copper"":1821.928,""rubber"":1214.618,""nickel"":546.578,""tungsten"":121.462}",3
+I-0115,05A,Orunaka,05A-02,Itsasava,696b9a4a0df447,Mirisaki,food,3,0.74,1485.075,1858.8788,542489.964,"{""wheat"":179021.688,""rice"":135622.491,""livestock"":70523.695,""fish"":65098.796,""sugar"":54248.996,""fruit"":65098.796,""salt"":8137.349}",6
+I-0116,05A,Orunaka,05A-01,Orunai,479608848e5042,Utakoro,consumer,3,0.74,1543.9674,1775.4479,96135.079,"{""steel"":21149.717,""aluminum"":6729.456,""textiles"":28840.524,""chemicals"":9613.508,""paper"":11536.209,""rubber"":4326.079,""tin"":769.081,""copper"":3364.728,""hardwood"":12497.56}",6
+I-0117,05A,Orunaka,05A-03,Kumahoro,e9f246111b6a4f,Sayamori,paper,3,0.74,1712.9325,1682.2016,250298.629,"{""timber"":575686.848,""chemicals"":20023.89}",6
+I-0118,05A,Orunaka,05A-03,Kumahoro,e9f246111b6a4f,Sayamori,shipyard,2,0.74,1712.9325,1682.2016,,{},3
+I-0119,05B,Tamaruq,05B-02,Tamarvik,3b825c2d9d3840,Halivak,refined,2,0.15,1066.0519,1982.5869,144813.342,"{""oil"":162190.943}",3
+I-0120,05B,Tamaruq,05B-02,Tamarvik,3b825c2d9d3840,Halivak,food,2,0.15,1066.0519,1982.5869,54982.091,"{""wheat"":18144.09,""rice"":13745.523,""livestock"":7147.672,""fish"":6597.851,""sugar"":5498.209,""fruit"":6597.851,""salt"":824.731}",3
+I-0121,05B,Tamaruq,05B-01,Tazranuq,f7babfddb5c44d,Azel Tazra,refined,2,0.15,854.6297,1950.3403,144813.342,"{""oil"":162190.943}",3
+I-0122,05B,Tamaruq,05B-01,Tazranuq,f7babfddb5c44d,Azel Tazra,cement,1,0.15,854.6297,1950.3403,243259.932,"{""coal"":38921.589}",1
+I-0123,05B,Tamaruq,05B-03,Koruq Plateau,07a8fe54b92348,Toruq,machinery,1,0.15,785.1721,2117.386,2051.72,"{""steel"":1559.307,""copper"":123.103,""rubber"":82.069,""nickel"":36.931,""tungsten"":8.207}",1
+I-0124,05B,Tamaruq,05B-04,Siku,336ea68720a040,Sikuvik,food,1,0.15,1052.7496,2147.8235,18327.364,"{""wheat"":6048.03,""rice"":4581.841,""livestock"":2382.557,""fish"":2199.284,""sugar"":1832.736,""fruit"":2199.284,""salt"":274.91}",1
+I-0125,05C,Koralen,05C-01,Torghan,3528df654c3c40,Torghan,food,3,0.51,567.1124,1770.3075,373878.218,"{""wheat"":123379.812,""rice"":93469.555,""livestock"":48604.168,""fish"":44865.386,""sugar"":37387.822,""fruit"":44865.386,""salt"":5608.173}",6
+I-0126,05C,Koralen,05C-01,Torghan,3528df654c3c40,Torghan,textiles,3,0.51,567.1124,1770.3075,105013.312,"{""cotton"":73509.318,""wool"":23102.929,""silk"":630.08,""chemicals"":5250.666}",6
+I-0127,05C,Koralen,05C-01,Torghan,3528df654c3c40,Torghan,military,3,0.51,567.1124,1770.3075,11256.882,"{""steel"":7316.973,""machinery"":2589.083,""aluminum"":1013.119,""copper"":562.844,""rubber"":450.275,""tungsten"":33.771,""nickel"":202.624}",6
+I-0128,05C,Koralen,05C-02,Devakora,fac31a51e45c41,Alenkot,steel,3,0.51,613.9043,1744.8672,260003.675,"{""iron"":416005.879,""coal"":195002.756}",6
+I-0129,05C,Koralen,05C-02,Devakora,fac31a51e45c41,Alenkot,machinery,2,0.51,613.9043,1744.8672,20927.546,"{""steel"":15904.935,""copper"":1255.653,""rubber"":837.102,""nickel"":376.696,""tungsten"":83.71}",3
+I-0130,05C,Koralen,05C-04,Zoryava,18a00661e2e44a,Koravar,shipyard,1,0.51,542.1263,1906.1406,,{},1
+I-0131,05C,Koralen,05C-04,Zoryava,18a00661e2e44a,Koravar,food,2,0.51,542.1263,1906.1406,186939.109,"{""wheat"":61689.906,""rice"":46734.777,""livestock"":24302.084,""fish"":22432.693,""sugar"":18693.911,""fruit"":22432.693,""salt"":2804.087}",3
+I-0132,05C,Koralen,05C-02,Devakora,7c4ff2420ecb41,Koralpur,military,3,0.51,668.4193,1832.5454,11256.882,"{""steel"":7316.973,""machinery"":2589.083,""aluminum"":1013.119,""copper"":562.844,""rubber"":450.275,""tungsten"":33.771,""nickel"":202.624}",6
+I-0133,05C,Koralen,05C-02,Devakora,7c4ff2420ecb41,Koralpur,cement,2,0.51,668.4193,1832.5454,2481251.302,"{""coal"":397000.208}",3
+I-0134,06A,Varmeya,06A-01,Varman Basin,bd8e2296a0e740,Varmanapura,machinery,5,0.86,2317.11,1553.1015,282316.702,"{""steel"":214560.694,""copper"":16939.002,""rubber"":11292.668,""nickel"":5081.701,""tungsten"":1129.267}",24
+I-0135,06A,Varmeya,06A-01,Varman Basin,bd8e2296a0e740,Varmanapura,consumer,5,0.86,2317.11,1553.1015,446898.206,"{""steel"":98317.605,""aluminum"":31282.874,""textiles"":134069.462,""chemicals"":44689.821,""paper"":53627.785,""rubber"":20110.419,""tin"":3575.186,""copper"":15641.437,""hardwood"":58096.767}",24
+I-0136,06A,Varmeya,06A-01,Varman Basin,bd8e2296a0e740,Varmanapura,military,4,0.86,2317.11,1553.1015,37964.387,"{""steel"":24676.851,""machinery"":8731.809,""aluminum"":3416.795,""copper"":1898.219,""rubber"":1518.575,""tungsten"":113.893,""nickel"":683.359}",12
+I-0137,06A,Varmeya,06A-01,Varman Basin,bd8e2296a0e740,Varmanapura,textiles,5,0.86,2317.11,1553.1015,708325.082,"{""cotton"":495827.558,""wool"":155831.518,""silk"":4249.95,""chemicals"":35416.254}",24
+I-0138,06A,Varmeya,06A-02,Sreva,43028d055b264d,Kampong Rovel,shipyard,5,0.86,2291.3105,1438.3855,,{},24
+I-0139,06A,Varmeya,06A-02,Sreva,43028d055b264d,Kampong Rovel,refined,4,0.86,2291.3105,1438.3855,3321052.65,"{""oil"":3719578.968}",12
+I-0140,06A,Varmeya,06A-02,Sreva,e8e20a5894874d,Kampong Preal,food,4,0.86,2390.8231,1462.3423,1260922.618,"{""wheat"":416104.464,""rice"":315230.655,""livestock"":163919.94,""fish"":151310.714,""sugar"":126092.262,""fruit"":151310.714,""salt"":18913.839}",12
+I-0141,06A,Varmeya,06A-02,Sreva,e8e20a5894874d,Kampong Preal,chemicals,3,0.86,2390.8231,1462.3423,480118.937,"{""oil"":105626.166,""sulfur"":91222.598,""salt"":144035.681,""coal"":115228.545}",6
+I-0142,06A,Varmeya,06A-03,Andravolo,d2af97b28cf442,Vohilana,paper,4,0.86,2190.4158,1549.8765,581775.193,"{""timber"":1338082.943,""chemicals"":46542.015}",12
+I-0143,06A,Varmeya,06A-03,Andravolo,d2af97b28cf442,Vohilana,consumer,3,0.86,2190.4158,1549.8765,111724.551,"{""steel"":24579.401,""aluminum"":7820.719,""textiles"":33517.365,""chemicals"":11172.455,""paper"":13406.946,""rubber"":5027.605,""tin"":893.796,""copper"":3910.359,""hardwood"":14524.192}",6
+I-0144,06A,Varmeya,06A-05,Lusavara,898ced52fe0048,Vohary,food,4,0.86,2235.1043,1647.0856,1260922.618,"{""wheat"":416104.464,""rice"":315230.655,""livestock"":163919.94,""fish"":151310.714,""sugar"":126092.262,""fruit"":151310.714,""salt"":18913.839}",12
+I-0145,06A,Varmeya,06A-05,Lusavara,898ced52fe0048,Vohary,textiles,3,0.86,2235.1043,1647.0856,177081.271,"{""cotton"":123956.889,""wool"":38957.88,""silk"":1062.488,""chemicals"":8854.064}",6
+I-0146,06A,Varmeya,06A-03,Andravolo,38a252c1fa3044,Banteay Arun,steel,4,0.86,2123.6133,1468.3314,876875.138,"{""iron"":1403000.22,""coal"":657656.353}",12
+I-0147,06A,Varmeya,06A-03,Andravolo,38a252c1fa3044,Banteay Arun,machinery,3,0.86,2123.6133,1468.3314,70579.176,"{""steel"":53640.173,""copper"":4234.751,""rubber"":2823.167,""nickel"":1270.425,""tungsten"":282.317}",6
+I-0148,06A,Varmeya,46d0b8e791d144,Vitoria,cac4940d0dbb45,Vitoria,shipyard,2,0.86,2791.0433,1125.5002,,{},3
+I-0149,06C,Nurakai,06C-01,Khoradai,b90c48a61e314b,Hoton,steel,5,0.82,2796.6784,633.5122,1672180.495,"{""iron"":2675488.792,""coal"":1254135.371}",24
+I-0150,06C,Nurakai,06C-01,Khoradai,b90c48a61e314b,Hoton,machinery,5,0.82,2796.6784,633.5122,269185.693,"{""steel"":204581.126,""copper"":16151.142,""rubber"":10767.428,""nickel"":4845.342,""tungsten"":1076.743}",24
+I-0151,06C,Nurakai,06C-01,Khoradai,b90c48a61e314b,Hoton,military,4,0.82,2796.6784,633.5122,36198.601,"{""steel"":23529.091,""machinery"":8325.678,""aluminum"":3257.874,""copper"":1809.93,""rubber"":1447.944,""tungsten"":108.596,""nickel"":651.575}",12
+I-0152,06C,Nurakai,06C-03,Alin Goro,3866821d96dc40,Gala Bira,steel,5,0.82,2919.7837,738.8453,1672180.495,"{""iron"":2675488.792,""coal"":1254135.371}",24
+I-0153,06C,Nurakai,06C-03,Alin Goro,3866821d96dc40,Gala Bira,machinery,4,0.82,2919.7837,738.8453,134592.846,"{""steel"":102290.563,""copper"":8075.571,""rubber"":5383.714,""nickel"":2422.671,""tungsten"":538.371}",12
+I-0154,06C,Nurakai,06C-03,Alin Goro,3866821d96dc40,Gala Bira,aluminum,3,0.82,2919.7837,738.8453,168257.574,"{""bauxite"":639378.783,""coal"":218734.847}",6
+I-0155,06C,Nurakai,06C-02,Ula Naran,083d83354aa34b,Urenkai,refined,4,0.82,2758.9665,539.0158,3166585.085,"{""oil"":3546575.295}",12
+I-0156,06C,Nurakai,06C-02,Ula Naran,083d83354aa34b,Urenkai,chemicals,3,0.82,2758.9665,539.0158,457787.824,"{""oil"":100713.321,""sulfur"":86979.687,""salt"":137336.347,""coal"":109869.078}",6
+I-0157,06C,Nurakai,06C-04,Lethain,5db64d118eb54c,Lethain,shipyard,5,0.82,3061.9618,691.1637,,{},24
+I-0158,06C,Nurakai,06C-04,Lethain,5db64d118eb54c,Lethain,refined,4,0.82,3061.9618,691.1637,3166585.085,"{""oil"":3546575.295}",12
+I-0159,06C,Nurakai,06C-04,Lethain,5db64d118eb54c,Lethain,consumer,4,0.82,3061.9618,691.1637,213056.121,"{""steel"":46872.347,""aluminum"":14913.928,""textiles"":63916.836,""chemicals"":21305.612,""paper"":25566.735,""rubber"":9587.525,""tin"":1704.449,""copper"":7456.964,""hardwood"":27697.296}",12
+I-0160,06C,Nurakai,06C-04,Lethain,724937e60b494d,Bira Sunggai,shipyard,4,0.82,3001.2761,724.9743,,{},12
+I-0161,06C,Nurakai,06C-05,Wanuwa Timur,e5d2d04676d341,Marewang,paper,4,0.82,2898.5438,621.3751,554715.882,"{""timber"":1275846.527,""chemicals"":44377.271}",12
+I-0162,06C,Nurakai,06C-05,Wanuwa Timur,e5d2d04676d341,Marewang,textiles,3,0.82,2898.5438,621.3751,168844.932,"{""cotton"":118191.453,""wool"":37145.885,""silk"":1013.07,""chemicals"":8442.247}",6
+I-0163,06C,Nurakai,06C-01,Khoradai,d7df0004b31a40,Uren Sula,food,4,0.82,2810.5495,669.4902,1202275.054,"{""wheat"":396750.768,""rice"":300568.764,""livestock"":156295.757,""fish"":144273.007,""sugar"":120227.505,""fruit"":144273.007,""salt"":18034.126}",12
+I-0164,07A,Navarisse,07A-01,Navarograd,1836f5887a8c43,Navarograd,steel,5,0.81,667.0564,1579.9596,1651788.05,"{""iron"":2642860.88,""coal"":1238841.037}",24
+I-0165,07A,Navarisse,07A-01,Navarograd,1836f5887a8c43,Navarograd,machinery,5,0.81,667.0564,1579.9596,265902.94,"{""steel"":202086.235,""copper"":15954.176,""rubber"":10636.118,""nickel"":4786.253,""tungsten"":1063.612}",24
+I-0166,07A,Navarisse,07A-01,Navarograd,1836f5887a8c43,Navarograd,military,5,0.81,667.0564,1579.9596,71514.31,"{""steel"":46484.301,""machinery"":16448.291,""aluminum"":6436.288,""copper"":3575.715,""rubber"":2860.572,""tungsten"":214.543,""nickel"":1287.258}",24
+I-0167,07A,Navarisse,07A-01,Navarograd,1836f5887a8c43,Navarograd,consumer,4,0.81,667.0564,1579.9596,210457.876,"{""steel"":46300.733,""aluminum"":14732.051,""textiles"":63137.363,""chemicals"":21045.788,""paper"":25254.945,""rubber"":9470.604,""tin"":1683.663,""copper"":7366.026,""hardwood"":27359.524}",12
+I-0168,07A,Navarisse,07A-02,Kezh-Orda,1726b11d7e9949,Kezh-Orda,food,5,0.81,610.27,1619.9372,2375226.327,"{""wheat"":783824.688,""rice"":593806.582,""livestock"":308779.423,""fish"":285027.159,""sugar"":237522.633,""fruit"":285027.159,""salt"":35628.395}",24
+I-0169,07A,Navarisse,07A-02,Kezh-Orda,1726b11d7e9949,Kezh-Orda,textiles,4,0.81,610.27,1619.9372,333571.696,"{""cotton"":233500.187,""wool"":73385.773,""silk"":2001.43,""chemicals"":16678.585}",12
+I-0170,07A,Navarisse,07A-02,Kezh-Orda,fb0622bcc1f64a,Altunkesh,food,4,0.81,599.367,1556.3364,1187613.164,"{""wheat"":391912.344,""rice"":296903.291,""livestock"":154389.711,""fish"":142513.58,""sugar"":118761.316,""fruit"":142513.58,""salt"":17814.197}",12
+I-0171,07A,Navarisse,07A-02,Kezh-Orda,fb0622bcc1f64a,Altunkesh,luxury,3,0.81,599.367,1556.3364,11463.934,"{""silk"":573.197,""hardwood"":2865.983,""textiles"":2178.147,""gold"":1.146,""silver"":22.928,""gems"":0.573,""pearls"":0.229,""furs"":114.639}",6
+I-0172,07A,Navarisse,07A-05,Montessara,a110a55444f646,Montelune,steel,5,0.81,502.1487,1470.9297,1651788.05,"{""iron"":2642860.88,""coal"":1238841.037}",24
+I-0173,07A,Navarisse,07A-05,Montessara,a110a55444f646,Montelune,machinery,4,0.81,502.1487,1470.9297,132951.47,"{""steel"":101043.117,""copper"":7977.088,""rubber"":5318.059,""nickel"":2393.126,""tungsten"":531.806}",12
+I-0174,07A,Navarisse,07A-05,Montessara,a110a55444f646,Montelune,military,4,0.81,502.1487,1470.9297,35757.155,"{""steel"":23242.151,""machinery"":8224.146,""aluminum"":3218.144,""copper"":1787.858,""rubber"":1430.286,""tungsten"":107.271,""nickel"":643.629}",12
+I-0175,07A,Navarisse,07A-03,Sarukai,7d72fbfa15734b,Sonavan,refined,3,0.81,701.5826,1468.6582,1563984.097,"{""oil"":1751662.189}",6
+I-0176,07A,Navarisse,07A-03,Sarukai,7d72fbfa15734b,Sonavan,food,4,0.81,701.5826,1468.6582,1187613.164,"{""wheat"":391912.344,""rice"":296903.291,""livestock"":154389.711,""fish"":142513.58,""sugar"":118761.316,""fruit"":142513.58,""salt"":17814.197}",12
+I-0177,07A,Navarisse,07A-03,Sarukai,66044e89a6144c,Port Sarain,shipyard,5,0.81,767.0005,1500.9129,,{},24
+I-0178,07A,Navarisse,07A-03,Sarukai,66044e89a6144c,Port Sarain,refined,3,0.81,767.0005,1500.9129,1563984.097,"{""oil"":1751662.189}",6
+I-0179,07A,Navarisse,07A-06,Belavanne,036a45c584974f,Belavanne,food,4,0.81,691.5882,1611.76,1187613.164,"{""wheat"":391912.344,""rice"":296903.291,""livestock"":154389.711,""fish"":142513.58,""sugar"":118761.316,""fruit"":142513.58,""salt"":17814.197}",12
+I-0180,07A,Navarisse,07A-06,Belavanne,036a45c584974f,Belavanne,textiles,3,0.81,691.5882,1611.76,166785.848,"{""cotton"":116750.094,""wool"":36692.887,""silk"":1000.715,""chemicals"":8339.292}",6
+I-0181,07B,Indravai,07B-01,Indravati,75302ed3847041,Rajamanu,textiles,5,0.69,855.133,1440.9465,568307.334,"{""cotton"":397815.133,""wool"":125027.613,""silk"":3409.844,""chemicals"":28415.367}",24
+I-0182,07B,Indravai,07B-01,Indravati,75302ed3847041,Rajamanu,food,5,0.69,855.133,1440.9465,2023340.945,"{""wheat"":667702.512,""rice"":505835.236,""livestock"":263034.323,""fish"":242800.913,""sugar"":202334.095,""fruit"":242800.913,""salt"":30350.114}",24
+I-0183,07B,Indravai,07B-01,Indravati,75302ed3847041,Rajamanu,consumer,3,0.69,855.133,1440.9465,89639.466,"{""steel"":19720.682,""aluminum"":6274.763,""textiles"":26891.84,""chemicals"":8963.947,""paper"":10756.736,""rubber"":4033.776,""tin"":717.116,""copper"":3137.381,""hardwood"":11653.131}",6
+I-0184,07B,Indravai,07B-02,Eshavara,22a91c33feb44d,Eshavara,textiles,5,0.69,942.3569,1579.051,568307.334,"{""cotton"":397815.133,""wool"":125027.613,""silk"":3409.844,""chemicals"":28415.367}",24
+I-0185,07B,Indravai,07B-02,Eshavara,22a91c33feb44d,Eshavara,shipyard,3,0.69,942.3569,1579.051,,{},6
+I-0186,07B,Indravai,07B-02,Eshavara,22a91c33feb44d,Eshavara,refined,3,0.69,942.3569,1579.051,1332282.749,"{""oil"":1492156.679}",6
+I-0187,07B,Indravai,07B-03,Sundarava,97d8cf76e13c44,Iraveli,food,4,0.69,793.3494,1586.3197,1011670.473,"{""wheat"":333851.256,""rice"":252917.618,""livestock"":131517.161,""fish"":121400.457,""sugar"":101167.047,""fruit"":121400.457,""salt"":15175.057}",12
+I-0188,07B,Indravai,07B-03,Sundarava,97d8cf76e13c44,Iraveli,luxury,3,0.69,793.3494,1586.3197,9765.573,"{""silk"":488.279,""hardwood"":2441.393,""textiles"":1855.459,""gold"":0.977,""silver"":19.531,""gems"":0.488,""pearls"":0.195,""furs"":97.656}",6
+I-0189,07B,Indravai,07B-03,Sundarava,97d8cf76e13c44,Iraveli,machinery,3,0.69,793.3494,1586.3197,56627.478,"{""steel"":43036.883,""copper"":3397.649,""rubber"":2265.099,""nickel"":1019.295,""tungsten"":226.51}",6
+I-0190,07B,Indravai,07B-04,Vaitalua,09a3d9291bcd44,Tafavai,food,2,0.69,1046.632,1636.6589,252917.618,"{""wheat"":83462.814,""rice"":63229.405,""livestock"":32879.29,""fish"":30350.114,""sugar"":25291.762,""fruit"":30350.114,""salt"":3793.764}",3
+I-0191,07C,Walim,07C-06,Darumara,c9d74a09fe524f,Darumara,machinery,3,0.56,773.5428,1775.1748,45958.533,"{""steel"":34928.485,""copper"":2757.512,""rubber"":1838.341,""nickel"":827.254,""tungsten"":183.834}",6
+I-0192,07C,Walim,07C-06,Darumara,c9d74a09fe524f,Darumara,military,2,0.56,773.5428,1775.1748,6180.249,"{""steel"":4017.162,""machinery"":1421.457,""aluminum"":556.222,""copper"":309.012,""rubber"":247.21,""tungsten"":18.541,""nickel"":111.244}",3
+I-0193,07C,Walim,07C-06,Darumara,c9d74a09fe524f,Darumara,cement,3,0.56,773.5428,1775.1748,5449022.467,"{""coal"":871843.595}",6
+I-0194,07C,Walim,07C-03,Lantubara,e09763c1741d49,Khoradan,food,4,0.56,932.1882,1803.6849,821065.891,"{""wheat"":270951.744,""rice"":205266.473,""livestock"":106738.566,""fish"":98527.907,""sugar"":82106.589,""fruit"":98527.907,""salt"":12315.988}",12
+I-0195,07C,Walim,07C-03,Lantubara,e09763c1741d49,Khoradan,chemicals,3,0.56,932.1882,1803.6849,312635.587,"{""oil"":68779.829,""sulfur"":59400.762,""salt"":93790.676,""coal"":75032.541}",6
+I-0196,07C,Walim,07C-04,Mapaladan,540f0375d74b46,Lumawe,paper,4,0.56,1038.5285,1859.9827,378830.358,"{""timber"":871309.824,""chemicals"":30306.429}",12
+I-0197,07C,Walim,07C-04,Mapaladan,540f0375d74b46,Lumawe,aluminum,3,0.56,1038.5285,1859.9827,114907.612,"{""bauxite"":436648.925,""coal"":149379.895}",6
+I-0198,07C,Walim,07C-01,Iramu,47eddf721eb745,Ranatuma,food,3,0.56,895.3467,1659.1711,410532.945,"{""wheat"":135475.872,""rice"":102633.236,""livestock"":53369.283,""fish"":49263.953,""sugar"":41053.295,""fruit"":49263.953,""salt"":6157.994}",6
+I-0199,07C,Walim,07C-01,Iramu,47eddf721eb745,Ranatuma,textiles,2,0.56,895.3467,1659.1711,57654.367,"{""cotton"":40358.057,""wool"":12683.961,""silk"":345.926,""chemicals"":2882.718}",3
+I-0200,07C,Walim,07C-02,Talisugan,dce69940665f41,Maradalan,shipyard,2,0.56,896.8934,1709.826,,{},3
+I-0201,08A,Talumara,08A-01,Sriwahana,baa9ec3c18b542,Kalaputra,consumer,5,0.87,2480.6608,1561.8549,452094.697,"{""steel"":99460.833,""aluminum"":31646.629,""textiles"":135628.409,""chemicals"":45209.47,""paper"":54251.364,""rubber"":20344.261,""tin"":3616.758,""copper"":15823.314,""hardwood"":58772.311}",24
+I-0202,08A,Talumara,08A-01,Sriwahana,baa9ec3c18b542,Kalaputra,textiles,4,0.87,2480.6608,1561.8549,358280.71,"{""cotton"":250796.497,""wool"":78821.756,""silk"":2149.684,""chemicals"":17914.036}",12
+I-0203,08A,Talumara,08A-01,Sriwahana,baa9ec3c18b542,Kalaputra,machinery,4,0.87,2480.6608,1561.8549,142799.727,"{""steel"":108527.793,""copper"":8567.984,""rubber"":5711.989,""nickel"":2570.395,""tungsten"":571.199}",12
+I-0204,08A,Talumara,08A-03,Bandar Sulaya,8aa6a04268fa41,Sulaya,shipyard,5,0.87,2549.7668,1683.0207,,{},24
+I-0205,08A,Talumara,08A-03,Bandar Sulaya,8aa6a04268fa41,Sulaya,refined,4,0.87,2549.7668,1683.0207,3359669.541,"{""oil"":3762829.886}",12
+I-0206,08A,Talumara,08A-03,Bandar Sulaya,8aa6a04268fa41,Sulaya,chemicals,4,0.87,2549.7668,1683.0207,971403.431,"{""oil"":213708.755,""sulfur"":184566.652,""salt"":291421.029,""coal"":233136.823}",12
+I-0207,08A,Talumara,08A-03,Bandar Sulaya,e7a602a5aae44e,Teluk Ramba,shipyard,3,0.87,2581.0948,1714.8094,,{},6
+I-0208,08A,Talumara,08A-03,Bandar Sulaya,e7a602a5aae44e,Teluk Ramba,refined,3,0.87,2581.0948,1714.8094,1679834.771,"{""oil"":1881414.943}",6
+I-0209,08A,Talumara,08A-02,Gunung Sariva,da1c0e23413045,Sariva,chemicals,4,0.87,2413.3977,1684.8635,971403.431,"{""oil"":213708.755,""sulfur"":184566.652,""salt"":291421.029,""coal"":233136.823}",12
+I-0210,08A,Talumara,08A-02,Gunung Sariva,da1c0e23413045,Sariva,aluminum,3,0.87,2413.3977,1684.8635,178517.183,"{""bauxite"":678365.294,""coal"":232072.337}",6
+I-0211,08A,Talumara,08A-04,Velasora,114e15eb70064f,Velasora,steel,3,0.87,2693.0465,1716.1915,443535.68,"{""iron"":709657.088,""coal"":332651.76}",6
+I-0212,08A,Talumara,08A-04,Velasora,114e15eb70064f,Velasora,machinery,3,0.87,2693.0465,1716.1915,71399.864,"{""steel"":54263.896,""copper"":4283.992,""rubber"":2855.995,""nickel"":1285.198,""tungsten"":285.599}",6
+I-0213,08A,Talumara,08A-04,Velasora,114e15eb70064f,Velasora,food,3,0.87,2693.0465,1716.1915,637792.254,"{""wheat"":210471.444,""rice"":159448.064,""livestock"":82912.993,""fish"":76535.071,""sugar"":63779.225,""fruit"":76535.071,""salt"":9566.884}",6
+I-0214,08A,Talumara,f7237ac7950b4a,Vijaraya,51622f2d0e544e,Palei Uma,food,2,0.87,2681.0681,1654.4569,318896.127,"{""wheat"":105235.722,""rice"":79724.032,""livestock"":41456.497,""fish"":38267.535,""sugar"":31889.613,""fruit"":38267.535,""salt"":4783.442}",3
+I-0215,08B,Aruhanga,08B-01,Arunai,be3ac5d2862040,Tauhala,food,3,0.52,1997.4323,1348.7594,381209.164,"{""wheat"":125799.024,""rice"":95302.291,""livestock"":49557.191,""fish"":45745.1,""sugar"":38120.916,""fruit"":45745.1,""salt"":5718.137}",6
+I-0216,08B,Aruhanga,08B-01,Arunai,be3ac5d2862040,Tauhala,consumer,2,0.52,1997.4323,1348.7594,33777.19,"{""steel"":7430.982,""aluminum"":2364.403,""textiles"":10133.157,""chemicals"":3377.719,""paper"":4053.263,""rubber"":1519.974,""tin"":270.218,""copper"":1182.202,""hardwood"":4391.035}",3
+I-0217,08B,Aruhanga,08B-02,Kamurua,110d1c7e90c747,Kamuyotu,food,3,0.52,2123.5751,1306.8705,381209.164,"{""wheat"":125799.024,""rice"":95302.291,""livestock"":49557.191,""fish"":45745.1,""sugar"":38120.916,""fruit"":45745.1,""salt"":5718.137}",6
+I-0218,08B,Aruhanga,08B-03,Haukora,62ad9be7c1c84e,Faleora,paper,3,0.52,2018.3767,1413.9729,175885.523,"{""timber"":404536.704,""chemicals"":14070.842}",6
+I-0219,08B,Aruhanga,08B-03,Haukora,62ad9be7c1c84e,Faleora,shipyard,1,0.52,2018.3767,1413.9729,,{},1
+I-0220,08C,Chavaran,08C-03,Talungri,2c85f3799e1644,Amaravang,steel,5,0.86,2763.7704,1563.9387,1753750.275,"{""iron"":2806000.44,""coal"":1315312.706}",24
+I-0221,08C,Chavaran,08C-03,Talungri,2c85f3799e1644,Amaravang,machinery,5,0.86,2763.7704,1563.9387,282316.702,"{""steel"":214560.694,""copper"":16939.002,""rubber"":11292.668,""nickel"":5081.701,""tungsten"":1129.267}",24
+I-0222,08C,Chavaran,08C-03,Talungri,2c85f3799e1644,Amaravang,military,5,0.86,2763.7704,1563.9387,75928.773,"{""steel"":49353.703,""machinery"":17463.618,""aluminum"":6833.59,""copper"":3796.439,""rubber"":3037.151,""tungsten"":227.786,""nickel"":1366.718}",24
+I-0223,08C,Chavaran,08C-01,Pandavara,183217908ed745,Palei Kram,steel,5,0.86,2814.8878,1609.238,1753750.275,"{""iron"":2806000.44,""coal"":1315312.706}",24
+I-0224,08C,Chavaran,08C-01,Pandavara,183217908ed745,Palei Kram,chemicals,4,0.86,2814.8878,1609.238,960237.875,"{""oil"":211252.332,""sulfur"":182445.196,""salt"":288071.362,""coal"":230457.09}",12
+I-0225,08C,Chavaran,08C-01,Pandavara,c649373a804c40,Jalayun,food,4,0.86,2801.3197,1631.1556,1260922.618,"{""wheat"":416104.464,""rice"":315230.655,""livestock"":163919.94,""fish"":151310.714,""sugar"":126092.262,""fruit"":151310.714,""salt"":18913.839}",12
+I-0226,08C,Chavaran,08C-01,Pandavara,c649373a804c40,Jalayun,textiles,4,0.86,2801.3197,1631.1556,354162.541,"{""cotton"":247913.779,""wool"":77915.759,""silk"":2124.975,""chemicals"":17708.127}",12
+I-0227,08C,Chavaran,08C-01,Pandavara,3e9d87b689fb42,Kandarai,machinery,4,0.86,2904.6456,1612.0211,141158.351,"{""steel"":107280.347,""copper"":8469.501,""rubber"":5646.334,""nickel"":2540.85,""tungsten"":564.633}",12
+I-0228,08C,Chavaran,08C-01,Pandavara,3e9d87b689fb42,Kandarai,aluminum,3,0.86,2904.6456,1612.0211,176465.261,"{""bauxite"":670567.992,""coal"":229404.839}",6
+I-0229,08C,Chavaran,08C-02,Virempa,ecc5a837bcfb4f,Valaun,shipyard,5,0.86,2894.2087,1498.2582,,{},24
+I-0230,08C,Chavaran,08C-02,Virempa,ecc5a837bcfb4f,Valaun,refined,4,0.86,2894.2087,1498.2582,3321052.65,"{""oil"":3719578.968}",12
+I-0231,08C,Chavaran,08C-04,Rangadun,f437c216aa9f40,Sarayun,shipyard,3,0.86,2826.3684,1681.6009,,{},6
+I-0232,08C,Chavaran,08C-04,Rangadun,f437c216aa9f40,Sarayun,consumer,3,0.86,2826.3684,1681.6009,111724.551,"{""steel"":24579.401,""aluminum"":7820.719,""textiles"":33517.365,""chemicals"":11172.455,""paper"":13406.946,""rubber"":5027.605,""tin"":893.796,""copper"":3910.359,""hardwood"":14524.192}",6
+I-0233,09A,Isandlmarke,09A-01,Kwandara,f0a227a10b6747,Kwandara,luxury,3,0.45,967.8617,516.5639,6368.852,"{""silk"":318.443,""hardwood"":1592.213,""textiles"":1210.082,""gold"":0.637,""silver"":12.738,""gems"":0.318,""pearls"":0.127,""furs"":63.689}",6
+I-0234,09A,Isandlmarke,09A-01,Kwandara,f0a227a10b6747,Kwandara,machinery,2,0.45,967.8617,516.5639,18465.482,"{""steel"":14033.766,""copper"":1107.929,""rubber"":738.619,""nickel"":332.379,""tungsten"":73.862}",3
+I-0235,09A,Isandlmarke,09A-01,Kwandara,f0a227a10b6747,Kwandara,military,2,0.45,967.8617,516.5639,4966.272,"{""steel"":3228.076,""machinery"":1142.242,""aluminum"":446.964,""copper"":248.314,""rubber"":198.651,""tungsten"":14.899,""nickel"":89.393}",3
+I-0236,09A,Isandlmarke,09A-01,Kwandara,f5b99e628b1b4a,Makhavela,steel,2,0.45,963.3528,590.4396,114707.503,"{""iron"":183532.006,""coal"":86030.628}",3
+I-0237,09A,Isandlmarke,09A-04,Isavelu,88ebd9a495f74e,Emavuni,cement,2,0.45,1033.4133,560.265,2189339.384,"{""coal"":350294.301}",3
+I-0238,09A,Isandlmarke,09A-03,Ntavarek,24eef9c8c0fc43,Siberg,luxury,2,0.45,866.586,470.7817,3184.426,"{""silk"":159.221,""hardwood"":796.107,""textiles"":605.041,""gold"":0.318,""silver"":6.369,""gems"":0.159,""pearls"":0.064,""furs"":31.844}",3
+I-0239,09B,Veyland,09B-01,Veyhavn,df48bec8faca4a,Veyhavn,shipyard,3,0.72,1261.0861,574.9236,,{},6
+I-0240,09B,Veyland,09B-01,Veyhavn,df48bec8faca4a,Veyhavn,machinery,3,0.72,1261.0861,574.9236,59089.542,"{""steel"":44908.052,""copper"":3545.373,""rubber"":2363.582,""nickel"":1063.612,""tungsten"":236.358}",6
+I-0241,09B,Veyland,09B-02,Nordveir,d173314dd1634f,Endenholt,paper,5,0.72,1226.6329,626.8331,974135.207,"{""timber"":2240510.975,""chemicals"":77930.817}",24
+I-0242,09B,Veyland,09B-02,Nordveir,d173314dd1634f,Endenholt,steel,3,0.72,1226.6329,626.8331,367064.011,"{""iron"":587302.418,""coal"":275298.008}",6
+I-0243,09B,Veyland,09B-03,Raavik,25844152846040,Raavik,food,3,0.72,1266.5986,661.7457,527828.073,"{""wheat"":174183.264,""rice"":131957.018,""livestock"":68617.649,""fish"":63339.369,""sugar"":52782.807,""fruit"":63339.369,""salt"":7917.421}",6
+I-0244,09B,Veyland,09B-03,Raavik,25844152846040,Raavik,consumer,3,0.72,1266.5986,661.7457,93536.834,"{""steel"":20578.103,""aluminum"":6547.578,""textiles"":28061.05,""chemicals"":9353.683,""paper"":11224.42,""rubber"":4209.158,""tin"":748.295,""copper"":3273.789,""hardwood"":12159.788}",6
+I-0245,09B,Veyland,09B-04,Dhonarvik,cef27e77f27147,Berelhamn,paper,4,0.72,1307.4831,838.1462,487067.603,"{""timber"":1120255.488,""chemicals"":38965.408}",12
+I-0246,09B,Veyland,09B-04,Dhonarvik,cef27e77f27147,Berelhamn,chemicals,3,0.72,1307.4831,838.1462,401960.04,"{""oil"":88431.209,""sulfur"":76372.408,""salt"":120588.012,""coal"":96470.41}",6
+I-0247,09B,Veyland,09B-04,Dhonarvik,2a822ed486754c,Ilyrnes,food,3,0.72,1464.5898,980.0934,527828.073,"{""wheat"":174183.264,""rice"":131957.018,""livestock"":68617.649,""fish"":63339.369,""sugar"":52782.807,""fruit"":63339.369,""salt"":7917.421}",6
+I-0248,09B,Veyland,09B-04,Dhonarvik,2a822ed486754c,Ilyrnes,aluminum,3,0.72,1464.5898,980.0934,147738.358,"{""bauxite"":561405.761,""coal"":192059.865}",6
+I-0249,09C,Omarvik,09C-01,Omarshavn,cebcad22043a46,Askeborg,shipyard,4,0.7,1248.4507,436.4451,,{},12
+I-0250,09C,Omarvik,09C-01,Omarshavn,cebcad22043a46,Askeborg,consumer,3,0.7,1248.4507,436.4451,90938.588,"{""steel"":20006.489,""aluminum"":6365.701,""textiles"":27281.577,""chemicals"":9093.859,""paper"":10912.631,""rubber"":4092.236,""tin"":727.509,""copper"":3182.851,""hardwood"":11822.016}",6
+I-0251,09C,Omarvik,09C-03,Sundemar,b7aa38667ef048,Havnsund,food,3,0.7,1222.0913,374.0149,513166.182,"{""wheat"":169344.84,""rice"":128291.545,""livestock"":66711.604,""fish"":61579.942,""sugar"":51316.618,""fruit"":61579.942,""salt"":7697.493}",6
+I-0252,09C,Omarvik,09C-03,Sundemar,b7aa38667ef048,Havnsund,shipyard,2,0.7,1222.0913,374.0149,,{},3
+I-0253,09C,Omarvik,09C-02,Bandar Sahl,f833b66cae8949,Saliholm,food,3,0.7,1211.3394,488.1235,513166.182,"{""wheat"":169344.84,""rice"":128291.545,""livestock"":66711.604,""fish"":61579.942,""sugar"":51316.618,""fruit"":61579.942,""salt"":7697.493}",6
+I-0254,09C,Omarvik,09C-02,Bandar Sahl,f833b66cae8949,Saliholm,luxury,2,0.7,1211.3394,488.1235,4953.552,"{""silk"":247.678,""hardwood"":1238.388,""textiles"":941.175,""gold"":0.495,""silver"":9.907,""gems"":0.248,""pearls"":0.099,""furs"":49.536}",3
+I-0255,09C,Omarvik,09C-02,Bandar Sahl,d3c3a60458d84c,Endenborg,textiles,2,0.7,1191.9167,534.9461,72067.959,"{""cotton"":50447.571,""wool"":15854.951,""silk"":432.408,""chemicals"":3603.398}",3
+I-0256,10A,Taluyr,10A-01,Talyor,5f49a80930e546,Talinagh,machinery,2,0.49,2648.4318,615.3065,20106.858,"{""steel"":15281.212,""copper"":1206.411,""rubber"":804.274,""nickel"":361.923,""tungsten"":80.427}",3
+I-0257,10A,Taluyr,10A-01,Talyor,5f49a80930e546,Talinagh,textiles,2,0.49,2648.4318,615.3065,50447.571,"{""cotton"":35313.3,""wool"":11098.466,""silk"":302.685,""chemicals"":2522.379}",3
+I-0258,10A,Taluyr,10A-03,Gleann Tamir,59fef02cfe6645,Tamir,cement,2,0.49,2612.4539,584.0967,2383947.329,"{""coal"":381431.573}",3
+I-0259,10A,Taluyr,10A-03,Gleann Tamir,59fef02cfe6645,Tamir,military,2,0.49,2612.4539,584.0967,5407.718,"{""steel"":3515.017,""machinery"":1243.775,""aluminum"":486.695,""copper"":270.386,""rubber"":216.309,""tungsten"":16.223,""nickel"":97.339}",3
+I-0260,10A,Taluyr,10A-05,Tash Daire,1eb71ed56ffe4b,Qara Bel,machinery,2,0.49,2754.1984,764.8535,20106.858,"{""steel"":15281.212,""copper"":1206.411,""rubber"":804.274,""nickel"":361.923,""tungsten"":80.427}",3
+I-0261,10A,Taluyr,10A-02,Qara Sarn,0b67948b942545,Sarn,food,2,0.49,2559.1371,457.957,179608.164,"{""wheat"":59270.694,""rice"":44902.041,""livestock"":23349.061,""fish"":21552.98,""sugar"":17960.816,""fruit"":21552.98,""salt"":2694.122}",3
+I-0262,10B,Samarvan,10B-01,Samarakand,b39e2925cb9347,Samarakand,machinery,5,0.8,2517.5241,613.5726,262620.188,"{""steel"":199591.343,""copper"":15757.211,""rubber"":10504.808,""nickel"":4727.163,""tungsten"":1050.481}",24
+I-0263,10B,Samarvan,10B-01,Samarakand,b39e2925cb9347,Samarakand,steel,4,0.8,2517.5241,613.5726,815697.802,"{""iron"":1305116.484,""coal"":611773.352}",12
+I-0264,10B,Samarvan,10B-01,Samarakand,b39e2925cb9347,Samarakand,military,4,0.8,2517.5241,613.5726,35315.709,"{""steel"":22955.211,""machinery"":8122.613,""aluminum"":3178.414,""copper"":1765.785,""rubber"":1412.628,""tungsten"":105.947,""nickel"":635.683}",12
+I-0265,10B,Samarvan,10B-01,Samarakand,b39e2925cb9347,Samarakand,consumer,4,0.8,2517.5241,613.5726,207859.631,"{""steel"":45729.119,""aluminum"":14550.174,""textiles"":62357.889,""chemicals"":20785.963,""paper"":24943.156,""rubber"":9353.683,""tin"":1662.877,""copper"":7275.087,""hardwood"":27021.752}",12
+I-0266,10B,Samarvan,10B-02,Araksar,254ebf845ae344,Sirvanak,machinery,3,0.8,2262.644,587.998,65655.047,"{""steel"":49897.836,""copper"":3939.303,""rubber"":2626.202,""nickel"":1181.791,""tungsten"":262.62}",6
+I-0267,10B,Samarvan,10B-02,Araksar,254ebf845ae344,Sirvanak,chemicals,3,0.8,2262.644,587.998,446622.267,"{""oil"":98256.899,""sulfur"":84858.231,""salt"":133986.68,""coal"":107189.344}",6
+I-0268,10B,Samarvan,10B-03,Gandavank,93963fd81d904a,Nor Talar,steel,4,0.8,2429.9632,671.6576,815697.802,"{""iron"":1305116.484,""coal"":611773.352}",12
+I-0269,10B,Samarvan,10B-03,Gandavank,93963fd81d904a,Nor Talar,military,3,0.8,2429.9632,671.6576,17657.854,"{""steel"":11477.605,""machinery"":4061.306,""aluminum"":1589.207,""copper"":882.893,""rubber"":706.314,""tungsten"":52.974,""nickel"":317.841}",6
+I-0270,10B,Samarvan,10B-04,Keshar,85341547c68e4f,Samarkent,shipyard,4,0.8,2457.7053,552.02,,{},12
+I-0271,10B,Samarvan,10B-04,Keshar,85341547c68e4f,Samarkent,refined,3,0.8,2457.7053,552.02,1544675.651,"{""oil"":1730036.729}",6
+I-0272,10B,Samarvan,10B-04,Keshar,3f9e297acfba42,Samarburun,shipyard,3,0.8,2449.4694,491.3342,,{},6
+I-0273,10B,Samarvan,10B-05,Vardashen,a0f7d4a7ccf34f,Ardavan,food,4,0.8,2578.6433,621.8086,1172951.273,"{""wheat"":387073.92,""rice"":293237.818,""livestock"":152483.665,""fish"":140754.153,""sugar"":117295.127,""fruit"":140754.153,""salt"":17594.269}",12
+I-0274,10B,Samarvan,10B-05,Vardashen,a0f7d4a7ccf34f,Ardavan,textiles,4,0.8,2578.6433,621.8086,329453.527,"{""cotton"":230617.469,""wool"":72479.776,""silk"":1976.721,""chemicals"":16472.676}",12
+I-0275,10C,Yaxara,10C-02,Yax Kaan,0fd1583f49e746,Thanh Yatai,food,3,0.43,2786.3214,1214.2634,315230.655,"{""wheat"":104026.116,""rice"":78807.664,""livestock"":40979.985,""fish"":37827.679,""sugar"":31523.065,""fruit"":37827.679,""salt"":4728.46}",6
+I-0276,10C,Yaxara,10C-02,Yax Kaan,0fd1583f49e746,Thanh Yatai,luxury,3,0.43,2786.3214,1214.2634,6085.792,"{""silk"":304.29,""hardwood"":1521.448,""textiles"":1156.3,""gold"":0.609,""silver"":12.172,""gems"":0.304,""pearls"":0.122,""furs"":60.858}",6
+I-0277,10C,Yaxara,10C-02,Yax Kaan,6d93cc239b2847,Yaxb'alam,food,3,0.43,2813.9719,1305.3195,315230.655,"{""wheat"":104026.116,""rice"":78807.664,""livestock"":40979.985,""fish"":37827.679,""sugar"":31523.065,""fruit"":37827.679,""salt"":4728.46}",6
+I-0278,10C,Yaxara,10C-03,Tirasen,c23f56279d9f43,Xulkaan,food,3,0.43,2755.8104,1399.2359,315230.655,"{""wheat"":104026.116,""rice"":78807.664,""livestock"":40979.985,""fish"":37827.679,""sugar"":31523.065,""fruit"":37827.679,""salt"":4728.46}",6
+I-0279,10C,Yaxara,10C-04,Vinh Saran,f5568aaa8c7f44,Vinh Talo,shipyard,1,0.43,2875.4704,1357.7601,,{},1
+I-0280,11A,Savarene,11A-01,Valdazari,79ac773e95ca4e,Valmeria,food,4,0.8,3292.2783,2439.3969,1172951.273,"{""wheat"":387073.92,""rice"":293237.818,""livestock"":152483.665,""fish"":140754.153,""sugar"":117295.127,""fruit"":140754.153,""salt"":17594.269}",12
+I-0281,11A,Savarene,11A-01,Valdazari,79ac773e95ca4e,Valmeria,consumer,4,0.8,3292.2783,2439.3969,207859.631,"{""steel"":45729.119,""aluminum"":14550.174,""textiles"":62357.889,""chemicals"":20785.963,""paper"":24943.156,""rubber"":9353.683,""tin"":1662.877,""copper"":7275.087,""hardwood"":27021.752}",12
+I-0282,11A,Savarene,11A-01,Valdazari,79ac773e95ca4e,Valmeria,textiles,3,0.8,3292.2783,2439.3969,164726.763,"{""cotton"":115308.734,""wool"":36239.888,""silk"":988.361,""chemicals"":8236.338}",6
+I-0283,11A,Savarene,11A-02,Bandari Salena,c03d09860c7d4f,Salena,shipyard,5,0.8,3344.0551,2494.8393,,{},24
+I-0284,11A,Savarene,11A-02,Bandari Salena,c03d09860c7d4f,Salena,refined,3,0.8,3344.0551,2494.8393,1544675.651,"{""oil"":1730036.729}",6
+I-0285,11A,Savarene,11A-02,Bandari Salena,c296316505b64c,Puerto Savre,shipyard,3,0.8,3295.0275,2575.9411,,{},6
+I-0286,11A,Savarene,11A-03,Sierra Mavuno,e7bb1801f4ca4e,Mavuno,steel,4,0.8,3195.1395,2419.236,815697.802,"{""iron"":1305116.484,""coal"":611773.352}",12
+I-0287,11A,Savarene,11A-03,Sierra Mavuno,e7bb1801f4ca4e,Mavuno,machinery,3,0.8,3195.1395,2419.236,65655.047,"{""steel"":49897.836,""copper"":3939.303,""rubber"":2626.202,""nickel"":1181.791,""tungsten"":262.62}",6
+I-0288,11A,Savarene,11A-03,Sierra Mavuno,ec134a88ebcc4b,San Varenzo,luxury,3,0.8,3284.9471,2406.8645,11322.404,"{""silk"":566.12,""hardwood"":2830.601,""textiles"":2151.257,""gold"":1.132,""silver"":22.645,""gems"":0.566,""pearls"":0.226,""furs"":113.224}",6
+I-0289,11A,Savarene,11A-03,Sierra Mavuno,ec134a88ebcc4b,San Varenzo,food,3,0.8,3284.9471,2406.8645,586475.636,"{""wheat"":193536.96,""rice"":146618.909,""livestock"":76241.833,""fish"":70377.076,""sugar"":58647.564,""fruit"":70377.076,""salt"":8797.135}",6
+I-0290,11B,Daranow,11B-01,Warsame Basin,eea115e107e642,Warsam,machinery,3,0.72,3506.641,2258.0788,59089.542,"{""steel"":44908.052,""copper"":3545.373,""rubber"":2363.582,""nickel"":1063.612,""tungsten"":236.358}",6
+I-0291,11B,Daranow,11B-01,Warsame Basin,eea115e107e642,Warsam,consumer,3,0.72,3506.641,2258.0788,93536.834,"{""steel"":20578.103,""aluminum"":6547.578,""textiles"":28061.05,""chemicals"":9353.683,""paper"":11224.42,""rubber"":4209.158,""tin"":748.295,""copper"":3273.789,""hardwood"":12159.788}",6
+I-0292,11B,Daranow,11B-04,Guban Field,bebb019d999c46,Gubany,food,4,0.72,3595.0091,2360.4796,1055656.145,"{""wheat"":348366.528,""rice"":263914.036,""livestock"":137235.299,""fish"":126678.737,""sugar"":105565.615,""fruit"":126678.737,""salt"":15834.842}",12
+I-0293,11B,Daranow,11B-04,Guban Field,bebb019d999c46,Gubany,textiles,3,0.72,3595.0091,2360.4796,148254.087,"{""cotton"":103777.861,""wool"":32615.899,""silk"":889.525,""chemicals"":7412.704}",6
+I-0294,11B,Daranow,11B-03,Dekow,565165c90d714f,Darowice,shipyard,3,0.72,3620.7989,2294.488,,{},6
+I-0295,11B,Daranow,11B-03,Dekow,565165c90d714f,Darowice,steel,3,0.72,3620.7989,2294.488,367064.011,"{""iron"":587302.418,""coal"":275298.008}",6
+I-0296,11B,Daranow,11B-05,Gora Sahan,e4fb0fbb3af543,Sahanow,steel,3,0.72,3449.7516,2226.9793,367064.011,"{""iron"":587302.418,""coal"":275298.008}",6
+I-0297,11B,Daranow,11B-05,Gora Sahan,e4fb0fbb3af543,Sahanow,cement,3,0.72,3449.7516,2226.9793,7005886.029,"{""coal"":1120941.765}",6
+I-0298,11B,Daranow,11B-02,Burszada,450962b0d0c641,Zlotyn,paper,3,0.72,3505.8824,2223.1867,243533.802,"{""timber"":560127.744,""chemicals"":19482.704}",6
+I-0299,11B,Daranow,11B-02,Burszada,450962b0d0c641,Zlotyn,luxury,2,0.72,3505.8824,2223.1867,5095.082,"{""silk"":254.754,""hardwood"":1273.77,""textiles"":968.066,""gold"":0.51,""silver"":10.19,""gems"":0.255,""pearls"":0.102,""furs"":50.951}",3
+I-0300,11C,Maravia,11C-02,Suyamhara,85112ff30cd14e,Sujamara,machinery,2,0.48,3404.6594,2377.2899,19696.514,"{""steel"":14969.351,""copper"":1181.791,""rubber"":787.861,""nickel"":354.537,""tungsten"":78.786}",3
+I-0301,11C,Maravia,11C-02,Suyamhara,85112ff30cd14e,Sujamara,luxury,2,0.48,3404.6594,2377.2899,3396.721,"{""silk"":169.836,""hardwood"":849.18,""textiles"":645.377,""gold"":0.34,""silver"":6.793,""gems"":0.17,""pearls"":0.068,""furs"":33.967}",3
+I-0302,11C,Maravia,11C-02,Suyamhara,c14b8c5faec445,Gradina,steel,2,0.48,3492.2903,2402.9693,122354.67,"{""iron"":195767.473,""coal"":91766.003}",3
+I-0303,11C,Maravia,11C-02,Suyamhara,c14b8c5faec445,Gradina,military,2,0.48,3492.2903,2402.9693,5297.356,"{""steel"":3443.282,""machinery"":1218.392,""aluminum"":476.762,""copper"":264.868,""rubber"":211.894,""tungsten"":15.892,""nickel"":95.352}",3
+I-0304,11C,Maravia,11C-01,Qantara Alta,8e2fb84302114b,Kantara,cement,2,0.48,3403.3754,2354.4995,2335295.343,"{""coal"":373647.255}",3
+I-0305,11C,Maravia,11C-04,Hadra Sur,d39ca958f68748,Hadra,food,2,0.48,3351.3863,2543.867,175942.691,"{""wheat"":58061.088,""rice"":43985.673,""livestock"":22872.55,""fish"":21113.123,""sugar"":17594.269,""fruit"":21113.123,""salt"":2639.14}",3
+I-0306,11C,Maravia,11C-03,Wadi Illaq,e481f5161f914f,Primorac,shipyard,1,0.48,3439.6476,2509.5389,,{},1
+I-0307,12A,Aravela,12A-02,Kettlemere,0e92c8410a9746,Ashenford,steel,5,0.88,2981.1679,2445.415,1794535.165,"{""iron"":2871256.265,""coal"":1345901.374}",24
+I-0308,12A,Aravela,12A-02,Kettlemere,0e92c8410a9746,Ashenford,machinery,5,0.88,2981.1679,2445.415,288882.207,"{""steel"":219550.477,""copper"":17332.932,""rubber"":11555.288,""nickel"":5199.88,""tungsten"":1155.529}",24
+I-0309,12A,Aravela,12A-02,Kettlemere,0e92c8410a9746,Ashenford,military,4,0.88,2981.1679,2445.415,38847.279,"{""steel"":25250.732,""machinery"":8934.874,""aluminum"":3496.255,""copper"":1942.364,""rubber"":1553.891,""tungsten"":116.542,""nickel"":699.251}",12
+I-0310,12A,Aravela,12A-01,Balevan,c6562617f6e447,Aravewaddy,shipyard,5,0.88,3025.0583,2406.5473,,{},24
+I-0311,12A,Aravela,12A-01,Balevan,c6562617f6e447,Aravewaddy,refined,4,0.88,3025.0583,2406.5473,3398286.433,"{""oil"":3806080.805}",12
+I-0312,12A,Aravela,12A-01,Balevan,c6562617f6e447,Aravewaddy,consumer,5,0.88,3025.0583,2406.5473,457291.187,"{""steel"":100604.061,""aluminum"":32010.383,""textiles"":137187.356,""chemicals"":45729.119,""paper"":54874.942,""rubber"":20578.103,""tin"":3658.329,""copper"":16005.192,""hardwood"":59447.854}",24
+I-0313,12A,Aravela,12A-01,Balevan,6ab6262a82874f,Avelwick,shipyard,4,0.88,3018.4758,2360.7761,,{},12
+I-0314,12A,Aravela,12A-01,Balevan,6ab6262a82874f,Avelwick,machinery,4,0.88,3018.4758,2360.7761,144441.103,"{""steel"":109775.239,""copper"":8666.466,""rubber"":5777.644,""nickel"":2599.94,""tungsten"":577.764}",12
+I-0315,12A,Aravela,12A-03,Paleinshire,08092bebd9b04f,Palein,steel,4,0.88,2932.4448,2464.3474,897267.583,"{""iron"":1435628.132,""coal"":672950.687}",12
+I-0316,12A,Aravela,12A-03,Paleinshire,08092bebd9b04f,Palein,paper,4,0.88,2932.4448,2464.3474,595304.848,"{""timber"":1369201.151,""chemicals"":47624.388}",12
+I-0317,12A,Aravela,12A-04,Fenward,786b596aa1de42,Lumawadi,food,4,0.88,2979.8775,2496.6224,1290246.4,"{""wheat"":425781.312,""rice"":322561.6,""livestock"":167732.032,""fish"":154829.568,""sugar"":129024.64,""fruit"":154829.568,""salt"":19353.696}",12
+I-0318,12A,Aravela,12A-04,Fenward,786b596aa1de42,Lumawadi,textiles,3,0.88,2979.8775,2496.6224,181199.44,"{""cotton"":126839.608,""wool"":39863.877,""silk"":1087.197,""chemicals"":9059.972}",6
+I-0319,12A,Aravela,12A-06,Crownleigh,a5195f754c434b,Thayawin,consumer,4,0.88,3012.8241,2513.3344,228645.594,"{""steel"":50302.031,""aluminum"":16005.192,""textiles"":68593.678,""chemicals"":22864.559,""paper"":27437.471,""rubber"":10289.052,""tin"":1829.165,""copper"":8002.596,""hardwood"":29723.927}",12
+I-0320,12A,Aravela,12A-06,Crownleigh,a5195f754c434b,Thayawin,luxury,4,0.88,3012.8241,2513.3344,24909.289,"{""silk"":1245.464,""hardwood"":6227.322,""textiles"":4732.765,""gold"":2.491,""silver"":49.819,""gems"":1.245,""pearls"":0.498,""furs"":249.093}",12
+I-0321,12A,Aravela,12A-05,Thazin Head,870b24fb1c704f,Thazin,chemicals,3,0.88,3086.491,2434.7203,491284.494,"{""oil"":108082.589,""sulfur"":93344.054,""salt"":147385.348,""coal"":117908.279}",6
+I-0322,12A,Aravela,12A-05,Thazin Head,870b24fb1c704f,Thazin,shipyard,2,0.88,3086.491,2434.7203,,{},3
+I-0323,12B,Rakhthai,12B-01,Nakhon Varen,7013c5453ab04b,Varen,food,4,0.64,2341.3238,1751.4115,938361.018,"{""wheat"":309659.136,""rice"":234590.255,""livestock"":121986.932,""fish"":112603.322,""sugar"":93836.102,""fruit"":112603.322,""salt"":14075.415}",12
+I-0324,12B,Rakhthai,12B-01,Nakhon Varen,7013c5453ab04b,Varen,textiles,4,0.64,2341.3238,1751.4115,263562.821,"{""cotton"":184493.975,""wool"":57983.821,""silk"":1581.377,""chemicals"":13178.141}",12
+I-0325,12B,Rakhthai,12B-01,Nakhon Varen,7013c5453ab04b,Varen,luxury,3,0.64,2341.3238,1751.4115,9057.923,"{""silk"":452.896,""hardwood"":2264.481,""textiles"":1721.005,""gold"":0.906,""silver"":18.116,""gems"":0.453,""pearls"":0.181,""furs"":90.579}",6
+I-0326,12B,Rakhthai,12B-01,Nakhon Varen,e9987b0f040241,Pak Raka,food,3,0.64,2409.334,1780.7819,469180.509,"{""wheat"":154829.568,""rice"":117295.127,""livestock"":60993.466,""fish"":56301.661,""sugar"":46918.051,""fruit"":56301.661,""salt"":7037.708}",6
+I-0327,12B,Rakhthai,12B-03,Tala Seran,a98a1b84e3644f,Seran,chemicals,2,0.64,2247.4963,1761.7969,178648.907,"{""oil"":39302.76,""sulfur"":33943.292,""salt"":53594.672,""coal"":42875.738}",3
+I-0328,12B,Rakhthai,12B-04,Laem Dara,44fbc9445fde42,Dara,shipyard,2,0.64,2368.1828,1811.9338,,{},3
+I-0329,12C,Tharawa,12C-01,Talivao,0da55c1bb1f949,Manavira,textiles,3,0.63,2731.9843,2406.4365,129722.326,"{""cotton"":90805.628,""wool"":28538.912,""silk"":778.334,""chemicals"":6486.116}",6
+I-0330,12C,Tharawa,12C-01,Talivao,0da55c1bb1f949,Manavira,food,3,0.63,2731.9843,2406.4365,461849.564,"{""wheat"":152410.356,""rice"":115462.391,""livestock"":60040.443,""fish"":55421.948,""sugar"":46184.956,""fruit"":55421.948,""salt"":6927.743}",6
+I-0331,12C,Tharawa,12C-02,East Carena,c6679d259af644,Carena,shipyard,2,0.63,2808.8275,2324.5818,,{},3
+I-0332,12C,Tharawa,12C-02,East Carena,c6679d259af644,Carena,consumer,2,0.63,2808.8275,2324.5818,40922.365,"{""steel"":9002.92,""aluminum"":2864.566,""textiles"":12276.709,""chemicals"":4092.236,""paper"":4910.684,""rubber"":1841.506,""tin"":327.379,""copper"":1432.283,""hardwood"":5319.907}",3
+I-0333,12C,Tharawa,12C-03,Luma Ridge,07d18d4cfd7749,Luma,food,2,0.63,2835.5556,2432.6078,230924.782,"{""wheat"":76205.178,""rice"":57731.195,""livestock"":30020.222,""fish"":27710.974,""sugar"":23092.478,""fruit"":27710.974,""salt"":3463.872}",3
+I-0334,12C,Tharawa,12C-04,Westera,210e1519cfd04a,Port Savi,shipyard,2,0.63,2749.803,2224.0731,,{},3
+I-0335,13A,Vairao,13A-01,Vairao,0376b24f8c664f,Aoa Nui,machinery,1,0.85,1942.2151,1713.8594,11626.415,"{""steel"":8836.075,""copper"":697.585,""rubber"":465.057,""nickel"":209.275,""tungsten"":46.506}",1
+I-0336,13A,Vairao,13A-02,Tefara,4cc6bb9d09d748,Vaihana,shipyard,1,0.85,2011.7126,1646.742,,{},1
+I-0337,13B,Walaroa,13B-01,Walanga,6bd60b5a5c764e,Batu Roa,food,2,0.42,36.5945,1638.5426,153949.855,"{""wheat"":50803.452,""rice"":38487.464,""livestock"":20013.481,""fish"":18473.983,""sugar"":15394.985,""fruit"":18473.983,""salt"":2309.248}",3
+I-0338,13B,Walaroa,13B-01,Walanga,6bd60b5a5c764e,Batu Roa,luxury,1,0.42,36.5945,1638.5426,990.71,"{""silk"":49.536,""hardwood"":247.678,""textiles"":188.235,""gold"":0.099,""silver"":1.981,""gems"":0.05,""pearls"":0.02,""furs"":9.907}",1
+I-0339,13B,Walaroa,13B-02,Mabui Daru,f96ce85071af4e,Daru,paper,1,0.42,61.3773,1593.8996,23676.897,"{""timber"":54456.864,""chemicals"":1894.152}",1
+I-0340,13C,Nalaru,13C-02,Wadi Meret,7d53aa11b4d74e,Meret,food,3,0.55,2504.4319,959.5488,403202.0,"{""wheat"":133056.66,""rice"":100800.5,""livestock"":52416.26,""fish"":48384.24,""sugar"":40320.2,""fruit"":48384.24,""salt"":6048.03}",6
+I-0341,13C,Nalaru,13C-02,Wadi Meret,7d53aa11b4d74e,Meret,textiles,2,0.55,2504.4319,959.5488,56624.825,"{""cotton"":39637.377,""wool"":12457.461,""silk"":339.749,""chemicals"":2831.241}",3
+I-0342,13C,Nalaru,13C-03,Tasi Hila,a01a8d6dc8224f,Naitasi,shipyard,2,0.55,2515.5493,1054.3935,,{},3
+I-0343,13C,Nalaru,13C-03,Tasi Hila,a01a8d6dc8224f,Naitasi,food,3,0.55,2515.5493,1054.3935,403202.0,"{""wheat"":133056.66,""rice"":100800.5,""livestock"":52416.26,""fish"":48384.24,""sugar"":40320.2,""fruit"":48384.24,""salt"":6048.03}",6
+I-0344,13C,Nalaru,13C-04,Halumai,60e629a39dae43,Halumai,luxury,2,0.55,2509.6432,1191.2756,3892.076,"{""silk"":194.604,""hardwood"":973.019,""textiles"":739.495,""gold"":0.389,""silver"":7.784,""gems"":0.195,""pearls"":0.078,""furs"":38.921}",3
+I-0345,13C,Nalaru,13C-01,Dar Nahrin,b357605ab75d42,Nahrin,food,2,0.55,2513.4648,879.2956,201601.0,"{""wheat"":66528.33,""rice"":50400.25,""livestock"":26208.13,""fish"":24192.12,""sugar"":20160.1,""fruit"":24192.12,""salt"":3024.015}",3

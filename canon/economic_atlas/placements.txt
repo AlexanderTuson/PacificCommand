@@ -1,0 +1,38 @@
+01A|Navarati:wheat4 cotton3 fruit3;Suraldi:wheat3 wool2 wine2;Ravapura:tea4 timber3 copper2 coffee2;Kesarava:tea3 fruit4 silk3;Mandavena:rice4 sugar3 fish2 tobacco2;Veladora:olives3 fish3 wine2;Tessavara:fish4 salt3 fruit2
+01B|Minuvera:rice3 fish3 fruit3;Denuwara:tea5 gems4 coffee2;Kirilava:rubber3 spices3 fish3;Mehravela:spices4 pearls2 fish3 sugar2
+01C|Dar Mezir:oil4 salt3 fish3;Tazrimet:wheat5 cotton3 fruit3;Erzamara:copper4 gold2 incense3 silver2;Nahravan:oil5 wheat4 cotton3 gas3;Tisemrat:oil5 gas4 copper2 livestock2;Mazralah:fish3 salt3 oil2 olives2;Kalven:timber4 iron3 silver2 wool2
+02A|Kalivard:wheat3 fruit2;Dangalon:coal3 copper2 timber2;Szalavik:iron4 coal4;Santalin:wheat4 livestock3 wool2;Veskovar:iron2 timber2 livestock2;Ilawen:fish3 wheat3;Olaraya:wheat3 livestock3 fruit2;Tayal:fish3 salt2
+02B|Seorun:coal4 rice3 wheat2;Baekryeon:tungsten4 timber3 coal2;Dun Hwayeon:fish4 rice3 salt2;Mireon:fish3 tea2 silk2
+02C|Esvaran:coffee4 iron3 livestock3;Khara Vento:coffee3 gold2 timber3;Ibarava:oil5 rice4 sugar3 gas3 tobacco4;Porto Alvarim:oil4 fish3 salt2;Mata do Saran:oil5 rubber4 hardwood4 cocoa3 bauxite3;Sanavay:fish3 sugar2 fruit2;Vitoria:fish2 salt1
+03A|Tansehir:fish3 tea2 timber2;Karajima:copper3 coal2 tea3 oil1;Sendara:sulfur4 copper3 tea3;Balikesar:fish4 rice2 salt2;Kurohama:fish2;Ras Menkar:salt3 fish2 phosphates1
+03B|Thesara:wheat3 cotton2 livestock3;Tsederu:copper4 tungsten4 livestock3;Lhasemer:tea2 wool3 tungsten2;Gondelat:coffee5 livestock3 fruit3;Aderat:coffee4 incense3 cotton2
+03C|Bandar Kemet:rice3 cotton4 fish3;Nahr Sagara:wheat5 cotton5 sugar3 tobacco2;Westermark:oil3 salt4 gas2;Kom Kadar:phosphates4 livestock2 salt3;Rheinad:wheat4 livestock3 cotton3
+04A|Farsholm:livestock3 wool4 wheat2;Kaldey:fish5 salt2;Nianfara:copper3 iron2 furs4 gold2;Skarand:timber3 wool2 iron2
+04B|Beiyang:coal5 iron4 tungsten3;Lanyuan:tea4 silk4 wheat3;Shunyuan:wheat4 silk3 fruit3;Shanlu:wheat4 coal4 timber3 oil2;Qingluo:fish3 coal3 salt2;Lian Marches:wheat3 tea2 timber2
+04C|Kallipura:wine4 olives4 wheat3;Lian's Gate:copper2 timber3 wheat2;Sangavel:wine3 marble4 silver2;Daryakon:wheat3 fruit3 silk2;Ponya:olives3 fish3 wine3;Keraklyon:fish3 salt2;Buthesatha:wheat2 fruit2 marble2
+05A|Orunai:timber4 livestock3 fruit2;Itsasava:fish5 pearls3;Kumahoro:copper3 timber3 fish2;Te Avaroa:fish3 pearls3
+05B|Tazranuq:oil5 gas5 salt4 livestock2;Tamarvik:oil5 timber4 fish4 coal3;Koruq Plateau:oil5 coal5 uranium5 iron5 copper5 gold4 gas4;Siku:coal3 fish4 oil2;Auqta Nui:fish4 furs1
+05C|Torghan:wheat3 livestock4 wool3;Devakora:copper5 iron4 gold3 tungsten2;Te Awanek:timber3 gold3 livestock3;Zoryava:fish4 wheat3;Raukai:fish3 wool3 timber2
+06A|Varman Basin:rice5 silk4 sugar4;Sreva:rice4 sugar3 rubber3 oil1;Andravolo:hardwood4 rubber4 spices3;Kadamar:coffee4 gems3 tea3 copper2;Lusavara:rice4 rubber3 bauxite3;Nosy Varen:spices4 fish3 sugar2;Hon Xan:fish2 salt2;Vitoria:fish3 salt2
+06C|Khoradai:oil4 wheat4 coal4;Ula Naran:oil3 timber4 furs4 gas3;Alin Goro:iron5 coal5 copper3 nickel2 uranium2;Lethain:fish4 pearls3 silk2;Wanuwa Timur:timber4 tea3 wheat3;Outer Roads:fish2;Nurrgan:fish3;Aisin Islands:fish3 salt2;Ilha Brava:fish3 spices2
+07A|Navarograd:wheat4 coal4 livestock3;Kezh-Orda:wheat5 livestock5 oil3 wool4;Sarukai:oil3 rice4 cotton3;Bansharet:wheat3 tea2 fish3;Montessara:iron5 coal5 copper3;Belavanne:wheat4 cotton3 livestock3;Southern Stations:fish3 phosphates2;Iles Jumelles:fish3;Bellecour:fish3 wool2
+07B|Indravati:rice5 cotton5 sugar4;Eshavara:rice4 spices3 cotton4;Sundarava:tea4 coffee3 cotton3;Vaitalua:fish3 sugar3 spices2;Kadalavai:fish3 spices3 pearls2
+07C|Iramu:rubber4 hardwood4;Talisugan:fish4 cocoa3 spices2;Lantubara:rubber4 rice3 sugar3;Mapaladan:hardwood5 bauxite4 cocoa4;Qashir:salt3 livestock4 incense2;Darumara:copper3 coffee3 wheat2
+08A|Sriwahana:oil3 rice5 sugar4;Gunung Sariva:tin5 coffee4 rubber4 tungsten2;Bandar Sulaya:oil3 fish4 gas2;Velasora:rice4 rubber3 sugar3;Pulo Nanua:spices5 pearls3 rubber3;Oceanside Stations:fish3 phosphates2;Nusuvara:spices3 fish3;Vijaraya:rubber3 cocoa2;Kautharan Archipelago:spices4 fish4 pearls2
+08B|Arunai:rice3 coffee3 fruit3;Kamurua:coffee4 nickel3 bauxite2;Haukora:timber4 hardwood3 fish3;Matashiri:fish3 pearls2
+08C|Pandavara:coal5 rice4 iron3 uranium1 oil1;Virempa:fish4 salt2;Talungri:iron4 coal4 rice3;Rangadun:timber3 rice3 fruit3;Palevau:fish3 spices3
+09A|Kwandara:gold5 livestock3;Mahlberg:gold4 copper4 iron3 gems4 uranium2;Ntavarek:copper3 gems3 wool2;Isavelu:coal3 iron4 livestock3
+09B|Veyhavn:fish4 timber3;Nordveir:timber5 iron4 coal3;Raavik:wheat3 livestock3 fish3;Dhonarvik:rubber5 hardwood5 bauxite4 nickel3 oil2;Maavelu:spices4 sugar3 fish2;Karaveli:spices4 pearls2 fish3
+09C|Omarshavn:fish3 timber2;Bandar Sahl:wheat3 livestock3 salt3 incense3;Sundemar:fish5;Dahirsholm:fish4 furs2;Ras al-Veyr:fish3 salt2;Vikenhabn:fish3 timber2
+10A|Talyor:livestock3 wool3 wheat2;Qara Sarn:fish3 timber2;Gleann Tamir:tungsten4 copper3 wool3;Eiren Gate:wheat3 livestock3;Tash Daire:copper3 iron2
+10B|Samarakand:wheat4 livestock4 cotton3;Araksar:copper4 gold2 silver2;Gandavank:copper4 coal3 tungsten3;Keshar:wheat3 fish3 cotton2;Vardashen:iron3 livestock3;Arshavan Islands:fish3 phosphates2
+10C|Bac Canh:cocoa3 hardwood3 fish2;Yax Kaan:cocoa5 spices4 hardwood4 gems4 tobacco3;Tirasen:rice4 cocoa3 rubber3;Vinh Saran:rubber4 fish3 spices3 bauxite3
+11A|Valdazari:wheat4 wine5 fruit3 tobacco3;Bandari Salena:wine4 olives4 fish3;Sierra Mavuno:iron4 copper3 wool3;Piedra Sefu:silver3 coal3 livestock3;Pemba de Sal:salt4 fish3
+11B|Warsame Basin:wheat4 livestock4 fruit2;Burszada:fish4 timber3 gems3;Dekow:fish3 wheat3;Guban Field:wheat5 wool3;Gora Sahan:coal4 iron3 timber2
+11C|Qantara Alta:iron3 livestock3 wool3;Suyamhara:silver4 copper4 tungsten3;Wadi Illaq:copper3 wine2 fruit2;Hadra Sur:fish3 olives2
+12A|Balevan:wheat4 livestock3 fruit3;Kettlemere:coal5 wheat4 iron2;Paleinshire:coal4 timber4;Fenward:wheat4 livestock3;Thazin Head:timber3 tea2;Crownleigh:wool4 livestock4 wheat3;North Isles:fish3 wool2;Mereland:fish3;Selwyn Island:fish3 timber2;Ramang Islands:fish3 spices3;Fortareza Island:fish3 phosphates2
+12B|Nakhon Varen:rice5 silk4 sugar3;Mae Kharin:tin4 gems3 timber3;Tala Seran:rubber3 spices3 fish3;Laem Dara:fish4 spices3 pearls2
+12C|Talivao:tea4 silk3 rice3;East Carena:timber3 fish3 fruit2;Luma Ridge:tea3 wool2 timber3;Westera:fish4 timber3
+13A|Vairao:iron5 nickel2;Tefara:iron5 nickel4;Kie Mara:fish3
+13B|Walanga:cocoa4 spices3 sugar2;Mabui Daru:hardwood3 fish3;Pulo Rano:pearls4 fish3
+13C|Dar Nahrin:rice3 cotton2;Wadi Meret:rice4 sugar4;Tasi Hila:fish4 sugar3;Halumai:pearls4 fruit3 spices2;Fina Tasi:fish3 pearls3

@@ -1,0 +1,10 @@
+realm_id,province_id,province,commodity,abundance,reason
+02C,8223c557c92248,Vitoria,fish,2,No polygon assigned in supplied atlas; excluded from production and map.
+02C,8223c557c92248,Vitoria,salt,1,No polygon assigned in supplied atlas; excluded from production and map.
+06C,06C-06,Outer Roads,fish,2,No polygon assigned in supplied atlas; excluded from production and map.
+08A,08A-06,Oceanside Stations,fish,3,No polygon assigned in supplied atlas; excluded from production and map.
+08A,08A-06,Oceanside Stations,phosphates,2,No polygon assigned in supplied atlas; excluded from production and map.
+08C,08C-05,Palevau,fish,3,No polygon assigned in supplied atlas; excluded from production and map.
+08C,08C-05,Palevau,spices,3,No polygon assigned in supplied atlas; excluded from production and map.
+12A,12A-07,North Isles,fish,3,No polygon assigned in supplied atlas; excluded from production and map.
+12A,12A-07,North Isles,wool,2,No polygon assigned in supplied atlas; excluded from production and map.
