@@ -157,7 +157,7 @@ The **Northern Maritime Dominion (c. 1580–1810)** describes Veyland's period o
 
 **Solvara (c. 1350–1762)** was a sovereign multi-island crown among the disputed northern islands. Its independent rulers balanced Farvik, Veyland and Omarvik for centuries. A contested succession in **1748** gives competing foreign dynasties claims through marriage. The **War of the Solvaran Succession, 1749–1762** produces sea battles, occupations and a negotiated **partition of Solvara** among the northern crowns. A proposed **1762 Farvikan–Omarvikan marriage settlement** does not remove disagreement. The island families retain old local rights, while each modern ruler cites a different genealogy and treaty. Later **Northern Passage War** claims over certain island groups thus inherit a much older dispute.
 
-The **Northern Passage War (1910–1914)** ends Omarvik's successful defense of its principal passage, negotiated commercial access and a compromise over disputed islands; Farvik and Veyland cannot force maritime predominance. Mansur Syah's court gains lasting diplomatic prestige. **Farvik's Hamzah Keita is a young man**, not necessarily the sovereign who initiated the war. Mazheran's faraway squadron is not the decisive force it proclaimed. Some exact Solvaran successor islands remain **historically unplaced** until a 1700/1900 map is drawn.
+The **Northern Passage War (1910–1914)** ends Omarvik's successful defense of its principal passage, negotiated commercial access and a settlement transferring northern archipelagos from Farvik to Omarvik; Farvik and Veyland cannot force maritime predominance. Mansur Syah's court gains lasting diplomatic prestige. **Farvik's Hamzah Keita is a young man**, not necessarily the sovereign who initiated the war. Mazheran's faraway squadron is not the decisive force it proclaimed. Some exact Solvaran successor islands remain **historically unplaced** until a 1700/1900 map is drawn.
 
 ### III. Zhaoren: the Sinic world of competing kingdoms and reunifications
 
@@ -329,7 +329,7 @@ Modern **Aravela, Savarene, Daranow and Tharawa** belong to the revised predomin
 
 **Westera (c. 1370–1723)** is a former independent northern island kingdom with dynastic and trading ties to Tharawa. A **1723 royal marriage** joins Westera to Tharawa under provincial charters. In the **War of the Eastern Crowns (1927–1932)**, parts of the old Westeran island area are among the **northern Tharawan islands conquered by Aravela**. Aravela's already-existing home-island northern archipelago must not be misidentified as the new conquest. Westeran families may support Tharawan reunion, Aravelan provincial autonomy or an older separate identity.
 
-**Aravela's naval imperial development after 1843** follows its separation from Varmeya: shipyards, convoy systems, trade, overseas concessions and modern fleet organization become instruments of strategic reach. In the **War of the Eastern Crowns (1927–1932)**, **Savarene, Daranow, Maravia and Tharawa** form a naval coalition to check Aravela. **Varmeya supports Aravela** through the old dynastic relationship; the combined anti-Aravelan fleets fail to impose a decisive naval victory. Aravela emerges regionally predominant and gains northern Tharawan islands, while all four rivals retain sovereign, substantial states with unresolved grievances. The former discarded Aravela–Daranow versus Savarene–Maravia continental-war storyline is **not** part of this continuity.
+**Aravela's naval imperial development after 1843** follows its separation from Varmeya: shipyards, convoy systems, trade, overseas concessions and modern fleet organization become instruments of strategic reach. In the **War of the Eastern Crowns (1927–1932)**, **Savarene, Daranow, Maravia and Tharawa** form a naval coalition to check Aravela. **Varmeya supports Aravela** through the old dynastic relationship; the combined anti-Aravelan fleets win the opening Savi Strait engagement but ultimately fail to impose a favorable settlement. Aravela emerges regionally predominant and gains northern Tharawan islands, while all four rivals retain sovereign, substantial states with unresolved grievances. The former discarded Aravela–Daranow versus Savarene–Maravia continental-war storyline is **not** part of this continuity.
 
 ### X. Dynastic and political settlement ledger
 
@@ -430,7 +430,7 @@ The overlap is deliberate: the two passage wars divide commercial attention in 1
 
 ### War of the Two Straits (1906–1913) — the Seven Years' War
 
-**Status:** Revised and accepted by the user on 18 December 2026; the 1942 atlas snapshot `Pacific Command - 1942.atlas (5).json` establishes the current territorial names and ownership. This account supersedes the earlier 1907–1912 framework and the abandoned ten-year schedule. The broad sequence and outcome are canon; exact months (apart from the approximate one-month interval between the two interventions), named battles, commanders, strengths and treaty articles remain to be developed.
+**Status:** Revised and accepted by the user on 18 December 2026; the 1942 atlas snapshot `Pacific Command - 1942.atlas (5).json` establishes the current territorial names and ownership. This account supersedes the earlier 1907–1912 framework and the abandoned ten-year schedule. The broad sequence and outcome are canon; exact months (apart from the approximate one-month interval between the two interventions), the naval battle register below is approved; remaining commanders, unlisted strengths and treaty articles remain to be developed.
 
 #### The rise of Chavaran and the two invasions
 
@@ -477,17 +477,62 @@ The war transformed regional politics: Varmeya became the guarantor and benefici
 
 Treaty name, specific fortifications, the Varmeyen commander's identity, exact economic/administrative arrangements, casualty totals, prewar western Velasoran history and Ilha Brava's earlier ownership remain open.
 
+#### Approved naval engagements, 1906–1913
+
+| Year | Engagement | Result and significance |
+|---|---|---|
+| 1906 | Anhai | Chavaran destroys the Yaxaran battle fleet. |
+| 1906 | Koh Samra | Limited Varmeyen victory over Chavaran. |
+| 1906 | Sembara Sea | Major Chavari victory over Talumara. |
+| 1907 | Kautharan Passage | Chavari tactical victory. |
+| 1907 | Pulau Ravan | Inconclusive; one destroyer lost on each side. |
+| 1908 | Cape Kandarai | Chavaran defeats a Varmeyen cruiser squadron. |
+| 1908 | Rangadun | Limited Talumaran cruiser victory. |
+| 1908 | Vitoria Roads | Oraventine defensive victory; Varmeya loses one light cruiser and two destroyers. |
+| 1909 | Montara | Decisive Varmeyen victory over Oravento; the latter's battle fleet is shattered. |
+| 1909 | Honjan | Inconclusive; one Chavari light cruiser and one Varmeyen destroyer lost. |
+| 1910 | Talan | Varmeyen strategic victory over Chavaran, tactically disputed; Varmanapura's sister ship is lost. |
+| 1910 | Koh Darun | Chavari cruiser victory; Varmeya loses one heavy and one light cruiser. |
+| 1911 | Vinsaran Strait | Varmeya defeats Chavari reinforcements; Chavaran loses one heavy cruiser, two light cruisers and two destroyers. |
+| 1911 | Ponta Sevara | Inconclusive; no permanent ship losses. |
+| 1912 | Sanavay Landings | Successful Varmeyen amphibious invasion. |
+| 1912 | Vitoria | Varmeya isolates the remaining Oraventine holdout; Oravento loses one light cruiser and two destroyers. |
+
+Montara and Talan are the defining fleet engagements. The smaller actions do not alter the established territorial settlement. Honjan is the battle name associated with Hon Xan; Vinsaran Strait refers to the Vinh Saran area. Exact coordinates of newly named waters remain to be mapped.
+
 ### Northern Passage War
 
 **Approved framework:** Farvik challenges Omarvik over northern island positions and maritime predominance. Veyland joins Farvik; Omarvik defends its passage and coastal position. Mazheran attempts to sustain Omarvik through overseas support, but its intervention falls short of its claims to great-power reach. Omarvik survives; Farvik does not establish northern supremacy.
 
 **Retained working narrative:** Farvik's initial island occupation and Omarvik's response escalate the dispute. Veyland begins outside the war, then joins when emergency shipping controls threaten its commerce. Mazheran provides supplies and eventually a squadron, but distant maintenance, basing and supply demands prevent a decisive intervention. Its failure is relative: Mazheran remains formidable near home.
 
-Suravena helps broker a compromise; Omarvik retains the principal passage, with commercial-access guarantees and limits on disputed fortifications. The discussion envisages a division of disputed island holdings rather than elimination of either rival. Exact allocations remain provisional.
+Suravena helps broker a compromise; Omarvik retains the principal passage, with commercial-access guarantees and limits on disputed fortifications. Farvik relinquishes northern archipelagos to Omarvik without elimination of either rival. Exact allocations remain provisional.
 
 **Consequences:** Naviraya reads Mazheran's overstretch as an opportunity to strengthen defenses and diversify suppliers, not proof that it could safely invade the mainland. Landlocked Isandlmarke seeks reliable transit agreements. Farvik and Veyland reassess the cost of coalition warfare.
 
-**Still provisional:** The new 1910–1914 placement, individual engagements, island titles, tariff provisions and the identities/tenures of wartime commanders. Moving the war earlier does not automatically move a current ruler's accession or personal biography. Mansur Syah's association with Omarvik's diplomacy can be retained; personal claims about Hamzah Keita or Rashid Makinen VI require a reign-date check before being fixed.
+**Still provisional:** Island titles, tariff provisions and unlisted wartime commanders. Moving the war earlier does not automatically move a current ruler's accession or personal biography. Mansur Syah's association with Omarvik's diplomacy can be retained; personal claims about Hamzah Keita or Rashid Makinen VI require a reign-date check before being fixed.
+
+#### The Northern Naval Arms Race (1894–1910) and approved battle chronology
+
+Competition over the former Solvaran islands, fishing, trade and passage rights drives both crowns into an expensive naval race. In 1894–1898 both expand armored cruiser and coastal-defense fleets; Omarvik authorizes battleship expansion in 1899–1903; Farvik responds with extraordinary appropriations and borrowing in 1904–1906. Farvik orders two advanced dreadnoughts in 1907; Omarvik expands numerically in 1908–1909. Northern Star enters service in 1910 and Sea Raven in 1911. Farvik's technological superiority contrasts with Omarvik's larger fleet. Veyland intervenes to prevent Omarvikan domination, while Mazheran supports Omarvik.
+
+| Year | Engagement | Result |
+|---|---|---|
+| 1910 | Skarand | Farvikan cruiser victory. |
+| 1910 | Haldsey Raid | Omarvikan commerce raid. |
+| 1911 | Eydarsund | Farvikan cruiser victory. |
+| 1911 | Kaldey Bank | Omarvikan victory; Farvik loses an older battleship. |
+| 1912 | Sundamar | Admiral Rashid Vinter's legendary Farvikan victory; three Omarvikan battleships and Northern Star sunk, Sea Raven badly damaged. |
+| 1912 | Raavik | Omarvik defeats Veyland's expedition; Veyland loses one battleship, two heavy cruisers, three light cruisers and five destroyers and recalls its other battleship. |
+| 1912 | Ras al-Veyr | Limited Farvikan cruiser victory. |
+| 1913 | Vikenhaven | Major Omarvikan victory over Farvik's principal cruiser fleet. |
+| 1913 | Mazherani Expedition | Farvik humiliates the expedition, sinking its elderly battleship; imperial namesake remains to be selected from established dynasties. |
+| 1913 | Haldsey | Omarvikan cruiser victory. |
+| 1914 | Eydara | Final Omarvikan victory; Farvik relinquishes northern archipelagos, preserving Sea Raven. |
+
+At Vikenhaven Farvik fields 3 heavy cruisers, 5 light cruisers and 9 destroyers against Omarvik's 5, 7 and 14 respectively. Farvik loses 2/3/5 and Omarvik 1/2/3 of those classes. Sundamar and Vikenhaven are both landmark engagements: the former demonstrates Farvikan tactical and technological excellence, the latter destroys its ability to sustain independent cruiser operations. Omarvik loses more battleships than Farvik but can absorb the losses. Rashid Vinter is a Farvikan admiral whose reputation influences the later generation of Hamzah Keita. Sea Raven survives into 1942.
+
+The arms race and war leave both crowns financially strained, with debt and foregone civilian investment limiting their subsequent industrial competitiveness. Omarvik gains territory but not great-power status; Farvik retains naval prestige but loses its northern possessions. Veyland largely withdraws after Raavik. Exact island allocations and cumulative fleet replacement schedules remain open.
 
 ### Koralen War
 
@@ -503,6 +548,10 @@ Koralen's resistance rests on consolidation and industrialization under repeated
 
 **Still provisional:** “Concord of the Three Crowns” as a formal alliance name, precise treaty obligations, named battles and casualty totals. The suggested small foothill concession and limited railway approach are optional implementations of minimal border change, not mapped acquisitions or approved rail routes.
 
+#### Southern Convoy Crisis (1918)
+
+Navarisse attempts to restrict Koraleni maritime commerce. The sinking of an Aravelan merchant vessel prompts an ultimatum and naval mobilization by Aravela; neutral maritime powers object to the restrictions. Navarisse backs down rather than widen the war. The crisis establishes a precedent for Aravelan–Koraleni commercial relations without making Aravela a formal belligerent in the continental war.
+
 ### War of the Eastern Crowns
 
 **Approved revised history:** This is primarily a major naval war. **Savarene, Daranow, Maravia and Tharawa oppose Aravela's expansion**; Tharawa is a belligerent, not the neutral holdout of the superseded draft. Their objectives differ: leadership, security, commercial independence and protection against Aravelan pressure need not produce unified command.
@@ -513,7 +562,45 @@ This supersedes the earlier Aravela–Daranow versus Savarene–Maravia version 
 
 **Consequences:** Varmeya gains an overseas partner but must balance that commitment against its interests nearer home. Aravela's victory deepens Tharawan resentment and leaves the defeated coalition arguing over burdens and responsibility. Victory does not erase the cost of maintaining distant garrisons.
 
-**Still provisional:** The war's immediate trigger, battle sequence, degree of Varmeyen combat participation versus supply and finance, coalition command structure, peace terms beyond the approved island gain, and names/boundaries of the ceded islands. Aravela's already confirmed northern home archipelago is **not automatically identical** to the newly described Tharawan acquisition. Reconciliation with the original map remains open; neither existing island group is reassigned by inference.
+**Still provisional:** The war's immediate trigger, unlisted fleet details, degree of Varmeyen combat participation versus supply and finance, coalition command structure, peace terms beyond the approved island gain, and names/boundaries of the ceded islands. Aravela's already confirmed northern home archipelago is **not automatically identical** to the newly described Tharawan acquisition. Reconciliation with the original map remains open; neither existing island group is reassigned by inference.
+
+#### Approved naval chronology, 1927–1932
+
+Savarene seeks to break Aravelan supremacy and protect its overseas possessions; Tharawa seeks Larkhaven and Selwyn and relief from strategic encirclement. Daranow seeks a balance of power; Maravia participates reluctantly under pressure from Daranow and Savarene. Aravela initially defends its territories, later pursuing Fortareza and Ramang; Varmeya supports its ally. No major engagements occur at Mereland or Aravewaddy.
+
+| Year | Engagement | Result |
+|---|---|---|
+| 1927 | Savi Strait | Major coalition victory; Aravela loses two battleships, Savarene one. |
+| 1927 | San Aurelio | Inconclusive cruiser encounter. |
+| 1928 | Larkhaven | Aravela defeats Tharawa's offensive. |
+| 1928 | Varenza | Limited Savareni cruiser victory. |
+| 1928 | Orsena Roads | Inconclusive reconnaissance encounter. |
+| 1929 | Selwyn | Aravela–Varmeya destroy Tharawa's battle fleet; Tharawa loses two battleships, Daranow one, Savarene one and Varmeya one. |
+| 1929 | Maraven Passage | Inconclusive cruiser encounter. |
+| 1930 | Cape Bravena | Savareni victory over Aravelan cruisers. |
+| 1930 | Valmora Bay | Major Aravelan victory in the bay between Maravia and Savarene. |
+| 1930 | Pemba de Sal | Aravelan victory ends Daranow's active expeditionary participation. |
+| 1931 | Corda Bank | Inconclusive encounter with smaller ship losses and damage. |
+| 1931 | Salena | Greatest fleet engagement of the war; decisive Aravelan victory. |
+| 1931 | Fortareza | Savareni naval intervention fails to stop the contested amphibious invasion. |
+| 1932 | Ramang Islands | Final coalition naval resistance fails; contested land campaign seals the coalition's defeat. |
+
+**Valmora Bay and Salena — fleet register.** Figures are battleships/heavy cruisers/light cruisers/destroyers (BB/CA/CL/DD); losses are permanent.
+
+| Battle | Realm | Engaged | Lost |
+|---|---|---|---|
+| Valmora Bay | Aravela | 5/7/10/20 | 1/1/2/4 |
+| Valmora Bay | Savarene | 4/5/7/15 | 1/2/2/4 |
+| Valmora Bay | Daranow | 1/2/3/8 | 0/1/2/5 |
+| Valmora Bay | Maravia | 0/0/0/4 | 0/0/0/2 |
+| Salena | Aravela | 7/8/12/24 | 2/2/3/6 |
+| Salena | Savarene | 5/7/9/20 | 3/3/4/9 |
+
+Maravia's two destroyers at Valmora Bay are its entire permanent naval losses in the war. It recalls its remaining vessels. Daranow's losses at Selwyn and Valmora Bay provoke fears for its own coastal security; at Pemba de Sal it loses another heavy cruiser, light cruiser and two destroyers (Aravela loses one light cruiser and one destroyer; Savarene likewise). Daranow recalls its major ships and remains only formally associated with the coalition. Jan Warsame's opposition to continued expeditionary commitments reflects this national-security dilemma.
+
+Salena is the climactic battle, later and more decisive than Valmora Bay. Savarene's surviving fleet can no longer reverse the war. At Fortareza it attempts to interdict the invasion, withdrawing after losing one light cruiser and one destroyer; Aravela loses one destroyer. At Ramang, Tharawa loses one light cruiser and two destroyers, Savarene one destroyer and Aravela one destroyer. Both land campaigns remain contested; neither is a major fleet battle. The Ramang campaign is the final strategic defeat.
+
+Salena, Valmora, Selwyn and Larkhaven are possible Aravelan battle-honor ship names; Montara and Talan are Varmeyen candidates, Sundamar and Eydarsund Farvikan, Vikenhaven and Eydara Omarvikan, Savi and Bravena Savareni, Anhai and Sembara Chavari, and Menkar Seyakaran. These do not themselves rename the 1942 roster.
 
 ### Peninsular War
 
@@ -526,6 +613,14 @@ Most nearby continental powers oppose Seyakaran expansion, but few commit to def
 **Consequences:** Seyakara gains leverage and a costly mainland commitment; Merekhet suffers a sharp loss of prestige without ceasing to be powerful. Nurakai must decide how far it is willing to enforce continental opposition. Other crowns learn that condemnation does not guarantee a coalition.
 
 **Still provisional:** Fortress name, landing sites, operational chronology, formal recognition versus armistice possession, blockade mechanics, Samarvan's participation and ruler-specific commands. Akihiro and Arya's rivalry should not settle accession dates or ages retroactively.
+
+#### Approved naval engagements, 1934–1937
+
+| Year | Engagement | Result |
+|---|---|---|
+| 1934 | Ras Menkar | Seyakara destroys the Merekheti battle fleet; three battleships permanently lost, Meret survives. |
+| 1935 | Khepra Sortie | Seyakaran victory. |
+| 1936 | Sarn Incident | Inconclusive Nurakai–Seyakara confrontation. |
 
 ### Territorial reconciliation ledger
 
