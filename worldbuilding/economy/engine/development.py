@@ -110,7 +110,7 @@ POLICY_SECTORS={'naval':{'yard','yard_expansion','heavy_slip','repair_yard','mer
 
 class Development:
     def __init__(self,m):
-        self.m=m; self.base={r:p['population'] for r,p in m.profiles.items()}; self.base_services={r:p['services_value_month'] for r,p in m.profiles.items()}; self.base_demand=m.demand.copy(); self.base_raw={k:list(v) for k,v in m.raw.items()}; self.data={}; self.projects=defaultdict(list); self.deposits=Counter(); self.loans=Counter(); self.foreign_loans=Counter(); self.completed=defaultdict(list); self.public_loans=Counter(); self.new_id=0; self.last={}; self.history=defaultdict(list); self.service_exports=Counter(); self.goods_use=Counter(); self.initial_capital={}; self.cs=defaultdict(Counter); self.last_output={}; self.opening_fx_credit={r:p['credit_limit'] for r,p in m.profiles.items()}; self.reserved=Counter(); self.working_loans=Counter(); self.initial_demand=self.base_demand.copy(); self.last_real_income={}; self.initial_health={}
+        self.m=m; self.base={r:p['population'] for r,p in m.profiles.items()}; self.base_services={r:p['services_value_month'] for r,p in m.profiles.items()}; self.base_demand=m.demand.copy(); self.base_raw={k:list(v) for k,v in m.raw.items()}; self.data={}; self.projects=defaultdict(list); self.deposits=Counter(); self.loans=Counter(); self.foreign_loans=Counter(); self.completed=defaultdict(list); self.public_loans=Counter(); self.new_id=0; self.last={}; self.history=defaultdict(list); self.service_exports=Counter(); self.goods_use=Counter(); self.initial_capital={}; self.cs=defaultdict(Counter); self.last_output={}; self.opening_fx_credit={r:p['credit_limit'] for r,p in m.profiles.items()}; self.reserved=Counter(); self.working_loans=Counter(); self.initial_demand=self.base_demand.copy(); self.last_real_income={}; self.initial_health={}; self.revenue=Counter(); self.foreign_bonds=Counter()
         for r,p in m.profiles.items():
             dev=p['development']; pop=p['population']; cap=sum(x['potential_output_tonnes_year']*m.anchor[x['commodity']] for x in m.plants[r]); self.initial_capital[r]=max(cap,1)
             self.data[r]={'population':pop,'urban':p['urban_share'],'education':.18+.62*dev,'health':.3+.53*dev,'sanitation':.24+.62*dev,'research':.05+.38*dev,'power':.25+.64*dev,'rail':.2+.56*dev,'housing':.38+.5*dev,'farm':1.,'productivity':1.,'service_cap':1.,'capital':cap,'births':0,'deaths':0,'migration':0,'investment':0.,'maintenance':0.,'foreign_debt':0.,'public_debt':0.,'private_debt':0.,'agronomy':1.,'real_household_income_per_capita':0.,'living_standard':0.}
@@ -163,6 +163,7 @@ class Development:
                 p['industrial_efficiency']=1+min(.18,max(0,d['productivity']-1)*.75)
                 # Additional installed generating capacity depends on completed power projects.
                 power_supply*=1+max(0,d['power']-self.initial_health[r]['power'])*2.5
+                if m.config.get('warfighting_reform_stage',0)>=2:power_supply+=d.get('installed_power_mwh',0)
                 p['electricity_mwh_month']['capacity']=power_supply
                 p['industrial_operating_factor']=min(1,industry_workers/max(1,labor_need),power_supply/electricity_need)
             for c in m.commodities:
@@ -193,6 +194,8 @@ class Development:
 
     def plan(self,month,n):
         m=self.m
+        from warfighting_reform import investment_case,on,plan_yards,YARD_MINIMUM
+        if on(m,'yards'):plan_yards(m,n)
         for r,d in self.data.items():
             reform=m.config.get('stabilization_stage',0)>=3
             active=[o for o in self.projects[r] if o['remaining']>0 and o['start']<=n and o.get('state')!='cancelled']
@@ -241,7 +244,11 @@ class Development:
                 if k=='health' and 'healthcare' in pref: need+=.5
                 if m.config.get('recovery_stage',0)>=6:
                     # Realm specialization remains data-driven; prioritize routes and utilities only where useful.
-                    if k=='power':need+=.45*max(0,1-p.get('industrial_operating_factor',1))
+                    if k=='power':
+                        need+=.45*max(0,1-p.get('industrial_operating_factor',1))
+                        if m.config.get('warfighting_reform_stage',0)>=2:
+                            grid=p['electricity_mwh_month']; ratio=grid['capacity']/max(1,grid['demand'])
+                            need+=max(0,1.12-ratio)*4
                     if k=='rail' and not m.network.port_ids[r]:need+=.18
                     if k=='service_cap' and any(x in SERVICES for x in pref):need+=.20
                     if k=='farm' and last.get('food_gap',0)>.03:need+=.22
@@ -253,6 +260,8 @@ class Development:
                     if k in ('service_cap','housing','health','sanitation'):need*=.70
                     if k in ('power','rail','research','port','storage','merchant','yard','farm','irrigation','extraction'):need*=1.12
                     if k in favored:need*=1.42
+                if on(m,'yards') and k in YARD_MINIMUM:
+                    need=0  # shipyards have their own programme in warfighting_reform.plan_yards
                 candidates.append((need*1.15,k,None))
             for c in sorted(set(pref)|set(k for k,v in last.get('gaps',{}).items() if v>.15)|favored):
                 if c not in m.anchor or c not in GOODS and c not in {x['commodity'] for x in m.plants[r]} and not (stage>=5 and m.catalog[c].get('inputs_tonnes_per_output_tonne')): continue
@@ -276,7 +285,7 @@ class Development:
                 if stage>=5 and c in ('military','marine_engines','machine_tools','fabricated_steel','steel','machinery','fertilizer','chemicals','refined_copper'):score+=.28*input_security
                 if c in favored:score*=1.45
                 if m.config.get('military_industrial_revision',0)>=2 and c in ('fertilizer','chemicals','farm_equipment','marine_engines','military','machine_tools'):score+=.15*input_security
-                candidates.append((score,'factory',c))
+                candidates.append((investment_case(m,r,c,score),'factory',c))
             # Two to three coexisting projects, with different sectors and so no one-time scripted finish.
             candidates.sort(reverse=True,key=lambda q:(q[0],q[1],q[2] or '')); chosen=[]
             for score,kind,c in candidates:
@@ -340,9 +349,15 @@ class Development:
                 if any(self.reserved[r,c]+1e-6<q for c,q in goods.items()):
                     o['state']='materials';o['stalled']=o.get('stalled',0)+1;continue
                 loans=self.loans if private else self.public_loans
-                if m.cash[payer]<due+p['services_value_month']*.035 and (private or o.get('bond_finance')) and loans[r]<p['services_value_month']*1.1:
-                    q=m.transfer(month,'capital_loan' if private else 'sovereign_bond_issue',bank,payer,min(due,max(0,m.cash[bank]-.25*self.deposits[r])));loans[r]+=q
-                if m.cash[payer]<due+p['services_value_month']*.035:o['state']='funding';o['stalled']=o.get('stalled',0)+1;continue
+                from warfighting_reform import outlay_reserve as reserve
+                buffer=p['services_value_month']*.035 if private else reserve(m,r,n,month)
+                if m.cash[payer]<due+buffer and (private or o.get('bond_finance')) and loans[r]<p['services_value_month']*1.1:
+                    credit=min(due,max(0,m.cash[bank]-.25*self.deposits[r]))
+                    if m.config.get('warfighting_reform_stage',0):
+                        credit=min(credit,max(0,p['services_value_month']*1.1-loans[r]),max(0,m.cash[bank]-max(.35*self.deposits[r],.12*p['services_value_month'])),max(0,due+buffer-m.cash[payer]))
+                        if not private and m.cash[payer]<buffer:credit=0
+                    q=m.transfer(month,'capital_loan' if private else 'sovereign_bond_issue',bank,payer,credit);loans[r]+=q
+                if m.cash[payer]<due+buffer:o['state']='funding';o['stalled']=o.get('stalled',0)+1;continue
                 paid=m.transfer(month,'development_investment',payer,(r,'merchants' if private else 'estates_firms'),due)
                 for c,q in goods.items():
                     m.stocks[r,c]-=q;self.reserved[r,c]=max(0,self.reserved[r,c]-q);month.investment_used[r,c]+=q
@@ -391,13 +406,14 @@ class Development:
             if paid<maint*.95: d['productivity']*=.9995
 
     def install(self,r,o,n):
+        from warfighting_reform import factory_growth,on
         m=self.m;d=self.data[r];k=o['kind']; c=o['commodity']; p=m.profiles[r]; real_spent=o['budget'] if m.config.get('recovery_stage',0)>=3 else o['spent']; scale=real_spent/max(1,self.base_services[r]*12); gain=min(.10,.022+scale*1.8);
         if m.config.get('military_industrial_stage',0)>=6 and k in ('port','bulk_terminal','oil_terminal','merchant','storage','yard_expansion','heavy_slip','repair_yard'):gain/=1+.12*sum(x['kind']==k for x in self.completed[r])
         o['completion_month']=n; o['state']='complete'
         if k=='factory':
             existing=[x for x in m.plants[r] if x['commodity']==c]; base=max(existing,key=lambda x:x['potential_output_tonnes_year'],default=None)
             if base:
-                delta=min(base['potential_output_tonnes_year']*.12,real_spent*.6/max(1,m.anchor[c])); ratio=delta/base['potential_output_tonnes_year']; base['potential_output_tonnes_year']+=delta
+                delta=factory_growth(m,r,c,base['potential_output_tonnes_year'],real_spent*.6/max(1,m.anchor[c])); ratio=delta/base['potential_output_tonnes_year']; base['potential_output_tonnes_year']+=delta
                 for group in ('potential_inputs_tonnes_year','optional_market_inputs'):
                     for a,q in base.get(group,{}).items():base[group][a]+=q*ratio; m.recipes[r,a]+=q*ratio/12
                 o['site']=base['city']; o['capacity_added']=delta
@@ -420,15 +436,28 @@ class Development:
         elif m.config.get('military_industrial_stage',0)>=6 and k in ('yard_expansion','heavy_slip','repair_yard') and m.procurement.yards[r]:
             tier,city,q=max(m.procurement.yards[r]);plant=next(x for x in m.economy['industries'] if x['id']==q);o['site']=city
             if k=='repair_yard':d['repair_capacity']+=gain;o['capacity_added']=gain
+            elif k=='heavy_slip' and on(m,'yards'):
+                # Deepen the best yard that is not yet heavy; otherwise lay a further slip beside a heavy yard.
+                lesser=[y for y in m.procurement.yards[r] if 3<=y[0]<5]
+                if lesser:
+                    tier,city,q=max(lesser);plant=next(x for x in m.economy['industries'] if x['id']==q)
+                    m.procurement.yards[r].remove((tier,city,q));plant['capacity_tier']=tier+1;plant['capacity_index']+=2
+                    m.procurement.yards[r].append((tier+1,city,q));o['capacity_added']=1
+                else:
+                    new={**plant,'id':'SLIP-'+o['id'],'capacity_tier':5,'capacity_index':5};m.economy['industries'].append(new);m.procurement.yards[r].append((5,city,new['id']));o['capacity_added']=1
+                o['site']=city;m.procurement.yards[r].sort(reverse=True)
             elif k=='heavy_slip':
                 # Separate costed construction; only a tier-5 installation qualifies.
                 plant['capacity_tier']=min(5,tier+1);m.procurement.yards[r].remove((tier,city,q));m.procurement.yards[r].append((plant['capacity_tier'],city,q));o['capacity_added']=plant['capacity_tier']-tier
             else:
-                new={**plant,'id':'YARD-'+o['id'],'capacity_tier':min(3,tier),'capacity_index':max(1,plant['capacity_index']*.35)};m.economy['industries'].append(new);m.procurement.yards[r].append((new['capacity_tier'],city,new['id']));o['capacity_added']=new['capacity_index']
+                new={**plant,'id':'YARD-'+o['id'],'capacity_tier':min(3,tier),'capacity_index':max(1,plant['capacity_index']*(.20 if on(m,'yards') else .35))};m.economy['industries'].append(new);m.procurement.yards[r].append((new['capacity_tier'],city,new['id']));o['capacity_added']=new['capacity_index']
         elif m.config.get('military_industrial_stage',0)>=5 and k=='extraction':
             d['extraction_factor']*=1+gain; o['capacity_added']=gain
         elif m.config.get('military_industrial_stage',0)>=3 and k=='farm':
             hectares=min(max(0,d['potential_hectares']-d['cultivated_hectares']),d['cultivated_hectares']*gain);d['cultivated_hectares']+=hectares;d['farm']=d['cultivated_hectares']/max(1,self.initial_health[r]['cultivated_hectares']);o['capacity_added']=hectares
+        elif k=='power' and m.config.get('warfighting_reform_stage',0)>=2:
+            # Installed capacity is costed and independent of the bounded development score.
+            added=real_spent*.00008;d['installed_power_mwh']=d.get('installed_power_mwh',0)+added;d['power']=min(1,d['power']+gain*(1-d['power']));o['capacity_added']=added; o['capacity_unit']='MWh/month'
         elif k=='irrigation':d['irrigation']*=1+gain*.4;o['capacity_added']=gain*.4
         elif k=='rail' and m.config.get('military_industrial_stage',0)>=6:d['rail_gain']+=gain;d['rail']=min(1,d['rail']+gain*(1-d['rail']));o['capacity_added']=gain
         elif k=='yard' and m.procurement.yards[r]:
@@ -440,6 +469,7 @@ class Development:
         self.completed[r].append(dict(o))
 
     def finish(self,month,n,summaries):
+        from warfighting_reform import line_use
         m=self.m; mig=Counter(); living={}
         for r,d in self.data.items():
             p=m.profiles[r]; g={c:month.goods[r,c] for c in m.commodities}; food=['wheat','rice','fish','livestock','food']; need=sum(g[c]['needs'][0] for c in food); short=sum(max(0,g[c]['needs'][0]-g[c]['use'][0]-g[c]['substituted'][0]) for c in food)/max(1,need); fuel=sum(g[c]['final_shortage'] for c in ('coal','oil','refined','gas'))/max(1,sum(sum(g[c]['needs']) for c in ('coal','oil','refined','gas'))); living[r]=d['health']*.35+d['education']*.25+min(.60,summaries[r]['household_income']*12/max(1,d['population'])/120)-short
@@ -479,7 +509,7 @@ class Development:
             summaries[r]['real_gdp']=round(goods_va+p['services_value_month'],2)
             d['private_debt']=self.loans[r]+self.working_loans[r];d['public_debt']=self.public_loans[r]
             summaries[r]['development']=dict(d);summaries[r]['service_sectors']=p['service_sectors'];summaries[r]['bank']={'cash':m.cash[r,'bank'],'deposits':self.deposits[r],'loans':self.loans[r]+self.working_loans[r],'working_loans':self.working_loans[r],'clearing_claims':m.campaign.bank_clearing_claims[r],'foreign_project_debt':d['foreign_debt']}; summaries[r]['growth_projects']=[dict(o) for o in self.projects[r] if o['remaining']>0 or o.get('completion_month',0)==n]
-            gaps={c:g[c]['shortage']/max(1,g[c]['input_need']+sum(g[c]['needs'])) for c in g}; ports={q:m.port_commitments[n,q,'total']/max(1,m.network.ports[q]['monthly_tonnes']) for q in m.network.port_ids[r]}; self.last[r]={'gaps':gaps,'exports':{c:g[c].get('departed',month.exports[r,c]) for c in g},'ports':ports,'food_gap':short};
+            gaps={c:g[c]['shortage']/max(1,g[c]['input_need']+sum(g[c]['needs'])) for c in g}; ports={q:m.port_commitments[n,q,'total']/max(1,m.network.ports[q]['monthly_tonnes']) for q in m.network.port_ids[r]}; self.last[r]={'gaps':gaps,'exports':{c:g[c].get('departed',month.exports[r,c]) for c in g},'ports':ports,'food_gap':short,'use':line_use(m,month,r)};
             if n%12==0:self.history[r].append(dict(d))
         # Bilateral net migration is conserved globally; relative prosperity and geographic neighbors determine flows.
         for r,d in self.data.items():

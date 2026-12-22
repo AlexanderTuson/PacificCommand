@@ -20,7 +20,7 @@ def audit(folder, full=True):
     for k,g in gg.items():
      value=BASE_CATALOG[k]['reference_value_per_tonne']
      totals['goods_va']+=(g['produced']-g['input'])*value;out[k]+=g['produced']
-     calc=g['open']+g['produced']+g['arrived']-sum(g['use'])-g['substitute_out']-g['input']-g.get('procurement_used',0)-g.get('investment_used',0)-g['departed']-g['storage_loss']
+     calc=g['open']+g['produced']+g['arrived']+g.get('arsenal_release',0)-sum(g['use'])-g['substitute_out']-g['input']-g.get('procurement_used',0)-g.get('investment_used',0)-g['departed']-g['storage_loss']
      assert g['close']>=-.0001 and math.isclose(calc,g['close'],abs_tol=.0002,rel_tol=1e-8),(folder,year,r,k,calc,g['close'])
      if prev:assert math.isclose(g['open'],prev['goods'][r][k]['close'],abs_tol=.0001,rel_tol=1e-8)
      for why,v in g['unfilled'].items():reasons[why]+=v*value

@@ -131,7 +131,8 @@ class CampaignEconomy:
                     else:
                         used_sites.add(target)
                         due = round(spec["cost"] + sum(qty * m.prices[realm, c] for c, qty in goods.items()), 2)
-                        room = max(0, m.cash[realm, "crown"] - .035 * m.profiles[realm]["services_value_month"])
+                        from warfighting_reform import outlay_reserve as protected_reserve
+                        room = max(0, m.cash[realm, "crown"] - protected_reserve(m,realm,number,month))
                         reason = "Treasury or appropriation" if due > min(room, order["monthly_budget"]) else None
                         if reason is None:
                             redirects = {}
@@ -357,6 +358,9 @@ class CampaignEconomy:
             add(label,hh if i==0 else crown,firm,cost)
         add('household_services',hh,mer,services*.62);add('public_services',crown,mer,services*.29)
         add('standing_force_payroll',crown,hh,p['army']*2.4+p['warships']*42000)
+        if m.config.get('warfighting_reform_stage',0):
+            from warfighting_reform import settle
+            return settle(m,month,realm,va,services,obligations)
         wage=rents=levy=0.; enterprise_due=va*p['tax_rate']*.38; enterprise_paid=0.
         for k in range(8):
             earned=0.

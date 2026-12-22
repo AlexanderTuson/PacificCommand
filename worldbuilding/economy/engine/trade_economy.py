@@ -14,6 +14,7 @@ from public_procurement import Procurement
 from campaign_economy import CampaignEconomy, ESSENTIAL
 from trade_policy import Diplomacy
 from development import Development, GOODS, FOOD_SPECIAL
+import warfighting_reform as reform
 
 
 FOOD = set("wheat rice fish livestock food".split())
@@ -90,8 +91,10 @@ class Month:
     arrivals: list = field(default_factory=list)
     finance: Counter = field(default_factory=Counter)
     external: Counter = field(default_factory=Counter)
+    military_finance: dict = field(default_factory=dict)
     industry: dict = field(default_factory=dict)
     procurement_used: Counter = field(default_factory=Counter)
+    arsenal_release: Counter = field(default_factory=Counter)
     procurement_orders: Counter = field(default_factory=Counter)
     economic: dict = field(default_factory=dict)
     investments: dict = field(default_factory=dict)
@@ -135,6 +138,8 @@ class Market:
         self.recent_suppliers=Counter()
         self.recent_inputs = Counter()
         self.prior_farm_access = defaultdict(lambda: .6)
+        self.arsenal = Counter()
+        self.new_program = 0
         self._prepare()
         self.campaign = CampaignEconomy(self) if "campaign_years" in config else None
         self.development = Development(self) if config.get("development_enabled") else None
@@ -746,6 +751,8 @@ class Market:
                 # Match the net monthly position of a national stock pool.
                 if self.stocks[key] + self.expected[key] >= target and row["shortage"] < lot(c) and not (self.config.get("recovery_stage",0)>=3 and month.procurement_orders[key]):
                     ask = 0
+                elif reform.on(self,'exports'):
+                    ask,offer[key]=reform.net_position(self,month,key,ask,offer[key],lot(c))
                 else:
                     offer[key] = 0
             if ask >= lot(c):
@@ -763,6 +770,9 @@ class Market:
                 if self.config.get('recovery_stage',0)>=2 and priority==2:
                     urgency+=.55*min(1,max(0,working_inputs-month.intermediate[key])/max(1,working_inputs))
                     if c in ('steel','machinery','chemicals','fertilizer','rubber','textiles','cement'):urgency+=.18
+                if reform.on(self,'exports'):
+                    if c=='military':priority=min(priority,2)
+                    urgency+=reform.cargo_urgency(self,c)
                 orders.append((priority, -urgency, (list(self.realms).index(r) + 11 * number) % len(self.realms), r, c, ask))
         if self.campaign:
             self.campaign.set_budgets(month)
@@ -911,7 +921,7 @@ class Market:
             if self.config.get('recovery_stage',0)>=8:
                 # Disposable household income includes realized labor pay/transfers/dividends, net of taxes;
                 # not withdrawals, bank loans or accounting estimates. GDP remains value added.
-                extra=sum(month.finance[r,k] for k in ('standing_force_payroll_received','expanded_force_payroll_received','household_transfers_received','retained_earnings_households_received','commercial_surplus_households_received','productive_dividend_received'))
+                extra=sum(month.finance[r,k] for k in ('standing_force_payroll_received','expanded_force_payroll_received','household_transfers_received','retained_earnings_households_received','commercial_surplus_households_received','commercial_income_households_received','productive_dividend_received'))
                 household_disposable=max(0,wages+rents+extra-levy)
             else:household_disposable=wages+rents
             summaries[r] = {"gdp": money(gdp),"household_disposable_income":money(household_disposable), "production_value": money(gross), "intermediate_value": money(intermediate),
@@ -920,6 +930,7 @@ class Market:
                             "outgoing_money": money(month.external[r, "out"]), "foreign_reserves": self.cash[r, "fx"], "clearing_deposit":self.campaign.clearing_deposits[r] if self.campaign else 0,
                             "cash": {actor: self.cash[r, actor] for actor in ACTORS},
                             "ledger": {cat: money(n) for (realm, cat), n in month.finance.items() if realm == r and n},
+                            **({"military_finance":month.military_finance.get(r,{})} if self.config.get("warfighting_reform_stage",0) else {}),
                             "ordered_tonnes": round(month.trade[r, "ordered_tonnes"], 2),
                             "exported_tonnes": round(month.trade[r, "exported_tonnes"], 2),
                             "delivered_cost": money(month.trade[r, "delivered_cost"])}
@@ -938,6 +949,11 @@ class Market:
                 self.campaign.begin(month, number)
             if self.development:
                 self.development.begin(month, number)
+                if self.config.get('warfighting_reform_stage',0):
+                    from warfighting_reform import fund
+                    if reform.on(self,'foreign_bonds'):reform.foreign_bonds(self,month,number)
+                    for r in self.realms:
+                        fund(self,month,r,number)
             for r in self.realms:
                 for c in self.commodities:
                     month.goods[r, c] = {"open": self.stocks[r, c]}
@@ -947,6 +963,7 @@ class Market:
                 self.expected[key] -= row["tonnes"]
                 month.imports[key] += row["tonnes"]
                 month.arrivals.append(row["id"])
+            if reform.on(self,'contracts'):reform.release_arsenal(self,month,number)
             if self.config.get('recovery_stage',0)>=3:self.development.reserve_materials(month,number)
             if self.config.get('military_industrial_stage',0)>=8:self.procurement.forecast(self,month,number)
             self.monthly_output(month, number)
@@ -958,6 +975,7 @@ class Market:
                 self.campaign.advance_projects(month, number)
             if self.config.get('recovery_stage',0)>=3:
                 programs = self.procurement.advance(self, month, number)
+                if reform.on(self,'contracts'):reform.buy_arsenal(self,month,number)
                 for key,q in self.development.reserved.items():self.stocks[key]+=q
                 self.development.build(month, number)
             else:
@@ -977,6 +995,7 @@ class Market:
                 month.goods[r, c]["arrived"] += row["tonnes"]
                 month.arrivals.append(row["id"])
             summaries = self.domestic_cash(month)
+            if self.development:reform.close_month(self,month)
             if self.development:
                 self.development.finish(month, number, summaries)
             if self.campaign:
@@ -1001,7 +1020,10 @@ class Market:
                     row["procurement_used"] = procurement
                 if investment:
                     row["investment_used"] = investment
-                calc = (row["open"] + row["produced"] + row["arrived"] - sum(row["use"]) - row["substitute_out"]
+                released = month.arsenal_release[key]
+                if released:
+                    row["arsenal_release"] = released
+                calc = (row["open"] + row["produced"] + row["arrived"] + released - sum(row["use"]) - row["substitute_out"]
                         - row["input"] - procurement - investment - row["departed"] - loss)
                 if row["close"] < -EPSILON or not fits(calc, row["close"]):
                     raise ValueError(f"Stock balance failed for {number} {key}")

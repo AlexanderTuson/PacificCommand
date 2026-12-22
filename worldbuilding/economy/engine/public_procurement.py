@@ -45,7 +45,9 @@ class Procurement:
 
     def forecast(self, market, month, number):
         """Cash-backed prospective requirements, no free procurement or automatic commissioning."""
-        if (number-1)%12==0:
+        from warfighting_reform import arsenal_wants,berths,on,plan_programs
+        if on(market,'contracts'):plan_programs(market,number,NAVAL)
+        elif (number-1)%12==0:
             for r,p in market.profiles.items():
                 policy=market.config.get('industrial_policy',{}).get(r)
                 if policy not in ('naval','continental'):continue
@@ -65,6 +67,7 @@ class Procurement:
                 spec=NAVAL.get(kind)
                 if spec:
                     if not any(y[0]>=spec['tier'] for y in self.yards[r]):continue
+                    if on(market,'contracts') and o['yard'] is None and sum(y[0]>=spec['tier'] for y in berths(market,r))<=sum(bool(q['yard']) for q in orders):continue
                     goods={**spec['monthly_goods']}
                     goods.update(marine_engines=goods['machinery']*.35,fabricated_steel=goods['steel']*.20)
                     if budget>=spec['monthly_cost']+sum(n*market.prices[r,c] for c,n in goods.items()):
@@ -72,6 +75,8 @@ class Procurement:
                 elif kind=='army':
                     qty=min(2000,o['quantity']-o['funded'],int(budget/(RECRUIT_COST+sum(n*market.prices[r,c] for c,n in RECRUIT_GOODS.items()))))
                     demand.update({(r,c):qty*n for c,n in RECRUIT_GOODS.items()})
+        if on(market,'contracts'):
+            for r in market.realms:demand.update({(r,c):q for c,q in arsenal_wants(market,r).items()})
         month.procurement_orders.update(demand)
 
     @staticmethod
@@ -98,7 +103,10 @@ class Procurement:
             # Ongoing wages are paid separately from new construction and training.
             new_upkeep = self.recruited[realm] * 2.4 + self.commissioned[realm] * 42_000
             paid_upkeep = market.transfer(month, "expanded_force_payroll", crown, (realm, "households"), new_upkeep)
-            reserve = p["services_value_month"] * .035
+            from warfighting_reform import berths, outlay_reserve as protected_reserve
+            if market.config.get("warfighting_reform_stage",0):
+                month.military_finance.setdefault(realm,{}).update(expanded_payroll_settled=True,expanded_payroll_due=new_upkeep,expanded_payroll_paid=paid_upkeep)
+            reserve = protected_reserve(market,realm,number,month)
             used_yards = set()
             # Projects already assigned to a yard retain it until their current hull is finished.
             assigned = {o["yard"] for o in orders if o["yard"] and o["completed"] < o["quantity"]}
@@ -141,7 +149,7 @@ class Procurement:
                     else:
                         spec = NAVAL[kind]
                         if not order["yard"]:
-                            eligible = [y for y in self.yards[realm] if y[0] >= spec["tier"] and y[2] not in assigned | used_yards]
+                            eligible = [y for y in berths(market, realm) if y[0] >= spec["tier"] and y[2] not in assigned | used_yards]
                             if eligible:
                                 _, order["yard_city"], order["yard"] = eligible[0]
                                 assigned.add(order["yard"])
@@ -159,7 +167,7 @@ class Procurement:
                                 reason = next((c for c, n in goods.items() if self._stock(market, realm, c) < n), None)
                                 if reason is None:
                                     paid = self._fund(market, month, realm, goods, price)
-                                    order["work_months"] = round(order["work_months"] + self.yard_productivity.get(order["yard"], 1), 4)
+                                    order["work_months"] = round(order["work_months"] + self.yard_productivity.get(order["yard"].split("#")[0], 1), 4)
                                     if order["work_months"] >= spec["months"]:
                                         order["completed"] += 1
                                         self.commissioned[realm] += 1

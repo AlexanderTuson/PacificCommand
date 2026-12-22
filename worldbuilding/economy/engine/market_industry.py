@@ -51,7 +51,7 @@ def readiness(economy, profiles, months):
             factors[c] = round(max(0, min(1, 1 - shortage / max(1, need))), 3) if need else 1
         finances = [month["realms"][realm] for month in months]
         public_revenue = sum(sum(value for key, value in f["ledger"].items() if key in
-                                 {"direct_tax_received", "enterprise_tax_received", "export_duty_received", "import_tariff_received"})
+                                 {"direct_tax_received", "enterprise_tax_received", "export_duty_received", "import_tariff_received", "commercial_business_tax_received"})
                              for f in finances)
         bank = finances[-1]
         fx_headroom = bank["foreign_reserves"] + max(0, profile["credit_limit"] - bank["debt"])
@@ -80,7 +80,14 @@ def readiness(economy, profiles, months):
         army_funding = min(1, personnel_budget / max(1, profile["population"] * .24))
         annual_induction = floor(min(profile["population"] * .0035, max(profile["army"], profile["population"] * .00045) * .48) *
                                  army_supply * (0.48 + .52 * army_funding) * (1 + mobilization * .40) / 100) * 100
-        sustain = floor(profile["army"] * army_supply / 100) * 100
+        military_finance=[f["military_finance"] for f in finances if "military_finance" in f]
+        coverage={}
+        for label in ("standing_force_payroll","forces_procurement","expanded_payroll"):
+            due=sum(f.get(label+"_due",0) for f in military_finance)
+            paid=sum(f.get(label+"_paid",0) for f in military_finance)
+            if due:coverage[label]=min(1,paid/due)
+        paid_sustain=min(coverage.get("standing_force_payroll",1),coverage.get("forces_procurement",1))
+        sustain = floor(profile["army"] * min(army_supply,paid_sustain) / 100) * 100
         output[realm] = {"yards": yard_rows, "heavy_slips": heavy_slips, "capital_years": capital_years,
                          "standard_hulls_year": [floor(light * .72), floor(light * 1.18 + .5)],
                          "existing_army": profile["army"], "existing_fleet": profile["warships"],
@@ -88,5 +95,6 @@ def readiness(economy, profiles, months):
                          "army_factors": army_factors, "naval_factors": {k: factors[k] for k in ("steel", "machinery", "refined")},
                          "inputs_available_year": totals, "public_revenue": round(public_revenue),
                          "naval_budget_estimate": round(naval_funding), "fx_headroom": round(fx_headroom),
+                         **({"military_payment_coverage":coverage} if military_finance else {}),
                          "estimated": True}
     return output
