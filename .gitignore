@@ -7,3 +7,7 @@ output/
 .claude/
 *.prof
 
+# Economy simulation run output
+worldbuilding/economy/engine/* Campaign/
+worldbuilding/economy/engine/* Test/
+worldbuilding/economy/engine/Military Industrial Stage *

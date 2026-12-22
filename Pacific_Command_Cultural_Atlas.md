@@ -26,11 +26,11 @@
 
 ## World setting and political framework — working canon (6 November 2026)
 
-**Premise:** An original, self-contained maritime world of **38 sovereign realms**, set at a technological level centered on **circa 1940**. The user wants the intimacy, rivalries, political maneuvering, dynastic marriages and feudal power dynamics of *Game of Thrones*, **without a single superior king or emperor ruling the entire world**. Every realm is sovereign; sovereignty does **not** imply identical size, population, prestige, naval power or economic strength. Comparing and establishing those differences is a major purpose of developing the atlas.
+**Premise:** An original, self-contained maritime world of **38 sovereign realms**, set at a technological level centered on **1942**, the opening year. The user wants the intimacy, rivalries, political maneuvering, dynastic marriages and feudal power dynamics of *Game of Thrones*, **without a single superior king or emperor ruling the entire world**. Every realm is sovereign; sovereignty does **not** imply identical size, population, prestige, naval power or economic strength. Comparing and establishing those differences is a major purpose of developing the atlas.
 
 **Government:** The intended direction is that all 38 realms have **hereditary monarchies**, though their actual political systems can differ radically: ancient bureaucratic kingdoms, aristocratic courts, princes, sultanates and other inherited crowns. Some early PERSONAS.md draft entries call states republics, leagues or assemblies; those labels are legacy drafts and must not override the later all-hereditary-monarchies decision without an explicit user revision. Feudal social relationships and hereditary nobility coexist with industrialization and sophisticated administration.
 
-**Technology and warfare:** Battleships, cruisers, destroyers, modern navies, heavy artillery and approximately Great War-era land-and-sea warfare, existing in a broadly 1940-era setting. **There are no aircraft/airplanes in the game world as currently designed.** This is a deliberate design constraint and part of its military flavor, not an invitation to infer historical air forces or air superiority. Other technologies, industries and weapons need to be established realm by realm rather than presumed solely from the date.
+**Technology and warfare:** Battleships, cruisers, destroyers, modern navies, heavy artillery and approximately Great War-era land-and-sea warfare, existing in the 1942 setting. **There are no aircraft/airplanes in the game world as currently designed.** This is a deliberate design constraint and part of its military flavor, not an invitation to infer historical air forces or air superiority. Other technologies, industries and weapons need to be established realm by realm rather than presumed solely from the date.
 
 **World scale and connectivity:** The user's newly drawn map contains intricate coastlines, archipelagos, peninsulas, significant seas and several continents. The oceans are genuinely large, but the inhabited world is geographically interconnected enough that the entire map is known: mariners and governments generally know where the other countries are and long-range journeys are realistically possible. Maritime trade, access to ports, and intercontinental diplomatic contact should have substantial weight. This is not an unexplored world of isolated civilizations.
 
@@ -714,7 +714,7 @@ Final realm name; exact dynastic history; capital; shape and political division 
 
 ### 07A — Natalia Naporov's French–Russian–Bengali Great Empire (formerly The Exile Empire)
 
-**Southern frontier:** Sarukai is a likely early Kesarine colonial landing; **Belavanne**, not Sarukai, is the independent southern frontier kingdom. The 1684–1696 war, Belavannian Succession and Conquest (1822–1837), and 1864 rebellion concern Belavanne. Kezh-Orda's annexation in 1781 contributes cavalry and aristocratic traditions to modern Navarisse.
+**Southern frontier:** Sarukai is a likely early Kesarine colonial landing; **Belavanne**, not Sarukai, is the independent southern frontier kingdom. The 1684–1696 war, War of the Belavannian Crown (1822–1837), and 1864 rebellion concern Belavanne. Kezh-Orda's annexation in 1781 contributes cavalry and aristocratic traditions to modern Navarisse.
 
 **Confirmed colonial origin — Navarisse:** Kesarine-sponsored colonization (960–1150) brings Nerian- and Suravenan-descended settlers; earlier voyagers and traders may have visited but were not independent colonists. Sarukai is a likely early landing region; Belavanne is the separate indigenous frontier crown. Imperial settlements become independent from c. 1220, developing a predominantly Bengali-associated society alongside earlier indigenous southern peoples. Navarisse is not a modern dependency or direct continuation of Suravena. Expansion into indigenous states from c. 1450 leads to the Seven Standards, Kezh-Ordan and Belavannian wars and the Koralen War (1917–1929). The independent modern empire exceeds its ancestral homelands in power.
 
@@ -866,7 +866,7 @@ The hereditary king or queen created a stronger **French-inspired civil administ
 
 This was an **indigenous constitutional and administrative evolution** within a French-inspired fictional political style, **not literal French colonization or European annexation**. Centralized royal authority became stronger while the two principal ethnocultural identities remained intact.
 
-**Era V — the present modernizing peninsula (circa the game's 1940-era opening).**
+**Era V — the present modernizing peninsula (the game's 1942 opening).**
 
 The kingdom is **prosperous, capable and modern**, though not a demographic or industrial giant comparable to Natalia's empire. It has **shipyards, merchants, a respectable modern navy, coastal towns, cultivated wet districts, organized inland transport and a central state**. Modern engines, radios, motor vehicles and proposals for improved roads or rail links make old clan and harbor concessions worth contesting.
 

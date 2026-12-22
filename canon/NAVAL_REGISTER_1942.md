@@ -1,8 +1,8 @@
 # Pacific Command — 1942 Battleship and Cruiser Register
 
-**Status: Accepted 1942 naval naming register. Battleship names finalized by the user; cruiser names and naming schemes accepted. Commissioning years remain scenario design estimates.**
+**Status: Accepted 1942 naval naming register, revised 22 December 2026. The 82 battleship names are finalized by the user; cruiser names are accepted except twelve working replacements listed below. Commissioning years are working estimates, apart from the user-set pairings (sister ships, oldest and newest ships). This list replaces the earlier 47-battleship list.**
 
-Source: [1942 force establishments](https://github.com/AlexanderTuson/PacificCommand/blob/main/canon/FORCE_ESTABLISHMENTS_1942.md), [world historical timeline](https://github.com/AlexanderTuson/PacificCommand/blob/main/WORLD_HISTORY_TIMELINE.md), [rulers](https://github.com/AlexanderTuson/PacificCommand/blob/main/canon/rulers.md), [great houses](https://github.com/AlexanderTuson/PacificCommand/blob/main/canon/GREAT_HOUSES.md) and the revised settlement register. This register has 47 battleships (BB), 104 heavy cruisers (CA), and 175 light cruisers (CL), exactly 326 commissioned vessels. Seyakara's optional fourth battleship is listed separately and not counted. No destroyers, ship classes, armament, tonnage, laid-down dates, or fixed battle honors are established.
+Source: [1942 force establishments](FORCE_ESTABLISHMENTS_1942.md), [world historical timeline](../WORLD_HISTORY_TIMELINE.md), [rulers](rulers.md), [great houses](GREAT_HOUSES.md) and the revised settlement register. This register has 82 battleships (BB), 104 heavy cruisers (CA), and 175 light cruisers (CL), exactly 361 commissioned vessels. Cruiser and destroyer numbers have not yet been rebalanced to match the larger battle lines. No destroyers, ship classes, armament, tonnage, laid-down dates, or fixed battle honors are established.
 
 ## Naming and chronology conventions
 
@@ -17,71 +17,122 @@ Source: [1942 force establishments](https://github.com/AlexanderTuson/PacificCom
 
 ## Battleships
 
-The finalized battleship list, with individual name rationale and commissioning-year estimates, precedes the realm-by-realm cruiser register. Khoradai and Lethain use the established spellings. The meaning of White Empress remains open.
+The finalized battleship list, with individual name rationale and commissioning-year estimates, precedes the realm-by-realm cruiser register. Qingluo and Olaraya use the map spellings. The meaning of White Empress remains open.
 
 | Realm | Battleship | Commissioned | Naming and historical context |
 |---|---|---:|---|
 | Suravena | **The Nine Seals** | 1923 | The historic High Sultanate of the Nine Seals (c. 1360–1660) gives the old classical state a distinctive institutional symbol. A postwar prestige ship rather than a claim to former territory. |
-| Naviraya | **Sovereign** | 1935 | An assertion of Navirayan independence rather than exile nostalgia. Supplier and construction arrangements remain open. |
-| Mazheran | **Meziran** | 1913 | First historical Mazherani imperial dynasty. The dates permit late Northern Passage War service if the working chronology is retained; exact deployment remains open. |
+| Suravena | **Kesarine** | 1937 | The Kesarine imperial age, the high point of the old Suravenan heartland. |
+| Naviraya | **Farrokhzad** | 1935 | The royal house, descended from the exiled Mazherani prince. Replaces the rejected name Sovereign. |
+| Naviraya | **Jayawardane** | 1938 | Queen Malini's native island house. Paired with Farrokhzad, it honours the 1865 union of exile dynasty and island aristocracy. |
+| Mazheran | **Meziran** | 1921 | First historical Mazherani imperial dynasty (550–780 CE). A postwar ship. |
 | Mazheran | **Erzamara** | 1930 | Later imperial tradition; interwar renewal. Retained from the names the user liked. |
-| Farvik | **Sea Raven** | 1911 | Northern maritime saga imagery, not an invented claim about established heraldry. An elderly Northern Passage War-era flagship; exact actions open. |
-| Zhaoren | **Tianming** | 1918 | Intended display gloss: Heavenly Mandate. Imperial unity and the legitimacy of the throne rather than any one Warring States realm. Working Zhaoreni rendering. |
-| Zhaoren | **Taihe** | 1940 | Intended display gloss: Great Harmony. Newest symbolic embodiment of the unity the infant sovereign inherits. Working Zhaoreni rendering. |
-| Veyland | **Northern Star** | 1912 | Navigation and northern seafaring; old enough for the Northern Passage War. No confirmed battle honors yet. |
-| Omarvik | **Oathkeeper** | 1911 | Maritime honor and independence, especially the defense of passage; wartime-era flagship. |
-| Omarvik | **Shield of Sundemar** | 1933 | The defended passage, not an annexed town; a modern interwar celebration of Omarvikan defensive policy. |
-| Nurakai | **Khoradai** | 1914 | Ancient imperial inheritance; elderly ship now reinterpreted through Mappalarang's renaissance. Possible late Two Straits-era service not fixed. |
-| Nurakai | **Lethain** | 1929 | Former maritime crown and foundational union of Nurakai; interwar industrial achievement. |
-| Nurakai | **La Mappasura** | 1941 | Proposed new fictional Lethaini admiral or defender of the coastal crown during the late Khoradai fragmentation; exact biography open. Flagship intended to embody modern Boné revival. |
-| Samarvan | **The Lawgiver** | 1926 | Proposed honorific of a renowned jurist of the Four Roads era; exact identity and biography are open. Civilization and learned administration rather than conquest. |
+| Mazheran | **Nahravan** | 1938 | The Nahravani imperial age. Inherits the name of the elderly battleship lost in the 1913 Mazherani Expedition. |
+| Farvik | **Hrafnar** | 1910 | Raven imagery from northern saga. Survivor of the pair commissioned with Varjn in 1910; Varjn was sunk at Sundamar in 1912 and Hrafnar badly damaged. |
+| Zhaoren | **The August Prince** | 1918 | Imperial dignity and the legitimacy of the throne. |
+| Zhaoren | **Qingluo** | 1926 | The southern province; established map spelling. A politically sensitive name while Isandlmarke claims Qingluo/Sivane. |
+| Zhaoren | **Beiyang** | 1940 | The realm that reunified Zhaoren in the seventeenth century. Sister ship to Lian. |
+| Zhaoren | **Lian** | 1941 | The old kingdom of Lian, divided with Ner in 1602. Sister ship to Beiyang. |
+| Ner | **Elefthera** | 1922 | Freedom; the older of the two Nerian battleships. |
+| Ner | **Patria** | 1934 | The homeland; interwar modernization ship. |
+| Veyland | **Northwind** | 1912 | Northern seafaring; old enough for the Northern Passage War. No confirmed battle honours yet. |
+| Veyland | **Solvara** | 1936 | The extinct island crown (c. 1350–1762) partitioned among Farvik, Veyland and Omarvik. |
+| Omarvik | **Havkonung** | 1911 | Sea-king imagery; veteran of Omarvik's Northern Passage War battle fleet. |
+| Omarvik | **Vikenhaven** | 1935 | Battle honour from the Northern Passage War. |
+| Nurakai | **Gurundai** | 1914 | User-chosen name; meaning not recorded yet. Oldest ship in the battle line. |
+| Nurakai | **Khoradai** | 1929 | Ancient imperial inheritance. Sister ship to Lethain. |
+| Nurakai | **Lethain** | 1929 | Former maritime crown and founding partner of Nurakai. Sister ship to Khoradai. |
+| Nurakai | **Princess Kirana** | 1936 | Crown Princess Kirana Candra, elder daughter of King Mappalarang. |
+| Nurakai | **Aisingkara** | 1941 | The ruling dynasty. |
+| Nurakai | **Jajiang** | 1942 | User-chosen name; meaning not recorded yet. Newest battleship. |
+| Samarvan | **Lawgiver** | 1926 | A renowned jurist of the Four Roads era; exact identity and biography remain open. |
 | Samarvan | **The Four Roads** | 1937 | Established Samarvani imperial heritage and Timur's vision of integration; retained. |
-| Merekhet | **Meret** | 1927 | The civilizational river of the Lower River Empire; potential veteran of Peninsular War defense. Retained. |
-| Oravento | **União** | 1922 | Unity of Esvaran and the southern river crown; post-1913 national recovery. Retained. |
-| Vardburg | **Commonwealth** | 1938 | Celebrates Vardburg's federal union and common political institutions, not republican government or one constituent dynasty. |
+| Samarvan | **Samarvan** | 1940 | The realm itself. |
+| Merekhet | **Meret** | 1927 | The civilizational river of the Lower River Empire. Survivor of the Ras Menkar campaign. |
+| Merekhet | **Kemet** | 1941 | The realm's ancient heartland name; postwar replacement ship. |
+| Oravento | **Esvaran** | 1922 | The northern crown that united with the southern river crown; recovery after 1913. |
+| Oravento | **The Seven Princesses** | 1941 | King Sonny Alcantara's seven daughters. |
+| Vardburg | **Ilawen** | 1929 | Constituent province. |
+| Vardburg | **Kalivard** | 1938 | Constituent province. |
+| Vardburg | **Olaraya** | 1941 | Constituent province; map spelling. |
 | Seyakara | **Kurogane** | 1923 | Iron-inspired Japanese-style naming, older modernization-program capital ship; potential Peninsular War veteran. No exact technical characteristics fixed. |
-| Seyakara | **Demirkan** | 1933 | Proposed Ottoman-influenced historical admiral's name, biography to develop. Pre-war industrial expansion; possible Peninsular War service. |
-| Seyakara | **Gök Sancak** | 1941 | Ottoman-inspired working name associated with a celestial/martial standard, flagship of postwar expansion; linguistic form not fixed. |
+| Seyakara | **Prince Akihiro** | 1933 | The present sovereign, then heir. Brother ship to Prince Osmanobu; in service for the Peninsular War. |
+| Seyakara | **Prince Osmanobu** | 1933 | Akihiro's younger brother. Brother ship to Prince Akihiro; in service for the Peninsular War. |
+| Seyakara | **Demirkan** | 1941 | Proposed Ottoman-influenced historical admiral's name, biography to develop. Postwar expansion ship. |
+| Dunseol | **Aserun** | 1936 | The former Aseruni crown, now part of Dunseol. |
+| Nalaru | **Panen** | 1935 | User-chosen name; meaning not recorded yet. |
+| Nalaru | **Sulanjana** | 1937 | User-chosen name; meaning not recorded yet. |
 | Varmeya | **Varmanapura** | 1909 | Ancient royal capital, old War of the Two Straits-era prestige ship. Retained. |
-| Varmeya | **Varmeya** | 1919 | The kingdom itself is the honor: a national symbol of maritime prominence and interwar renewal. |
-| Varmeya | **King Suryavarman** | 1933 | Royal honor commemorating King Suryavarman and the Varmeyan monarchy; the exact naming ceremony remains open. |
+| Varmeya | **Kadamar** | 1919 | The historic Kadamari crown and province. |
+| Varmeya | **King Suryavarman** | 1933 | Late king and father of Queen Isabela. |
+| Varmeya | **Montara** | 1935 | The decisive 1909 fleet victory over Oravento. |
+| Varmeya | **Andravolo** | 1937 | Home province and agricultural heartland. |
 | Varmeya | **Queen Isabela** | 1942 | New royal flagship, commissioned as queen in opening year 1942; the earlier construction project could have received the name at commissioning. |
 | Talumara | **Venture Star** | 1911 | Maritime enterprise and navigational ambition; an older merchant-power capital ship of the Two Straits era. |
 | Talumara | **Prosperity** | 1920 | Interwar commercial rebuilding and engineering; not a victory name. |
+| Talumara | **Velasora** | 1932 | The historic Velasoran crown and province. |
 | Talumara | **Horizon** | 1937 | Maritime opportunity and forward-looking technological progress. |
+| Talumara | **Fortune** | 1940 | Commercial confidence of the modern kingdom. |
 | Chavaran | **Chavaran** | 1910 | The name of the nation itself; an elderly Two Straits-era capital ship whose exact service remains open. |
 | Chavaran | **Ascendant** | 1932 | A statement of interwar industrial recovery and rising national ambition. |
+| Chavaran | **Anhai** | 1936 | The 1906 battle in which Chavaran destroyed the Yaxaran battle fleet. |
+| Chavaran | **Lior** | 1939 | The river of the capital, Talungri. |
 | Chavaran | **Leviathan** | 1942 | A formidable symbol of Chavaran's renewed industrial and naval strength under Pieter; the newest capital ship in the fleet. |
 | Rakhthai | **Unbowed** | 1931 | Rakhthai's historic defense of independence; prestigious diplomatic flagship. |
+| Rakhthai | **Vajra** | 1939 | Thunderbolt imagery; strength that does not break. |
 | Navarisse | **Inevitable** | 1914 | Imperial self-confidence and the court's sense of historical destiny; possible Koralen War-era service remains unconfirmed. |
 | Navarisse | **Civilization** | 1925 | Expresses the imperial court's own civilizational ambitions and self-image, not an objective judgment of other cultures. |
+| Navarisse | **Navarograd** | 1933 | The imperial industrial and financial center. |
+| Navarisse | **Naporov** | 1937 | The ruling dynasty. |
 | Navarisse | **White Empress** | 1940 | A prestigious imperial name. The significance of White is deliberately unresolved and does not describe Empress Natalia's complexion or ethnicity. |
 | Indravai | **Ananta** | 1917 | South Asian-inspired ceremonial name, chosen to evoke vastness without establishing a specific theological reference. Early imperial capital ship. |
-| Indravai | **Rogue** | 1935 | A provocative emblem of independent maritime action and confidence; not a reference to piracy. |
+| Indravai | **Ashvamedha** | 1935 | Imperial horse-sacrifice imagery; a claim of sovereign prestige. Replaces Rogue. |
 | Walim | **Al-Mithaq** | 1939 | The Covenant, commemorating the Pact of Wells and Harbors of 1544. Retained. |
-| Orunaka | **Kairu Arakachi** | 1930 | Proposed fictional ancestral navigator of the old Orunakan maritime tradition; exact date and biography open. Not a newly fixed historical character. |
-| Aravela | **Sea Lion** | 1919 | A maritime animal name suggesting strength and endurance; possible Eastern Crowns War service is not confirmed. |
+| Walim | **Bayani the Great** | 1941 | A conqueror's epithet, alluding to Queen Samira's son. |
+| Orunaka | **Kaio** | 1930 | User-chosen name; meaning not recorded yet. |
+| Orunaka | **Ekaiteregina** | 1938 | User-chosen name; meaning not recorded yet. |
+| Aravela | **Wrath** | 1919 | Martial resolve. Replaces Sea Lion. |
 | Aravela | **Queen Elenora** | 1927 | Attested working name of the Aravelan princess whose 1692 marriage led to the dual crown; retained. Possible Eastern Crowns War veteran. |
 | Aravela | **Aravela** | 1930 | The nation itself is the honor, expressing maritime identity; commissioned during the Eastern Crowns War. |
+| Aravela | **Aravewaddy** | 1935 | The historic Aravewaddy country of colonial loss and later independence. |
+| Aravela | **Salena** | 1938 | Eastern Crowns War battle honour. Sister ship to Valmora. |
+| Aravela | **Valmora** | 1938 | The 1930 victory of Valmora Bay. Sister ship to Salena. |
 | Aravela | **Dynasty** | 1940 | A modern prestige ship symbolizing the continuity of Aravela's royal house and state. |
-| Savarene | **La Soberana** | 1920 | Romance-inspired expression of national sovereignty, an older potential Eastern Crowns War veteran. |
-| Savarene | **La Indómita** | 1928 | Defiant Savareni naval pride; possible decorated veteran of the Eastern Crowns War. Exact battle honors open. |
+| Savarene | **Soberana** | 1920 | Romance-inspired expression of national sovereignty; potential Eastern Crowns War veteran. |
+| Savarene | **Indómita** | 1928 | Defiant Savareni naval pride; possible decorated Eastern Crowns War veteran. Exact battle honours open. |
+| Savarene | **Bravena** | 1938 | The 1930 Savareni victory at Cape Bravena. |
 | Savarene | **Reina Marisol** | 1941 | Regal postwar rebuilding; name could have been conferred at commissioning or before 1942. Accession year not inferred. |
-| Daranow | **White Falcon** | 1924 | Draws on the falcon heraldry in Jan Warsame's approved portrayal; potential surviving Eastern Crowns War flagship associated with the fleet's withdrawal. Specific service not yet fixed. |
+| Daranow | **King Jan II** | 1924 | Royal name; regnal details to develop. Possible Eastern Crowns War veteran. |
 
-## Optional force change: Seyakara's fourth battleship
+## Cruisers renamed to make room
 
-**Hoshinari — 1942.** Coined Japanese-inspired ceremonial name, suggesting celestial imagery without claiming a literal historical translation. The previous turn mentioned four Seyakaran battleships, while the approved force register lists three. This proposed fourth ship is excluded from the 326-ship roster and any totals until the user confirms a force-establishment change.
+Twelve cruisers held a name now used by a battleship (or, for Vikenhabn, a near-identical one). Their replacements below are **working names**, taken from places already on the 1942 map, and can be changed freely.
+
+| Realm | Hull ID | Previous name | Working name |
+|---|---|---|---|
+| Mazheran | 01C-CA-02 | Nahravan | Tisemrat |
+| Zhaoren | 04B-CA-01 | Beiyang | Shunyuan |
+| Zhaoren | 04B-CA-04 | Qingluo | Zhaojing |
+| Omarvik | 09C-CA-02 | Vikenhabn | Nassirvik |
+| Oravento | 02C-CA-01 | Esvaran | Khara Vento |
+| Vardburg | 02A-CA-01 | Ilawen | Santalin |
+| Dunseol | 02B-CA-01 | Aserun | Baekryeon |
+| Varmeya | 06A-CA-01 | Kadamar | Nosy Varen |
+| Talumara | 08A-CA-03 | Velasora | Nusuvara |
+| Chavaran | 08C-CL-07 | Lior | Sari |
+| Navarisse | 07A-CA-01 | Navarograd | Iles Jumelles |
+| Savarene | 11A-CL-02 | Salena | Puerto Salmar |
 
 ## Complete fleet register by realm
 
-### Suravena (01A) — 1 BB / 2 CA / 6 CL
+### Suravena (01A) — 2 BB / 2 CA / 6 CL
 
-BB: imperial institutions; CA: classical seats; CL: river ports and towns.
+BB: imperial institutions and eras; CA: classical seats; CL: river ports and towns.
 
 | Hull ID | Class | Name | Commissioned |
 |---|---|---|---:|
 | 01A-BB-01 | BB | The Nine Seals | 1923 |
+| 01A-BB-02 | BB | Kesarine | 1937 |
 | 01A-CA-01 | CA | Navarati | 1927 |
 | 01A-CA-02 | CA | Kesarava | 1931 |
 | 01A-CL-01 | CL | Selvaria | 1924 |
@@ -91,13 +142,14 @@ BB: imperial institutions; CA: classical seats; CL: river ports and towns.
 | 01A-CL-05 | CL | Serravela | 1937 |
 | 01A-CL-06 | CL | Sanjavera | 1940 |
 
-### Naviraya (01B) — 1 BB / 2 CA / 5 CL
+### Naviraya (01B) — 2 BB / 2 CA / 5 CL
 
-BB: sovereignty; CA: indigenous and exile-court centers; CL: settlements, coastal geography and rivers.
+BB: royal and native island houses; CA: indigenous and exile-court centers; CL: settlements, coastal geography and rivers.
 
 | Hull ID | Class | Name | Commissioned |
 |---|---|---|---:|
-| 01B-BB-01 | BB | Sovereign | 1935 |
+| 01B-BB-01 | BB | Farrokhzad | 1935 |
+| 01B-BB-02 | BB | Jayawardane | 1938 |
 | 01B-CA-01 | CA | Kovilara | 1931 |
 | 01B-CA-02 | CA | Shahnavel | 1938 |
 | 01B-CL-01 | CL | Lokaitota | 1926 |
@@ -106,16 +158,17 @@ BB: sovereignty; CA: indigenous and exile-court centers; CL: settlements, coasta
 | 01B-CL-04 | CL | Lokai | 1937 |
 | 01B-CL-05 | CL | Reef Lantern | 1940 |
 
-### Mazheran (01C) — 2 BB / 5 CA / 5 CL
+### Mazheran (01C) — 3 BB / 5 CA / 5 CL
 
 BB: dynastic eras; CA: major historic regions and cities; CL: river cities, ports and northern charter towns.
 
 | Hull ID | Class | Name | Commissioned |
 |---|---|---|---:|
-| 01C-BB-01 | BB | Meziran | 1913 |
+| 01C-BB-01 | BB | Meziran | 1921 |
 | 01C-BB-02 | BB | Erzamara | 1930 |
+| 01C-BB-03 | BB | Nahravan | 1938 |
 | 01C-CA-01 | CA | Dar Mezir | 1923 |
-| 01C-CA-02 | CA | Nahravan | 1927 |
+| 01C-CA-02 | CA | Tisemrat | 1927 |
 | 01C-CA-03 | CA | Tazrimet | 1930 |
 | 01C-CA-04 | CA | Kalven | 1934 |
 | 01C-CA-05 | CA | Mazralah | 1938 |
@@ -127,29 +180,31 @@ BB: dynastic eras; CA: major historic regions and cities; CL: river cities, port
 
 ### Farvik (04A) — 1 BB / 2 CA / 3 CL
 
-BB: maritime saga imagery; CA: ancestral royal centers; CL: north coast settlements and local sailing geography.
+BB: raven saga imagery; CA: ancestral royal centers; CL: north coast settlements and local sailing geography.
 
 | Hull ID | Class | Name | Commissioned |
 |---|---|---|---:|
-| 04A-BB-01 | BB | Sea Raven | 1911 |
+| 04A-BB-01 | BB | Hrafnar | 1910 |
 | 04A-CA-01 | CA | Farsholm | 1926 |
 | 04A-CA-02 | CA | Nianfara | 1934 |
 | 04A-CL-01 | CL | Haldsey | 1922 |
 | 04A-CL-02 | CL | Eydara | 1930 |
 | 04A-CL-03 | CL | Sea Lynx | 1938 |
 
-### Zhaoren (04B) — 2 BB / 4 CA / 6 CL
+### Zhaoren (04B) — 4 BB / 4 CA / 6 CL
 
-BB: imperial celestial concepts (working Zhaoreni renderings); CA: historic constituent regions; CL: river and port names.
+BB: imperial dignity and historic realms; CA: historic constituent regions; CL: river and port names.
 
 | Hull ID | Class | Name | Commissioned |
 |---|---|---|---:|
-| 04B-BB-01 | BB | Tianming | 1918 |
-| 04B-BB-02 | BB | Taihe | 1940 |
-| 04B-CA-01 | CA | Beiyang | 1924 |
+| 04B-BB-01 | BB | The August Prince | 1918 |
+| 04B-BB-02 | BB | Qingluo | 1926 |
+| 04B-BB-03 | BB | Beiyang | 1940 |
+| 04B-BB-04 | BB | Lian | 1941 |
+| 04B-CA-01 | CA | Shunyuan | 1924 |
 | 04B-CA-02 | CA | Shanlu | 1928 |
 | 04B-CA-03 | CA | Lanyuan | 1933 |
-| 04B-CA-04 | CA | Qingluo | 1938 |
+| 04B-CA-04 | CA | Zhaojing | 1938 |
 | 04B-CL-01 | CL | Zhen | 1921 |
 | 04B-CL-02 | CL | Lankou | 1925 |
 | 04B-CL-03 | CL | Shanyuan | 1929 |
@@ -157,12 +212,14 @@ BB: imperial celestial concepts (working Zhaoreni renderings); CA: historic cons
 | 04B-CL-05 | CL | Wenlu | 1936 |
 | 04B-CL-06 | CL | Liangang | 1941 |
 
-### Ner (04C) — 0 BB / 3 CA / 6 CL
+### Ner (04C) — 2 BB / 3 CA / 6 CL
 
-CA: independent classical city-states; CL: constituent places and civic or nautical imagery. Cruisers are the highest commissioned surface class.
+BB: freedom and homeland; CA: independent classical city-states; CL: constituent places and civic or nautical imagery.
 
 | Hull ID | Class | Name | Commissioned |
 |---|---|---|---:|
+| 04C-BB-01 | BB | Elefthera | 1922 |
+| 04C-BB-02 | BB | Patria | 1934 |
 | 04C-CA-01 | CA | Kallipura | 1925 |
 | 04C-CA-02 | CA | Sangavel | 1931 |
 | 04C-CA-03 | CA | Keraklyon | 1938 |
@@ -179,13 +236,14 @@ Landlocked; no combat fleet.
 
 No ships of these classes in the opening register.
 
-### Veyland (09B) — 1 BB / 2 CA / 5 CL
+### Veyland (09B) — 2 BB / 2 CA / 5 CL
 
-BB: navigation; CA: historic coastal regions; CL: local fjord, island and port names.
+BB: northern seafaring and the lost island crown; CA: historic coastal regions; CL: local fjord, island and port names.
 
 | Hull ID | Class | Name | Commissioned |
 |---|---|---|---:|
-| 09B-BB-01 | BB | Northern Star | 1912 |
+| 09B-BB-01 | BB | Northwind | 1912 |
+| 09B-BB-02 | BB | Solvara | 1936 |
 | 09B-CA-01 | CA | Raavik | 1927 |
 | 09B-CA-02 | CA | Dhonarvik | 1936 |
 | 09B-CL-01 | CL | Velinsund | 1922 |
@@ -196,14 +254,14 @@ BB: navigation; CA: historic coastal regions; CL: local fjord, island and port n
 
 ### Omarvik (09C) — 2 BB / 3 CA / 5 CL
 
-BB: guardianship and defensive achievement; CA: main harbors and channels; CL: smaller settlements and maritime geography.
+BB: sea-kings and battle honours; CA: main harbors and channels; CL: smaller settlements and maritime geography.
 
 | Hull ID | Class | Name | Commissioned |
 |---|---|---|---:|
-| 09C-BB-01 | BB | Oathkeeper | 1911 |
-| 09C-BB-02 | BB | Shield of Sundemar | 1933 |
+| 09C-BB-01 | BB | Havkonung | 1911 |
+| 09C-BB-02 | BB | Vikenhaven | 1935 |
 | 09C-CA-01 | CA | Omarshavn | 1925 |
-| 09C-CA-02 | CA | Vikenhabn | 1930 |
+| 09C-CA-02 | CA | Nassirvik | 1930 |
 | 09C-CA-03 | CA | Bandar Sahl | 1937 |
 | 09C-CL-01 | CL | Almhavn | 1920 |
 | 09C-CL-02 | CL | Askeborg | 1924 |
@@ -211,15 +269,18 @@ BB: guardianship and defensive achievement; CA: main harbors and channels; CL: s
 | 09C-CL-04 | CL | Saliholm | 1934 |
 | 09C-CL-05 | CL | Channel Watch | 1939 |
 
-### Nurakai (06C) — 3 BB / 7 CA / 7 CL
+### Nurakai (06C) — 6 BB / 7 CA / 7 CL
 
-BB: founding crowns and hero; CA: major historic regions and strategic ports; CL: rivers and coastal towns.
+BB: dynasty, founding crowns and royal family; CA: major historic regions and strategic ports; CL: rivers and coastal towns.
 
 | Hull ID | Class | Name | Commissioned |
 |---|---|---|---:|
-| 06C-BB-01 | BB | Khoradai | 1914 |
-| 06C-BB-02 | BB | Lethain | 1929 |
-| 06C-BB-03 | BB | La Mappasura | 1941 |
+| 06C-BB-01 | BB | Gurundai | 1914 |
+| 06C-BB-02 | BB | Khoradai | 1929 |
+| 06C-BB-03 | BB | Lethain | 1929 |
+| 06C-BB-04 | BB | Princess Kirana | 1936 |
+| 06C-BB-05 | BB | Aisingkara | 1941 |
+| 06C-BB-06 | BB | Jajiang | 1942 |
 | 06C-CA-01 | CA | Ula Naran | 1924 |
 | 06C-CA-02 | CA | Alin Goro | 1927 |
 | 06C-CA-03 | CA | Wanuwa Timur | 1930 |
@@ -235,14 +296,15 @@ BB: founding crowns and hero; CA: major historic regions and strategic ports; CL
 | 06C-CL-06 | CL | Uren Sula | 1938 |
 | 06C-CL-07 | CL | Hafun | 1941 |
 
-### Samarvan (10B) — 2 BB / 4 CA / 7 CL
+### Samarvan (10B) — 3 BB / 4 CA / 7 CL
 
-BB: intellectual heritage and old empire; CA: major cities and routes; CL: passes, river towns and landscapes.
+BB: intellectual heritage, old empire and the realm itself; CA: major cities and routes; CL: passes, river towns and landscapes.
 
 | Hull ID | Class | Name | Commissioned |
 |---|---|---|---:|
-| 10B-BB-01 | BB | The Lawgiver | 1926 |
+| 10B-BB-01 | BB | Lawgiver | 1926 |
 | 10B-BB-02 | BB | The Four Roads | 1937 |
+| 10B-BB-03 | BB | Samarvan | 1940 |
 | 10B-CA-01 | CA | Samarakand | 1924 |
 | 10B-CA-02 | CA | Keshar | 1929 |
 | 10B-CA-03 | CA | Araksar | 1934 |
@@ -255,13 +317,14 @@ BB: intellectual heritage and old empire; CA: major cities and routes; CL: passe
 | 10B-CL-06 | CL | Nor Talar | 1938 |
 | 10B-CL-07 | CL | Karmirvan | 1941 |
 
-### Merekhet (03C) — 1 BB / 3 CA / 5 CL
+### Merekhet (03C) — 2 BB / 3 CA / 5 CL
 
-BB: civilizational river; CA: historic river provinces and principal ports; CL: towns, river branches and civic centers.
+BB: civilizational river and heartland; CA: historic river provinces and principal ports; CL: towns, river branches and civic centers.
 
 | Hull ID | Class | Name | Commissioned |
 |---|---|---|---:|
 | 03C-BB-01 | BB | Meret | 1927 |
+| 03C-BB-02 | BB | Kemet | 1941 |
 | 03C-CA-01 | CA | Bandar Kemet | 1925 |
 | 03C-CA-02 | CA | Nahr Sagara | 1931 |
 | 03C-CA-03 | CA | Kom Kadar | 1938 |
@@ -271,14 +334,15 @@ BB: civilizational river; CA: historic river provinces and principal ports; CL: 
 | 03C-CL-04 | CL | Kefelbruck | 1933 |
 | 03C-CL-05 | CL | Westerhaven | 1940 |
 
-### Oravento (02C) — 1 BB / 3 CA / 4 CL
+### Oravento (02C) — 2 BB / 3 CA / 4 CL
 
-BB: historic union; CA: major northern and southern regions; CL: rivers, coast towns and upland settlements.
+BB: historic crown and royal family; CA: major northern and southern regions; CL: rivers, coast towns and upland settlements.
 
 | Hull ID | Class | Name | Commissioned |
 |---|---|---|---:|
-| 02C-BB-01 | BB | União | 1922 |
-| 02C-CA-01 | CA | Esvaran | 1925 |
+| 02C-BB-01 | BB | Esvaran | 1922 |
+| 02C-BB-02 | BB | The Seven Princesses | 1941 |
+| 02C-CA-01 | CA | Khara Vento | 1925 |
 | 02C-CA-02 | CA | Ibarava | 1932 |
 | 02C-CA-03 | CA | Porto Alvarim | 1937 |
 | 02C-CL-01 | CL | Aruun | 1921 |
@@ -297,14 +361,16 @@ CA: historic chartered crown; CL: river or highland civic centers.
 | 03B-CL-02 | CL | Gonde Tekel | 1935 |
 | 03B-CL-03 | CL | Rinchenat | 1941 |
 
-### Vardburg (02A) — 1 BB / 3 CA / 4 CL
+### Vardburg (02A) — 3 BB / 3 CA / 4 CL
 
-BB: federation; CA: constituent crown territories; CL: counties, cities and industrial ports.
+BB: constituent provinces; CA: constituent crown territories; CL: counties, cities and industrial ports.
 
 | Hull ID | Class | Name | Commissioned |
 |---|---|---|---:|
-| 02A-BB-01 | BB | Commonwealth | 1938 |
-| 02A-CA-01 | CA | Ilawen | 1929 |
+| 02A-BB-01 | BB | Ilawen | 1929 |
+| 02A-BB-02 | BB | Kalivard | 1938 |
+| 02A-BB-03 | BB | Olaraya | 1941 |
+| 02A-CA-01 | CA | Santalin | 1929 |
 | 02A-CA-02 | CA | Dangalon | 1935 |
 | 02A-CA-03 | CA | Szalavik | 1941 |
 | 02A-CL-01 | CL | Vornalaw | 1925 |
@@ -312,15 +378,16 @@ BB: federation; CA: constituent crown territories; CL: counties, cities and indu
 | 02A-CL-03 | CL | Talikad | 1936 |
 | 02A-CL-04 | CL | Szent Lira | 1940 |
 
-### Seyakara (03A) — 3 BB / 4 CA / 6 CL
+### Seyakara (03A) — 4 BB / 4 CA / 6 CL
 
-BB: iron, martial heroes and banners; CA: great domains and inherited regions; CL: smaller ports, capes and acquired stations.
+BB: iron, royal brothers and a martial hero; CA: great domains and inherited regions; CL: smaller ports, capes and acquired stations.
 
 | Hull ID | Class | Name | Commissioned |
 |---|---|---|---:|
 | 03A-BB-01 | BB | Kurogane | 1923 |
-| 03A-BB-02 | BB | Demirkan | 1933 |
-| 03A-BB-03 | BB | Gök Sancak | 1941 |
+| 03A-BB-02 | BB | Prince Akihiro | 1933 |
+| 03A-BB-03 | BB | Prince Osmanobu | 1933 |
+| 03A-BB-04 | BB | Demirkan | 1941 |
 | 03A-CA-01 | CA | Karajima | 1926 |
 | 03A-CA-02 | CA | Sendara | 1930 |
 | 03A-CA-03 | CA | Kurohama | 1935 |
@@ -332,13 +399,14 @@ BB: iron, martial heroes and banners; CA: great domains and inherited regions; C
 | 03A-CL-05 | CL | Akhisawa | 1937 |
 | 03A-CL-06 | CL | Tanjare | 1940 |
 
-### Dunseol (02B) — 0 BB / 2 CA / 4 CL
+### Dunseol (02B) — 1 BB / 2 CA / 4 CL
 
-CA: historic valleys and ancestral crown; CL: regional civic and harbor names.
+BB: ancestral crown; CA: historic valleys and regions; CL: regional civic and harbor names.
 
 | Hull ID | Class | Name | Commissioned |
 |---|---|---|---:|
-| 02B-CA-01 | CA | Aserun | 1931 |
+| 02B-BB-01 | BB | Aserun | 1936 |
+| 02B-CA-01 | CA | Baekryeon | 1931 |
 | 02B-CA-02 | CA | Seorun | 1938 |
 | 02B-CL-01 | CL | Hwayeon | 1925 |
 | 02B-CL-02 | CL | Haejin | 1929 |
@@ -355,12 +423,14 @@ CA: strategic mountain pass; CL: valleys and frontier river towns.
 | 10A-CL-01 | CL | Sarn | 1928 |
 | 10A-CL-02 | CL | Talinagh | 1940 |
 
-### Nalaru (13C) — 0 BB / 2 CA / 4 CL
+### Nalaru (13C) — 2 BB / 2 CA / 4 CL
 
-CA: mainland and island founding centers; CL: ports and river towns from both cultural spheres.
+BB: user-chosen names, meanings to be recorded; CA: mainland and island founding centers; CL: ports and river towns from both cultural spheres.
 
 | Hull ID | Class | Name | Commissioned |
 |---|---|---|---:|
+| 13C-BB-01 | BB | Panen | 1935 |
+| 13C-BB-02 | BB | Sulanjana | 1937 |
 | 13C-CA-01 | CA | Halumai | 1930 |
 | 13C-CA-02 | CA | Wadi Meret | 1938 |
 | 13C-CL-01 | CL | Naitasi | 1925 |
@@ -379,17 +449,19 @@ CA: restored historic crown and strategic harbor; CL: river and jungle coast set
 | 10C-CL-02 | CL | Thanh Yatai | 1931 |
 | 10C-CL-03 | CL | Vinh Talo | 1940 |
 
-### Varmeya (06A) — 4 BB / 5 CA / 9 CL
+### Varmeya (06A) — 6 BB / 5 CA / 9 CL
 
-BB: royal majesty and civilizational heartlands; CA: major provinces and fortified centers; CL: towns, rivers, birds, flowers and smaller harbors. Avoid commemorating acquired outposts as capital ships.
+BB: monarchs, historic crowns, home provinces and a naval victory; CA: major provinces and fortified centers; CL: towns, rivers, birds, flowers and smaller harbors. Capital ships do not commemorate acquired outposts.
 
 | Hull ID | Class | Name | Commissioned |
 |---|---|---|---:|
 | 06A-BB-01 | BB | Varmanapura | 1909 |
-| 06A-BB-02 | BB | Varmeya | 1919 |
+| 06A-BB-02 | BB | Kadamar | 1919 |
 | 06A-BB-03 | BB | King Suryavarman | 1933 |
-| 06A-BB-04 | BB | Queen Isabela | 1942 |
-| 06A-CA-01 | CA | Kadamar | 1922 |
+| 06A-BB-04 | BB | Montara | 1935 |
+| 06A-BB-05 | BB | Andravolo | 1937 |
+| 06A-BB-06 | BB | Queen Isabela | 1942 |
+| 06A-CA-01 | CA | Nosy Varen | 1922 |
 | 06A-CA-02 | CA | Sreva | 1926 |
 | 06A-CA-03 | CA | Lusavara | 1930 |
 | 06A-CA-04 | CA | Banteay Arun | 1935 |
@@ -404,18 +476,20 @@ BB: royal majesty and civilizational heartlands; CA: major provinces and fortifi
 | 06A-CL-08 | CL | Lotus Bloom | 1939 |
 | 06A-CL-09 | CL | Vitoria | 1941 |
 
-### Talumara (08A) — 3 BB / 4 CA / 9 CL
+### Talumara (08A) — 5 BB / 4 CA / 9 CL
 
-BB: enterprise and prosperity; CA: great commercial and royal regions; CL: ports, rivers and navigation imagery.
+BB: enterprise, prosperity and the Velasoran crown; CA: great commercial and royal regions; CL: ports, rivers and navigation imagery.
 
 | Hull ID | Class | Name | Commissioned |
 |---|---|---|---:|
 | 08A-BB-01 | BB | Venture Star | 1911 |
 | 08A-BB-02 | BB | Prosperity | 1920 |
-| 08A-BB-03 | BB | Horizon | 1937 |
+| 08A-BB-03 | BB | Velasora | 1932 |
+| 08A-BB-04 | BB | Horizon | 1937 |
+| 08A-BB-05 | BB | Fortune | 1940 |
 | 08A-CA-01 | CA | Bandar Sulaya | 1923 |
 | 08A-CA-02 | CA | Sriwahana | 1928 |
-| 08A-CA-03 | CA | Velasora | 1933 |
+| 08A-CA-03 | CA | Nusuvara | 1933 |
 | 08A-CA-04 | CA | Gunung Sariva | 1939 |
 | 08A-CL-01 | CL | Teluk Ramba | 1920 |
 | 08A-CL-02 | CL | Suralang | 1923 |
@@ -427,15 +501,17 @@ BB: enterprise and prosperity; CA: great commercial and royal regions; CL: ports
 | 08A-CL-08 | CL | Wayfinder | 1939 |
 | 08A-CL-09 | CL | Trade Wind | 1941 |
 
-### Chavaran (08C) — 3 BB / 5 CA / 7 CL
+### Chavaran (08C) — 5 BB / 5 CA / 7 CL
 
-BB: revival and martial resolve; CA: great home regions and historic heartland; CL: rivers, towns and ports.
+BB: nation, capital river, revival and a naval victory; CA: great home regions and historic heartland; CL: rivers, towns and ports.
 
 | Hull ID | Class | Name | Commissioned |
 |---|---|---|---:|
 | 08C-BB-01 | BB | Chavaran | 1910 |
 | 08C-BB-02 | BB | Ascendant | 1932 |
-| 08C-BB-03 | BB | Leviathan | 1942 |
+| 08C-BB-03 | BB | Anhai | 1936 |
+| 08C-BB-04 | BB | Lior | 1939 |
+| 08C-BB-05 | BB | Leviathan | 1942 |
 | 08C-CA-01 | CA | Talungri | 1924 |
 | 08C-CA-02 | CA | Pandavara | 1928 |
 | 08C-CA-03 | CA | Rangadun | 1933 |
@@ -447,15 +523,16 @@ BB: revival and martial resolve; CA: great home regions and historic heartland; 
 | 08C-CL-04 | CL | Jalayun | 1932 |
 | 08C-CL-05 | CL | Kandarai | 1935 |
 | 08C-CL-06 | CL | Valaun | 1938 |
-| 08C-CL-07 | CL | Lior | 1941 |
+| 08C-CL-07 | CL | Sari | 1941 |
 
-### Rakhthai (12B) — 1 BB / 2 CA / 4 CL
+### Rakhthai (12B) — 2 BB / 2 CA / 4 CL
 
-BB: independence; CA: main defensive regions and capes; CL: smaller settlements and river names.
+BB: independence and unbreakable strength; CA: main defensive regions and capes; CL: smaller settlements and river names.
 
 | Hull ID | Class | Name | Commissioned |
 |---|---|---|---:|
 | 12B-BB-01 | BB | Unbowed | 1931 |
+| 12B-BB-02 | BB | Vajra | 1939 |
 | 12B-CA-01 | CA | Nakhon Varen | 1929 |
 | 12B-CA-02 | CA | Laem Dara | 1937 |
 | 12B-CL-01 | CL | Pak Raka | 1924 |
@@ -481,16 +558,18 @@ CA: island sovereignty expressed geographically; CL: coastal center.
 | 13A-CA-01 | CA | Tefara | 1936 |
 | 13A-CL-01 | CL | Aoa Nui | 1940 |
 
-### Navarisse (07A) — 3 BB / 6 CA / 7 CL
+### Navarisse (07A) — 5 BB / 6 CA / 7 CL
 
-BB: imperial authority; CA: principal provinces and imperial centers; CL: smaller cities and river ports. Avoid appropriating the old indigenous royal capitals as capital-ship honors.
+BB: imperial authority, dynasty and capital; CA: principal provinces and imperial centers; CL: smaller cities and river ports. Avoid appropriating the old indigenous royal capitals as capital-ship honors.
 
 | Hull ID | Class | Name | Commissioned |
 |---|---|---|---:|
 | 07A-BB-01 | BB | Inevitable | 1914 |
 | 07A-BB-02 | BB | Civilization | 1925 |
-| 07A-BB-03 | BB | White Empress | 1940 |
-| 07A-CA-01 | CA | Navarograd | 1923 |
+| 07A-BB-03 | BB | Navarograd | 1933 |
+| 07A-BB-04 | BB | Naporov | 1937 |
+| 07A-BB-05 | BB | White Empress | 1940 |
+| 07A-CA-01 | CA | Iles Jumelles | 1923 |
 | 07A-CA-02 | CA | Montessara | 1926 |
 | 07A-CA-03 | CA | Bansharet | 1929 |
 | 07A-CA-04 | CA | Sarukai | 1932 |
@@ -506,12 +585,12 @@ BB: imperial authority; CA: principal provinces and imperial centers; CL: smalle
 
 ### Indravai (07B) — 2 BB / 4 CA / 8 CL
 
-BB: oceanic grandeur; CA: historic maritime provinces and island groups; CL: river and harbor settlements, maritime imagery.
+BB: oceanic grandeur and imperial ceremony; CA: historic maritime provinces and island groups; CL: river and harbor settlements, maritime imagery.
 
 | Hull ID | Class | Name | Commissioned |
 |---|---|---|---:|
 | 07B-BB-01 | BB | Ananta | 1917 |
-| 07B-BB-02 | BB | Rogue | 1935 |
+| 07B-BB-02 | BB | Ashvamedha | 1935 |
 | 07B-CA-01 | CA | Sundarava | 1925 |
 | 07B-CA-02 | CA | Indravati | 1929 |
 | 07B-CA-03 | CA | Kadalavai | 1934 |
@@ -525,13 +604,14 @@ BB: oceanic grandeur; CA: historic maritime provinces and island groups; CL: riv
 | 07B-CL-07 | CL | Lotus Current | 1938 |
 | 07B-CL-08 | CL | Pearl Current | 1941 |
 
-### Walim (07C) — 1 BB / 2 CA / 4 CL
+### Walim (07C) — 2 BB / 2 CA / 4 CL
 
-BB: national covenant; CA: two founding crowns; CL: coastal and river settlements.
+BB: national covenant and a royal heir; CA: two founding crowns; CL: coastal and river settlements.
 
 | Hull ID | Class | Name | Commissioned |
 |---|---|---|---:|
 | 07C-BB-01 | BB | Al-Mithaq | 1939 |
+| 07C-BB-02 | BB | Bayani the Great | 1941 |
 | 07C-CA-01 | CA | Darumara | 1931 |
 | 07C-CA-02 | CA | Qashir | 1936 |
 | 07C-CL-01 | CL | Lumawe | 1927 |
@@ -550,13 +630,14 @@ CA: one historic constituent crown (highest surface symbol); CL: old indigenous 
 | 05C-CL-02 | CL | Koralpur | 1936 |
 | 05C-CL-03 | CL | Te Raukura | 1940 |
 
-### Orunaka (05A) — 1 BB / 3 CA / 5 CL
+### Orunaka (05A) — 2 BB / 3 CA / 5 CL
 
-BB: ancestral navigator; CA: major ancestral island provinces; CL: ports and river settlements.
+BB: user-chosen names, meanings to be recorded; CA: major ancestral island provinces; CL: ports and river settlements.
 
 | Hull ID | Class | Name | Commissioned |
 |---|---|---|---:|
-| 05A-BB-01 | BB | Kairu Arakachi | 1930 |
+| 05A-BB-01 | BB | Kaio | 1930 |
+| 05A-BB-02 | BB | Ekaiteregina | 1938 |
 | 05A-CA-01 | CA | Orunai | 1925 |
 | 05A-CA-02 | CA | Itsasava | 1933 |
 | 05A-CA-03 | CA | Kumahoro | 1939 |
@@ -582,16 +663,19 @@ CL: royal coast settlement; modest maritime establishment.
 |---|---|---|---:|
 | 13B-CL-01 | CL | Batu Roa | 1936 |
 
-### Aravela (12A) — 4 BB / 7 CA / 10 CL
+### Aravela (12A) — 7 BB / 7 CA / 10 CL
 
-BB: royal and martial grandeur; CA: major shires and historic maritime domains; CL: ports, cities, headlands and lesser nautical virtues.
+BB: monarchy, nation, battle honours and martial grandeur; CA: major shires and historic maritime domains; CL: ports, cities, headlands and lesser nautical virtues.
 
 | Hull ID | Class | Name | Commissioned |
 |---|---|---|---:|
-| 12A-BB-01 | BB | Sea Lion | 1919 |
+| 12A-BB-01 | BB | Wrath | 1919 |
 | 12A-BB-02 | BB | Queen Elenora | 1927 |
 | 12A-BB-03 | BB | Aravela | 1930 |
-| 12A-BB-04 | BB | Dynasty | 1940 |
+| 12A-BB-04 | BB | Aravewaddy | 1935 |
+| 12A-BB-05 | BB | Salena | 1938 |
+| 12A-BB-06 | BB | Valmora | 1938 |
+| 12A-BB-07 | BB | Dynasty | 1940 |
 | 12A-CA-01 | CA | Crownleigh | 1922 |
 | 12A-CA-02 | CA | Balevan | 1925 |
 | 12A-CA-03 | CA | Fenward | 1927 |
@@ -610,33 +694,34 @@ BB: royal and martial grandeur; CA: major shires and historic maritime domains; 
 | 12A-CL-09 | CL | Watchful | 1939 |
 | 12A-CL-10 | CL | Seaward | 1941 |
 
-### Savarene (11A) — 3 BB / 5 CA / 5 CL
+### Savarene (11A) — 4 BB / 5 CA / 5 CL
 
-BB: royal majesty and defiance; CA: major regions and historic capital districts; CL: local ports, rivers and coastal places.
+BB: royal majesty, defiance and a naval victory; CA: major regions and historic capital districts; CL: local ports, rivers and coastal places.
 
 | Hull ID | Class | Name | Commissioned |
 |---|---|---|---:|
-| 11A-BB-01 | BB | La Soberana | 1920 |
-| 11A-BB-02 | BB | La Indómita | 1928 |
-| 11A-BB-03 | BB | Reina Marisol | 1941 |
+| 11A-BB-01 | BB | Soberana | 1920 |
+| 11A-BB-02 | BB | Indómita | 1928 |
+| 11A-BB-03 | BB | Bravena | 1938 |
+| 11A-BB-04 | BB | Reina Marisol | 1941 |
 | 11A-CA-01 | CA | Valdazari | 1923 |
 | 11A-CA-02 | CA | Sierra Mavuno | 1927 |
 | 11A-CA-03 | CA | Bandari Salena | 1930 |
 | 11A-CA-04 | CA | Valmeria | 1935 |
 | 11A-CA-05 | CA | Pemba de Sal | 1939 |
 | 11A-CL-01 | CL | Puerto Savre | 1922 |
-| 11A-CL-02 | CL | Salena | 1926 |
+| 11A-CL-02 | CL | Puerto Salmar | 1926 |
 | 11A-CL-03 | CL | San Varenzo | 1930 |
 | 11A-CL-04 | CL | Cala Bravena | 1936 |
 | 11A-CL-05 | CL | Alondra | 1940 |
 
 ### Daranow (11B) — 1 BB / 3 CA / 4 CL
 
-BB: national heraldry; CA: core regions and historic marches; CL: cities and coastal places.
+BB: royal name; CA: core regions and historic marches; CL: cities and coastal places.
 
 | Hull ID | Class | Name | Commissioned |
 |---|---|---|---:|
-| 11B-BB-01 | BB | White Falcon | 1924 |
+| 11B-BB-01 | BB | King Jan II | 1924 |
 | 11B-CA-01 | CA | Warsam | 1927 |
 | 11B-CA-02 | CA | Gora Sahan | 1934 |
 | 11B-CA-03 | CA | Dekow | 1939 |
@@ -670,9 +755,9 @@ CL: mountain kingdom's coastal port; modest fleet's largest ship.
 
 | Type | Count |
 |---|---:|
-| BB | 47 |
+| BB | 82 |
 | CA | 104 |
 | CL | 175 |
-| Total | 326 |
+| Total | 361 |
 
-All 38 realms included; Isandlmarke is landlocked. No changes to the established 1942 force totals. Optional Seyakaran Hoshinari remains outside this table.
+All 38 realms included; Isandlmarke is landlocked. Force totals match the [1942 force establishments](FORCE_ESTABLISHMENTS_1942.md).

@@ -45,7 +45,7 @@ The approved name **Kesarine Empire** supersedes Navaratine Empire and the earli
 | Tyrun | Tirun (old map spelling) |
 | Qingluo | Qinglo, Chinglo |
 | Maravia | Moravia (dictation); Suralem (superseded working name, same realm 11C); Maravian replaces Suralemi |
-| Belavanne | Belavan; Belavannian Succession and Conquest (formerly Sarukaian historical conflict) |
+| Belavanne | Belavan; War of the Belavannian Crown, formerly Belavannian Succession and Conquest (earlier Sarukaian historical conflict) |
 | Darumara | replaces Iramu only as founding Walimi kingdom, not as province name |
 
 Use current files as spelling authority unless the user explicitly renames an entity.

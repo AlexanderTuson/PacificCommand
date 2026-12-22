@@ -36,7 +36,7 @@ A comparatively recently ennobled industrial dynasty, the Volchennes owe their p
 
 **Power:** Landed estates, regional trade, ancient title and cross-frontier connections.
 
-The Devran monarchy falls in the Belavannian Succession and Conquest (1822–1837). The rebellion of 1864 and subsequent compromise on provincial privileges help preserve a distinct aristocratic interest. The Devrans are comparatively aloof from the imperial court, with old connections toward Koralen and Indravai. They are not automatically allied with the Temirzhans: the two lost crowns have distinct local concerns and histories. Their cooperation or disagreement matters for the southern frontier.
+The Devran monarchy falls in the War of the Belavannian Crown (1822–1837). The rebellion of 1864 and subsequent compromise on provincial privileges help preserve a distinct aristocratic interest. The Devrans are comparatively aloof from the imperial court, with old connections toward Koralen and Indravai. They are not automatically allied with the Temirzhans: the two lost crowns have distinct local concerns and histories. Their cooperation or disagreement matters for the southern frontier.
 
 ### House Belskarin — Ancient imperial nobility
 
