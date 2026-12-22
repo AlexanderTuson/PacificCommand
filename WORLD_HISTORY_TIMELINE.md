@@ -473,7 +473,7 @@ Varmeya emerged as **Custodian of the Straits**, responsible for guaranteeing in
 
 #### The legacy by 1942
 
-The war transformed regional politics: Varmeya became the guarantor and beneficiary of the new maritime order; Talumara's costly victory intensified its own rivalry with Varmeya; Oravento resented Vitoria; Yaxara recovered its homeland while remaining vulnerable to great-power pressure. Aravela reinforced its existing alliance with Varmeya, while Savarene remained wary of their combined influence. Nurakai checked the extent of Varmeya's conquest without reversing its rise. Chavaran's defeat profoundly shaped the postwar generation, including Pieter Kila, born in 1915, whose desire to recover national grandeur draws on the loss of Vijaraya, Kautharan, Hon Xan and the old strait position.
+The war transformed regional politics: Varmeya became the guarantor and beneficiary of the new maritime order; Talumara's costly victory intensified its own rivalry with Varmeya; Oravento resented Vitoria; Yaxara recovered its homeland while remaining vulnerable to great-power pressure. Aravela reinforced its existing alliance with Varmeya, while Savarene remained wary of their combined influence. Nurakai checked the extent of Varmeya's conquest without reversing its rise. Chavaran's defeat profoundly shaped the postwar generation, including Pieter Kila, born c. 1917, whose desire to recover national grandeur draws on the loss of Vijaraya, Kautharan, Hon Xan and the old strait position.
 
 Treaty name, specific fortifications, exact economic/administrative arrangements, casualty totals, prewar western Velasoran history and Ilha Brava's earlier ownership remain open.
 
@@ -600,7 +600,7 @@ Maravia's two destroyers at Valmora Bay are its entire permanent naval losses in
 
 Salena is the climactic battle, later and more decisive than Valmora Bay. Savarene's surviving fleet can no longer reverse the war. At Fortareza it attempts to interdict the invasion, withdrawing after losing one light cruiser and one destroyer; Aravela loses one destroyer. At Ramang, Tharawa loses one light cruiser and two destroyers, Savarene one destroyer and Aravela one destroyer. Both land campaigns remain contested; neither is a major fleet battle. The Ramang campaign is the final strategic defeat.
 
-Six of these battles now give their names to battleships in the [1942 naval register](canon/NAVAL_REGISTER_1942.md): **Salena** and **Valmora** (Aravela), **Montara** (Varmeya), **Vikenhaven** (Omarvik), **Bravena** (Savarene) and **Anhai** (Chavaran). Selwyn and Larkhaven are Aravelan cruisers. Talan, Sundamar, Eydarsund, Savi, Sembara and Menkar remain unused and available for later ships.
+Six of these battles now give their names to battleships in the [1942 naval register](canon/NAVAL_REGISTER_1942.md): **Salena** and **Valmora** (Aravela), **Montara** (Varmeya), **Vikenhaven** (Omarvik), **Bravena** (Savarene) and **Anhai** (Chavaran). Selwyn, Larkhaven, Talan, Sundamar, Eydarsund, Savi, Sembara and Menkar remain unused and available for later ships.
 
 ### Peninsular War
 

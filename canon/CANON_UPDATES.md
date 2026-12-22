@@ -93,7 +93,7 @@ The user-approved sovereign is **King Mappalarang Aisingkara**, replacing the fo
 
 ## 1942 naval naming register — approved (19 December 2026)
 
-**Superseded by the 22 December 2026 section below.** The 47-battleship list and the Hoshinari question are historical.
+**Superseded by the 22 December 2026 section below.** The 47-battleship list, all cruiser names and the Hoshinari question are historical.
 
 The [naval register](NAVAL_REGISTER_1942.md) and [machine-readable roster](NAVAL_REGISTER_1942.csv) establish 47 battleship, 104 heavy cruiser and 175 light cruiser names with commissioning-year estimates. The final user-approved battleship revisions are incorporated; all cruiser names and dates are retained. White Empress's name is accepted, but the significance of White is intentionally open and unrelated to Natalia's complexion. The proposed fourth Seyakaran battleship Hoshinari is outside the official roster pending a force-establishment decision. No force quantities, map ownership, battle honors or live deployments are changed.
 
@@ -110,9 +110,9 @@ This section overrides anything older in this file.
 - Navarisse's ship is spelled **Naporov**, like the dynasty.
 - Farvik keeps one battleship, **Hrafnar**. Her sister **Varjn** was sunk at Sundamar in 1912. These replace the names Sea Raven and Northern Star.
 - Mazheran's **Nahravan** (1938) inherits the name of the ship lost in the 1913 expedition.
-- Twelve cruisers were given working names because a battleship took theirs.
+- All cruiser names are withdrawn, to be chosen later. Destroyers are also unnamed.
 - Commissioning years are working estimates.
-- Heavy cruiser, light cruiser and destroyer numbers are unchanged; the larger figures discussed are **not approved**.
+- The user approved the larger fleets: 115 heavy cruisers, 192 light cruisers and 479 destroyers, 868 warships in all. See [force establishments](FORCE_ESTABLISHMENTS_1942.md).
 
 **War names.** Velasoran War (1631–1638), War of the Eshavaran Succession (1586–1604) and War of the Belavannian Crown (1822–1837).
 
@@ -121,6 +121,7 @@ This section overrides anything older in this file.
 **People.**
 - General **Channareth Sovannareth** (Varmeya) masterminded the land campaign against Oravento and wanted to push north despite Nurakai.
 - Admiral **Rashid Vinter** (Farvik) died in 1941 at about 71, after years as naval secretary, royal adviser and mentor to King Hamzah.
+- **Pieter Kila** (Chavaran) is 25 in 1942, so he was born c. 1917. This replaces the earlier birth year of 1915.
 - Aruhanga: Princess Malia's children are Kaimana 16, Aina 13, Ren 9 and Leilani 5.
 - Nurakai: La Makkara's sons are La Batu 16 and La Iskandar 12.
 - The four Kairen princes of Taluyr are all bold in different ways, not one bold brother and three quiet ones.

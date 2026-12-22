@@ -7,4 +7,4 @@ Edit the map in the program, export it, and replace the JSON here. The HTML carr
 
 Five provinces have no land attached and look like leftovers: Outer Roads (06C-06), Oceanside Stations (08A-06), Palevau (08C-05), North Isles (12A-07) and a second Vitoria. They have been left as they are.
 
-The warship totals stored in the map's economy data are the old ones (619 ships). The [naval register](../../canon/NAVAL_REGISTER_1942.md) is current.
+The warship totals stored in the map's economy data are the old ones (619 ships). The current total is 868; see the [force establishments](../../canon/FORCE_ESTABLISHMENTS_1942.md).

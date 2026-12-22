@@ -2,7 +2,7 @@
 
 A month-by-month model of trade, industry, money, food, shipbuilding and recruitment for all 38 realms, 1942–1951.
 
-**Status:** the results here were made with the old fleets (47 battleships, 619 warships). They need a rerun once cruiser and destroyer numbers are approved. They are a peaceful test of the game's rules, not history.
+**Status:** the results here were made with the old fleets (47 battleships, 619 warships). The approved fleets are now 868 warships, so the simulation needs a rerun. They are a peaceful test of the game's rules, not history.
 
 - `outputs/` — the last scenario, results, country report and resource changes. Start with `Military Industrial Results.md`.
 - `engine/` — the program and the inputs it needs. Keep `engine` and `outputs` side by side; the program reads from both.

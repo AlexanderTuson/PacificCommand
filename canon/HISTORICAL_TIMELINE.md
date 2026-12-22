@@ -125,8 +125,8 @@ Except where expressly stated, years below are arithmetic estimates from opening
 | c. 1912 | Nalaru | Nahla Taitano | D |
 | c. 1912 | Taluyr | Crown Prince Arslan II Kairen | D |
 | 1913 | Veyland | Safiyya Didi | D/W |
-| 1915 | Chavaran | Pieter Kila | C (explicit birth year; makes him 26 or 27 in 1942, older profile says 25) |
 | 1917 | Seyakara | Akihiro Kurozade | D (established opening age 25) |
+| c. 1917 | Chavaran | Pieter Kila | D (established opening age 25) |
 | c. 1918 (1942 age 24) | Merekhet | Arya Daniel Hassan-Sukarta | U |
 | 1921 | Varmeya | Isabela Varman | D (established opening age 21) |
 | 1923 | Zhaoren | Yao Weitian | D (established opening age 19) |
@@ -160,7 +160,7 @@ Events are undated unless noted. Present ambitions are not completed historical 
 | Walim | C: Samira rises from commoner origins, marries into dynasty, kills husband and rules; young son and guard loyalty established | Dynastic ambitions; son's future not fixed |
 | Talumara | W: Willem's engineering orientation established in design | Crown-directed commercial and engineering development |
 | Aruhanga | U: Mele's formative milestones undated | Protecting ancestral maritime heritage amid development |
-| Chavaran | C: Pieter born 1915 after strait war; graduates naval academy; upland upbringing | Seeks renewed maritime leverage |
+| Chavaran | C: Pieter born c. 1917 after strait war; graduates naval academy; upland upbringing | Seeks renewed maritime leverage |
 | Isandlmarke | C/W: Iskandar educated at Swiss-inspired aristocratic court | Military discipline and transformative ambition |
 | Veyland | W: Safiyya undertakes real maritime service | Technical confidence and limits of personal experience |
 | Omarvik | U: Mansur's formative milestones undated | Consistent sea-law diplomacy |

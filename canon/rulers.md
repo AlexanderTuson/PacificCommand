@@ -288,7 +288,7 @@ She can recognize a disastrous bargain concealed beneath flattering language. Ye
 
 ### 08C — Chavaran: King Pieter Kila
 
-**Opening age:** 25. Born in 1915, two years after the 1913 settlement of the War of the Two Straits (1906–1913). His generation grew up with the loss of Vijaraya, Kautharan, Hon Xan and Chavaran's former control of the straits; his restorationist ambitions draw on this history. A graduate of the Chavaran Naval Academy. **Provenance:** User retains his character and proposes a recent more hospitable strait policy contrasted with Pieter's desire to return to older maritime leverage. The resulting political design is provisional.
+**Opening age:** 25. Born c. 1917, about four years after the 1913 settlement of the War of the Two Straits (1906–1913). His generation grew up with the loss of Vijaraya, Kautharan, Hon Xan and Chavaran's former control of the straits; his restorationist ambitions draw on this history. A graduate of the Chavaran Naval Academy. **Provenance:** User retains his character and proposes a recent more hospitable strait policy contrasted with Pieter's desire to return to older maritime leverage. The resulting political design is provisional.
 
 Pieter remains reserved, stubborn, attentive to neglected petitioners and difficult to bribe. His upland upbringing makes him skeptical that port prosperity reaches the whole kingdom. He wants the strait to finance an independent national life, rather than make Chavaran merely a convenient service station for richer powers.
 
