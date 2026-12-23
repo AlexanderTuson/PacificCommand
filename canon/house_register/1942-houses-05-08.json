@@ -49,7 +49,7 @@
    "people": [
     {
      "id": "H-07A-temirzhan-head",
-     "given": "Anjali",
+     "given": "Akmaral",
      "sex": "f",
      "age": 47,
      "role": "current head",
@@ -59,7 +59,7 @@
     },
     {
      "id": "H-07A-temirzhan-spouse",
-     "given": "Dmitri",
+     "given": "Batyr",
      "sex": "m",
      "age": 44,
      "role": "spouse",
@@ -68,7 +68,7 @@
      "natal_house": null
     },
     {
-     "given": "Arjun",
+     "given": "Timur",
      "sex": "m",
      "age": 23,
      "id": "H-07A-temirzhan-child-1",
@@ -154,7 +154,7 @@
    "people": [
     {
      "id": "H-07A-volchenne-head",
-     "given": "Arjun",
+     "given": "Antoine",
      "sex": "m",
      "age": 47,
      "role": "current head",
@@ -164,7 +164,7 @@
     },
     {
      "id": "H-07A-volchenne-spouse",
-     "given": "Natalia",
+     "given": "Élise",
      "sex": "f",
      "age": 44,
      "role": "spouse",
@@ -173,7 +173,7 @@
      "natal_house": null
     },
     {
-     "given": "Anik",
+     "given": "Claude",
      "sex": "m",
      "age": 24,
      "id": "H-07A-volchenne-child-1",
@@ -234,7 +234,7 @@
    "people": [
     {
      "id": "H-07A-devran-head",
-     "given": "Nikolai",
+     "given": "Ermek",
      "sex": "m",
      "age": 49,
      "role": "current head",
@@ -244,7 +244,7 @@
     },
     {
      "id": "H-07A-devran-spouse",
-     "given": "Leela",
+     "given": "Aigul",
      "sex": "f",
      "age": 43,
      "role": "spouse",
@@ -253,7 +253,7 @@
      "natal_house": null
     },
     {
-     "given": "Viktor",
+     "given": "Arman",
      "sex": "m",
      "age": 19,
      "id": "H-07A-devran-child-1",
@@ -266,7 +266,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Claire",
+     "given": "Altynai",
      "sex": "f",
      "age": 17,
      "id": "H-07A-devran-child-2",
@@ -279,7 +279,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Alexei",
+     "given": "Timur",
      "sex": "m",
      "age": 14,
      "id": "H-07A-devran-child-3",
@@ -292,7 +292,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Natalia",
+     "given": "Sholpan",
      "sex": "f",
      "age": 13,
      "id": "H-07A-devran-child-4",
@@ -305,7 +305,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Pierre",
+     "given": "Daniyar",
      "sex": "m",
      "age": 10,
      "id": "H-07A-devran-child-5",
@@ -318,7 +318,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Irina",
+     "given": "Gulnar",
      "sex": "f",
      "age": 9,
      "id": "H-07A-devran-child-6",
@@ -381,7 +381,7 @@
    "people": [
     {
      "id": "H-07A-belskarin-head",
-     "given": "Pierre",
+     "given": "Boris",
      "sex": "m",
      "age": 48,
      "role": "current head",
@@ -391,7 +391,7 @@
     },
     {
      "id": "H-07A-belskarin-spouse",
-     "given": "Anastasia",
+     "given": "Tatiana",
      "sex": "f",
      "age": 44,
      "role": "spouse",
@@ -400,7 +400,7 @@
      "natal_house": null
     },
     {
-     "given": "Natalia",
+     "given": "Marina",
      "sex": "f",
      "age": 21,
      "id": "H-07A-belskarin-child-1",
@@ -413,7 +413,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Alexei",
+     "given": "Pavel",
      "sex": "m",
      "age": 18,
      "id": "H-07A-belskarin-child-2",
@@ -476,7 +476,7 @@
    "people": [
     {
      "id": "H-07A-de-varenne-head",
-     "given": "Dmitri",
+     "given": "Jean",
      "sex": "m",
      "age": 62,
      "role": "current head",
@@ -486,7 +486,7 @@
     },
     {
      "id": "H-07A-de-varenne-spouse",
-     "given": "Elena",
+     "given": "Amélie",
      "sex": "f",
      "age": 60,
      "role": "spouse",
@@ -496,7 +496,7 @@
     },
     {
      "id": "H-07A-de-varenne-late-child",
-     "given": "Pierre",
+     "given": "Henri",
      "sex": "m",
      "age_at_death": 5,
      "role": "deceased child",
@@ -508,7 +508,7 @@
     },
     {
      "id": "H-07A-de-varenne-sibling",
-     "given": "Arjun",
+     "given": "Philippe",
      "sex": "m",
      "age": 53,
      "role": "collateral succession candidate (legal status open)",
@@ -562,7 +562,7 @@
    "people": [
     {
      "id": "H-07A-choudharen-head",
-     "given": "Dmitri",
+     "given": "Debashish",
      "sex": "m",
      "age": 56,
      "role": "current head",
@@ -572,7 +572,7 @@
     },
     {
      "id": "H-07A-choudharen-spouse",
-     "given": "Anastasia",
+     "given": "Sharmila",
      "sex": "f",
      "age": 53,
      "role": "spouse",
@@ -581,7 +581,7 @@
      "natal_house": null
     },
     {
-     "given": "Camille",
+     "given": "Malati",
      "sex": "f",
      "age": 31,
      "id": "H-07A-choudharen-child-1",
@@ -594,7 +594,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Anjali",
+     "given": "Aparna",
      "sex": "f",
      "age": 28,
      "id": "H-07A-choudharen-child-2",
@@ -607,7 +607,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Natalia",
+     "given": "Anima",
      "sex": "f",
      "age": 27,
      "id": "H-07A-choudharen-child-3",
@@ -668,7 +668,7 @@
    "people": [
     {
      "id": "H-07A-vetrovin-head",
-     "given": "Dmitri",
+     "given": "Sergei",
      "sex": "m",
      "age": 62,
      "role": "current head",
@@ -700,7 +700,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Nikolai",
+     "given": "Aleksei",
      "sex": "m",
      "age": 29,
      "id": "H-07A-vetrovin-child-2",
@@ -713,7 +713,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Leela",
+     "given": "Natalia",
      "sex": "f",
      "age": 28,
      "id": "H-07A-vetrovin-child-3",
@@ -727,7 +727,7 @@
     },
     {
      "id": "H-07A-vetrovin-sibling",
-     "given": "Sergei",
+     "given": "Viktor",
      "sex": "m",
      "age": 53,
      "role": "sibling; household adviser",
@@ -962,7 +962,7 @@
    "people": [
     {
      "id": "H-06A-viraseth-head",
-     "given": "Sokha",
+     "given": "Sarith",
      "sex": "m",
      "age": 64,
      "role": "current head",
@@ -972,7 +972,7 @@
     },
     {
      "id": "H-06A-viraseth-spouse",
-     "given": "Sophea",
+     "given": "Dara",
      "sex": "f",
      "age": 61,
      "role": "spouse",
@@ -981,7 +981,7 @@
      "natal_house": null
     },
     {
-     "given": "Clara",
+     "given": "Chenda",
      "sex": "f",
      "age": 34,
      "id": "H-06A-viraseth-child-1",
@@ -994,7 +994,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Soa",
+     "given": "Bopha",
      "sex": "f",
      "age": 31,
      "id": "H-06A-viraseth-child-2",
@@ -1007,7 +1007,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Isabela",
+     "given": "Soriya",
      "sex": "f",
      "age": 30,
      "id": "H-06A-viraseth-child-3",
@@ -1082,7 +1082,7 @@
    "people": [
     {
      "id": "H-06A-sovannareth-head",
-     "given": "Tiago",
+     "given": "Bora",
      "sex": "m",
      "age": 57,
      "role": "current head",
@@ -1092,7 +1092,7 @@
     },
     {
      "id": "H-06A-sovannareth-spouse",
-     "given": "Mariana",
+     "given": "Sreyneang",
      "sex": "f",
      "role": "spouse",
      "status": "deceased",
@@ -1101,7 +1101,7 @@
      "age_if_alive_in_1942": 55
     },
     {
-     "given": "Vannak",
+     "given": "Samnang",
      "sex": "m",
      "age": 32,
      "id": "H-06A-sovannareth-child-1",
@@ -1114,7 +1114,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Clara",
+     "given": "Soriya",
      "sex": "f",
      "age": 30,
      "id": "H-06A-sovannareth-child-2",
@@ -1127,7 +1127,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Rado",
+     "given": "Chan",
      "sex": "m",
      "age": 27,
      "id": "H-06A-sovannareth-child-3",
@@ -1140,7 +1140,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Ana",
+     "given": "Malina",
      "sex": "f",
      "age": 26,
      "id": "H-06A-sovannareth-child-4",
@@ -1286,7 +1286,7 @@
    "people": [
     {
      "id": "H-06A-de-noronha-head",
-     "given": "Sokha",
+     "given": "Domingos",
      "sex": "m",
      "age": 61,
      "role": "current head",
@@ -1296,7 +1296,7 @@
     },
     {
      "id": "H-06A-de-noronha-spouse",
-     "given": "Mariana",
+     "given": "Lúcia",
      "sex": "f",
      "age": 57,
      "role": "spouse",
@@ -1760,7 +1760,7 @@
    "people": [
     {
      "id": "H-08C-dharanai-head",
-     "given": "Henri",
+     "given": "Phuc",
      "sex": "m",
      "age": 58,
      "role": "current head",
@@ -1770,7 +1770,7 @@
     },
     {
      "id": "H-08C-dharanai-sibling",
-     "given": "Po",
+     "given": "Kiet",
      "sex": "m",
      "age": 47,
      "role": "collateral succession candidate (legal status open)",
@@ -2068,7 +2068,7 @@
    "people": [
     {
      "id": "H-07B-senavira-head",
-     "given": "Ravi",
+     "given": "Pranav",
      "sex": "m",
      "age": 67,
      "role": "current head",
@@ -2078,7 +2078,7 @@
     },
     {
      "id": "H-07B-senavira-spouse",
-     "given": "Lakshmi",
+     "given": "Meera",
      "sex": "f",
      "age": 65,
      "role": "spouse",
@@ -2087,7 +2087,7 @@
      "natal_house": null
     },
     {
-     "given": "Julien",
+     "given": "Rohit",
      "sex": "m",
      "age": 32,
      "id": "H-07B-senavira-child-1",
@@ -2100,7 +2100,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Leela",
+     "given": "Uma",
      "sex": "f",
      "age": 30,
      "id": "H-07B-senavira-child-2",
@@ -2113,7 +2113,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Auguste",
+     "given": "Ravi",
      "sex": "m",
      "age": 27,
      "id": "H-07B-senavira-child-3",
@@ -2126,7 +2126,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Isabelle",
+     "given": "Lakshmi",
      "sex": "f",
      "age": 26,
      "id": "H-07B-senavira-child-4",
@@ -2139,7 +2139,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Tane",
+     "given": "Dev",
      "sex": "m",
      "age": 23,
      "id": "H-07B-senavira-child-5",
@@ -2152,7 +2152,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Amélie",
+     "given": "Priya",
      "sex": "f",
      "age": 22,
      "id": "H-07B-senavira-child-6",
@@ -2165,7 +2165,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Iosefa",
+     "given": "Arjun",
      "sex": "m",
      "age": 19,
      "id": "H-07B-senavira-child-7",
@@ -2240,7 +2240,7 @@
    "people": [
     {
      "id": "H-07B-venkataran-head",
-     "given": "Pierre",
+     "given": "Dev",
      "sex": "m",
      "age": 65,
      "role": "current head",
@@ -2250,7 +2250,7 @@
     },
     {
      "id": "H-07B-venkataran-spouse",
-     "given": "Isabelle",
+     "given": "Uma",
      "sex": "f",
      "role": "spouse",
      "status": "deceased",
@@ -2259,7 +2259,7 @@
      "age_if_alive_in_1942": 61
     },
     {
-     "given": "Tane",
+     "given": "Ravi",
      "sex": "m",
      "age": 31,
      "id": "H-07B-venkataran-child-1",
@@ -2272,7 +2272,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Lakshmi",
+     "given": "Indira",
      "sex": "f",
      "age": 29,
      "id": "H-07B-venkataran-child-2",
@@ -2285,7 +2285,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Vikram",
+     "given": "Rohit",
      "sex": "m",
      "age": 26,
      "id": "H-07B-venkataran-child-3",
@@ -2298,7 +2298,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Anika",
+     "given": "Radha",
      "sex": "f",
      "age": 25,
      "id": "H-07B-venkataran-child-4",
@@ -2589,7 +2589,7 @@
    "people": [
     {
      "id": "H-05C-te-raukura-head",
-     "given": "Wiremu",
+     "given": "Hoani",
      "sex": "m",
      "age": 64,
      "role": "current head",
@@ -2599,7 +2599,7 @@
     },
     {
      "id": "H-05C-te-raukura-spouse",
-     "given": "Anika",
+     "given": "Aroha",
      "sex": "f",
      "age": 58,
      "role": "spouse",
@@ -2608,7 +2608,7 @@
      "natal_house": null
     },
     {
-     "given": "Aroha",
+     "given": "Leilani",
      "sex": "f",
      "age": 35,
      "id": "H-05C-te-raukura-child-1",
@@ -2621,7 +2621,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Kiran",
+     "given": "Kauri",
      "sex": "m",
      "age": 32,
      "id": "H-05C-te-raukura-child-2",
@@ -2803,7 +2803,7 @@
    "people": [
     {
      "id": "H-05C-pradhan-head",
-     "given": "Kiran",
+     "given": "Dev",
      "sex": "m",
      "age": 61,
      "role": "current head",
@@ -2813,7 +2813,7 @@
     },
     {
      "id": "H-05C-pradhan-spouse",
-     "given": "Tara",
+     "given": "Uma",
      "sex": "f",
      "age": 57,
      "role": "spouse",
@@ -2822,7 +2822,7 @@
      "natal_house": null
     },
     {
-     "given": "Matiu",
+     "given": "Ravi",
      "sex": "m",
      "age": 31,
      "id": "H-05C-pradhan-child-1",
@@ -2878,7 +2878,7 @@
    "people": [
     {
      "id": "H-07C-al-rashdan-head",
-     "given": "Amira",
+     "given": "Samira",
      "sex": "f",
      "age": 44,
      "role": "current head",
@@ -2888,7 +2888,7 @@
     },
     {
      "id": "H-07C-al-rashdan-spouse",
-     "given": "Farid",
+     "given": "Hassan",
      "sex": "m",
      "role": "spouse",
      "status": "deceased",
@@ -2897,7 +2897,7 @@
      "age_if_alive_in_1942": 42
     },
     {
-     "given": "Nur",
+     "given": "Iman",
      "sex": "f",
      "age": 22,
      "id": "H-07C-al-rashdan-child-1",
@@ -2910,7 +2910,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Amir",
+     "given": "Nasir",
      "sex": "m",
      "age": 19,
      "id": "H-07C-al-rashdan-child-2",
@@ -3249,7 +3249,7 @@
    "people": [
     {
      "id": "H-08B-vakalani-head",
-     "given": "Latu",
+     "given": "Matiu",
      "sex": "m",
      "age": 58,
      "role": "current head",
@@ -3449,7 +3449,7 @@
    "people": [
     {
      "id": "H-05A-izawa-head",
-     "given": "Haru",
+     "given": "Haruto",
      "sex": "m",
      "age": 67,
      "role": "current head",
@@ -3459,7 +3459,7 @@
     },
     {
      "id": "H-05A-izawa-spouse",
-     "given": "Miyara",
+     "given": "Chiyo",
      "sex": "f",
      "age": 63,
      "role": "spouse",
@@ -3468,7 +3468,7 @@
      "natal_house": null
     },
     {
-     "given": "Tane",
+     "given": "Kazuo",
      "sex": "m",
      "age": 35,
      "id": "H-05A-izawa-child-1",
@@ -3481,7 +3481,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Yui",
+     "given": "Haruka",
      "sex": "f",
      "age": 33,
      "id": "H-05A-izawa-child-2",
@@ -3494,7 +3494,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Unai",
+     "given": "Akira",
      "sex": "m",
      "age": 30,
      "id": "H-05A-izawa-child-3",
@@ -3507,7 +3507,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Amaya",
+     "given": "Kiyomi",
      "sex": "f",
      "age": 29,
      "id": "H-05A-izawa-child-4",
@@ -3520,7 +3520,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Tama",
+     "given": "Haru",
      "sex": "m",
      "age": 26,
      "id": "H-05A-izawa-child-5",
@@ -3533,7 +3533,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Ane",
+     "given": "Akemi",
      "sex": "f",
      "age": 25,
      "id": "H-05A-izawa-child-6",
@@ -3546,7 +3546,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Aitor",
+     "given": "Takeshi",
      "sex": "m",
      "age": 22,
      "id": "H-05A-izawa-child-7",
@@ -3609,7 +3609,7 @@
    "people": [
     {
      "id": "H-05A-te-aho-head",
-     "given": "Haru",
+     "given": "Tane",
      "sex": "m",
      "age": 51,
      "role": "current head",
@@ -3619,7 +3619,7 @@
     },
     {
      "id": "H-05A-te-aho-spouse",
-     "given": "Ane",
+     "given": "Tehani",
      "sex": "f",
      "age": 47,
      "role": "spouse",
@@ -3628,7 +3628,7 @@
      "natal_house": null
     },
     {
-     "given": "Kenji",
+     "given": "Wiremu",
      "sex": "m",
      "age": 27,
      "id": "H-05A-te-aho-child-1",
@@ -3641,7 +3641,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Hanae",
+     "given": "Anahera",
      "sex": "f",
      "age": 25,
      "id": "H-05A-te-aho-child-2",
@@ -3654,7 +3654,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Tama",
+     "given": "Tamati",
      "sex": "m",
      "age": 22,
      "id": "H-05A-te-aho-child-3",
@@ -3667,7 +3667,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Hina",
+     "given": "Maia",
      "sex": "f",
      "age": 21,
      "id": "H-05A-te-aho-child-4",
@@ -3680,7 +3680,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Tane",
+     "given": "Ari",
      "sex": "m",
      "age": 18,
      "id": "H-05A-te-aho-child-5",
@@ -3693,7 +3693,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Yui",
+     "given": "Malia",
      "sex": "f",
      "age": 17,
      "id": "H-05A-te-aho-child-6",
@@ -3706,7 +3706,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Unai",
+     "given": "Tama",
      "sex": "m",
      "age": 14,
      "id": "H-05A-te-aho-child-7",
@@ -3762,7 +3762,7 @@
    "people": [
     {
      "id": "H-05A-etxeberria-head",
-     "given": "Miyara",
+     "given": "Arantxa",
      "sex": "f",
      "age": 52,
      "role": "current head",
@@ -3772,7 +3772,7 @@
     },
     {
      "id": "H-05A-etxeberria-spouse",
-     "given": "Unai",
+     "given": "Asier",
      "sex": "m",
      "age": 47,
      "role": "spouse",
@@ -3781,7 +3781,7 @@
      "natal_house": null
     },
     {
-     "given": "Ane",
+     "given": "Nagore",
      "sex": "f",
      "age": 27,
      "id": "H-05A-etxeberria-child-1",
@@ -3794,7 +3794,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Tama",
+     "given": "Patxi",
      "sex": "m",
      "age": 24,
      "id": "H-05A-etxeberria-child-2",
@@ -4196,7 +4196,7 @@
    "people": [
     {
      "id": "H-05B-te-rangi-head",
-     "given": "Amastan",
+     "given": "Tane",
      "sex": "m",
      "age": 67,
      "role": "current head",
@@ -4206,7 +4206,7 @@
     },
     {
      "id": "H-05B-te-rangi-spouse",
-     "given": "Amaya",
+     "given": "Maia",
      "sex": "f",
      "age": 65,
      "role": "spouse",
@@ -4215,7 +4215,7 @@
      "natal_house": null
     },
     {
-     "given": "Akli",
+     "given": "Ari",
      "sex": "m",
      "age": 32,
      "id": "H-05B-te-rangi-child-1",
@@ -4228,7 +4228,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Tazira",
+     "given": "Malia",
      "sex": "f",
      "age": 30,
      "id": "H-05B-te-rangi-child-2",
@@ -4241,7 +4241,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Ivik",
+     "given": "Tama",
      "sex": "m",
      "age": 27,
      "id": "H-05B-te-rangi-child-3",
@@ -4254,7 +4254,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Taziri",
+     "given": "Tehani",
      "sex": "f",
      "age": 26,
      "id": "H-05B-te-rangi-child-4",
@@ -4267,7 +4267,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Kalluk",
+     "given": "Kauri",
      "sex": "m",
      "age": 23,
      "id": "H-05B-te-rangi-child-5",
@@ -4280,7 +4280,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Nuna",
+     "given": "Leilani",
      "sex": "f",
      "age": 22,
      "id": "H-05B-te-rangi-child-6",
@@ -4293,7 +4293,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Idris",
+     "given": "Matiu",
      "sex": "m",
      "age": 19,
      "id": "H-05B-te-rangi-child-7",
@@ -4436,7 +4436,7 @@
    "people": [
     {
      "id": "H-06A-chanthavong-head",
-     "given": "Sokha",
+     "given": "Bora",
      "sex": "m",
      "age": 49,
      "role": "current head",
@@ -4446,7 +4446,7 @@
     },
     {
      "id": "H-06A-chanthavong-spouse",
-     "given": "Elena",
+     "given": "Reaksmey",
      "sex": "f",
      "age": 45,
      "role": "spouse",
@@ -4455,7 +4455,7 @@
      "natal_house": null
     },
     {
-     "given": "Vannak",
+     "given": "Dara",
      "sex": "m",
      "age": 22,
      "id": "H-06A-chanthavong-child-1",
@@ -4468,7 +4468,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Clara",
+     "given": "Sreymom",
      "sex": "f",
      "age": 20,
      "id": "H-06A-chanthavong-child-2",
@@ -4481,7 +4481,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Rado",
+     "given": "Arun",
      "sex": "m",
      "age": 17,
      "id": "H-06A-chanthavong-child-3",
@@ -4494,7 +4494,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Ana",
+     "given": "Sophea",
      "sex": "f",
      "age": 16,
      "id": "H-06A-chanthavong-child-4",
@@ -4507,7 +4507,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Rafael",
+     "given": "Sokha",
      "sex": "m",
      "age": 13,
      "id": "H-06A-chanthavong-child-5",
@@ -4520,7 +4520,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Mariana",
+     "given": "Kolab",
      "sex": "f",
      "age": 12,
      "id": "H-06A-chanthavong-child-6",
@@ -4583,7 +4583,7 @@
    "people": [
     {
      "id": "H-06A-ratsimba-head",
-     "given": "Tiago",
+     "given": "Hery",
      "sex": "m",
      "age": 49,
      "role": "current head",
@@ -4593,7 +4593,7 @@
     },
     {
      "id": "H-06A-ratsimba-spouse",
-     "given": "Mariana",
+     "given": "Noro",
      "sex": "f",
      "role": "spouse",
      "status": "deceased",
@@ -4615,7 +4615,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Ana",
+     "given": "Hasina",
      "sex": "f",
      "age": 23,
      "id": "H-06A-ratsimba-child-2",
@@ -4628,7 +4628,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "João",
+     "given": "Rivo",
      "sex": "m",
      "age": 20,
      "id": "H-06A-ratsimba-child-3",
@@ -4641,7 +4641,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Elena",
+     "given": "Volana",
      "sex": "f",
      "age": 19,
      "id": "H-06A-ratsimba-child-4",
@@ -4699,7 +4699,7 @@
    "people": [
     {
      "id": "H-06A-soares-head",
-     "given": "Rado",
+     "given": "António",
      "sex": "m",
      "age": 59,
      "role": "current head",
@@ -4709,7 +4709,7 @@
     },
     {
      "id": "H-06A-soares-spouse",
-     "given": "Clara",
+     "given": "Ana",
      "sex": "f",
      "age": 54,
      "role": "spouse",
@@ -4718,7 +4718,7 @@
      "natal_house": null
     },
     {
-     "given": "Sokha",
+     "given": "Pedro",
      "sex": "m",
      "age": 33,
      "id": "H-06A-soares-child-1",
@@ -4731,7 +4731,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Mariana",
+     "given": "Helena",
      "sex": "f",
      "age": 31,
      "id": "H-06A-soares-child-2",
@@ -4744,7 +4744,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "João",
+     "given": "Henrique",
      "sex": "m",
      "age": 28,
      "id": "H-06A-soares-child-3",
@@ -4757,7 +4757,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Elena",
+     "given": "Clara",
      "sex": "f",
      "age": 27,
      "id": "H-06A-soares-child-4",
@@ -4770,7 +4770,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Vannak",
+     "given": "Paulo",
      "sex": "m",
      "age": 24,
      "id": "H-06A-soares-child-5",
@@ -4783,7 +4783,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Fara",
+     "given": "Lúcia",
      "sex": "f",
      "age": 23,
      "id": "H-06A-soares-child-6",
@@ -4796,7 +4796,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Tiago",
+     "given": "Luís",
      "sex": "m",
      "age": 20,
      "id": "H-06A-soares-child-7",
@@ -4851,7 +4851,7 @@
    "people": [
     {
      "id": "H-06A-vongsa-head",
-     "given": "Rafael",
+     "given": "Veasna",
      "sex": "m",
      "age": 44,
      "role": "current head",
@@ -4861,7 +4861,7 @@
     },
     {
      "id": "H-06A-vongsa-spouse",
-     "given": "Sreymom",
+     "given": "Dara",
      "sex": "f",
      "age": 40,
      "role": "spouse",
@@ -4870,7 +4870,7 @@
      "natal_house": null
     },
     {
-     "given": "Isabela",
+     "given": "Chenda",
      "sex": "f",
      "age": 16,
      "id": "H-06A-vongsa-child-1",
@@ -4883,7 +4883,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Fara",
+     "given": "Bopha",
      "sex": "f",
      "age": 13,
      "id": "H-06A-vongsa-child-2",
@@ -4948,7 +4948,7 @@
    "people": [
     {
      "id": "H-06C-sainbileg-head",
-     "given": "Kirana",
+     "given": "Nara",
      "sex": "f",
      "age": 44,
      "role": "current head",
@@ -4958,7 +4958,7 @@
     },
     {
      "id": "H-06C-sainbileg-spouse",
-     "given": "Raka",
+     "given": "Bilguun",
      "sex": "m",
      "role": "spouse",
      "status": "deceased",
@@ -4967,7 +4967,7 @@
      "age_if_alive_in_1942": 38
     },
     {
-     "given": "Sari",
+     "given": "Bayarmaa",
      "sex": "f",
      "age": 15,
      "id": "H-06C-sainbileg-child-1",
@@ -4980,7 +4980,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Arslan",
+     "given": "Chuluun",
      "sex": "m",
      "age": 12,
      "id": "H-06C-sainbileg-child-2",
@@ -5341,7 +5341,7 @@
    "people": [
     {
      "id": "H-06C-chuluun-head",
-     "given": "La Makkara",
+     "given": "Sain",
      "sex": "m",
      "age": 56,
      "role": "current head",
@@ -5351,7 +5351,7 @@
     },
     {
      "id": "H-06C-chuluun-spouse",
-     "given": "Saran",
+     "given": "Suvd",
      "sex": "f",
      "age": 54,
      "role": "spouse",
@@ -5360,7 +5360,7 @@
      "natal_house": null
     },
     {
-     "given": "Andi Maya",
+     "given": "Nara",
      "sex": "f",
      "age": 33,
      "id": "H-06C-chuluun-child-1",
@@ -5373,7 +5373,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Altani",
+     "given": "Bolor",
      "sex": "f",
      "age": 30,
      "id": "H-06C-chuluun-child-2",
@@ -5386,7 +5386,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Melati",
+     "given": "Altani",
      "sex": "f",
      "age": 29,
      "id": "H-06C-chuluun-child-3",
@@ -5515,7 +5515,7 @@
    "people": [
     {
      "id": "H-06C-de-araujo-head",
-     "given": "Batu",
+     "given": "Francisco",
      "sex": "m",
      "age": 66,
      "role": "current head",
@@ -5525,7 +5525,7 @@
     },
     {
      "id": "H-06C-de-araujo-sibling",
-     "given": "La Makkara",
+     "given": "Rafael",
      "sex": "m",
      "age": 63,
      "role": "collateral succession candidate (legal status open)",
@@ -5585,7 +5585,7 @@
    "people": [
     {
      "id": "H-07A-levchenko-head",
-     "given": "Anik",
+     "given": "Boris",
      "sex": "m",
      "age": 56,
      "role": "current head",
@@ -5595,7 +5595,7 @@
     },
     {
      "id": "H-07A-levchenko-spouse",
-     "given": "Anjali",
+     "given": "Nina",
      "sex": "f",
      "age": 51,
      "role": "spouse",
@@ -5604,7 +5604,7 @@
      "natal_house": null
     },
     {
-     "given": "Irina",
+     "given": "Natalia",
      "sex": "f",
      "age": 28,
      "id": "H-07A-levchenko-child-1",
@@ -5672,7 +5672,7 @@
    "people": [
     {
      "id": "H-07A-de-brissac-head",
-     "given": "Camille",
+     "given": "Émilie",
      "sex": "f",
      "age": 60,
      "role": "current head",
@@ -5682,7 +5682,7 @@
     },
     {
      "id": "H-07A-de-brissac-spouse",
-     "given": "Alexei",
+     "given": "Marcel",
      "sex": "m",
      "role": "spouse",
      "status": "deceased",
@@ -5704,7 +5704,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Viktor",
+     "given": "Claude",
      "sex": "m",
      "age": 31,
      "id": "H-07A-de-brissac-child-2",
@@ -5761,7 +5761,7 @@
    "people": [
     {
      "id": "H-07A-morozov-head",
-     "given": "Viktor",
+     "given": "Pavel",
      "sex": "m",
      "age": 65,
      "role": "current head",
@@ -5771,7 +5771,7 @@
     },
     {
      "id": "H-07A-morozov-spouse",
-     "given": "Irina",
+     "given": "Natalia",
      "sex": "f",
      "age": 60,
      "role": "spouse",
@@ -5780,7 +5780,7 @@
      "natal_house": null
     },
     {
-     "given": "Alexei",
+     "given": "Dmitri",
      "sex": "m",
      "age": 35,
      "id": "H-07A-morozov-child-1",
@@ -5793,7 +5793,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Natalia",
+     "given": "Anna",
      "sex": "f",
      "age": 33,
      "id": "H-07A-morozov-child-2",
@@ -5806,7 +5806,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Arjun",
+     "given": "Lev",
      "sex": "m",
      "age": 30,
      "id": "H-07A-morozov-child-3",
@@ -5819,7 +5819,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Camille",
+     "given": "Marina",
      "sex": "f",
      "age": 29,
      "id": "H-07A-morozov-child-4",
@@ -5832,7 +5832,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Henri",
+     "given": "Andrei",
      "sex": "m",
      "age": 26,
      "id": "H-07A-morozov-child-5",
@@ -5845,7 +5845,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Leela",
+     "given": "Sofia",
      "sex": "f",
      "age": 25,
      "id": "H-07A-morozov-child-6",
@@ -5900,7 +5900,7 @@
    "people": [
     {
      "id": "H-07A-sen-head",
-     "given": "Alexei",
+     "given": "Rajiv",
      "sex": "m",
      "age": 45,
      "role": "current head",
@@ -5910,7 +5910,7 @@
     },
     {
      "id": "H-07A-sen-spouse",
-     "given": "Irina",
+     "given": "Indrani",
      "sex": "f",
      "age": 41,
      "role": "spouse",
@@ -5919,7 +5919,7 @@
      "natal_house": null
     },
     {
-     "given": "Dmitri",
+     "given": "Abhijit",
      "sex": "m",
      "age": 17,
      "id": "H-07A-sen-child-1",
@@ -5985,7 +5985,7 @@
    "people": [
     {
      "id": "H-07B-chatterjee-head",
-     "given": "Julien",
+     "given": "Pranab",
      "sex": "m",
      "age": 49,
      "role": "current head",
@@ -5995,7 +5995,7 @@
     },
     {
      "id": "H-07B-chatterjee-spouse",
-     "given": "Anjali",
+     "given": "Indrani",
      "sex": "f",
      "age": 46,
      "role": "spouse",
@@ -6004,7 +6004,7 @@
      "natal_house": null
     },
     {
-     "given": "Ravi",
+     "given": "Amal",
      "sex": "m",
      "age": 22,
      "id": "H-07B-chatterjee-child-1",
@@ -6017,7 +6017,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Priya",
+     "given": "Anima",
      "sex": "f",
      "age": 20,
      "id": "H-07B-chatterjee-child-2",
@@ -6030,7 +6030,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Tane",
+     "given": "Rajiv",
      "sex": "m",
      "age": 17,
      "id": "H-07B-chatterjee-child-3",
@@ -6043,7 +6043,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Lakshmi",
+     "given": "Leela",
      "sex": "f",
      "age": 16,
      "id": "H-07B-chatterjee-child-4",
@@ -6056,7 +6056,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Auguste",
+     "given": "Abhijit",
      "sex": "m",
      "age": 13,
      "id": "H-07B-chatterjee-child-5",
@@ -6069,7 +6069,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Isabelle",
+     "given": "Suchitra",
      "sex": "f",
      "age": 12,
      "id": "H-07B-chatterjee-child-6",
@@ -6127,7 +6127,7 @@
    "people": [
     {
      "id": "H-07B-tuiasoani-head",
-     "given": "Julien",
+     "given": "Wiremu",
      "sex": "m",
      "age": 57,
      "role": "current head",
@@ -6137,7 +6137,7 @@
     },
     {
      "id": "H-07B-tuiasoani-spouse",
-     "given": "Lakshmi",
+     "given": "Malia",
      "sex": "f",
      "age": 52,
      "role": "spouse",
@@ -6146,7 +6146,7 @@
      "natal_house": null
     },
     {
-     "given": "Ravi",
+     "given": "Tane",
      "sex": "m",
      "age": 29,
      "id": "H-07B-tuiasoani-child-1",
@@ -6159,7 +6159,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Priya",
+     "given": "Tehani",
      "sex": "f",
      "age": 27,
      "id": "H-07B-tuiasoani-child-2",
@@ -6172,7 +6172,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Tane",
+     "given": "Kauri",
      "sex": "m",
      "age": 24,
      "id": "H-07B-tuiasoani-child-3",
@@ -6185,7 +6185,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Amélie",
+     "given": "Sina",
      "sex": "f",
      "age": 23,
      "id": "H-07B-tuiasoani-child-4",
@@ -6198,7 +6198,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Auguste",
+     "given": "Tama",
      "sex": "m",
      "age": 20,
      "id": "H-07B-tuiasoani-child-5",
@@ -6211,7 +6211,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Isabelle",
+     "given": "Maia",
      "sex": "f",
      "age": 19,
      "id": "H-07B-tuiasoani-child-6",
@@ -6361,7 +6361,7 @@
    "people": [
     {
      "id": "H-07C-abdallah-head",
-     "given": "Idris",
+     "given": "Farid",
      "sex": "m",
      "age": 48,
      "role": "current head",
@@ -6371,7 +6371,7 @@
     },
     {
      "id": "H-07C-abdallah-spouse",
-     "given": "Amina",
+     "given": "Farah",
      "sex": "f",
      "age": 46,
      "role": "spouse",
@@ -6380,7 +6380,7 @@
      "natal_house": null
     },
     {
-     "given": "Nur",
+     "given": "Safiya",
      "sex": "f",
      "age": 24,
      "id": "H-07C-abdallah-child-1",
@@ -6393,7 +6393,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Amir",
+     "given": "Rashid",
      "sex": "m",
      "age": 21,
      "id": "H-07C-abdallah-child-2",
@@ -7133,7 +7133,7 @@
    "people": [
     {
      "id": "H-08B-tala-head",
-     "given": "Haruto",
+     "given": "Tamati",
      "sex": "m",
      "age": 51,
      "role": "current head",
@@ -7143,7 +7143,7 @@
     },
     {
      "id": "H-08B-tala-spouse",
-     "given": "Hana",
+     "given": "Tehani",
      "sex": "f",
      "age": 48,
      "role": "spouse",
@@ -7152,7 +7152,7 @@
      "natal_house": null
     },
     {
-     "given": "Rangi",
+     "given": "Kauri",
      "sex": "m",
      "age": 24,
      "id": "H-08B-tala-child-1",
@@ -7165,7 +7165,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Mele",
+     "given": "Leilani",
      "sex": "f",
      "age": 22,
      "id": "H-08B-tala-child-2",
@@ -7178,7 +7178,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Kenji",
+     "given": "Tane",
      "sex": "m",
      "age": 19,
      "id": "H-08B-tala-child-3",
@@ -7191,7 +7191,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Hina",
+     "given": "Moana",
      "sex": "f",
      "age": 18,
      "id": "H-08B-tala-child-4",
@@ -7252,7 +7252,7 @@
    "people": [
     {
      "id": "H-08B-tevita-head",
-     "given": "Latu",
+     "given": "Hoani",
      "sex": "m",
      "age": 64,
      "role": "current head",
@@ -7262,7 +7262,7 @@
     },
     {
      "id": "H-08B-tevita-spouse",
-     "given": "Hina",
+     "given": "Tiare",
      "sex": "f",
      "age": 60,
      "role": "spouse",
@@ -7271,7 +7271,7 @@
      "natal_house": null
     },
     {
-     "given": "Noa",
+     "given": "Leilani",
      "sex": "f",
      "age": 31,
      "id": "H-08B-tevita-child-1",
@@ -7284,7 +7284,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Haruto",
+     "given": "Kauri",
      "sex": "m",
      "age": 28,
      "id": "H-08B-tevita-child-2",
@@ -7341,7 +7341,7 @@
    "people": [
     {
      "id": "H-08B-tanaka-head",
-     "given": "Tane",
+     "given": "Masaru",
      "sex": "m",
      "age": 45,
      "role": "current head",
@@ -7351,7 +7351,7 @@
     },
     {
      "id": "H-08B-tanaka-spouse",
-     "given": "Moana",
+     "given": "Haruka",
      "sex": "f",
      "age": 43,
      "role": "spouse",
@@ -7360,7 +7360,7 @@
      "natal_house": null
     },
     {
-     "given": "Tama",
+     "given": "Akira",
      "sex": "m",
      "age": 20,
      "id": "H-08B-tanaka-child-1",
@@ -7520,7 +7520,7 @@
    "people": [
     {
      "id": "H-08C-vunivalu-head",
-     "given": "Po",
+     "given": "Manu",
      "sex": "m",
      "age": 50,
      "role": "current head",
@@ -7530,7 +7530,7 @@
     },
     {
      "id": "H-08C-vunivalu-spouse",
-     "given": "Anya",
+     "given": "Hina",
      "sex": "f",
      "age": 45,
      "role": "spouse",
@@ -7540,7 +7540,7 @@
     },
     {
      "id": "H-08C-vunivalu-sibling",
-     "given": "Minh",
+     "given": "Rangi",
      "sex": "m",
      "age": 46,
      "role": "collateral succession candidate (legal status open)",
@@ -7810,7 +7810,7 @@
    "people": [
     {
      "id": "H-05C-te-arawa-head",
-     "given": "Bishal",
+     "given": "Kauri",
      "sex": "m",
      "age": 45,
      "role": "current head",
@@ -7820,7 +7820,7 @@
     },
     {
      "id": "H-05C-te-arawa-spouse",
-     "given": "Tara",
+     "given": "Leilani",
      "sex": "f",
      "age": 41,
      "role": "spouse",
@@ -7829,7 +7829,7 @@
      "natal_house": null
     },
     {
-     "given": "Kiran",
+     "given": "Tama",
      "sex": "m",
      "age": 17,
      "id": "H-05C-te-arawa-child-1",
@@ -7985,7 +7985,7 @@
    "people": [
     {
      "id": "H-07B-de-velay-head",
-     "given": "Pierre",
+     "given": "Marcel",
      "sex": "m",
      "age": 53,
      "role": "current head",
@@ -7995,7 +7995,7 @@
     },
     {
      "id": "H-07B-de-velay-spouse",
-     "given": "Isabelle",
+     "given": "Madeleine",
      "sex": "f",
      "age": 50,
      "role": "spouse",
@@ -8004,7 +8004,7 @@
      "natal_house": null
     },
     {
-     "given": "Vikram",
+     "given": "Antoine",
      "sex": "m",
      "age": 28,
      "id": "H-07B-de-velay-child-1",
@@ -8017,7 +8017,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Anika",
+     "given": "Isabelle",
      "sex": "f",
      "age": 26,
      "id": "H-07B-de-velay-child-2",
@@ -8030,7 +8030,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Auguste",
+     "given": "André",
      "sex": "m",
      "age": 23,
      "id": "H-07B-de-velay-child-3",
@@ -8043,7 +8043,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Meera",
+     "given": "Émilie",
      "sex": "f",
      "age": 22,
      "id": "H-07B-de-velay-child-4",
@@ -8056,7 +8056,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Julien",
+     "given": "Henri",
      "sex": "m",
      "age": 19,
      "id": "H-07B-de-velay-child-5",
@@ -8112,7 +8112,7 @@
    "people": [
     {
      "id": "H-07C-al-qasiri-head",
-     "given": "Indira",
+     "given": "Iman",
      "sex": "f",
      "age": 60,
      "role": "current head",
@@ -8131,7 +8131,7 @@
      "natal_house": null
     },
     {
-     "given": "Nur",
+     "given": "Amira",
      "sex": "f",
      "age": 31,
      "id": "H-07C-al-qasiri-child-1",
@@ -8144,7 +8144,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Amir",
+     "given": "Hassan",
      "sex": "m",
      "age": 28,
      "id": "H-07C-al-qasiri-child-2",
@@ -8210,7 +8210,7 @@
    "people": [
     {
      "id": "H-06A-de-freitas-head",
-     "given": "Andry",
+     "given": "José",
      "sex": "m",
      "age": 64,
      "role": "current head",
@@ -8220,7 +8220,7 @@
     },
     {
      "id": "H-06A-de-freitas-spouse",
-     "given": "Soa",
+     "given": "Mariana",
      "sex": "f",
      "age": 61,
      "role": "spouse",
@@ -8229,7 +8229,7 @@
      "natal_house": null
     },
     {
-     "given": "Clara",
+     "given": "Lúcia",
      "sex": "f",
      "age": 33,
      "id": "H-06A-de-freitas-child-1",
@@ -8242,7 +8242,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Fara",
+     "given": "Clara",
      "sex": "f",
      "age": 30,
      "id": "H-06A-de-freitas-child-2",
@@ -8255,7 +8255,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Isabela",
+     "given": "Ana",
      "sex": "f",
      "age": 29,
      "id": "H-06A-de-freitas-child-3",
@@ -8320,7 +8320,7 @@
    "people": [
     {
      "id": "H-07A-rougemont-head",
-     "given": "Arjun",
+     "given": "Henri",
      "sex": "m",
      "age": 55,
      "role": "current head",
@@ -8330,7 +8330,7 @@
     },
     {
      "id": "H-07A-rougemont-spouse",
-     "given": "Camille",
+     "given": "Élise",
      "sex": "f",
      "age": 51,
      "role": "spouse",
@@ -8339,7 +8339,7 @@
      "natal_house": null
     },
     {
-     "given": "Nikolai",
+     "given": "Armand",
      "sex": "m",
      "age": 30,
      "id": "H-07A-rougemont-child-1",
@@ -8405,7 +8405,7 @@
    "people": [
     {
      "id": "H-07B-deshmukh-head",
-     "given": "Auguste",
+     "given": "Ravi",
      "sex": "m",
      "age": 67,
      "role": "current head",
@@ -8415,7 +8415,7 @@
     },
     {
      "id": "H-07B-deshmukh-spouse",
-     "given": "Anjali",
+     "given": "Indira",
      "sex": "f",
      "age": 62,
      "role": "spouse",
@@ -8425,7 +8425,7 @@
     },
     {
      "id": "H-07B-deshmukh-sibling",
-     "given": "Amélie",
+     "given": "Anjali",
      "sex": "f",
      "age": 60,
      "role": "collateral succession candidate (legal status open)",
@@ -8583,7 +8583,7 @@
    "people": [
     {
      "id": "H-06C-borjigin-head",
-     "given": "Batu",
+     "given": "Erdene",
      "sex": "m",
      "age": 58,
      "role": "current head",
@@ -8593,7 +8593,7 @@
     },
     {
      "id": "H-06C-borjigin-spouse",
-     "given": "Nara",
+     "given": "Saran",
      "sex": "f",
      "age": 55,
      "role": "spouse",
@@ -8602,7 +8602,7 @@
      "natal_house": null
     },
     {
-     "given": "Melati",
+     "given": "Altani",
      "sex": "f",
      "age": 32,
      "id": "H-06C-borjigin-child-1",
@@ -8615,7 +8615,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Andi Rafi",
+     "given": "Baatar",
      "sex": "m",
      "age": 29,
      "id": "H-06C-borjigin-child-2",
@@ -8628,7 +8628,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Andi Maya",
+     "given": "Nara",
      "sex": "f",
      "age": 28,
      "id": "H-06C-borjigin-child-3",
@@ -8642,7 +8642,7 @@
     },
     {
      "id": "H-06C-borjigin-sibling",
-     "given": "La Makkara",
+     "given": "Sodnom",
      "sex": "m",
      "age": 52,
      "role": "sibling; household adviser",
@@ -8701,7 +8701,7 @@
    "people": [
     {
      "id": "H-07A-sokolov-head",
-     "given": "Anik",
+     "given": "Viktor",
      "sex": "m",
      "age": 48,
      "role": "current head",
@@ -8711,7 +8711,7 @@
     },
     {
      "id": "H-07A-sokolov-spouse",
-     "given": "Anjali",
+     "given": "Ekaterina",
      "sex": "f",
      "age": 44,
      "role": "spouse",
@@ -8720,7 +8720,7 @@
      "natal_house": null
     },
     {
-     "given": "Leela",
+     "given": "Vera",
      "sex": "f",
      "age": 23,
      "id": "H-07A-sokolov-child-1",
@@ -8733,7 +8733,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Henri",
+     "given": "Lev",
      "sex": "m",
      "age": 20,
      "id": "H-07A-sokolov-child-2",
@@ -8798,7 +8798,7 @@
    "people": [
     {
      "id": "H-05A-aramburu-head",
-     "given": "Kenji",
+     "given": "Gorka",
      "sex": "m",
      "age": 48,
      "role": "current head",
@@ -8808,7 +8808,7 @@
     },
     {
      "id": "H-05A-aramburu-spouse",
-     "given": "Amaya",
+     "given": "Maite",
      "sex": "f",
      "age": 45,
      "role": "spouse",
@@ -8817,7 +8817,7 @@
      "natal_house": null
     },
     {
-     "given": "Yui",
+     "given": "Nerea",
      "sex": "f",
      "age": 25,
      "id": "H-05A-aramburu-child-1",
@@ -8830,7 +8830,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Tane",
+     "given": "Unai",
      "sex": "m",
      "age": 22,
      "id": "H-05A-aramburu-child-2",
@@ -8896,7 +8896,7 @@
    "people": [
     {
      "id": "H-06A-khemara-head",
-     "given": "Rado",
+     "given": "Dara",
      "sex": "m",
      "age": 67,
      "role": "current head",
@@ -8906,7 +8906,7 @@
     },
     {
      "id": "H-06A-khemara-spouse",
-     "given": "Ana",
+     "given": "Sreymom",
      "sex": "f",
      "age": 61,
      "role": "spouse",
@@ -8915,7 +8915,7 @@
      "natal_house": null
     },
     {
-     "given": "João",
+     "given": "Bora",
      "sex": "m",
      "age": 33,
      "id": "H-06A-khemara-child-1",
@@ -8928,7 +8928,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Elena",
+     "given": "Reaksmey",
      "sex": "f",
      "age": 31,
      "id": "H-06A-khemara-child-2",
@@ -8941,7 +8941,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Manuel",
+     "given": "Sokha",
      "sex": "m",
      "age": 28,
      "id": "H-06A-khemara-child-3",
@@ -8954,7 +8954,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Soa",
+     "given": "Chantha",
      "sex": "f",
      "age": 27,
      "id": "H-06A-khemara-child-4",
