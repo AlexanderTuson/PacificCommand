@@ -1,0 +1,3215 @@
+{
+ "version": 1,
+ "scenario": 1942,
+ "scale": {
+  "min": -10,
+  "max": 10,
+  "default": 0
+ },
+ "semantics": "Symmetric opening seed only; unknown relationships default 0. Derived priors are not historic facts or mandatory alliances. Cultural affinity is a distinct trait; no automatic hostility for different ancestry. Royal and personal links are in house registers; prospective matches confer no engagement. Future asymmetric preferences may supersede symmetric scores.",
+ "house_ids": [
+  "H-01A-bellavari",
+  "H-01A-da-costa",
+  "H-01A-kesarides",
+  "H-01A-miravanti",
+  "H-01A-selvaraj",
+  "H-01A-vardesh",
+  "H-01A-vasani",
+  "H-01A-vellari",
+  "H-01B-jayawardane",
+  "H-01B-perera",
+  "H-01B-shahvar",
+  "H-01B-weerasinghe",
+  "H-01B-wijesekara",
+  "H-01C-al-mansuri",
+  "H-01C-ben-azzar",
+  "H-01C-darveshan",
+  "H-01C-haapaniemi",
+  "H-01C-mehrabi",
+  "H-01C-navidi",
+  "H-01C-qasemi",
+  "H-01C-rautanen",
+  "H-01C-shirazi",
+  "H-02A-adesina",
+  "H-02A-afolayan",
+  "H-02A-balogh",
+  "H-02A-ban-dalisay",
+  "H-02A-ban-salcedo",
+  "H-02A-fekete",
+  "H-02A-kovacs",
+  "H-02A-nagy",
+  "H-02A-ogunleye",
+  "H-02A-olatunji",
+  "H-02A-varady",
+  "H-02B-choe",
+  "H-02B-kim",
+  "H-02B-macrae",
+  "H-02B-seong",
+  "H-02B-yun",
+  "H-02C-bataran",
+  "H-02C-cavalcante",
+  "H-02C-da-silveira",
+  "H-02C-de-alvarenga",
+  "H-02C-de-moura",
+  "H-02C-de-sa",
+  "H-02C-ferreira",
+  "H-02C-sodnom",
+  "H-03A-aksoy",
+  "H-03A-demir",
+  "H-03A-kanzaki",
+  "H-03A-kobayashi",
+  "H-03A-mizuhara",
+  "H-03A-saruhan",
+  "H-03A-takeda",
+  "H-03B-bekele",
+  "H-03B-gebrenat",
+  "H-03B-lhundup",
+  "H-03B-norbu",
+  "H-03B-tesfaye",
+  "H-03B-wangchuk",
+  "H-03C-adler",
+  "H-03C-al-nasiri",
+  "H-03C-el-masri",
+  "H-03C-hartmann",
+  "H-03C-kadarov",
+  "H-03C-pranoto",
+  "H-03C-szekely",
+  "H-03C-van-dijk",
+  "H-04A-diop",
+  "H-04A-sissokar",
+  "H-04A-skeldar",
+  "H-04A-traore",
+  "H-04B-guo",
+  "H-04B-liang",
+  "H-04B-lu",
+  "H-04B-qin",
+  "H-04B-shen-senaris",
+  "H-04B-sun",
+  "H-04B-xu",
+  "H-04B-zheng",
+  "H-04C-argyrenos",
+  "H-04C-drenakis",
+  "H-04C-leontaris",
+  "H-04C-manolis",
+  "H-04C-papadakis",
+  "H-04C-sarakidis",
+  "H-05A-arakachi",
+  "H-05A-aramburu",
+  "H-05A-etxeberria",
+  "H-05A-izawa",
+  "H-05A-te-aho",
+  "H-05B-kalluk",
+  "H-05B-kel-azaran",
+  "H-05B-kel-iferwan",
+  "H-05B-tarkik",
+  "H-05B-te-rangi",
+  "H-05C-altanbayar",
+  "H-05C-bhandari",
+  "H-05C-khoravan",
+  "H-05C-kovalenko",
+  "H-05C-pradhan",
+  "H-05C-rai",
+  "H-05C-te-arawa",
+  "H-05C-te-raukura",
+  "H-05C-thaparan",
+  "H-06A-chanthavong",
+  "H-06A-de-freitas",
+  "H-06A-de-noronha",
+  "H-06A-khemara",
+  "H-06A-ratsimba",
+  "H-06A-ravelo",
+  "H-06A-soares",
+  "H-06A-sovannareth",
+  "H-06A-viraseth",
+  "H-06A-vongsa",
+  "H-06C-andi-pute",
+  "H-06C-borjigin",
+  "H-06C-chuluun",
+  "H-06C-daeng-pabise",
+  "H-06C-de-araujo",
+  "H-06C-hulan",
+  "H-06C-jang",
+  "H-06C-manggala",
+  "H-06C-sainbileg",
+  "H-06C-tenriwana",
+  "H-07A-belskarin",
+  "H-07A-choudharen",
+  "H-07A-de-brissac",
+  "H-07A-de-varenne",
+  "H-07A-devran",
+  "H-07A-levchenko",
+  "H-07A-morozov",
+  "H-07A-rougemont",
+  "H-07A-sen",
+  "H-07A-sokolov",
+  "H-07A-temirzhan",
+  "H-07A-vetrovin",
+  "H-07A-volchenne",
+  "H-07B-chatterjee",
+  "H-07B-de-velay",
+  "H-07B-deshmukh",
+  "H-07B-senavira",
+  "H-07B-talavasa",
+  "H-07B-tuiasoani",
+  "H-07B-venkataran",
+  "H-07C-abdallah",
+  "H-07C-al-qasiri",
+  "H-07C-al-rashdan",
+  "H-07C-macapaar",
+  "H-07C-maradain",
+  "H-07C-maruhom",
+  "H-07C-nambayar",
+  "H-08A-hamengku",
+  "H-08A-namwena",
+  "H-08A-radjiman",
+  "H-08A-sasongko",
+  "H-08A-suryawan",
+  "H-08A-tevaka",
+  "H-08A-velasarin",
+  "H-08A-wibisana",
+  "H-08A-wijaya",
+  "H-08A-wiratama",
+  "H-08B-tala",
+  "H-08B-tanaka",
+  "H-08B-tevita",
+  "H-08B-vakalani",
+  "H-08C-dharanai",
+  "H-08C-jandarei",
+  "H-08C-po-nagar",
+  "H-08C-ramai",
+  "H-08C-vunivalu",
+  "H-09A-khumalo",
+  "H-09A-mavundla",
+  "H-09A-mvelani",
+  "H-09A-ndlovu",
+  "H-09A-nkosi",
+  "H-09A-van-der-merwe",
+  "H-09B-diarra",
+  "H-09B-faumuina",
+  "H-09B-haldorsen",
+  "H-09B-njordsen",
+  "H-09B-sankara",
+  "H-09B-te-rima",
+  "H-09C-al-bahri",
+  "H-09C-al-haddad",
+  "H-09C-al-karim",
+  "H-09C-al-safri",
+  "H-09C-keita",
+  "H-09C-nordin",
+  "H-10A-erden",
+  "H-10A-macaodha",
+  "H-10A-qarayel",
+  "H-10A-qutlu",
+  "H-10A-uluq",
+  "H-10B-aramyan",
+  "H-10B-arshakyan",
+  "H-10B-keshishian",
+  "H-10B-melikyan",
+  "H-10B-petrosyan",
+  "H-10B-vardanyan",
+  "H-10C-balam",
+  "H-10C-canul",
+  "H-10C-nguyen",
+  "H-10C-xul",
+  "H-11A-da-luz",
+  "H-11A-de-la-vega",
+  "H-11A-de-monteluz",
+  "H-11A-de-valcazar",
+  "H-11A-mwangi",
+  "H-11A-vargas",
+  "H-11B-abdi",
+  "H-11B-kowalski",
+  "H-11B-osei",
+  "H-11B-wierzbicki",
+  "H-11B-zaleski",
+  "H-11C-kovacevic",
+  "H-11C-petrovic",
+  "H-11C-radanovic",
+  "H-11C-veskovic",
+  "H-11C-vunarewa",
+  "H-12A-ashworth",
+  "H-12A-athelwyn",
+  "H-12A-beaumont",
+  "H-12A-blackwood",
+  "H-12A-chandrawati",
+  "H-12A-de-sousa",
+  "H-12A-fairbourne",
+  "H-12A-leilani",
+  "H-12A-macleod",
+  "H-12A-myint",
+  "H-12A-penhaligon",
+  "H-12A-thant-zin",
+  "H-12A-vayathiri",
+  "H-12A-wetherell",
+  "H-12A-whitcombe",
+  "H-12B-abduraheem",
+  "H-12B-chantarangsu",
+  "H-12B-kittisak",
+  "H-12B-sirivong",
+  "H-12C-liang",
+  "H-12C-lin",
+  "H-12C-salinaw",
+  "H-12C-tan",
+  "H-13A-maeva",
+  "H-13A-tehei",
+  "H-13A-tevarii",
+  "H-13B-datu-sulaiman",
+  "H-13B-lantara",
+  "H-13B-rahman",
+  "H-13C-al-hakim",
+  "H-13C-al-nuri",
+  "H-13C-faraj",
+  "H-13C-matanai",
+  "H-13C-talemai",
+  "H-13C-talonai"
+ ],
+ "edges": [
+  {
+   "a": "H-01A-bellavari",
+   "b": "H-01A-kesarides",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-01A-bellavari",
+   "b": "H-01A-vardesh",
+   "score": 3,
+   "reason": "Kesarine heritage and complementary court and merchant networks.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-01A-da-costa",
+   "b": "H-01A-kesarides",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-01A-da-costa",
+   "b": "H-01A-miravanti",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-01A-da-costa",
+   "b": "H-01A-selvaraj",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-01A-da-costa",
+   "b": "H-01A-vasani",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-01A-da-costa",
+   "b": "H-01A-vellari",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-01A-kesarides",
+   "b": "H-01A-miravanti",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-01A-kesarides",
+   "b": "H-01A-selvaraj",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-01A-kesarides",
+   "b": "H-01A-vasani",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-01A-kesarides",
+   "b": "H-01A-vellari",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-01A-miravanti",
+   "b": "H-01A-selvaraj",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-01A-miravanti",
+   "b": "H-01A-vardesh",
+   "score": -2,
+   "reason": "Competing underwriting interests within Suravena.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-01A-miravanti",
+   "b": "H-01A-vasani",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-01A-miravanti",
+   "b": "H-01A-vellari",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-01A-selvaraj",
+   "b": "H-01A-vasani",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-01A-selvaraj",
+   "b": "H-01A-vellari",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-01A-vardesh",
+   "b": "H-04C-sarakidis",
+   "score": 5,
+   "reason": "Nerian and Suravenan commercial connections, marine coverage and trade.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-01A-vardesh",
+   "b": "H-12A-beaumont",
+   "score": -2,
+   "reason": "Competing insurance firms, with shared interest in functioning maritime trade.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-01A-vasani",
+   "b": "H-01A-vellari",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-01B-jayawardane",
+   "b": "H-01B-wijesekara",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-01B-perera",
+   "b": "H-01B-shahvar",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-01B-perera",
+   "b": "H-01B-weerasinghe",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-01B-perera",
+   "b": "H-01B-wijesekara",
+   "score": 1,
+   "reason": "Potential credit or trade connection in matching provincial sectors.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-01B-shahvar",
+   "b": "H-01B-weerasinghe",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-01C-al-mansuri",
+   "b": "H-01C-ben-azzar",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-01C-al-mansuri",
+   "b": "H-01C-navidi",
+   "score": 1,
+   "reason": "Potential credit or trade connection in matching provincial sectors.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-01C-al-mansuri",
+   "b": "H-01C-qasemi",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-01C-al-mansuri",
+   "b": "H-01C-shirazi",
+   "score": -1,
+   "reason": "Possible local commercial competition; mild initialization, not personal enmity.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-01C-ben-azzar",
+   "b": "H-01C-navidi",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-01C-ben-azzar",
+   "b": "H-01C-qasemi",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-01C-ben-azzar",
+   "b": "H-01C-shirazi",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-01C-darveshan",
+   "b": "H-01C-rautanen",
+   "score": 1,
+   "reason": "Common realm institutions; weak starting familiarity only.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-01C-haapaniemi",
+   "b": "H-01C-rautanen",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-01C-mehrabi",
+   "b": "H-01C-rautanen",
+   "score": 1,
+   "reason": "Common realm institutions; weak starting familiarity only.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-01C-navidi",
+   "b": "H-01C-qasemi",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-01C-navidi",
+   "b": "H-01C-shirazi",
+   "score": 1,
+   "reason": "Potential credit or trade connection in matching provincial sectors.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-01C-qasemi",
+   "b": "H-01C-shirazi",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-02A-adesina",
+   "b": "H-02A-ban-dalisay",
+   "score": 2,
+   "reason": "Industrial demand for cement and railway construction.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-02A-adesina",
+   "b": "H-02A-varady",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-02A-afolayan",
+   "b": "H-02A-ogunleye",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-02A-afolayan",
+   "b": "H-02A-olatunji",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-02A-balogh",
+   "b": "H-02A-fekete",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-02A-balogh",
+   "b": "H-02A-kovacs",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-02A-balogh",
+   "b": "H-02A-nagy",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-02A-balogh",
+   "b": "H-02A-varady",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-02A-ban-dalisay",
+   "b": "H-02A-ban-salcedo",
+   "score": -2,
+   "reason": "Overlapping modernization and defense procurement interests.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-02A-ban-dalisay",
+   "b": "H-02A-fekete",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-02A-ban-dalisay",
+   "b": "H-03C-szekely",
+   "score": 3,
+   "reason": "Ilaronic cultural and railway connections; separate national loyalties.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-02A-ban-salcedo",
+   "b": "H-02A-kovacs",
+   "score": 1,
+   "reason": "Potential credit or trade connection in matching provincial sectors.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-02A-ban-salcedo",
+   "b": "H-02A-olatunji",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-02A-fekete",
+   "b": "H-02A-kovacs",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-02A-fekete",
+   "b": "H-02A-nagy",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-02A-fekete",
+   "b": "H-02A-varady",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-02A-kovacs",
+   "b": "H-02A-nagy",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-02A-kovacs",
+   "b": "H-02A-varady",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-02A-nagy",
+   "b": "H-02A-varady",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-02A-ogunleye",
+   "b": "H-02A-olatunji",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-02B-choe",
+   "b": "H-02B-kim",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-02B-choe",
+   "b": "H-02B-yun",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-02B-kim",
+   "b": "H-02B-yun",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-02B-macrae",
+   "b": "H-02B-seong",
+   "score": 1,
+   "reason": "Common realm institutions; weak starting familiarity only.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-02B-seong",
+   "b": "H-02B-yun",
+   "score": 1,
+   "reason": "Common realm institutions; weak starting familiarity only.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-02C-bataran",
+   "b": "H-02C-de-alvarenga",
+   "score": -2,
+   "reason": "Southern river commerce versus northern military preferences.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-02C-bataran",
+   "b": "H-02C-de-sa",
+   "score": 1,
+   "reason": "Common realm institutions; weak starting familiarity only.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-02C-bataran",
+   "b": "H-02C-sodnom",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-02C-bataran",
+   "b": "H-05C-altanbayar",
+   "score": 2,
+   "reason": "Esvarani kinship, exile versus accommodation after 1658.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-02C-bataran",
+   "b": "H-05C-khoravan",
+   "score": 1,
+   "reason": "Distant historical military and cultural contact.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-02C-bataran",
+   "b": "H-07A-temirzhan",
+   "score": 3,
+   "reason": "Esvarani diaspora and Kezh-Ordan cultural contacts.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-02C-cavalcante",
+   "b": "H-02C-da-silveira",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-02C-cavalcante",
+   "b": "H-02C-de-moura",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-02C-cavalcante",
+   "b": "H-02C-ferreira",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-02C-da-silveira",
+   "b": "H-02C-de-moura",
+   "score": 1,
+   "reason": "Potential credit or trade connection in matching provincial sectors.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-02C-da-silveira",
+   "b": "H-02C-ferreira",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-02C-de-moura",
+   "b": "H-02C-ferreira",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-03A-aksoy",
+   "b": "H-03A-demir",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-03A-aksoy",
+   "b": "H-03A-kanzaki",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-03A-aksoy",
+   "b": "H-03A-kobayashi",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-03A-aksoy",
+   "b": "H-03A-mizuhara",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-03A-aksoy",
+   "b": "H-03A-takeda",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-03A-demir",
+   "b": "H-03A-kanzaki",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-03A-demir",
+   "b": "H-03A-kobayashi",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-03A-demir",
+   "b": "H-03A-mizuhara",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-03A-demir",
+   "b": "H-03A-takeda",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-03A-kanzaki",
+   "b": "H-03A-kobayashi",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-03A-kanzaki",
+   "b": "H-03A-mizuhara",
+   "score": 3,
+   "reason": "Naval readiness and modern military procurement.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-03A-kanzaki",
+   "b": "H-03A-saruhan",
+   "score": 1,
+   "reason": "Common realm institutions; weak starting familiarity only.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-03A-kanzaki",
+   "b": "H-03A-takeda",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-03A-kobayashi",
+   "b": "H-03A-mizuhara",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-03A-kobayashi",
+   "b": "H-03A-takeda",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-03A-mizuhara",
+   "b": "H-03A-takeda",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-03B-bekele",
+   "b": "H-03B-gebrenat",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-03B-bekele",
+   "b": "H-03B-tesfaye",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-03B-gebrenat",
+   "b": "H-03B-norbu",
+   "score": 2,
+   "reason": "Thesaran conquest of Lhasemer; modern cooperation with historical suspicion.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-03B-gebrenat",
+   "b": "H-03B-tesfaye",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-03B-gebrenat",
+   "b": "H-13C-al-nuri",
+   "score": 4,
+   "reason": "Sekar marriage connections and river diplomacy.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-03B-lhundup",
+   "b": "H-03B-norbu",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-03B-lhundup",
+   "b": "H-03B-wangchuk",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-03B-norbu",
+   "b": "H-03B-wangchuk",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-03C-adler",
+   "b": "H-03C-el-masri",
+   "score": 1,
+   "reason": "Potential credit or trade connection in matching provincial sectors.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-03C-adler",
+   "b": "H-03C-szekely",
+   "score": -2,
+   "reason": "Competition in Westerhaven reconstruction and railway contracts.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-03C-adler",
+   "b": "H-03C-van-dijk",
+   "score": 1,
+   "reason": "Potential credit or trade connection in matching provincial sectors.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-03C-al-nasiri",
+   "b": "H-03C-kadarov",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-03C-el-masri",
+   "b": "H-03C-hartmann",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-03C-el-masri",
+   "b": "H-03C-pranoto",
+   "score": 1,
+   "reason": "Potential credit or trade connection in matching provincial sectors.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-03C-el-masri",
+   "b": "H-03C-szekely",
+   "score": 1,
+   "reason": "Potential credit or trade connection in matching provincial sectors.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-03C-el-masri",
+   "b": "H-03C-van-dijk",
+   "score": -1,
+   "reason": "Possible local commercial competition; mild initialization, not personal enmity.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-03C-hartmann",
+   "b": "H-03C-pranoto",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-03C-hartmann",
+   "b": "H-03C-van-dijk",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-03C-pranoto",
+   "b": "H-03C-van-dijk",
+   "score": 1,
+   "reason": "Potential credit or trade connection in matching provincial sectors.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-03C-szekely",
+   "b": "H-03C-van-dijk",
+   "score": 1,
+   "reason": "Potential credit or trade connection in matching provincial sectors.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-04A-diop",
+   "b": "H-04A-traore",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-04A-sissokar",
+   "b": "H-04A-skeldar",
+   "score": 1,
+   "reason": "Common realm institutions; weak starting familiarity only.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-04A-skeldar",
+   "b": "H-09B-haldorsen",
+   "score": 1,
+   "reason": "Solvaran inheritance and Northern maritime politics; branches unresolved.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-04B-guo",
+   "b": "H-04B-liang",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-04B-guo",
+   "b": "H-04B-qin",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-04B-guo",
+   "b": "H-04B-sun",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-04B-guo",
+   "b": "H-04B-xu",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-04B-guo",
+   "b": "H-04B-zheng",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-04B-liang",
+   "b": "H-04B-qin",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-04B-liang",
+   "b": "H-04B-sun",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-04B-liang",
+   "b": "H-04B-xu",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-04B-liang",
+   "b": "H-04B-zheng",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-04B-lu",
+   "b": "H-04B-qin",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-04B-qin",
+   "b": "H-04B-sun",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-04B-qin",
+   "b": "H-04B-xu",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-04B-qin",
+   "b": "H-04B-zheng",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-04B-shen-senaris",
+   "b": "H-04C-sarakidis",
+   "score": 2,
+   "reason": "Lianese and regional maritime interests.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-04B-sun",
+   "b": "H-04B-xu",
+   "score": 1,
+   "reason": "Potential credit or trade connection in matching provincial sectors.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-04B-sun",
+   "b": "H-04B-zheng",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-04B-xu",
+   "b": "H-04B-zheng",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-04C-argyrenos",
+   "b": "H-04C-sarakidis",
+   "score": 1,
+   "reason": "Common realm institutions; weak starting familiarity only.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-04C-drenakis",
+   "b": "H-04C-leontaris",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-04C-drenakis",
+   "b": "H-04C-manolis",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-04C-drenakis",
+   "b": "H-04C-papadakis",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-04C-leontaris",
+   "b": "H-04C-manolis",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-04C-leontaris",
+   "b": "H-04C-papadakis",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-04C-manolis",
+   "b": "H-04C-papadakis",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-05A-arakachi",
+   "b": "H-05A-aramburu",
+   "score": -1,
+   "reason": "Possible local commercial competition; mild initialization, not personal enmity.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-05A-arakachi",
+   "b": "H-05A-izawa",
+   "score": 1,
+   "reason": "Common realm institutions; weak starting familiarity only.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-05A-arakachi",
+   "b": "H-05A-te-aho",
+   "score": 1,
+   "reason": "Common realm institutions; weak starting familiarity only.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-05A-arakachi",
+   "b": "H-13A-tevarii",
+   "score": 4,
+   "reason": "Vairao independence and continuing Orunakan commercial ties.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-05A-aramburu",
+   "b": "H-05A-etxeberria",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-05B-kalluk",
+   "b": "H-05B-kel-azaran",
+   "score": -2,
+   "reason": "Competing oil interests and potential shared diversification.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-05B-kalluk",
+   "b": "H-05B-tarkik",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-05B-kel-azaran",
+   "b": "H-05B-kel-iferwan",
+   "score": 1,
+   "reason": "Common realm institutions; weak starting familiarity only.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-05B-kel-azaran",
+   "b": "H-05B-te-rangi",
+   "score": 1,
+   "reason": "Common realm institutions; weak starting familiarity only.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-05C-altanbayar",
+   "b": "H-05C-khoravan",
+   "score": 7,
+   "reason": "Common Koraleni military and landed interests.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-05C-altanbayar",
+   "b": "H-05C-pradhan",
+   "score": 4,
+   "reason": "Defense supply and agricultural cooperation.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-05C-altanbayar",
+   "b": "H-05C-rai",
+   "score": 4,
+   "reason": "Devakora estates and historical refugee protection.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-05C-altanbayar",
+   "b": "H-05C-te-raukura",
+   "score": 2,
+   "reason": "Koraleni coalition legacy and provision trade.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-05C-altanbayar",
+   "b": "H-07A-temirzhan",
+   "score": 8,
+   "reason": "Kezh-Ordan service, exile and shared resistance.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-05C-altanbayar",
+   "b": "H-07A-vetrovin",
+   "score": -7,
+   "reason": "Opposition to Navarissian imperial expansion.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-05C-bhandari",
+   "b": "H-05C-thaparan",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-05C-khoravan",
+   "b": "H-05C-pradhan",
+   "score": 6,
+   "reason": "Koraleni defense modernization.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-05C-khoravan",
+   "b": "H-07A-temirzhan",
+   "score": 7,
+   "reason": "Known cross-frontier indigenous aristocratic relationships.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-05C-khoravan",
+   "b": "H-07A-vetrovin",
+   "score": -6,
+   "reason": "Resistance to Navarissian frontier expansion.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-05C-kovalenko",
+   "b": "H-07A-temirzhan",
+   "score": 3,
+   "reason": "Seven Standards heritage and displaced southern crown line.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-05C-pradhan",
+   "b": "H-05C-rai",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-05C-pradhan",
+   "b": "H-07A-temirzhan",
+   "score": 3,
+   "reason": "Convergence of Koraleni defense interests; branch-specific.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-05C-pradhan",
+   "b": "H-07A-vetrovin",
+   "score": -3,
+   "reason": "Postwar defense-industrial interests versus expansionist landed interests.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-05C-te-arawa",
+   "b": "H-05C-te-raukura",
+   "score": 4,
+   "reason": "Shared Raukai regional identity and political networks.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-06A-chanthavong",
+   "b": "H-06A-khemara",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-06A-de-freitas",
+   "b": "H-06A-de-noronha",
+   "score": 1,
+   "reason": "Potential credit or trade connection in matching provincial sectors.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-06A-de-freitas",
+   "b": "H-06A-ravelo",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-06A-de-freitas",
+   "b": "H-06A-soares",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-06A-de-freitas",
+   "b": "H-06A-sovannareth",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-06A-de-freitas",
+   "b": "H-06A-vongsa",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-06A-de-noronha",
+   "b": "H-06A-ravelo",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-06A-de-noronha",
+   "b": "H-06A-soares",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-06A-de-noronha",
+   "b": "H-06A-sovannareth",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-06A-de-noronha",
+   "b": "H-06A-vongsa",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-06A-khemara",
+   "b": "H-13A-tevarii",
+   "score": 3,
+   "reason": "Vairaoan nickel exports and potential Varmeyen customers.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-06A-ratsimba",
+   "b": "H-06A-viraseth",
+   "score": 1,
+   "reason": "Common realm institutions; weak starting familiarity only.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-06A-ravelo",
+   "b": "H-06A-soares",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-06A-ravelo",
+   "b": "H-06A-sovannareth",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-06A-ravelo",
+   "b": "H-06A-vongsa",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-06A-soares",
+   "b": "H-06A-sovannareth",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-06A-soares",
+   "b": "H-06A-vongsa",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-06A-sovannareth",
+   "b": "H-06A-viraseth",
+   "score": 1,
+   "reason": "Common realm institutions; weak starting familiarity only.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-06A-sovannareth",
+   "b": "H-06A-vongsa",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-06C-andi-pute",
+   "b": "H-06C-daeng-pabise",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-06C-andi-pute",
+   "b": "H-06C-de-araujo",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-06C-andi-pute",
+   "b": "H-06C-jang",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-06C-andi-pute",
+   "b": "H-06C-manggala",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-06C-borjigin",
+   "b": "H-06C-chuluun",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-06C-borjigin",
+   "b": "H-06C-hulan",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-06C-borjigin",
+   "b": "H-06C-sainbileg",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-06C-chuluun",
+   "b": "H-06C-hulan",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-06C-chuluun",
+   "b": "H-06C-sainbileg",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-06C-daeng-pabise",
+   "b": "H-06C-de-araujo",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-06C-daeng-pabise",
+   "b": "H-06C-jang",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-06C-daeng-pabise",
+   "b": "H-06C-manggala",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-06C-de-araujo",
+   "b": "H-06C-jang",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-06C-de-araujo",
+   "b": "H-06C-manggala",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-06C-hulan",
+   "b": "H-06C-sainbileg",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-06C-hulan",
+   "b": "H-06C-tenriwana",
+   "score": 2,
+   "reason": "Different inland and maritime interests within the historic Nurakani union.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-06C-jang",
+   "b": "H-06C-manggala",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07A-belskarin",
+   "b": "H-07A-de-brissac",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07A-belskarin",
+   "b": "H-07A-de-varenne",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07A-belskarin",
+   "b": "H-07A-levchenko",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07A-belskarin",
+   "b": "H-07A-morozov",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07A-belskarin",
+   "b": "H-07A-rougemont",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07A-belskarin",
+   "b": "H-07A-sen",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07A-belskarin",
+   "b": "H-07A-sokolov",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07A-belskarin",
+   "b": "H-07A-volchenne",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07A-choudharen",
+   "b": "H-07A-temirzhan",
+   "score": 1,
+   "reason": "Common realm institutions; weak starting familiarity only.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07A-de-brissac",
+   "b": "H-07A-de-varenne",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07A-de-brissac",
+   "b": "H-07A-levchenko",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07A-de-brissac",
+   "b": "H-07A-morozov",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07A-de-brissac",
+   "b": "H-07A-rougemont",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07A-de-brissac",
+   "b": "H-07A-sen",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07A-de-brissac",
+   "b": "H-07A-sokolov",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07A-de-brissac",
+   "b": "H-07A-volchenne",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07A-de-varenne",
+   "b": "H-07A-levchenko",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07A-de-varenne",
+   "b": "H-07A-morozov",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07A-de-varenne",
+   "b": "H-07A-rougemont",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07A-de-varenne",
+   "b": "H-07A-sen",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07A-de-varenne",
+   "b": "H-07A-sokolov",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07A-de-varenne",
+   "b": "H-07A-volchenne",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07A-devran",
+   "b": "H-07A-temirzhan",
+   "score": 3,
+   "reason": "Former southern crowns, but distinct political agendas.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-07A-devran",
+   "b": "H-07A-vetrovin",
+   "score": -8,
+   "reason": "Explicit rivalry over Belavanne after the 1864 rebellion.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-07A-levchenko",
+   "b": "H-07A-morozov",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07A-levchenko",
+   "b": "H-07A-rougemont",
+   "score": 1,
+   "reason": "Potential credit or trade connection in matching provincial sectors.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07A-levchenko",
+   "b": "H-07A-sen",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07A-levchenko",
+   "b": "H-07A-sokolov",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07A-levchenko",
+   "b": "H-07A-volchenne",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07A-morozov",
+   "b": "H-07A-rougemont",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07A-morozov",
+   "b": "H-07A-sen",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07A-morozov",
+   "b": "H-07A-sokolov",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07A-morozov",
+   "b": "H-07A-volchenne",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07A-rougemont",
+   "b": "H-07A-sen",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07A-rougemont",
+   "b": "H-07A-sokolov",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07A-rougemont",
+   "b": "H-07A-volchenne",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07A-sen",
+   "b": "H-07A-sokolov",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07A-sen",
+   "b": "H-07A-volchenne",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07A-sokolov",
+   "b": "H-07A-volchenne",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07A-temirzhan",
+   "b": "H-07A-vetrovin",
+   "score": -5,
+   "reason": "Imperial consolidation and indigenous provincial legitimacy.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-07B-chatterjee",
+   "b": "H-07B-deshmukh",
+   "score": 1,
+   "reason": "Potential credit or trade connection in matching provincial sectors.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07B-chatterjee",
+   "b": "H-07B-venkataran",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07B-de-velay",
+   "b": "H-07B-senavira",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07B-deshmukh",
+   "b": "H-07B-talavasa",
+   "score": 1,
+   "reason": "Potential credit or trade connection in matching provincial sectors.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07B-deshmukh",
+   "b": "H-07B-venkataran",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07B-senavira",
+   "b": "H-07B-tuiasoani",
+   "score": 2,
+   "reason": "Indigenous crown traditions within Indravai, not a joint claim.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-07C-abdallah",
+   "b": "H-07C-nambayar",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07C-al-qasiri",
+   "b": "H-07C-al-rashdan",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07C-al-rashdan",
+   "b": "H-07C-macapaar",
+   "score": 1,
+   "reason": "Common realm institutions; weak starting familiarity only.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-07C-al-rashdan",
+   "b": "H-07C-maradain",
+   "score": -2,
+   "reason": "Dryland and river/coastal political interests.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-07C-al-rashdan",
+   "b": "H-07C-maruhom",
+   "score": 1,
+   "reason": "Common realm institutions; weak starting familiarity only.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08A-hamengku",
+   "b": "H-08A-namwena",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08A-hamengku",
+   "b": "H-08A-radjiman",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08A-hamengku",
+   "b": "H-08A-sasongko",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08A-hamengku",
+   "b": "H-08A-suryawan",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08A-hamengku",
+   "b": "H-08A-tevaka",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08A-hamengku",
+   "b": "H-08A-wibisana",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08A-hamengku",
+   "b": "H-08A-wijaya",
+   "score": 1,
+   "reason": "Potential credit or trade connection in matching provincial sectors.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08A-hamengku",
+   "b": "H-08A-wiratama",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08A-namwena",
+   "b": "H-08A-radjiman",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08A-namwena",
+   "b": "H-08A-sasongko",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08A-namwena",
+   "b": "H-08A-suryawan",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08A-namwena",
+   "b": "H-08A-tevaka",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08A-namwena",
+   "b": "H-08A-wibisana",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08A-namwena",
+   "b": "H-08A-wijaya",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08A-namwena",
+   "b": "H-08A-wiratama",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08A-radjiman",
+   "b": "H-08A-sasongko",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08A-radjiman",
+   "b": "H-08A-suryawan",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08A-radjiman",
+   "b": "H-08A-tevaka",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08A-radjiman",
+   "b": "H-08A-wibisana",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08A-radjiman",
+   "b": "H-08A-wijaya",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08A-radjiman",
+   "b": "H-08A-wiratama",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08A-sasongko",
+   "b": "H-08A-suryawan",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08A-sasongko",
+   "b": "H-08A-tevaka",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08A-sasongko",
+   "b": "H-08A-wibisana",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08A-sasongko",
+   "b": "H-08A-wijaya",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08A-sasongko",
+   "b": "H-08A-wiratama",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08A-suryawan",
+   "b": "H-08A-tevaka",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08A-suryawan",
+   "b": "H-08A-velasarin",
+   "score": 1,
+   "reason": "Common realm institutions; weak starting familiarity only.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08A-suryawan",
+   "b": "H-08A-wibisana",
+   "score": 6,
+   "reason": "Established commercial capital and engineering partnership.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-08A-suryawan",
+   "b": "H-08A-wijaya",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08A-suryawan",
+   "b": "H-08A-wiratama",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08A-tevaka",
+   "b": "H-08A-wibisana",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08A-tevaka",
+   "b": "H-08A-wijaya",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08A-tevaka",
+   "b": "H-08A-wiratama",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08A-wibisana",
+   "b": "H-08A-wijaya",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08A-wibisana",
+   "b": "H-08A-wiratama",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08A-wijaya",
+   "b": "H-08A-wiratama",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08B-tala",
+   "b": "H-08B-vakalani",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08B-tanaka",
+   "b": "H-08B-vakalani",
+   "score": 1,
+   "reason": "Common realm institutions; weak starting familiarity only.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08B-tevita",
+   "b": "H-08B-vakalani",
+   "score": 1,
+   "reason": "Common realm institutions; weak starting familiarity only.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08B-vakalani",
+   "b": "H-11C-vunarewa",
+   "score": 1,
+   "reason": "Distant maritime cultural affinities, no invented genealogy.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-08C-dharanai",
+   "b": "H-08C-jandarei",
+   "score": -1,
+   "reason": "Different responses to lost colonies and the crown's industrial policy.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-08C-dharanai",
+   "b": "H-08C-po-nagar",
+   "score": 1,
+   "reason": "Common realm institutions; weak starting familiarity only.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08C-dharanai",
+   "b": "H-08C-ramai",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08C-dharanai",
+   "b": "H-08C-vunivalu",
+   "score": 1,
+   "reason": "Common realm institutions; weak starting familiarity only.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-08C-jandarei",
+   "b": "H-08C-ramai",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-09A-khumalo",
+   "b": "H-09A-mavundla",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-09A-khumalo",
+   "b": "H-09A-mvelani",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-09A-mavundla",
+   "b": "H-09A-mvelani",
+   "score": -2,
+   "reason": "Divergent approaches to Qinglou and sea access.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-09A-mavundla",
+   "b": "H-09A-ndlovu",
+   "score": 4,
+   "reason": "Mineral transport and extraction complementary interests.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-09A-mavundla",
+   "b": "H-09A-van-der-merwe",
+   "score": 1,
+   "reason": "Potential credit or trade connection in matching provincial sectors.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-09A-mvelani",
+   "b": "H-09A-ndlovu",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-09A-mvelani",
+   "b": "H-09A-nkosi",
+   "score": 1,
+   "reason": "Common realm institutions; weak starting familiarity only.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-09B-diarra",
+   "b": "H-09B-haldorsen",
+   "score": 1,
+   "reason": "Common realm institutions; weak starting familiarity only.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-09B-faumuina",
+   "b": "H-09B-haldorsen",
+   "score": 1,
+   "reason": "Common realm institutions; weak starting familiarity only.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-09B-haldorsen",
+   "b": "H-09B-njordsen",
+   "score": 1,
+   "reason": "Common realm institutions; weak starting familiarity only.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-09B-haldorsen",
+   "b": "H-09B-sankara",
+   "score": 1,
+   "reason": "Common realm institutions; weak starting familiarity only.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-09B-haldorsen",
+   "b": "H-09B-te-rima",
+   "score": 1,
+   "reason": "Common realm institutions; weak starting familiarity only.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-09C-al-bahri",
+   "b": "H-09C-al-haddad",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-09C-al-bahri",
+   "b": "H-09C-al-karim",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-09C-al-bahri",
+   "b": "H-09C-al-safri",
+   "score": 4,
+   "reason": "Royal connections and maritime commerce after the Northern Passage War.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-09C-al-bahri",
+   "b": "H-09C-keita",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-09C-al-bahri",
+   "b": "H-09C-nordin",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-09C-al-haddad",
+   "b": "H-09C-al-karim",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-09C-al-haddad",
+   "b": "H-09C-al-safri",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-09C-al-haddad",
+   "b": "H-09C-keita",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-09C-al-haddad",
+   "b": "H-09C-nordin",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-09C-al-karim",
+   "b": "H-09C-al-safri",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-09C-al-karim",
+   "b": "H-09C-keita",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-09C-al-karim",
+   "b": "H-09C-nordin",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-09C-al-safri",
+   "b": "H-09C-keita",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-09C-al-safri",
+   "b": "H-09C-nordin",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-09C-keita",
+   "b": "H-09C-nordin",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-10A-erden",
+   "b": "H-10A-macaodha",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-10A-erden",
+   "b": "H-10A-qutlu",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-10A-erden",
+   "b": "H-10A-uluq",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-10A-macaodha",
+   "b": "H-10A-qutlu",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-10A-macaodha",
+   "b": "H-10A-uluq",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-10A-qarayel",
+   "b": "H-10B-vardanyan",
+   "score": 6,
+   "reason": "Four Roads merchant links and Taluyri transit interests.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-10A-qutlu",
+   "b": "H-10A-uluq",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-10B-aramyan",
+   "b": "H-10B-arshakyan",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-10B-aramyan",
+   "b": "H-10B-keshishian",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-10B-aramyan",
+   "b": "H-10B-melikyan",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-10B-aramyan",
+   "b": "H-10B-petrosyan",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-10B-aramyan",
+   "b": "H-10B-vardanyan",
+   "score": 3,
+   "reason": "Shared imperial heritage, differing commercial and military priorities.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-10B-arshakyan",
+   "b": "H-10B-keshishian",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-10B-arshakyan",
+   "b": "H-10B-melikyan",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-10B-arshakyan",
+   "b": "H-10B-petrosyan",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-10B-arshakyan",
+   "b": "H-10B-vardanyan",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-10B-keshishian",
+   "b": "H-10B-melikyan",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-10B-keshishian",
+   "b": "H-10B-petrosyan",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-10B-keshishian",
+   "b": "H-10B-vardanyan",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-10B-melikyan",
+   "b": "H-10B-petrosyan",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-10B-melikyan",
+   "b": "H-10B-vardanyan",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-10B-petrosyan",
+   "b": "H-10B-vardanyan",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-10C-balam",
+   "b": "H-10C-nguyen",
+   "score": 1,
+   "reason": "Common realm institutions; weak starting familiarity only.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-10C-balam",
+   "b": "H-10C-xul",
+   "score": 1,
+   "reason": "Common realm institutions; weak starting familiarity only.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-10C-canul",
+   "b": "H-10C-xul",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-11A-da-luz",
+   "b": "H-11A-de-la-vega",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-11A-da-luz",
+   "b": "H-11A-de-monteluz",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-11A-da-luz",
+   "b": "H-11A-mwangi",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-11A-da-luz",
+   "b": "H-11A-vargas",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-11A-de-la-vega",
+   "b": "H-11A-de-monteluz",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-11A-de-la-vega",
+   "b": "H-11A-mwangi",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-11A-de-la-vega",
+   "b": "H-11A-vargas",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-11A-de-monteluz",
+   "b": "H-11A-de-valcazar",
+   "score": 1,
+   "reason": "Common realm institutions; weak starting familiarity only.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-11A-de-monteluz",
+   "b": "H-11A-mwangi",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-11A-de-monteluz",
+   "b": "H-11A-vargas",
+   "score": -2,
+   "reason": "Commercial and finance competition.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-11A-mwangi",
+   "b": "H-11A-vargas",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-11B-abdi",
+   "b": "H-11B-zaleski",
+   "score": 1,
+   "reason": "Common realm institutions; weak starting familiarity only.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-11B-kowalski",
+   "b": "H-11B-zaleski",
+   "score": 1,
+   "reason": "Common realm institutions; weak starting familiarity only.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-11B-osei",
+   "b": "H-11B-zaleski",
+   "score": 1,
+   "reason": "Common realm institutions; weak starting familiarity only.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-11B-wierzbicki",
+   "b": "H-11B-zaleski",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-11C-kovacevic",
+   "b": "H-11C-petrovic",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-11C-petrovic",
+   "b": "H-11C-veskovic",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-11C-radanovic",
+   "b": "H-11C-veskovic",
+   "score": -2,
+   "reason": "Different reformist and traditionalist visions, not compulsory enemies.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-11C-veskovic",
+   "b": "H-11C-vunarewa",
+   "score": 1,
+   "reason": "Shared local concerns amid separate cultural traditions.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-12A-ashworth",
+   "b": "H-12A-beaumont",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12A-ashworth",
+   "b": "H-12A-blackwood",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12A-ashworth",
+   "b": "H-12A-de-sousa",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12A-ashworth",
+   "b": "H-12A-fairbourne",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12A-ashworth",
+   "b": "H-12A-macleod",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12A-ashworth",
+   "b": "H-12A-whitcombe",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12A-athelwyn",
+   "b": "H-12A-leilani",
+   "score": 1,
+   "reason": "Common realm institutions; weak starting familiarity only.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12A-athelwyn",
+   "b": "H-12A-myint",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12A-athelwyn",
+   "b": "H-12A-penhaligon",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12A-athelwyn",
+   "b": "H-12A-vayathiri",
+   "score": 3,
+   "reason": "Long-standing Aravelan nobility of different origins.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-12A-athelwyn",
+   "b": "H-12A-wetherell",
+   "score": 1,
+   "reason": "Common realm institutions; weak starting familiarity only.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12A-beaumont",
+   "b": "H-12A-blackwood",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12A-beaumont",
+   "b": "H-12A-de-sousa",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12A-beaumont",
+   "b": "H-12A-fairbourne",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12A-beaumont",
+   "b": "H-12A-macleod",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12A-beaumont",
+   "b": "H-12A-myint",
+   "score": 1,
+   "reason": "Potential credit or trade connection in matching provincial sectors.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12A-beaumont",
+   "b": "H-12A-whitcombe",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12A-blackwood",
+   "b": "H-12A-de-sousa",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12A-blackwood",
+   "b": "H-12A-fairbourne",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12A-blackwood",
+   "b": "H-12A-macleod",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12A-blackwood",
+   "b": "H-12A-whitcombe",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12A-chandrawati",
+   "b": "H-12A-myint",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12A-chandrawati",
+   "b": "H-12A-thant-zin",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12A-chandrawati",
+   "b": "H-12A-whitcombe",
+   "score": 1,
+   "reason": "Potential credit or trade connection in matching provincial sectors.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12A-de-sousa",
+   "b": "H-12A-fairbourne",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12A-de-sousa",
+   "b": "H-12A-macleod",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12A-de-sousa",
+   "b": "H-12A-whitcombe",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12A-fairbourne",
+   "b": "H-12A-macleod",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12A-fairbourne",
+   "b": "H-12A-whitcombe",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12A-macleod",
+   "b": "H-12A-whitcombe",
+   "score": 1,
+   "reason": "Potential credit or trade connection in matching provincial sectors.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12A-myint",
+   "b": "H-12A-penhaligon",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12A-myint",
+   "b": "H-12A-thant-zin",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12A-myint",
+   "b": "H-12A-vayathiri",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12A-penhaligon",
+   "b": "H-12A-vayathiri",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12A-vayathiri",
+   "b": "H-12C-salinaw",
+   "score": 1,
+   "reason": "Westeran cross-frontier interests and island trade; branch-specific.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-12B-abduraheem",
+   "b": "H-12B-chantarangsu",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12B-abduraheem",
+   "b": "H-12B-kittisak",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12B-abduraheem",
+   "b": "H-12B-sirivong",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12B-chantarangsu",
+   "b": "H-12B-kittisak",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12B-chantarangsu",
+   "b": "H-12B-sirivong",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12B-kittisak",
+   "b": "H-12B-sirivong",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12C-liang",
+   "b": "H-12C-lin",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12C-liang",
+   "b": "H-12C-tan",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-12C-lin",
+   "b": "H-12C-tan",
+   "score": 1,
+   "reason": "Potential credit or trade connection in matching provincial sectors.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-13A-maeva",
+   "b": "H-13A-tehei",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-13A-maeva",
+   "b": "H-13A-tevarii",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-13A-tehei",
+   "b": "H-13A-tevarii",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-13B-datu-sulaiman",
+   "b": "H-13B-lantara",
+   "score": 1,
+   "reason": "Common realm institutions; weak starting familiarity only.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-13B-datu-sulaiman",
+   "b": "H-13B-rahman",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-13C-al-hakim",
+   "b": "H-13C-matanai",
+   "score": 1,
+   "reason": "Common realm institutions; weak starting familiarity only.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-13C-al-nuri",
+   "b": "H-13C-faraj",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-13C-al-nuri",
+   "b": "H-13C-matanai",
+   "score": 2,
+   "reason": "Cooperative but competing mainland and island interests.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-13C-matanai",
+   "b": "H-13C-talemai",
+   "score": 2,
+   "reason": "Shared province and local institutions; no fixed political alliance.",
+   "source": "derived starting prior"
+  },
+  {
+   "a": "H-13C-matanai",
+   "b": "H-13C-talonai",
+   "score": 3,
+   "reason": "Halumaian port and charter interests.",
+   "source": "draft historical/commercial seed; review with canon"
+  },
+  {
+   "a": "H-13C-talemai",
+   "b": "H-13C-talonai",
+   "score": 1,
+   "reason": "Shared cultural/region identity; no presumed kinship.",
+   "source": "derived starting prior"
+  }
+ ]
+}
