@@ -171,6 +171,8 @@ Yaxara recovered its occupied mainland; Talumara annexed Vijaraya and Kautharan;
 
 ### 02B — The Clan Federation
 
+**Historical foundations — Dunseol (02B):** An older, primarily Korean-inspired valley crown with retained Scottish cultural layers, distinct from Manchu-inspired Aserun despite common Khoradai imperial heritage. Dunseol protected Aserun in the Northern Valleys War (1599–1605), then gradually gained influence through defense, commerce and finance. The 1712 Act of Incorporation absorbed Aserun with significant aristocratic privileges, not by dynastic marriage. House Seong descends from the former Aseruni crown; the current marriage is a later connection.
+
 **Canonical map anchor — matched:** Upper-right continental complex, eastern side: 'Korea / Scottish' territory below 'Manchu / Bone' and east of 'Brazil / Mongolia'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Reference inspirations (not weighted):** Filipino; Korean; Scottish
@@ -194,6 +196,8 @@ Yaxara recovered its occupied mainland; Talumara annexed Vijaraya and Kautharan;
 **User's description:** Not yet provided.
 
 ### 02C — The Frontier Captaincy
+
+**Historical foundations — Oravento (02C):** The older Brazilian-inspired southern river Kingdom of Oravento grew wealthier than its Mongolian-inspired northern neighbor Esvaran, a crown of the Khoradai cultural world. In the War of Esvaran (1644–1658), Oravento conquered the north and integrated its military aristocracy rather than founding the composite kingdom by marriage. House Bataran embodies that northern inheritance; House de Alvarenga represents the southern river economy.
 
 **Modern history — Oravento:** Allied with Chavaran in 1906 and invaded Bac Canh. Varmeya's successful southern invasion and Nurakai's limited pro-Oraventine intervention led to a 1913 settlement preserving Oravento's sovereignty but ceding Vitoria, a small western-Yara coastal enclave of Sanavay, to Varmeya.
 
@@ -253,6 +257,8 @@ Yaxara recovered its occupied mainland; Talumara annexed Vijaraya and Kautharan;
 
 ### 03B — The Temple-Mountain Court
 
+**Historical foundations — Doramet (03B):** Doramet is the historical region, not a third crown. Its two historic kingdoms were Ethiopian-inspired Thesara (river valleys, influenced by Merekhet) and Tibetan-inspired Lhasemer (mountains, religious institutions and commerce). Thesara expanded from an independent or semi-independent imperial frontier, invaded Lhasemer in the Highland War (1482–1496) amid growing Samarvani influence, and founded the Kingdom of Doramet in 1496 by conquest and reconciliation. Highland religion and local noble privileges survived and became prominent. House Gebrenat descends from the Thesaran founders; Queen Tenzin Sekar embodies the highland tradition.
+
 **Canonical map anchor — matched:** Upper-right continent, south-central interior: 'Tibet / Ethiopia', below 'Germany / Egypt' and 'Timurid / Armenian', above 'Hungary / Yoruba'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Reference inspirations (not weighted):** Javanese; Tibetan; Ethiopian
@@ -278,6 +284,8 @@ Yaxara recovered its occupied mainland; Talumara annexed Vijaraya and Kautharan;
 **User's description:** Not yet provided.
 
 ### 03C — German–Egyptian–Javanese Realm (formerly The Staff-College Principality)
+
+**Historical foundations — Merekhet (03C):** The Lower River Empire (c. 920–1560) expanded c. 920–1100, peaked c. 1100–1180, fought frontier wars c. 1180–1280 and contracted gradually c. 1280–1560. Independent Thesaran and Ilaronic crowns challenged weakened frontiers rather than mounting one general rebellion. Merekhet recovered continental footholds c. 1240–1268 but lost its maritime holdings to the Kurozades c. 1241–1260. Growing frontier states, autonomous governors, recurrent wars and shifting trade culminated in the transition to the Kingdom of Merekhet c. 1560, preserving its civilization.
 
 **Canonical map anchor — matched:** Upper-right continent, western/northwestern edge of the mainland: 'Germany / Egypt', east of the 'Japan / Ottoman' islands and northwest of 'Tibet / Ethiopia'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -1197,6 +1205,8 @@ Proper realm name; title and ruling house; balance between coastal and inland el
 ## 10. Ponorogo City
 
 ### 10A — The Caravan Court
+
+**Historical foundations — Taluyr (10A):** Uyghur-inspired peoples of the multiethnic Khoradai world; later Samarvani and Nurakaian rule and restored independence. Tash Daire was a district of hardy and relatively autonomous tribal communities and local chiefs guarding the mountain passes, not an established separate major kingdom. House Qarayel retains the frontier noble tradition.
 
 **Modern history — Taluyr:** During the War of the Two Straits, Taluyr refused Nurakai's attempt to move forces through the Tash Daire mountain railway. The resulting brief frontier skirmish did not become a separate war.
 

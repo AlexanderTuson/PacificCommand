@@ -51,16 +51,22 @@ See [the integrated chronicle](../WORLD_HISTORY_TIMELINE.md) for the detailed se
 ### Northeastern river and maritime history
 - C — c. 300–900: Age of the Early Ilaronic Kings; Aruan civilization and Nahrin develop upstream.
 - C — c. 1050–1350: Halumaian commercial empire, peak c. 1200–1270; Kamurua, Ilaron coastal towns, Kampong Rovel, Kampong Preal and Kalaputra.
-- C — 1188–1214: War of the Free Crowns; Ilaron and Thesara establish footholds including Westermark and Kom Kadar. Merekheti reconquest c. 1240–1268.
+- C — 1188–1214: War of the Free Crowns, frontier wars of independent crowns rather than a rebellion; Ilaronic and Thesaran kings establish footholds including Westermark and Kom Kadar. Merekheti reconquest c. 1240–1268.
 - C — 1278–1292: Kamuruan War; Aruhanga recovers Kamuyotu and Kamurua during its regional ascendancy (c. 1270–1370).
 - C — c. 1300–1420: first unified Kingdom of Ilaron; war with Thesara, 1371–1386; succession crisis and fragmentation. Modern federal union in the nineteenth century.
-- C — c. 1270–1496: Lhasemer independent; Esvaran alliance c. 1330, trade war 1365–1374, later incorporated into Doramet. Samarvani trade influence during the Four Roads Empire.
+- C — c. 1270–1496: Lhasemer independent; Esvaran alliance c. 1330, trade war 1365–1374, Thesaran conquest in the Highland War (1482–1496), followed by the 1496 Dorameti settlement. Doramet was the region, not a separate pre-unification crown. Samarvani trade influence during the Four Roads Empire.
+- C — c. 920–1560: Lower River Empire expands c. 920–1100, golden age c. 1100–1180, frontier wars c. 1180–1280, contraction c. 1280–1450, transition to Kingdom of Merekhet c. 1450–1560.
+- C — c. 690–1480: multiethnic Khoradai empire, fragmented in 1420–1480. Manchu-inspired Aserun/inland Nurakai, Korean-inspired Dunseol, Mongolian-inspired Esvaran and Uyghur-inspired Taluyri peoples share imperial heritage without a common nationality.
+- C — 1526/1549: Lethain marriage and inheritance union with inland Khoradai successor crown forms Nurakai.
+- C — 1599–1605: Dunseol defends Aserun in Northern Valleys War; Aserun gradually becomes a protectorate, incorporated politically in 1712 by Act of Incorporation.
+- C — 1644–1658: War of Esvaran; southern Kingdom of Oravento conquers Esvaran and incorporates its military aristocracy.
+- C — Tash Daire: autonomous tribal frontier district, eventually Taluyri; not an established separate kingdom.
 - C — 1574/1582: maritime conflict followed by the Aruan–Halumai dynastic union forming Nalaru.
 
 See [the regional chronicle](NORTHEASTERN_RIVER_AND_MARITIME_HISTORY.md) for the full sequence, battles and historical geography.
 
 ### Other imperial histories
-- C/U — Merekhet's former empire controls the Seyakaran archipelago and adjacent northern peninsula. The empire conquers early Ilaronic kingdoms c. 1010–1080 and establishes authority over parts of the northern Aruan world.
+- C/U — Merekhet's former empire controls the Seyakaran archipelago and adjacent northern peninsula; its Thesaran and Lhasemeri frontiers are uneven and never uniformly incorporated. The empire conquers early Ilaronic kingdoms c. 1010–1080 and establishes authority over parts of the northern Aruan world.
 - C/D c.1240 — Japanese-associated Kurozade founders arrive across the sea and establish the Seyakaran dynasty, approximately seven centuries before the modern opening. Exact origin, founder and conquest dates are not fixed in the repository.
 - C/U — Repeated wars between Merekhet and Seyakara reshape the region. Merekhet loses the archipelago and northern peninsula tip; Seyakara holds the latter by the opening.
 - C/U — Samarvan's former empire encompasses Taluyr; Taluyr subsequently becomes a frontier possession of Nurakai and later gains independence. Dates, mechanisms and treaties are unknown (CANON_UPDATES).
