@@ -231,6 +231,8 @@ Yaxara recovered its occupied mainland; Talumara annexed Vijaraya and Kautharan;
 
 ### 03A — Calayan A: The Shadow Shogunate
 
+**Transoceanic history — Seyakara:** The independent Kurozade crown allies with Aruhanga in the Ainu Alliance to protect overseas commerce from Veylandic expansion. Its armies and Aruhangan allies invade Dhonarvik in the War of Maavelu (1488–1496), temporarily gain territory, but are expelled; later withdrawal from the Karaveli conflict reflects excessive cost. In 1663–1672 it renews the alliance against Indravai's proposed permanent foothold in Kamurua, a direct threat to regional commerce. This is a major naval war, not a permanent shared nationality. See [transoceanic chronicle](canon/TRANSOCEANIC_HISTORY.md).
+
 **Canonical map anchor — matched:** Upper-right world quadrant, western offshore island/peninsula chain just west of 'Germany / Egypt': label 'Japan / Ottoman'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Status:** In development — new dynastic origin and aesthetic direction recorded. Specific history, percentages, names and events remain unconfirmed.
@@ -381,6 +383,8 @@ There is an important difference between **declining relative power** and **outr
 
 ### 04B — Greater Marudu B: The Gold-Stool Court
 
+**Transoceanic history — Zhaoren:** Merchants cross the wrapping northern ocean c. 1150–1425. Great Northern Voyages (1386–1412) formalize two-way relations with Lethain, Dunseol, Khoradai and Esvaran. Government-sponsored expeditions cease in 1425 when the empire fragments, but private commerce persists. Seyakara is not a destination. See [transoceanic chronicle](canon/TRANSOCEANIC_HISTORY.md).
+
 **Confirmed southern frontier history — Lian:** A distinct Zhaoreni commercial successor kingdom (1442–1657), dependent on trade through the Zhen River to Nerian ports. Lian's Gate is a natural river gorge between enormous rock formations. During the War of the Three Granaries (1587–1602), early Ner (Kallipura and Sangavel) and Keraklyon assist Lian; Ponya stays neutral. Shanlu annexes northern Lian in the Peace of 1602 (future Lian Marches); southern Lian remains independent under Nerian protection, then unites with Ner in 1657. Beiyang inherits northern Lian in 1672 but never takes Lian's Gate. In 1942 both provinces have intertwined histories and Lian's Gate a mixed Nerian–Zhaoreni cultural heritage. Zhaoreni interpretations of the union differ from Neri ones; the 1915 crisis reflects the old frontier.
 
 **Modern territorial history — Qingluo:** Originally Sivane, an African-inspired coastal kingdom traditionally within the semi-legendary Rukhane imperial sphere. Zhaoren's Great Imperial Age conquers it during the 1200s, not the First Unification. An independent ancestral highland kingdom other than the Kwandaran Isandli briefly recovers it during the Warring States period; the reunited Zhaoreni crown recovers it in the late 1600s and consolidates it in 1811. Modern Isandlmarke, consolidated in the 1750s, has never controlled the city. Qingluo is predominantly Zhaoreni in 1942; the distinct name Sivane persists in Isandlan historical usage. The modern ancestral claim derives from Rukhane heritage, not prior modern sovereignty.
@@ -444,6 +448,8 @@ There is an important difference between **declining relative power** and **outr
 ## 05. The Kelabit Confederacy
 
 ### 05A — Ainu-Ancestry Māori–Ryukyuan–Basque Maritime Crossroads Kingdom (formerly The Longhouse Canoes)
+
+**Transoceanic history — Orunaka:** Royal Admiralty c. 1420, centuries of oceanic commerce and protected stations, Vairao gradually becomes an Orunakan overseas possession c. 1730. Orunaka deliberately stays outside the Ainu Alliance wars. Vairao gains peaceful independence in 1905; Orunaka retains friendly trade and improves relations with Varmeya, which supported Vairan sovereignty and mineral commerce. See [transoceanic chronicle](canon/TRANSOCEANIC_HISTORY.md).
 
 **Canonical map anchor — matched:** Southwest quadrant, offshore island group to the EAST of the Natalia/India-Samoa/southern-continent landmass: hand label 'Ryukyu / Basque'. This is the Māori–Ryukyuan–Basque kingdom in the roster, despite its separately established Ainu ancestry. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -576,6 +582,8 @@ Country and dynasty names; ruling monarch; chronology and means of clan unificat
 
 ### 05C — Māori–Nepali–Cossack Highland Warrior Kingdom (formerly The Contract League)
 
+**Transoceanic history — Koralen:** Esvarani military families fleeing Oravento's conquest in 1658 travel to Kezh-Orda and Torghan via merchant networks in the 1660s. Their descendants integrate with indigenous aristocracies and participate in defense of the Seven Standards. After 1781 some refugees move into the surviving kingdoms; the diaspora supplements, rather than creates, established local cultures. See [transoceanic chronicle](canon/TRANSOCEANIC_HISTORY.md).
+
 **Confirmed historical identity — Koralen:** Five independent indigenous crowns (Torghan, Devakora, Te Awanek, Zoryava, Raukai) join Kezh-Orda and Belavanne in the League of Seven Standards in 1635 and defend Belavanne in the successful 1684–1696 war. Kezh-Orda falls in 1781 and Belavanne in 1837; the surviving five crowns consolidate as Koralen between 1818 and 1867, modernize from c. 1854 and preserve sovereignty through the Koralen War 1917–1929. The League's victory predates modern Koralen but is a founding historical memory.
 
 **Canonical map anchor — matched:** Southwest continent, WESTERN/SOUTHWESTERN mountain-and-steppe territory labeled 'Nepal / Cossack'; directly south of Natalia's land and west/northwest of the southern 'Tuareg / Inuit' territory. The hand-drawn mountains cluster along its eastern and northeastern margins. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
@@ -621,6 +629,8 @@ Whether "Battalia Sands" names Kelabit B or a separate ancestral homeland; true 
 ## 06. The Kingdom of Benguet
 
 ### 06A — The Khmer–Portuguese–Malagasy Great Kingdom (formerly The Terrace-and-Flood Kingdom)
+
+**Transoceanic history — Varmeya:** Supports Aruhanga against permanent Indravan territorial control near its own continent during the 1663–1672 war; helps guarantee the settlement without being an established direct combatant. Later supports Vairan sovereignty and iron/nickel commerce, alongside a peaceful Orunakan withdrawal in 1905. See [transoceanic chronicle](canon/TRANSOCEANIC_HISTORY.md).
 
 **Modern history — Varmeya:** First major foreign power to enter the War of the Two Straits in 1906, primarily to keep the waterways open. Its expeditionary army liberated Yaxara and invaded southern Oravento with limited Aravelan naval support. The 1913 settlement granted Hon Xan and Vitoria; Varmeya assumed custodianship of the straits. Talumara, its wartime partner of necessity, increasingly challenges its leverage.
 
@@ -705,6 +715,8 @@ Final realm name; exact dynastic history; capital; shape and political division 
 
 ### 07A — Natalia Naporov's French–Russian–Bengali Great Empire (formerly The Exile Empire)
 
+**Transoceanic history — Navarisse:** Limited naval and material participation on Indravai's side during the 1663–1672 war, while domestic consolidation and the Seven Standards require attention. Its conquest of Kezh-Orda, a sophisticated leading indigenous power, in 1781 fundamentally shifts the continental balance. See [transoceanic chronicle](canon/TRANSOCEANIC_HISTORY.md).
+
 **Southern frontier:** Sarukai is a likely early Kesarine colonial landing; **Belavanne**, not Sarukai, is the independent southern frontier kingdom. The 1684–1696 war, Belavannian Succession and Conquest (1822–1837), and 1864 rebellion concern Belavanne. Kezh-Orda's annexation in 1781 contributes cavalry and aristocratic traditions to modern Navarisse.
 
 **Confirmed colonial origin — Navarisse:** Kesarine-sponsored colonization (960–1150) brings Nerian- and Suravenan-descended settlers; earlier voyagers and traders may have visited but were not independent colonists. Sarukai is a likely early landing region; Belavanne is the separate indigenous frontier crown. Imperial settlements become independent from c. 1220, developing a predominantly Bengali-associated society alongside earlier indigenous southern peoples. Navarisse is not a modern dependency or direct continuation of Suravena. Expansion into indigenous states from c. 1450 leads to the Seven Standards, Kezh-Ordan and Belavannian wars and the Koralen War (1917–1929). The independent modern empire exceeds its ancestral homelands in power.
@@ -774,6 +786,8 @@ How did Natalia come to the throne and how securely does she sit on it? What are
 **Core characterization:** One of the **world's largest, richest, most modern and militarily formidable monarchies**, with a predominantly Bengali-inspired population, French–Russian court traditions and older Cossack-inspired southern plains populations. Its **foundation is strong**; its true challenge is managing **the immense social and political complexity** of a country whose aristocrats, merchants and commoners have competing interests. **National cohesion could make it a superpower**, while unmanaged divisions could squander or fracture its potential—but neither outcome is inevitable. **Empress Natalia Naporov** is genuinely Catherine-the-Great-like in **statecraft and power**, yet **deeply sheltered by one of history's most lavish dynastic courts**, with limited insight into ordinary people's lives. Keeping the empire unified is a great task even for an exceptional ruler. Her exact accession remains unsettled.
 
 ### 07B — French–Indian–Samoan Maritime Great Kingdom (formerly The Tea-and-Tattoo Court)
+
+**Transoceanic history — Indravai:** Conquers independent Samoan-inspired Kadalavai in 1638–1649. A struggle for commercial access escalates into the major 1663–1672 naval war against the Ainu Alliance of Aruhanga and Seyakara, with limited Navarissian participation. Indravai retains Kadalavai but fails to obtain a permanent military harbor on Aruhanga's mainland. See [transoceanic chronicle](canon/TRANSOCEANIC_HISTORY.md).
 
 **Confirmed colonial origin — Indravai:** Existing Samoan-inspired oceanic populations predate northern colonists. The Kesarine Empire sponsors the initial overseas settlements 960–1150; earlier Nerian and Suravenan contacts are possible trade or exploration, not colonization. From c. 1220 the colonial communities become independent, and Indian-associated traditions fuse with the enduring Samoan-inspired cultural layer. Later expansion c. 1450–1630, including Eshavara's 1586–1604 succession, occurs under independent Indravan rule. It is a sovereign power, not a dependency of Navarisse or Suravena; its limited involvement in the Koralen War remains established.
 
@@ -993,6 +1007,8 @@ Final country name, reigning king and dynasty; precise succession and origins of
 
 ### 08B — Ainu–Tongan Ancestral Homeland (formerly The Elders' Assembly)
 
+**Transoceanic history — Aruhanga:** Ancient Ainu-associated dispersals reach southern Veyland and Kadalavai alongside Orunaka and Seyakaran ancestral populations. Maritime renaissance after the recovery of Kamurua in 1292; allies with Seyakara to invade Dhonarvik (1488–1496), eventually loses influence over the southern archipelagos, engages in reciprocal naval raids with Veyland without mainland Veylandic occupation, and renews the Ainu Alliance against Indravai in 1663–1672. Aruhanga preserves full mainland sovereignty while Indravai retains Kadalavai. See [transoceanic chronicle](canon/TRANSOCEANIC_HISTORY.md).
+
 **Canonical map anchor — matched:** Central-eastern LOWER continent, northwest: compact 'Ainu / Tonga' territory, west/northwest of 'Malagasy / Khmer'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
 **Status and name:** An independent hereditary monarchy occupying the **Ainu / Tonga** territory on the user's newly drawn map. Its proper national name, royal house and royal title have **not yet been chosen**. The older **Banyumas B / The Elders' Assembly** is a legacy persona identifier, not its finalized government.
@@ -1152,7 +1168,7 @@ Proper realm name; title and ruling house; balance between coastal and inland el
 
 ### 09B — The Wayfinder Sultanate
 
-**Confirmed historical identity — Veyland:** Norwegian–Maldivian–Acehnese maritime kingdom with Avarni ancestry intermixed with Rukhane civilization. Its early kingdoms are Veyhavn, Nordveir and Raavik. Omarvik's warrior-king conquers Veyhavn, Raavik and parts of Nordveir c. 1264–1278 but loses these territories after his death. The kingdoms unite c. 1300–1500 and conquer and rename the southern peninsula Dhonarvik, then incorporate Maavelu and Karaveli. Northern Nordic-inspired maritime and southern Maldivian-inspired island traditions remain distinct. Its later Northern Maritime Dominion (1580–1810) and conflicts with Farvik/Omarvik remain established. Veyland is the current map spelling; Malvik in older roster references denotes the same realm 09B.
+**Confirmed historical identity — Veyland:** Norwegian–Maldivian–Acehnese maritime kingdom with Avarni ancestry intermixed with Rukhane civilization. Its early kingdoms are Veyhavn, Nordveir and Raavik. Omarvik's warrior-king conquers Veyhavn, Raavik and parts of Nordveir c. 1264–1278 but loses these territories after his death. The kingdoms unite c. 1300–1500 and conquer and rename the southern peninsula Dhonarvik c. 1485–1488, prompting actual land invasion by allied Seyakaran and Aruhangan armies; Veyland expels them and secures Maavelu in 1496, then conquers Karaveli in 1530. Reciprocal maritime raids follow without Veylandic occupation of mainland Aruhanga. Veyland stays neutral in the 1663–1672 war, seeking to normalize relations with the Ainu Alliance and retain its possessions. Northern Nordic-inspired maritime and southern Maldivian-inspired island traditions remain distinct. Its later Northern Maritime Dominion (1580–1810) and conflicts with Farvik/Omarvik remain established. Veyland is the current map spelling; Malvik in older roster references denotes the same realm 09B.
 
 **Canonical map anchor — matched:** Northwestern continent: **Norwegian–Maldivian–Acehnese**, territory BELOW the Oman–Danish kingdom (09C); user confirmed by 'Norway'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 
@@ -1177,6 +1193,8 @@ Proper realm name; title and ruling house; balance between coastal and inland el
 **User's description:** Not yet provided.
 
 ### 09C — The Sea-Law Sultanate
+
+**Transoceanic history — Omarvik:** Initially welcomes its old Veylandic rival's distraction but fears permanent overseas intervention in Avarni waters; provides limited late naval assistance to Veyland in the War of Maavelu (1488–1496) after Aruhangan northern raids. Cautiously neutral in the Karaveli War. See [transoceanic chronicle](canon/TRANSOCEANIC_HISTORY.md).
 
 **Confirmed historical identity — Omarvik:** Omani–Danish–Acehnese eastern maritime civilization of the Avarni crescent, related to Farvik and Veyland but sovereign. Its traditions emphasize port commerce, passage control and maritime law. In c. 1264–1278 an exceptional unnamed warrior-king conquers Veyhavn, Raavik and parts of Nordveir; after his death succession disputes and rebellion reverse the conquests. This legacy helps explain the rivalry with united Veyland. Preserve the later Northern Passage War and Solvaran history.
 
@@ -1505,6 +1523,8 @@ Proper kingdom and dynasty names; monarch's identity; exact peninsula/islet outl
 ## 13. Besuki
 
 ### 13A — The Clove-and-Frangipani Station
+
+**Transoceanic history — Vairao:** Local Tidore–Tahitian-inspired crown survives gradual Orunakan protection and incorporation c. 1680–1730. Constitutional sovereignty movement 1902–1905 culminates in peaceful independence, supported diplomatically and commercially by Varmeya. Orunaka chooses a friendly independent commercial partner rather than unnecessary war. Full sovereignty, iron/nickel commerce and continued friendly shipping relations underpin its modern identity. See [transoceanic chronicle](canon/TRANSOCEANIC_HISTORY.md).
 
 **Canonical map anchor — matched:** Central-eastern region, western offshore island group SW of 'Ainu / Tonga' and 'Malagasy / Khmer', labeled 'Tidore / Tahitian'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
 

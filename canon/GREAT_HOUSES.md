@@ -18,7 +18,7 @@ Power arises from land, ports, hereditary privileges, industrial concerns, publi
 
 **Power:** Great agricultural estates, cavalry traditions, inherited aristocratic prestige and military appointments.
 
-The Temirzhans descend from the indigenous sovereigns of the wealthy plains kingdom conquered in the Kezh-Ordan War (1768–1781). Rather than extinguishing the house, the imperial settlement preserves titles and estates. Members enter Navarissian service, others maintain ties to Koralen, and some remember the lost crown as a living political grievance. Kezh-Ordan cavalry traditions help form the empire's own military aristocracy.
+The Temirzhans descend from the indigenous sovereigns of the wealthy plains kingdom conquered in the Kezh-Ordan War (1768–1781), a leading great indigenous power of the Seven Standards. The kingdom had invited Esvarani exile communities into service in the 1660s, some of whose descendants later fled to the remaining Koraleni crowns. Rather than extinguishing the house, the imperial settlement preserves titles and estates. Members enter Navarissian service, others maintain ties to Koralen, and some remember the lost crown as a living political grievance. Kezh-Ordan cavalry traditions help form the empire's own military aristocracy.
 
 In 1942 the family's senior figure is envisaged as a respected Navarissian officer and proud Kezh-Ordan patriot, not a simple rebel. There are loyalist, provincial-autonomist and restorationist sympathies within the extended family. Empress Natalia Naporov needs their cooperation to govern Kezh-Orda and mobilize its wealth and military traditions. Their ancestral legitimacy, ties across the Koraleni border and influence at the imperial court make them major international players. The exact identities and affiliations of individual branches remain open.
 
@@ -434,7 +434,7 @@ Māori-inspired aristocratic family associated with the former coastal crown of 
 
 **Seat / base:** Torghan (historic mountain crown).
 
-Nepalese-inspired house of the former mountain kingdom of Torghan. Highland estates, military service and historic defense of indigenous sovereignty provide national prestige, especially among veterans.
+Nepalese-inspired house of the former mountain kingdom of Torghan, which received a smaller Esvarani exile community in the 1660s and later refugees from Kezh-Orda after 1781. The specific family descent of those refugees remains open. Highland estates, military service and historic defense of indigenous sovereignty provide national prestige, especially among veterans.
 
 ### House Pradhan — Defense industry and postwar reconstruction
 

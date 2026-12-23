@@ -124,6 +124,8 @@ He increasingly delegates the exhausting work, rewards old companions and escape
 
 ### 03A — Seyakara: Prince Akihiro Kurozade
 
+**Historical context:** The Kurozade crown's Ainu Alliance with Aruhanga involved a costly overseas land campaign against Veyland (1488–1496); it withdrew from the subsequent island wars as benefits failed to justify costs, but renewed cooperation against the threat of a permanent Indravan foothold in 1663–1672.
+
 Established age 25, secretive industrial modernizer completing an inherited modernization process. Kurozade dynasty and broad character are already established. The user's recent shadow-sultan description emphasizes atmosphere; final formal title and any intended spelling change remain open rather than inferred from voice transcription.
 
 ### 03B — Doramet: Queen Tenzin Sekar
@@ -166,6 +168,8 @@ He is experienced, conscientious and capable of quiet generosity. Yet he fears t
 
 ### 04B — Zhaoren: Dowager Sultanah Yao Weitian, regent for her infant son
 
+**Historical context:** The Great Northern Voyages (1386–1412) and older merchant trade connected Zhaoren to Lethain, Dunseol, Khoradai and Esvaran; formal expeditions stopped in 1425, while private commerce persisted.
+
 **Historical context (confirmed):** Weitian's Zhaoren retains Lian Marches, former northern Lian, but not the southern kingdom that joined early Ner in 1657. This historical frontier shapes the 1915 crisis and present tension.
 
 Confirmed age 19; the hereditary sovereign is her one-year-old son. Newly widowed, underestimated by experienced officials, and intent on exercising real power. Her late husband was Sultan Li Zhenwei; her infant son, the sovereign, is Li Weiren. No predetermined coup or late husband's death circumstances. Preserve selective Ashanti influence and the majority Chinese-inspired national foundation.
@@ -185,6 +189,8 @@ He is energetic, demanding and willing to confront privileged interests that obs
 **A scene that reveals the character:** He leaves a mass address to visit a foundry, praises the workers' achievement, and then demands a production target that his engineers doubt can safely be met.
 
 ### 05A — Orunaka: Rama Oyang, hereditary monarch
+
+**Historical context:** Orunaka's maritime networks were independent of the Ainu Alliance. Vairao's negotiated 1905 independence leaves a culturally close sovereign partner and improved Varmeyen relations, not a lasting revanchist dispute.
 
 Confirmed exact personal name and monarchical role. Intended to have been the designated heir with substantial naval service. Long service as crown prince followed by accession in middle age and a substantial reign is a proposed chronology, not a fixed date sequence. Final royal title, dynasty and age remain open.
 
@@ -250,6 +256,8 @@ Confirmed House Naporov. Capable, authoritative and deeply sheltered by a lavish
 
 ### 07B — Indravai: Emperor Auguste Rao
 
+**Historical context:** Indravai's conquest of Kadalavai (1638–1649) and major naval conflict with the renewed Ainu Alliance (1663–1672) established an expeditionary tradition; Indravai retained Kadalavai but failed to acquire a permanent Aruhangan harbor.
+
 **Historical context (confirmed):** Indravai interweaves ancient Samoan-inspired settlement with Kesarine imperial colonial settlement (960–1150), followed by independent state formation from c. 1220.
 
 **Opening age:** 49 (proposed). **Provenance:** Adapted from the old gentle aesthete; independent national stature retained.
@@ -275,6 +283,8 @@ The late king's brother, sister and uncle remain influential royal relatives. He
 Portrait retained with restrained royal accessories and suit-and-tie public appearances. Former elected presidency is superseded. Practical engineering-minded kingship is the recommended development direction. Full biography, royal title and Saliendra versus legacy Sailendra spelling remain open.
 
 ### 08B — Aruhanga: Queen Mele Kamui
+
+**Historical context:** Mele inherits a maritime civilization that recovered Kamurua in 1292, contested southern Veyland through actual overseas campaigns with Seyakara and later preserved homeland sovereignty against Indravai in the 1663–1672 war.
 
 **Opening age:** 63 (proposed). **Provenance:** Reworks the old elder-chairman's memory, patience and historical interests into a hereditary queen.
 
@@ -313,6 +323,8 @@ He insists on rigorous training, reliable logistics and commanders who earn auth
 **A scene that reveals the character:** He receives a foreign envoy with impeccable courtesy, then turns to an aristocratic commander and calmly explains why lineage will not excuse the regiment's poor performance.
 
 ### 09B — Veyland: Sultanah Safiyya Didi
+
+**Historical context:** Veyland's southern expansion involved land campaigns against invading allies Aruhanga and Seyakara, conquest of Maavelu (1496) and Karaveli (1530), subsequent reciprocal maritime raids, and later neutrality during the Indravan–Aruhangan War.
 
 **Historical context (confirmed):** Veyland (same realm as older Malvik roster) is an Avarni–Rukhane maritime successor, united c. 1300–1500 following the reversal of Omarvikan conquest; later southern expansion explains its mixed northern and island heritage.
 
@@ -470,6 +482,8 @@ He can keep an uneasy coalition together by refusing to condescend to it. Yet hi
 **A scene that reveals the character:** He tells an entertaining story at supper, then asks an ally to explain why its proposed naval visit requires conditions Tharawa would never receive in return.
 
 ### 13A — Vairao: Queen Mareva Nuku
+
+**Historical context:** Vairao's 1902–1905 sovereignty movement ends in a negotiated peaceful independence agreement with Orunaka, supported by Varmeya's diplomatic and commercial interests in iron and nickel. Mareva's generation witnessed the establishment of sovereignty.
 
 **Opening age:** 54 (proposed). **Provenance:** New Tahitian-style queen reusing the old gentle resident's personal correspondence and hospitality.
 

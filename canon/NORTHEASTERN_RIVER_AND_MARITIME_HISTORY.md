@@ -68,7 +68,7 @@ Aruhanga develops a medieval regional naval golden age, not a lost worldwide con
 - 1288: Halumaian naval counterattack is repelled.
 - 1292: recognition of sovereign Aruhangan Kamurua.
 
-Aruhanga's regional maritime stewardship and the recovery of Kamuyotu are defining parts of its history. During c. 1290–1350, Ilaronic kings acquire formerly Halumaian coastal cities, Varmeyan local powers recover Kampong Rovel and Kampong Preal, and Kalaputra becomes part of the Talumaran political order. These losses are successive and connected, not a single grand war or a Varmeyan colonial conquest of distant shores. Overseas Halumaian-descended communities persist after the empire recedes.
+Aruhanga's regional maritime stewardship and the recovery of Kamuyotu are defining parts of its history. After 1292 the second maritime age develops overseas commerce and protection relationships; the later Veylandic land and sea wars and renewed Ainu Alliance with Seyakara against Indravai are recorded in [the transoceanic chronicle](TRANSOCEANIC_HISTORY.md). During c. 1290–1350, Ilaronic kings acquire formerly Halumaian coastal cities, Varmeyan local powers recover Kampong Rovel and Kampong Preal, and Kalaputra becomes part of the Talumaran political order. These losses are successive and connected, not a single grand war or a Varmeyan colonial conquest of distant shores. Overseas Halumaian-descended communities persist after the empire recedes.
 
 ## c. 1300–1420 — First Kingdom of Ilaron
 

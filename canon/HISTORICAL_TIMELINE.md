@@ -5,7 +5,7 @@ Reconstructed 17 December 2026 from the repository. This is a living chronology,
 The modern setting is approximately 1940. For conversion of relative dates and ruler ages only, use 1940 as a working reference year, not a fixed opening date. C = established in current sources; W = working design or provisional biography; D = derived approximate date; U = undated or unresolved. Relative order is preferred to invented years. Modern names follow canon/NATIONAL_ADJECTIVES.md. CANON_UPDATES.md takes precedence over older biographies. Historical analogies are not fictional events.
 
 ## I. Deep antiquity — dates unknown
-- C/U — Aruhanga becomes an ancestral homeland of Ainu-associated oceanic wayfinders. Their descendants disperse north toward Japanese-associated populations and south toward Ryukyuan-associated populations; modern Orunaka retains close ancestral and maritime links. No common political sovereignty is implied.
+- C/U — Aruhanga becomes an ancestral homeland of Ainu-associated oceanic wayfinders. Their descendants disperse toward Japanese-associated and Ryukyuan-associated populations, southern Veyland and Kadalavai; modern Orunaka retains close ancestral and maritime links. No common political sovereignty is implied.
 - W/U — Ancient Polynesian-associated settlers populate much of the southern continent, including ancestral populations of Koralen and Indravai; Tamaruq's connection is plausible but unconfirmed. Separate Ainu and Polynesian migrations must not be conflated.
 - W/U — Cossack-associated communities inhabit the southern plains of what becomes Navarisse before later northern migration; relationship to Koralen's steppe communities remains open.
 - C/U — Merekhet develops an exceptionally ancient river civilization, centralized institutions, agricultural wealth and imperial traditions. Doramet and other upland realms occupy neighboring watershed regions.
@@ -29,7 +29,7 @@ The modern setting is approximately 1940. For conversion of relative dates and r
 - C — 1100–1220: Kesarine golden age; 1220–1440 imperial contraction and colonial autonomy; Suravena survives in 1440, while Ner fragments into sovereign city-states.
 - C — 1262–1274: Nahravani conquest of Kalven, the Finnish-inspired Avarni forest crown established c. 830; 1318 dynastic marriage embeds its old aristocracy.
 - C — c. 1264–1278: Omarvikan warrior-king conquers Veyhavn, Raavik and parts of Nordveir; his death precipitates the reversal of those conquests.
-- C — c. 1300–1500: Veyland unites Veyhavn, Nordveir and Raavik; later conquers and renames Dhonarvik and incorporates Maavelu and Karaveli.
+- C — c. 1300–1500: Veyland unites Veyhavn, Nordveir and Raavik; conquers and renames Dhonarvik c. 1485–1488; the Seyakaran–Aruhangan land invasion and counteroffensive of the War of Maavelu (1488–1496) end with Veyland retaining Dhonarvik and Maavelu; Karaveli conquered in 1521–1530.
 - C — 1518: annexation of Darsala; c. 1530: Nahravani conquest of Naviraya, thereafter a peripheral possession.
 - C — 1750s: independent highland kingdoms consolidate as Isandlmarke, named for the Isandli; unified Isandlmarke never controls Sivane.
 - C — 1425–1672: Zhaoreni Warring States, including Beiyang, Shanlu and Lian (1442–1657).
@@ -64,6 +64,16 @@ See [the integrated chronicle](../WORLD_HISTORY_TIMELINE.md) for the detailed se
 - C — 1574/1582: maritime conflict followed by the Aruan–Halumai dynastic union forming Nalaru.
 
 See [the regional chronicle](NORTHEASTERN_RIVER_AND_MARITIME_HISTORY.md) for the full sequence, battles and historical geography.
+
+### Transoceanic commerce, wars and independence
+- C — c. 1150–1425: northern Zhaoreni maritime commerce; Great Northern Voyages (1386–1412) to Lethain, Dunseol, Khoradai and Esvaran. State voyages end in 1425; private commerce persists.
+- C — 1292 onward: Aruhangan maritime renaissance. 1488–1496: War of Maavelu, including actual Seyakaran–Aruhangan land invasion of Dhonarvik and eventual defeat; limited late Omarvikan naval and Mazherani commercial support for Veyland. 1521–1530: Karaveli War; Seyakara ceases intervention. Reciprocal maritime raids c. 1530–1570, no Veylandic mainland Aruhangan occupation.
+- C — 1638–1649: Indravai conquers independent Kadalavai; trade crisis follows.
+- C — 1658 onward: Esvarani exiles settle primarily in Kezh-Orda and Torghan in the 1660s through Lethaini and Orunakan commerce; integrated descendants fight for the Seven Standards and later resist Navarisse.
+- C — 1663–1672: large naval conflict between Indravai, with limited Navarissian participation, and the renewed Ainu Alliance (Aruhanga and Seyakara). Veyland and Orunaka stay neutral; Varmeya supports Aruhanga and Rakhthai mediates. Indravai keeps Kadalavai, no permanent foothold in Aruhanga.
+- C — c. 1680–1730: Vairao gradually becomes an Orunakan possession. 1902–1905 independence movement; peaceful negotiated sovereignty restored in 1905, with Varmeyen diplomatic and commercial support and continuing friendly Orunakan relations.
+
+See [the transoceanic chronicle](TRANSOCEANIC_HISTORY.md) for the detailed chronology and motivations.
 
 ### Other imperial histories
 - C/U — Merekhet's former empire controls the Seyakaran archipelago and adjacent northern peninsula; its Thesaran and Lhasemeri frontiers are uneven and never uniformly incorporated. The empire conquers early Ilaronic kingdoms c. 1010–1080 and establishes authority over parts of the northern Aruan world.
