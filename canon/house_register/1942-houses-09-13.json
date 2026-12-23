@@ -49,7 +49,7 @@
    "people": [
     {
      "id": "H-12A-athelwyn-head",
-     "given": "Aung",
+     "given": "Charles",
      "sex": "m",
      "age": 67,
      "role": "current head",
@@ -59,7 +59,7 @@
     },
     {
      "id": "H-12A-athelwyn-spouse",
-     "given": "Anna",
+     "given": "Charlotte",
      "sex": "f",
      "age": 62,
      "role": "spouse",
@@ -69,7 +69,7 @@
     },
     {
      "id": "H-12A-athelwyn-sibling",
-     "given": "Indira",
+     "given": "Florence",
      "sex": "f",
      "age": 56,
      "role": "collateral succession candidate (legal status open)",
@@ -128,7 +128,7 @@
    "people": [
     {
      "id": "H-12A-vayathiri-head",
-     "given": "Arthur",
+     "given": "Kyaw",
      "sex": "m",
      "age": 48,
      "role": "current head",
@@ -138,7 +138,7 @@
     },
     {
      "id": "H-12A-vayathiri-spouse",
-     "given": "Charlotte",
+     "given": "Phyu",
      "sex": "f",
      "age": 44,
      "role": "spouse",
@@ -147,7 +147,7 @@
      "natal_house": null
     },
     {
-     "given": "Victoria",
+     "given": "Thandar",
      "sex": "f",
      "age": 20,
      "id": "H-12A-vayathiri-child-1",
@@ -160,7 +160,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "George",
+     "given": "Htet",
      "sex": "m",
      "age": 17,
      "id": "H-12A-vayathiri-child-2",
@@ -228,7 +228,7 @@
    "people": [
     {
      "id": "H-12A-wetherell-head",
-     "given": "Aung",
+     "given": "Thomas",
      "sex": "m",
      "age": 67,
      "role": "current head",
@@ -238,7 +238,7 @@
     },
     {
      "id": "H-12A-wetherell-spouse",
-     "given": "Amelia",
+     "given": "Charlotte",
      "sex": "f",
      "age": 64,
      "role": "spouse",
@@ -248,7 +248,7 @@
     },
     {
      "id": "H-12A-wetherell-sibling",
-     "given": "Eleanor",
+     "given": "Edith",
      "sex": "f",
      "age": 61,
      "role": "collateral succession candidate (legal status open)",
@@ -316,7 +316,7 @@
    "people": [
     {
      "id": "H-12A-fairbourne-head",
-     "given": "Thant",
+     "given": "Edmund",
      "sex": "m",
      "age": 54,
      "role": "current head",
@@ -326,7 +326,7 @@
     },
     {
      "id": "H-12A-fairbourne-spouse",
-     "given": "May Thida",
+     "given": "Eleanor",
      "sex": "f",
      "age": 51,
      "role": "spouse",
@@ -348,7 +348,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Samuel",
+     "given": "Thomas",
      "sex": "m",
      "age": 28,
      "id": "H-12A-fairbourne-child-2",
@@ -361,7 +361,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Elizabeth",
+     "given": "Alice",
      "sex": "f",
      "age": 27,
      "id": "H-12A-fairbourne-child-3",
@@ -375,7 +375,7 @@
     },
     {
      "id": "H-12A-fairbourne-sibling",
-     "given": "Edward",
+     "given": "Richard",
      "sex": "m",
      "age": 46,
      "role": "sibling; household adviser",
@@ -446,7 +446,7 @@
    "people": [
     {
      "id": "H-10B-vardanyan-head",
-     "given": "Tigran",
+     "given": "David",
      "sex": "m",
      "age": 44,
      "role": "current head",
@@ -456,7 +456,7 @@
     },
     {
      "id": "H-10B-vardanyan-spouse",
-     "given": "Tamar",
+     "given": "Nare",
      "sex": "f",
      "age": 41,
      "role": "spouse",
@@ -465,7 +465,7 @@
      "natal_house": null
     },
     {
-     "given": "Arpi",
+     "given": "Sona",
      "sex": "f",
      "age": 21,
      "id": "H-10B-vardanyan-child-1",
@@ -478,7 +478,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Sona",
+     "given": "Hasmik",
      "sex": "f",
      "age": 18,
      "id": "H-10B-vardanyan-child-2",
@@ -550,7 +550,7 @@
    "people": [
     {
      "id": "H-10B-aramyan-head",
-     "given": "Suren",
+     "given": "Tigran",
      "sex": "m",
      "age": 45,
      "role": "current head",
@@ -560,7 +560,7 @@
     },
     {
      "id": "H-10B-aramyan-spouse",
-     "given": "Nare",
+     "given": "Narine",
      "sex": "f",
      "age": 40,
      "role": "spouse",
@@ -569,7 +569,7 @@
      "natal_house": null
     },
     {
-     "given": "Aram",
+     "given": "Hayk",
      "sex": "m",
      "age": 16,
      "id": "H-10B-aramyan-child-1",
@@ -582,7 +582,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Mariam",
+     "given": "Nare",
      "sex": "f",
      "age": 14,
      "id": "H-10B-aramyan-child-2",
@@ -595,7 +595,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Vahan",
+     "given": "Aram",
      "sex": "m",
      "age": 11,
      "id": "H-10B-aramyan-child-3",
@@ -608,7 +608,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Anoush",
+     "given": "Sona",
      "sex": "f",
      "age": 10,
      "id": "H-10B-aramyan-child-4",
@@ -621,7 +621,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Levon",
+     "given": "Garegin",
      "sex": "m",
      "age": 7,
      "id": "H-10B-aramyan-child-5",
@@ -694,7 +694,7 @@
    "people": [
     {
      "id": "H-11A-de-monteluz-head",
-     "given": "Diego",
+     "given": "Manuel",
      "sex": "m",
      "age": 62,
      "role": "current head",
@@ -704,7 +704,7 @@
     },
     {
      "id": "H-11A-de-monteluz-spouse",
-     "given": "Catalina",
+     "given": "Beatriz",
      "sex": "f",
      "age": 57,
      "role": "spouse",
@@ -713,7 +713,7 @@
      "natal_house": null
     },
     {
-     "given": "Alejandro",
+     "given": "Carlos",
      "sex": "m",
      "age": 34,
      "id": "H-11A-de-monteluz-child-1",
@@ -726,7 +726,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Mateo",
+     "given": "Francisco",
      "sex": "m",
      "age": 31,
      "id": "H-11A-de-monteluz-child-2",
@@ -739,7 +739,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "João",
+     "given": "Antonio",
      "sex": "m",
      "age": 30,
      "id": "H-11A-de-monteluz-child-3",
@@ -752,7 +752,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Gabriel",
+     "given": "Diego",
      "sex": "m",
      "age": 27,
      "id": "H-11A-de-monteluz-child-4",
@@ -765,7 +765,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Marisol",
+     "given": "Catalina",
      "sex": "f",
      "age": 26,
      "id": "H-11A-de-monteluz-child-5",
@@ -779,7 +779,7 @@
     },
     {
      "id": "H-11A-de-monteluz-sibling",
-     "given": "Carlos",
+     "given": "Mateo",
      "sex": "m",
      "age": 54,
      "role": "sibling; household adviser",
@@ -849,7 +849,7 @@
    "people": [
     {
      "id": "H-11A-de-valcazar-head",
-     "given": "Alejandro",
+     "given": "Manuel",
      "sex": "m",
      "age": 54,
      "role": "current head",
@@ -859,7 +859,7 @@
     },
     {
      "id": "H-11A-de-valcazar-spouse",
-     "given": "Beatriz",
+     "given": "Isabel",
      "sex": "f",
      "age": 50,
      "role": "spouse",
@@ -868,7 +868,7 @@
      "natal_house": null
     },
     {
-     "given": "Diego",
+     "given": "Rafael",
      "sex": "m",
      "age": 26,
      "id": "H-11A-de-valcazar-child-1",
@@ -881,7 +881,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Rafael",
+     "given": "Alejandro",
      "sex": "m",
      "age": 23,
      "id": "H-11A-de-valcazar-child-2",
@@ -894,7 +894,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Gabriel",
+     "given": "Mateo",
      "sex": "m",
      "age": 22,
      "id": "H-11A-de-valcazar-child-3",
@@ -907,7 +907,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Kofi",
+     "given": "Andrés",
      "sex": "m",
      "age": 19,
      "id": "H-11A-de-valcazar-child-4",
@@ -920,7 +920,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Clara",
+     "given": "Lucia",
      "sex": "f",
      "age": 18,
      "id": "H-11A-de-valcazar-child-5",
@@ -934,7 +934,7 @@
     },
     {
      "id": "H-11A-de-valcazar-sibling",
-     "given": "João",
+     "given": "Carlos",
      "sex": "m",
      "age": 51,
      "role": "sibling; household adviser",
@@ -1071,7 +1071,7 @@
    "people": [
     {
      "id": "H-12C-lin-head",
-     "given": "Arun",
+     "given": "Liang",
      "sex": "m",
      "age": 50,
      "role": "current head",
@@ -1081,7 +1081,7 @@
     },
     {
      "id": "H-12C-lin-spouse",
-     "given": "Xia",
+     "given": "Jing",
      "sex": "f",
      "age": 47,
      "role": "spouse",
@@ -1090,7 +1090,7 @@
      "natal_house": null
     },
     {
-     "given": "An",
+     "given": "Meiying",
      "sex": "f",
      "age": 25,
      "id": "H-12C-lin-child-1",
@@ -1103,7 +1103,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Ren",
+     "given": "Chengyuan",
      "sex": "m",
      "age": 22,
      "id": "H-12C-lin-child-2",
@@ -1116,7 +1116,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Lian",
+     "given": "Xiaoyu",
      "sex": "f",
      "age": 21,
      "id": "H-12C-lin-child-3",
@@ -1130,7 +1130,7 @@
     },
     {
      "id": "H-12C-lin-sibling",
-     "given": "Jun",
+     "given": "Wen",
      "sex": "m",
      "age": 45,
      "role": "sibling; household adviser",
@@ -1200,7 +1200,7 @@
    "people": [
     {
      "id": "H-12C-liang-head",
-     "given": "Zhi",
+     "given": "Wei",
      "sex": "m",
      "age": 64,
      "role": "current head",
@@ -1210,7 +1210,7 @@
     },
     {
      "id": "H-12C-liang-spouse",
-     "given": "Xia",
+     "given": "Lian",
      "sex": "f",
      "age": 61,
      "role": "spouse",
@@ -1219,7 +1219,7 @@
      "natal_house": null
     },
     {
-     "given": "Qing",
+     "given": "Xiaoyu",
      "sex": "f",
      "age": 31,
      "id": "H-12C-liang-child-1",
@@ -1232,7 +1232,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Jun",
+     "given": "Jian",
      "sex": "m",
      "age": 28,
      "id": "H-12C-liang-child-2",
@@ -1398,7 +1398,7 @@
    "people": [
     {
      "id": "H-13C-al-nuri-head",
-     "given": "Salim",
+     "given": "Farid",
      "sex": "m",
      "age": 48,
      "role": "current head",
@@ -1408,7 +1408,7 @@
     },
     {
      "id": "H-13C-al-nuri-spouse",
-     "given": "Leila",
+     "given": "Farah",
      "sex": "f",
      "age": 43,
      "role": "spouse",
@@ -1417,7 +1417,7 @@
      "natal_house": null
     },
     {
-     "given": "Nahla",
+     "given": "Iman",
      "sex": "f",
      "age": 20,
      "id": "H-13C-al-nuri-child-1",
@@ -1430,7 +1430,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Farah",
+     "given": "Amira",
      "sex": "f",
      "age": 17,
      "id": "H-13C-al-nuri-child-2",
@@ -1443,7 +1443,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Josefina",
+     "given": "Nadia",
      "sex": "f",
      "age": 16,
      "id": "H-13C-al-nuri-child-3",
@@ -1516,7 +1516,7 @@
    "people": [
     {
      "id": "H-09A-mvelani-head",
-     "given": "Ayanda",
+     "given": "Themba",
      "sex": "m",
      "age": 61,
      "role": "current head",
@@ -1535,7 +1535,7 @@
      "natal_house": null
     },
     {
-     "given": "Jabu",
+     "given": "Mandla",
      "sex": "m",
      "age": 33,
      "id": "H-09A-mvelani-child-1",
@@ -1549,7 +1549,7 @@
     },
     {
      "id": "H-09A-mvelani-late-child",
-     "given": "Zanele",
+     "given": "Naledi",
      "sex": "f",
      "age_at_death": 2,
      "role": "deceased child",
@@ -1622,7 +1622,7 @@
    "people": [
     {
      "id": "H-09A-mavundla-head",
-     "given": "Jabu",
+     "given": "Themba",
      "sex": "m",
      "age": 49,
      "role": "current head",
@@ -1632,7 +1632,7 @@
     },
     {
      "id": "H-09A-mavundla-spouse",
-     "given": "Nandi",
+     "given": "Thuli",
      "sex": "f",
      "role": "spouse",
      "status": "deceased",
@@ -1641,7 +1641,7 @@
      "age_if_alive_in_1942": 43
     },
     {
-     "given": "Khaya",
+     "given": "Ayanda",
      "sex": "m",
      "age": 23,
      "id": "H-09A-mavundla-child-1",
@@ -1654,7 +1654,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Lindiwe",
+     "given": "Amahle",
      "sex": "f",
      "age": 21,
      "id": "H-09A-mavundla-child-2",
@@ -1667,7 +1667,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Sibusiso",
+     "given": "Jabu",
      "sex": "m",
      "age": 18,
      "id": "H-09A-mavundla-child-3",
@@ -1680,7 +1680,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Nokuthula",
+     "given": "Nomusa",
      "sex": "f",
      "age": 17,
      "id": "H-09A-mavundla-child-4",
@@ -1742,7 +1742,7 @@
    "people": [
     {
      "id": "H-09B-haldorsen-head",
-     "given": "Tane",
+     "given": "Sten",
      "sex": "m",
      "age": 50,
      "role": "current head",
@@ -1752,7 +1752,7 @@
     },
     {
      "id": "H-09B-haldorsen-spouse",
-     "given": "Hilda",
+     "given": "Astrid",
      "sex": "f",
      "age": 45,
      "role": "spouse",
@@ -1761,7 +1761,7 @@
      "natal_house": null
     },
     {
-     "given": "Amina",
+     "given": "Solveig",
      "sex": "f",
      "age": 21,
      "id": "H-09B-haldorsen-child-1",
@@ -1787,7 +1787,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Freya",
+     "given": "Liv",
      "sex": "f",
      "age": 17,
      "id": "H-09B-haldorsen-child-3",
@@ -1801,7 +1801,7 @@
     },
     {
      "id": "H-09B-haldorsen-sibling",
-     "given": "Leif",
+     "given": "Ivar",
      "sex": "m",
      "age": 40,
      "role": "sibling; household adviser",
@@ -1869,7 +1869,7 @@
    "people": [
     {
      "id": "H-09C-al-bahri-head",
-     "given": "Erik",
+     "given": "Salim",
      "sex": "m",
      "age": 67,
      "role": "current head",
@@ -1879,7 +1879,7 @@
     },
     {
      "id": "H-09C-al-bahri-spouse",
-     "given": "Freya",
+     "given": "Nadia",
      "sex": "f",
      "age": 64,
      "role": "spouse",
@@ -1888,7 +1888,7 @@
      "natal_house": null
     },
     {
-     "given": "Harald",
+     "given": "Idris",
      "sex": "m",
      "age": 33,
      "id": "H-09C-al-bahri-child-1",
@@ -1901,7 +1901,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Yasmin",
+     "given": "Samira",
      "sex": "f",
      "age": 31,
      "id": "H-09C-al-bahri-child-2",
@@ -1914,7 +1914,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Salim",
+     "given": "Ahmad",
      "sex": "m",
      "age": 28,
      "id": "H-09C-al-bahri-child-3",
@@ -1927,7 +1927,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Amira",
+     "given": "Yasmin",
      "sex": "f",
      "age": 27,
      "id": "H-09C-al-bahri-child-4",
@@ -1940,7 +1940,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Osman",
+     "given": "Rashid",
      "sex": "m",
      "age": 24,
      "id": "H-09C-al-bahri-child-5",
@@ -1953,7 +1953,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Amina",
+     "given": "Safiya",
      "sex": "f",
      "age": 23,
      "id": "H-09C-al-bahri-child-6",
@@ -1966,7 +1966,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Nasir",
+     "given": "Khalid",
      "sex": "m",
      "age": 20,
      "id": "H-09C-al-bahri-child-7",
@@ -2036,7 +2036,7 @@
    "people": [
     {
      "id": "H-09C-al-safri-head",
-     "given": "Mansur",
+     "given": "Malik",
      "sex": "m",
      "age": 64,
      "role": "current head",
@@ -2046,7 +2046,7 @@
     },
     {
      "id": "H-09C-al-safri-spouse",
-     "given": "Nadia",
+     "given": "Nahla",
      "sex": "f",
      "age": 62,
      "role": "spouse",
@@ -2055,7 +2055,7 @@
      "natal_house": null
     },
     {
-     "given": "Mariam",
+     "given": "Safiya",
      "sex": "f",
      "age": 34,
      "id": "H-09C-al-safri-child-1",
@@ -2068,7 +2068,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Salim",
+     "given": "Rashid",
      "sex": "m",
      "age": 31,
      "id": "H-09C-al-safri-child-2",
@@ -2125,7 +2125,7 @@
    "people": [
     {
      "id": "H-10A-qarayel-head",
-     "given": "Murad",
+     "given": "Kaya",
      "sex": "m",
      "age": 66,
      "role": "current head",
@@ -2135,7 +2135,7 @@
     },
     {
      "id": "H-10A-qarayel-spouse",
-     "given": "Inara",
+     "given": "Laleh",
      "sex": "f",
      "age": 64,
      "role": "spouse",
@@ -2144,7 +2144,7 @@
      "natal_house": null
     },
     {
-     "given": "Laleh",
+     "given": "Hatice",
      "sex": "f",
      "age": 34,
      "id": "H-10A-qarayel-child-1",
@@ -2157,7 +2157,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Orhan",
+     "given": "Arslan",
      "sex": "m",
      "age": 31,
      "id": "H-10A-qarayel-child-2",
@@ -2170,7 +2170,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Elif",
+     "given": "Leyla",
      "sex": "f",
      "age": 30,
      "id": "H-10A-qarayel-child-3",
@@ -2184,7 +2184,7 @@
     },
     {
      "id": "H-10A-qarayel-sibling",
-     "given": "Temir",
+     "given": "Selim",
      "sex": "m",
      "age": 55,
      "role": "sibling; household adviser",
@@ -2248,7 +2248,7 @@
    "people": [
     {
      "id": "H-10C-balam-head",
-     "given": "Quang",
+     "given": "Mateo",
      "sex": "m",
      "age": 66,
      "role": "current head",
@@ -2258,7 +2258,7 @@
     },
     {
      "id": "H-10C-balam-spouse",
-     "given": "Xunaan",
+     "given": "Elena",
      "sex": "f",
      "age": 60,
      "role": "spouse",
@@ -2268,7 +2268,7 @@
     },
     {
      "id": "H-10C-balam-sibling",
-     "given": "Anh",
+     "given": "Ajaw",
      "sex": "m",
      "age": 63,
      "role": "collateral succession candidate (legal status open)",
@@ -2337,7 +2337,7 @@
    "people": [
     {
      "id": "H-10C-xul-head",
-     "given": "Kan",
+     "given": "Yax",
      "sex": "m",
      "age": 50,
      "role": "current head",
@@ -2347,7 +2347,7 @@
     },
     {
      "id": "H-10C-xul-spouse",
-     "given": "Thuy",
+     "given": "Celina",
      "sex": "f",
      "age": 46,
      "role": "spouse",
@@ -2356,7 +2356,7 @@
      "natal_house": null
     },
     {
-     "given": "Ana",
+     "given": "Nicté",
      "sex": "f",
      "age": 25,
      "id": "H-10C-xul-child-1",
@@ -2369,7 +2369,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Diego",
+     "given": "Manuel",
      "sex": "m",
      "age": 22,
      "id": "H-10C-xul-child-2",
@@ -2396,7 +2396,7 @@
     },
     {
      "id": "H-10C-xul-sibling",
-     "given": "Quang",
+     "given": "Javier",
      "sex": "m",
      "age": 42,
      "role": "sibling; household adviser",
@@ -2456,7 +2456,7 @@
    "people": [
     {
      "id": "H-12B-sirivong-head",
-     "given": "Rafi",
+     "given": "Chai",
      "sex": "m",
      "age": 61,
      "role": "current head",
@@ -2466,7 +2466,7 @@
     },
     {
      "id": "H-12B-sirivong-spouse",
-     "given": "May",
+     "given": "Saowalak",
      "sex": "f",
      "age": 59,
      "role": "spouse",
@@ -2489,7 +2489,7 @@
     },
     {
      "id": "H-12B-sirivong-late-child",
-     "given": "Dara",
+     "given": "Malai",
      "sex": "f",
      "age_at_death": 2,
      "role": "deceased child",
@@ -2560,7 +2560,7 @@
    "people": [
     {
      "id": "H-11B-zaleski-head",
-     "given": "Karol",
+     "given": "Józef",
      "sex": "m",
      "age": 46,
      "role": "current head",
@@ -2570,7 +2570,7 @@
     },
     {
      "id": "H-11B-zaleski-spouse",
-     "given": "Ewa",
+     "given": "Magda",
      "sex": "f",
      "age": 40,
      "role": "spouse",
@@ -2580,7 +2580,7 @@
     },
     {
      "id": "H-11B-zaleski-late-child",
-     "given": "Jan",
+     "given": "Marcin",
      "sex": "m",
      "age_at_death": 5,
      "role": "deceased child",
@@ -2592,7 +2592,7 @@
     },
     {
      "id": "H-11B-zaleski-sibling",
-     "given": "Farah",
+     "given": "Adam",
      "sex": "m",
      "age": 37,
      "role": "collateral succession candidate (legal status open)",
@@ -2662,7 +2662,7 @@
    "people": [
     {
      "id": "H-11B-wierzbicki-head",
-     "given": "Jan",
+     "given": "Stanisław",
      "sex": "m",
      "age": 48,
      "role": "current head",
@@ -2672,7 +2672,7 @@
     },
     {
      "id": "H-11B-wierzbicki-spouse",
-     "given": "Anna",
+     "given": "Barbara",
      "sex": "f",
      "age": 45,
      "role": "spouse",
@@ -2681,7 +2681,7 @@
      "natal_house": null
     },
     {
-     "given": "Jadwiga",
+     "given": "Agnieszka",
      "sex": "f",
      "age": 24,
      "id": "H-11B-wierzbicki-child-1",
@@ -2694,7 +2694,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Tomasz",
+     "given": "Antoni",
      "sex": "m",
      "age": 21,
      "id": "H-11B-wierzbicki-child-2",
@@ -2753,7 +2753,7 @@
    "people": [
     {
      "id": "H-13A-tevarii-head",
-     "given": "Arii",
+     "given": "Teva",
      "sex": "m",
      "age": 56,
      "role": "current head",
@@ -2763,7 +2763,7 @@
     },
     {
      "id": "H-13A-tevarii-spouse",
-     "given": "Leilani",
+     "given": "Aroha",
      "sex": "f",
      "age": 52,
      "role": "spouse",
@@ -2772,7 +2772,7 @@
      "natal_house": null
     },
     {
-     "given": "Tiare",
+     "given": "Anahera",
      "sex": "f",
      "age": 28,
      "id": "H-13A-tevarii-child-1",
@@ -2785,7 +2785,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Manu",
+     "given": "Wiremu",
      "sex": "m",
      "age": 25,
      "id": "H-13A-tevarii-child-2",
@@ -2945,7 +2945,7 @@
    "people": [
     {
      "id": "H-11C-radanovic-head",
-     "given": "Tevita",
+     "given": "Dragan",
      "sex": "m",
      "age": 53,
      "role": "current head",
@@ -2955,7 +2955,7 @@
     },
     {
      "id": "H-11C-radanovic-spouse",
-     "given": "Milena",
+     "given": "Nadja",
      "sex": "f",
      "age": 50,
      "role": "spouse",
@@ -2964,7 +2964,7 @@
      "natal_house": null
     },
     {
-     "given": "Luka",
+     "given": "Vukadin",
      "sex": "m",
      "age": 28,
      "id": "H-11C-radanovic-child-1",
@@ -2978,7 +2978,7 @@
     },
     {
      "id": "H-11C-radanovic-late-child",
-     "given": "Mere",
+     "given": "Danica",
      "sex": "f",
      "age_at_death": 2,
      "role": "deceased child",
@@ -3040,7 +3040,7 @@
    "people": [
     {
      "id": "H-11C-vunarewa-head",
-     "given": "Jovan",
+     "given": "Wiremu",
      "sex": "m",
      "age": 45,
      "role": "current head",
@@ -3050,7 +3050,7 @@
     },
     {
      "id": "H-11C-vunarewa-spouse",
-     "given": "Marija",
+     "given": "Leilani",
      "sex": "f",
      "age": 40,
      "role": "spouse",
@@ -3059,7 +3059,7 @@
      "natal_house": null
     },
     {
-     "given": "Mate",
+     "given": "Tamati",
      "sex": "m",
      "age": 16,
      "id": "H-11C-vunarewa-child-1",
@@ -3073,7 +3073,7 @@
     },
     {
      "id": "H-11C-vunarewa-late-child",
-     "given": "Tamara",
+     "given": "Anahera",
      "sex": "f",
      "age_at_death": 2,
      "role": "deceased child",
@@ -3127,7 +3127,7 @@
    "people": [
     {
      "id": "H-11C-veskovic-head",
-     "given": "Luka",
+     "given": "Milan",
      "sex": "m",
      "age": 48,
      "role": "current head",
@@ -3137,7 +3137,7 @@
     },
     {
      "id": "H-11C-veskovic-spouse",
-     "given": "Mere",
+     "given": "Mirjana",
      "sex": "f",
      "age": 46,
      "role": "spouse",
@@ -3146,7 +3146,7 @@
      "natal_house": null
     },
     {
-     "given": "Milena",
+     "given": "Ana",
      "sex": "f",
      "age": 24,
      "id": "H-11C-veskovic-child-1",
@@ -3159,7 +3159,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Dragan",
+     "given": "Marko",
      "sex": "m",
      "age": 21,
      "id": "H-11C-veskovic-child-2",
@@ -3229,7 +3229,7 @@
     },
     {
      "id": "H-09A-ndlovu-spouse",
-     "given": "Thandeka",
+     "given": "Thuli",
      "sex": "f",
      "age": 42,
      "role": "spouse",
@@ -3238,7 +3238,7 @@
      "natal_house": null
     },
     {
-     "given": "Thabo",
+     "given": "Ayanda",
      "sex": "m",
      "age": 20,
      "id": "H-09A-ndlovu-child-1",
@@ -3251,7 +3251,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Nandi",
+     "given": "Amahle",
      "sex": "f",
      "age": 18,
      "id": "H-09A-ndlovu-child-2",
@@ -3264,7 +3264,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Khaya",
+     "given": "Lwazi",
      "sex": "m",
      "age": 15,
      "id": "H-09A-ndlovu-child-3",
@@ -3277,7 +3277,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Lindiwe",
+     "given": "Nosipho",
      "sex": "f",
      "age": 14,
      "id": "H-09A-ndlovu-child-4",
@@ -3290,7 +3290,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Sibusiso",
+     "given": "Mandla",
      "sex": "m",
      "age": 11,
      "id": "H-09A-ndlovu-child-5",
@@ -3455,7 +3455,7 @@
    "people": [
     {
      "id": "H-09A-nkosi-head",
-     "given": "Sibusiso",
+     "given": "Muzi",
      "sex": "m",
      "age": 61,
      "role": "current head",
@@ -3465,7 +3465,7 @@
     },
     {
      "id": "H-09A-nkosi-spouse",
-     "given": "Thuli",
+     "given": "Nosipho",
      "sex": "f",
      "age": 56,
      "role": "spouse",
@@ -3474,7 +3474,7 @@
      "natal_house": null
     },
     {
-     "given": "Ayanda",
+     "given": "Mandla",
      "sex": "m",
      "age": 31,
      "id": "H-09A-nkosi-child-1",
@@ -3536,7 +3536,7 @@
    "people": [
     {
      "id": "H-09B-njordsen-head",
-     "given": "Sione",
+     "given": "Erik",
      "sex": "m",
      "age": 55,
      "role": "current head",
@@ -3546,7 +3546,7 @@
     },
     {
      "id": "H-09B-njordsen-spouse",
-     "given": "Moana",
+     "given": "Solveig",
      "sex": "f",
      "age": 52,
      "role": "spouse",
@@ -3555,7 +3555,7 @@
      "natal_house": null
     },
     {
-     "given": "Amadou",
+     "given": "Leif",
      "sex": "m",
      "age": 32,
      "id": "H-09B-njordsen-child-1",
@@ -3620,7 +3620,7 @@
    "people": [
     {
      "id": "H-09B-sankara-head",
-     "given": "Harun",
+     "given": "Sundiata",
      "sex": "m",
      "age": 59,
      "role": "current head",
@@ -3630,7 +3630,7 @@
     },
     {
      "id": "H-09B-sankara-spouse",
-     "given": "Amina",
+     "given": "Néné",
      "sex": "f",
      "age": 54,
      "role": "spouse",
@@ -3639,7 +3639,7 @@
      "natal_house": null
     },
     {
-     "given": "Harald",
+     "given": "Boubacar",
      "sex": "m",
      "age": 33,
      "id": "H-09B-sankara-child-1",
@@ -3652,7 +3652,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Moana",
+     "given": "Adama",
      "sex": "f",
      "age": 31,
      "id": "H-09B-sankara-child-2",
@@ -3665,7 +3665,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Amadou",
+     "given": "Sékou",
      "sex": "m",
      "age": 28,
      "id": "H-09B-sankara-child-3",
@@ -3678,7 +3678,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Hina",
+     "given": "Fanta",
      "sex": "f",
      "age": 27,
      "id": "H-09B-sankara-child-4",
@@ -3742,7 +3742,7 @@
    "people": [
     {
      "id": "H-09B-diarra-head",
-     "given": "Nils",
+     "given": "Ibrahim",
      "sex": "m",
      "age": 45,
      "role": "current head",
@@ -3752,7 +3752,7 @@
     },
     {
      "id": "H-09B-diarra-spouse",
-     "given": "Freya",
+     "given": "Mariama",
      "sex": "f",
      "age": 40,
      "role": "spouse",
@@ -3761,7 +3761,7 @@
      "natal_house": null
     },
     {
-     "given": "Harald",
+     "given": "Sékou",
      "sex": "m",
      "age": 16,
      "id": "H-09B-diarra-child-1",
@@ -3818,7 +3818,7 @@
    "people": [
     {
      "id": "H-09B-faumuina-head",
-     "given": "Leif",
+     "given": "Matiu",
      "sex": "m",
      "age": 50,
      "role": "current head",
@@ -3828,7 +3828,7 @@
     },
     {
      "id": "H-09B-faumuina-sibling",
-     "given": "Kofi",
+     "given": "Hoani",
      "sex": "m",
      "age": 47,
      "role": "collateral succession candidate (legal status open)",
@@ -3881,7 +3881,7 @@
    "people": [
     {
      "id": "H-09B-te-rima-head",
-     "given": "Harun",
+     "given": "Wiremu",
      "sex": "m",
      "age": 65,
      "role": "current head",
@@ -3891,7 +3891,7 @@
     },
     {
      "id": "H-09B-te-rima-spouse",
-     "given": "Safiyya",
+     "given": "Malia",
      "sex": "f",
      "age": 59,
      "role": "spouse",
@@ -3900,7 +3900,7 @@
      "natal_house": null
     },
     {
-     "given": "Sione",
+     "given": "Tama",
      "sex": "m",
      "age": 32,
      "id": "H-09B-te-rima-child-1",
@@ -3913,7 +3913,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Erik",
+     "given": "Manu",
      "sex": "m",
      "age": 30,
      "id": "H-09B-te-rima-child-2",
@@ -3926,7 +3926,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Amadou",
+     "given": "Ari",
      "sex": "m",
      "age": 27,
      "id": "H-09B-te-rima-child-3",
@@ -3939,7 +3939,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Hina",
+     "given": "Anahera",
      "sex": "f",
      "age": 26,
      "id": "H-09B-te-rima-child-4",
@@ -4002,7 +4002,7 @@
    "people": [
     {
      "id": "H-09C-al-karim-head",
-     "given": "Erik",
+     "given": "Rashid",
      "sex": "m",
      "age": 61,
      "role": "current head",
@@ -4012,7 +4012,7 @@
     },
     {
      "id": "H-09C-al-karim-spouse",
-     "given": "Freya",
+     "given": "Iman",
      "sex": "f",
      "age": 56,
      "role": "spouse",
@@ -4021,7 +4021,7 @@
      "natal_house": null
     },
     {
-     "given": "Nasir",
+     "given": "Salim",
      "sex": "m",
      "age": 35,
      "id": "H-09C-al-karim-child-1",
@@ -4035,7 +4035,7 @@
     },
     {
      "id": "H-09C-al-karim-late-child",
-     "given": "Nadia",
+     "given": "Samira",
      "sex": "f",
      "age_at_death": 2,
      "role": "deceased child",
@@ -4093,7 +4093,7 @@
    "people": [
     {
      "id": "H-09C-keita-head",
-     "given": "Safiya",
+     "given": "Sira",
      "sex": "f",
      "age": 55,
      "role": "current head",
@@ -4103,7 +4103,7 @@
     },
     {
      "id": "H-09C-keita-spouse",
-     "given": "Ibrahim",
+     "given": "Yaya",
      "sex": "m",
      "age": 50,
      "role": "spouse",
@@ -4112,7 +4112,7 @@
      "natal_house": null
     },
     {
-     "given": "Salim",
+     "given": "Ibrahim",
      "sex": "m",
      "age": 28,
      "id": "H-09C-keita-child-1",
@@ -4166,7 +4166,7 @@
    "people": [
     {
      "id": "H-09C-al-haddad-head",
-     "given": "Khalid",
+     "given": "Idris",
      "sex": "m",
      "age": 49,
      "role": "current head",
@@ -4176,7 +4176,7 @@
     },
     {
      "id": "H-09C-al-haddad-spouse",
-     "given": "Amina",
+     "given": "Safiya",
      "sex": "f",
      "age": 45,
      "role": "spouse",
@@ -4185,7 +4185,7 @@
      "natal_house": null
     },
     {
-     "given": "Osman",
+     "given": "Khalid",
      "sex": "m",
      "age": 22,
      "id": "H-09C-al-haddad-child-1",
@@ -4198,7 +4198,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Yusuf",
+     "given": "Ahmad",
      "sex": "m",
      "age": 20,
      "id": "H-09C-al-haddad-child-2",
@@ -4211,7 +4211,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Ibrahim",
+     "given": "Rashid",
      "sex": "m",
      "age": 17,
      "id": "H-09C-al-haddad-child-3",
@@ -4224,7 +4224,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Freya",
+     "given": "Samira",
      "sex": "f",
      "age": 16,
      "id": "H-09C-al-haddad-child-4",
@@ -4280,7 +4280,7 @@
    "people": [
     {
      "id": "H-09C-nordin-head",
-     "given": "Erik",
+     "given": "Arvid",
      "sex": "m",
      "age": 63,
      "role": "current head",
@@ -4290,7 +4290,7 @@
     },
     {
      "id": "H-09C-nordin-spouse",
-     "given": "Freya",
+     "given": "Karin",
      "sex": "f",
      "age": 58,
      "role": "spouse",
@@ -4299,7 +4299,7 @@
      "natal_house": null
     },
     {
-     "given": "Khalid",
+     "given": "Henrik",
      "sex": "m",
      "age": 32,
      "id": "H-09C-nordin-child-1",
@@ -4312,7 +4312,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Leila",
+     "given": "Elsa",
      "sex": "f",
      "age": 30,
      "id": "H-09C-nordin-child-2",
@@ -4325,7 +4325,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Osman",
+     "given": "Sten",
      "sex": "m",
      "age": 27,
      "id": "H-09C-nordin-child-3",
@@ -4388,7 +4388,7 @@
    "people": [
     {
      "id": "H-10A-uluq-head",
-     "given": "Aylin",
+     "given": "Anara",
      "sex": "f",
      "age": 60,
      "role": "current head",
@@ -4398,7 +4398,7 @@
     },
     {
      "id": "H-10A-uluq-spouse",
-     "given": "Erden",
+     "given": "Temir",
      "sex": "m",
      "role": "spouse",
      "status": "deceased",
@@ -4407,7 +4407,7 @@
      "age_if_alive_in_1942": 55
     },
     {
-     "given": "Maeve",
+     "given": "Emine",
      "sex": "f",
      "age": 32,
      "id": "H-10A-uluq-child-1",
@@ -4420,7 +4420,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Selim",
+     "given": "Alp",
      "sex": "m",
      "age": 29,
      "id": "H-10A-uluq-child-2",
@@ -4480,7 +4480,7 @@
    "people": [
     {
      "id": "H-10A-qutlu-head",
-     "given": "Temir",
+     "given": "Orhan",
      "sex": "m",
      "age": 64,
      "role": "current head",
@@ -4490,7 +4490,7 @@
     },
     {
      "id": "H-10A-qutlu-spouse",
-     "given": "Anara",
+     "given": "Selin",
      "sex": "f",
      "age": 62,
      "role": "spouse",
@@ -4499,7 +4499,7 @@
      "natal_house": null
     },
     {
-     "given": "Aylin",
+     "given": "Emine",
      "sex": "f",
      "age": 31,
      "id": "H-10A-qutlu-child-1",
@@ -4525,7 +4525,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Selin",
+     "given": "Elif",
      "sex": "f",
      "age": 27,
      "id": "H-10A-qutlu-child-3",
@@ -4701,7 +4701,7 @@
    "people": [
     {
      "id": "H-10A-erden-head",
-     "given": "Erden",
+     "given": "Temir",
      "sex": "m",
      "age": 49,
      "role": "current head",
@@ -4711,7 +4711,7 @@
     },
     {
      "id": "H-10A-erden-spouse",
-     "given": "Aylin",
+     "given": "Emine",
      "sex": "f",
      "role": "spouse",
      "status": "deceased",
@@ -4720,7 +4720,7 @@
      "age_if_alive_in_1942": 43
     },
     {
-     "given": "Alp",
+     "given": "Murad",
      "sex": "m",
      "age": 23,
      "id": "H-10A-erden-child-1",
@@ -4733,7 +4733,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Aisha",
+     "given": "Laleh",
      "sex": "f",
      "age": 21,
      "id": "H-10A-erden-child-2",
@@ -4759,7 +4759,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Maeve",
+     "given": "Leyla",
      "sex": "f",
      "age": 17,
      "id": "H-10A-erden-child-4",
@@ -4824,7 +4824,7 @@
    "people": [
     {
      "id": "H-10B-petrosyan-head",
-     "given": "Aram",
+     "given": "Levon",
      "sex": "m",
      "age": 67,
      "role": "current head",
@@ -4834,7 +4834,7 @@
     },
     {
      "id": "H-10B-petrosyan-spouse",
-     "given": "Mariam",
+     "given": "Shushan",
      "sex": "f",
      "age": 64,
      "role": "spouse",
@@ -4843,7 +4843,7 @@
      "natal_house": null
     },
     {
-     "given": "Vahan",
+     "given": "Tigran",
      "sex": "m",
      "age": 31,
      "id": "H-10B-petrosyan-child-1",
@@ -4856,7 +4856,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Nare",
+     "given": "Anoush",
      "sex": "f",
      "age": 29,
      "id": "H-10B-petrosyan-child-2",
@@ -4869,7 +4869,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Arshak",
+     "given": "Hayk",
      "sex": "m",
      "age": 26,
      "id": "H-10B-petrosyan-child-3",
@@ -4895,7 +4895,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Karim",
+     "given": "Arshak",
      "sex": "m",
      "age": 22,
      "id": "H-10B-petrosyan-child-5",
@@ -4908,7 +4908,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Arpi",
+     "given": "Sona",
      "sex": "f",
      "age": 21,
      "id": "H-10B-petrosyan-child-6",
@@ -4921,7 +4921,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Suren",
+     "given": "Garegin",
      "sex": "m",
      "age": 18,
      "id": "H-10B-petrosyan-child-7",
@@ -4983,7 +4983,7 @@
    "people": [
     {
      "id": "H-10B-keshishian-head",
-     "given": "Aram",
+     "given": "Tigran",
      "sex": "m",
      "age": 49,
      "role": "current head",
@@ -4993,7 +4993,7 @@
     },
     {
      "id": "H-10B-keshishian-spouse",
-     "given": "Hasmik",
+     "given": "Sona",
      "sex": "f",
      "role": "spouse",
      "status": "deceased",
@@ -5002,7 +5002,7 @@
      "age_if_alive_in_1942": 47
     },
     {
-     "given": "Vahan",
+     "given": "Hayk",
      "sex": "m",
      "age": 24,
      "id": "H-10B-keshishian-child-1",
@@ -5015,7 +5015,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Nare",
+     "given": "Lilit",
      "sex": "f",
      "age": 22,
      "id": "H-10B-keshishian-child-2",
@@ -5028,7 +5028,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Suren",
+     "given": "Aram",
      "sex": "m",
      "age": 19,
      "id": "H-10B-keshishian-child-3",
@@ -5041,7 +5041,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Anahit",
+     "given": "Narine",
      "sex": "f",
      "age": 18,
      "id": "H-10B-keshishian-child-4",
@@ -5098,7 +5098,7 @@
    "people": [
     {
      "id": "H-10B-arshakyan-head",
-     "given": "Levon",
+     "given": "Aram",
      "sex": "m",
      "age": 48,
      "role": "current head",
@@ -5108,7 +5108,7 @@
     },
     {
      "id": "H-10B-arshakyan-spouse",
-     "given": "Tamar",
+     "given": "Hasmik",
      "sex": "f",
      "age": 45,
      "role": "spouse",
@@ -5117,7 +5117,7 @@
      "natal_house": null
     },
     {
-     "given": "Arpi",
+     "given": "Narine",
      "sex": "f",
      "age": 22,
      "id": "H-10B-arshakyan-child-1",
@@ -5130,7 +5130,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Karim",
+     "given": "Artur",
      "sex": "m",
      "age": 19,
      "id": "H-10B-arshakyan-child-2",
@@ -5187,7 +5187,7 @@
    "people": [
     {
      "id": "H-10C-nguyen-head",
-     "given": "Ek",
+     "given": "Anh",
      "sex": "m",
      "age": 53,
      "role": "current head",
@@ -5197,7 +5197,7 @@
     },
     {
      "id": "H-10C-nguyen-spouse",
-     "given": "Linh",
+     "given": "Mai",
      "sex": "f",
      "age": 49,
      "role": "spouse",
@@ -5206,7 +5206,7 @@
      "natal_house": null
     },
     {
-     "given": "Javier",
+     "given": "Tuan",
      "sex": "m",
      "age": 29,
      "id": "H-10C-nguyen-child-1",
@@ -5220,7 +5220,7 @@
     },
     {
      "id": "H-10C-nguyen-late-child",
-     "given": "Xunaan",
+     "given": "An",
      "sex": "f",
      "age_at_death": 2,
      "role": "deceased child",
@@ -5275,7 +5275,7 @@
    "people": [
     {
      "id": "H-10C-canul-head",
-     "given": "Linh",
+     "given": "Marisol",
      "sex": "f",
      "age": 60,
      "role": "current head",
@@ -5285,7 +5285,7 @@
     },
     {
      "id": "H-10C-canul-spouse",
-     "given": "Javier",
+     "given": "Rafael",
      "sex": "m",
      "role": "spouse",
      "status": "deceased",
@@ -5294,7 +5294,7 @@
      "age_if_alive_in_1942": 56
     },
     {
-     "given": "Marisol",
+     "given": "Sofia",
      "sex": "f",
      "age": 34,
      "id": "H-10C-canul-child-1",
@@ -5307,7 +5307,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Minh",
+     "given": "Tohil",
      "sex": "m",
      "age": 31,
      "id": "H-10C-canul-child-2",
@@ -5372,7 +5372,7 @@
    "people": [
     {
      "id": "H-11A-de-la-vega-head",
-     "given": "Adriana",
+     "given": "Marisol",
      "sex": "f",
      "age": 63,
      "role": "current head",
@@ -5382,7 +5382,7 @@
     },
     {
      "id": "H-11A-de-la-vega-spouse",
-     "given": "Sefu",
+     "given": "Rafael",
      "sex": "m",
      "age": 58,
      "role": "spouse",
@@ -5391,7 +5391,7 @@
      "natal_house": null
     },
     {
-     "given": "Kofi",
+     "given": "Diego",
      "sex": "m",
      "age": 31,
      "id": "H-11A-de-la-vega-child-1",
@@ -5592,7 +5592,7 @@
    "people": [
     {
      "id": "H-11A-da-luz-head",
-     "given": "João",
+     "given": "Luís",
      "sex": "m",
      "age": 59,
      "role": "current head",
@@ -5602,7 +5602,7 @@
     },
     {
      "id": "H-11A-da-luz-spouse",
-     "given": "Sofia",
+     "given": "Inês",
      "sex": "f",
      "age": 53,
      "role": "spouse",
@@ -5611,7 +5611,7 @@
      "natal_house": null
     },
     {
-     "given": "Manuel",
+     "given": "Domingos",
      "sex": "m",
      "age": 31,
      "id": "H-11A-da-luz-child-1",
@@ -5624,7 +5624,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Clara",
+     "given": "Maria",
      "sex": "f",
      "age": 29,
      "id": "H-11A-da-luz-child-2",
@@ -5637,7 +5637,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Kofi",
+     "given": "João",
      "sex": "m",
      "age": 26,
      "id": "H-11A-da-luz-child-3",
@@ -5650,7 +5650,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Marisol",
+     "given": "Cecília",
      "sex": "f",
      "age": 25,
      "id": "H-11A-da-luz-child-4",
@@ -5714,7 +5714,7 @@
    "people": [
     {
      "id": "H-11B-kowalski-head",
-     "given": "Nadia",
+     "given": "Anna",
      "sex": "f",
      "age": 52,
      "role": "current head",
@@ -5724,7 +5724,7 @@
     },
     {
      "id": "H-11B-kowalski-spouse",
-     "given": "Abdi",
+     "given": "Marek",
      "sex": "m",
      "role": "spouse",
      "status": "deceased",
@@ -5733,7 +5733,7 @@
      "age_if_alive_in_1942": 48
     },
     {
-     "given": "Sara",
+     "given": "Agnieszka",
      "sex": "f",
      "age": 25,
      "id": "H-11B-kowalski-child-1",
@@ -5746,7 +5746,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Idris",
+     "given": "Antoni",
      "sex": "m",
      "age": 22,
      "id": "H-11B-kowalski-child-2",
@@ -5929,7 +5929,7 @@
    "people": [
     {
      "id": "H-11B-abdi-head",
-     "given": "Tomasz",
+     "given": "Idris",
      "sex": "m",
      "age": 53,
      "role": "current head",
@@ -5939,7 +5939,7 @@
     },
     {
      "id": "H-11B-abdi-spouse",
-     "given": "Jadwiga",
+     "given": "Sahra",
      "sex": "f",
      "age": 51,
      "role": "spouse",
@@ -5948,7 +5948,7 @@
      "natal_house": null
     },
     {
-     "given": "Aleksander",
+     "given": "Ahmed",
      "sex": "m",
      "age": 29,
      "id": "H-11B-abdi-child-1",
@@ -6008,7 +6008,7 @@
    "people": [
     {
      "id": "H-11C-kovacevic-head",
-     "given": "Marko",
+     "given": "Petar",
      "sex": "m",
      "age": 59,
      "role": "current head",
@@ -6018,7 +6018,7 @@
     },
     {
      "id": "H-11C-kovacevic-spouse",
-     "given": "Marija",
+     "given": "Sonja",
      "sex": "f",
      "age": 53,
      "role": "spouse",
@@ -6027,7 +6027,7 @@
      "natal_house": null
     },
     {
-     "given": "Dragan",
+     "given": "Marko",
      "sex": "m",
      "age": 30,
      "id": "H-11C-kovacevic-child-1",
@@ -6040,7 +6040,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Milena",
+     "given": "Ana",
      "sex": "f",
      "age": 28,
      "id": "H-11C-kovacevic-child-2",
@@ -6053,7 +6053,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Vukadin",
+     "given": "Jovan",
      "sex": "m",
      "age": 25,
      "id": "H-11C-kovacevic-child-3",
@@ -6066,7 +6066,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Jelena",
+     "given": "Tamara",
      "sex": "f",
      "age": 24,
      "id": "H-11C-kovacevic-child-4",
@@ -6079,7 +6079,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Jovan",
+     "given": "Dragan",
      "sex": "m",
      "age": 21,
      "id": "H-11C-kovacevic-child-5",
@@ -6092,7 +6092,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Sina",
+     "given": "Nadja",
      "sex": "f",
      "age": 20,
      "id": "H-11C-kovacevic-child-6",
@@ -6105,7 +6105,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Tevita",
+     "given": "Dusan",
      "sex": "m",
      "age": 17,
      "id": "H-11C-kovacevic-child-7",
@@ -6169,7 +6169,7 @@
    "people": [
     {
      "id": "H-12A-whitcombe-head",
-     "given": "Indira",
+     "given": "Eleanor",
      "sex": "f",
      "age": 63,
      "role": "current head",
@@ -6179,7 +6179,7 @@
     },
     {
      "id": "H-12A-whitcombe-spouse",
-     "given": "Ravi",
+     "given": "Edmund",
      "sex": "m",
      "age": 61,
      "role": "spouse",
@@ -6188,7 +6188,7 @@
      "natal_house": null
     },
     {
-     "given": "William",
+     "given": "George",
      "sex": "m",
      "age": 33,
      "id": "H-12A-whitcombe-child-1",
@@ -6250,7 +6250,7 @@
    "people": [
     {
      "id": "H-12A-macleod-head",
-     "given": "Thant",
+     "given": "Hugh",
      "sex": "m",
      "age": 56,
      "role": "current head",
@@ -6260,7 +6260,7 @@
     },
     {
      "id": "H-12A-macleod-spouse",
-     "given": "Eleanor",
+     "given": "Beatrice",
      "sex": "f",
      "age": 53,
      "role": "spouse",
@@ -6269,7 +6269,7 @@
      "natal_house": null
     },
     {
-     "given": "Amelia",
+     "given": "Catherine",
      "sex": "f",
      "age": 32,
      "id": "H-12A-macleod-child-1",
@@ -6282,7 +6282,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "William",
+     "given": "Francis",
      "sex": "m",
      "age": 29,
      "id": "H-12A-macleod-child-2",
@@ -6421,7 +6421,7 @@
    "people": [
     {
      "id": "H-12A-thant-zin-head",
-     "given": "Henry",
+     "given": "Naing",
      "sex": "m",
      "age": 62,
      "role": "current head",
@@ -6431,7 +6431,7 @@
     },
     {
      "id": "H-12A-thant-zin-spouse",
-     "given": "May Thida",
+     "given": "Yin",
      "sex": "f",
      "age": 57,
      "role": "spouse",
@@ -6440,7 +6440,7 @@
      "natal_house": null
     },
     {
-     "given": "Edward",
+     "given": "Aung",
      "sex": "m",
      "age": 33,
      "id": "H-12A-thant-zin-child-1",
@@ -6453,7 +6453,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Samuel",
+     "given": "Zaw",
      "sex": "m",
      "age": 30,
      "id": "H-12A-thant-zin-child-2",
@@ -6466,7 +6466,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Ravi",
+     "given": "Kyaw",
      "sex": "m",
      "age": 29,
      "id": "H-12A-thant-zin-child-3",
@@ -6479,7 +6479,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Aung",
+     "given": "Than",
      "sex": "m",
      "age": 26,
      "id": "H-12A-thant-zin-child-4",
@@ -6492,7 +6492,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Anna",
+     "given": "Win",
      "sex": "f",
      "age": 25,
      "id": "H-12A-thant-zin-child-5",
@@ -6506,7 +6506,7 @@
     },
     {
      "id": "H-12A-thant-zin-sibling",
-     "given": "James",
+     "given": "Ko",
      "sex": "m",
      "age": 52,
      "role": "sibling; household adviser",
@@ -6555,7 +6555,7 @@
    "people": [
     {
      "id": "H-12A-blackwood-head",
-     "given": "George",
+     "given": "Arthur",
      "sex": "m",
      "age": 59,
      "role": "current head",
@@ -6565,7 +6565,7 @@
     },
     {
      "id": "H-12A-blackwood-spouse",
-     "given": "Anna",
+     "given": "Charlotte",
      "sex": "f",
      "age": 54,
      "role": "spouse",
@@ -6575,7 +6575,7 @@
     },
     {
      "id": "H-12A-blackwood-sibling",
-     "given": "Eleanor",
+     "given": "Edith",
      "sex": "f",
      "age": 53,
      "role": "collateral succession candidate (legal status open)",
@@ -6627,7 +6627,7 @@
    "people": [
     {
      "id": "H-12A-ashworth-head",
-     "given": "James",
+     "given": "Charles",
      "sex": "m",
      "age": 55,
      "role": "current head",
@@ -6637,7 +6637,7 @@
     },
     {
      "id": "H-12A-ashworth-spouse",
-     "given": "Victoria",
+     "given": "Charlotte",
      "sex": "f",
      "age": 52,
      "role": "spouse",
@@ -6646,7 +6646,7 @@
      "natal_house": null
     },
     {
-     "given": "Aung",
+     "given": "Francis",
      "sex": "m",
      "age": 30,
      "id": "H-12A-ashworth-child-1",
@@ -6846,7 +6846,7 @@
    "people": [
     {
      "id": "H-12A-de-sousa-head",
-     "given": "Thant",
+     "given": "Henrique",
      "sex": "m",
      "age": 62,
      "role": "current head",
@@ -6856,7 +6856,7 @@
     },
     {
      "id": "H-12A-de-sousa-spouse",
-     "given": "Maya",
+     "given": "Isabel",
      "sex": "f",
      "age": 58,
      "role": "spouse",
@@ -6865,7 +6865,7 @@
      "natal_house": null
     },
     {
-     "given": "Ravi",
+     "given": "Francisco",
      "sex": "m",
      "age": 31,
      "id": "H-12A-de-sousa-child-1",
@@ -6878,7 +6878,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Aung",
+     "given": "João",
      "sex": "m",
      "age": 28,
      "id": "H-12A-de-sousa-child-2",
@@ -6891,7 +6891,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Samuel",
+     "given": "José",
      "sex": "m",
      "age": 27,
      "id": "H-12A-de-sousa-child-3",
@@ -6904,7 +6904,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "James",
+     "given": "Paulo",
      "sex": "m",
      "age": 24,
      "id": "H-12A-de-sousa-child-4",
@@ -6917,7 +6917,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Victoria",
+     "given": "Ana",
      "sex": "f",
      "age": 23,
      "id": "H-12A-de-sousa-child-5",
@@ -6931,7 +6931,7 @@
     },
     {
      "id": "H-12A-de-sousa-sibling",
-     "given": "Edward",
+     "given": "Miguel",
      "sex": "m",
      "age": 55,
      "role": "sibling; household adviser",
@@ -6986,7 +6986,7 @@
    "people": [
     {
      "id": "H-12B-kittisak-head",
-     "given": "Kasem",
+     "given": "Anurak",
      "sex": "m",
      "age": 50,
      "role": "current head",
@@ -6996,7 +6996,7 @@
     },
     {
      "id": "H-12B-kittisak-sibling",
-     "given": "Surin",
+     "given": "Prasert",
      "sex": "m",
      "age": 43,
      "role": "collateral succession candidate (legal status open)",
@@ -7168,7 +7168,7 @@
    "people": [
     {
      "id": "H-12B-chantarangsu-head",
-     "given": "Arif",
+     "given": "Pramote",
      "sex": "m",
      "age": 45,
      "role": "current head",
@@ -7178,7 +7178,7 @@
     },
     {
      "id": "H-12B-chantarangsu-spouse",
-     "given": "Sari",
+     "given": "Siriporn",
      "sex": "f",
      "age": 42,
      "role": "spouse",
@@ -7187,7 +7187,7 @@
      "natal_house": null
     },
     {
-     "given": "Prasert",
+     "given": "Kasem",
      "sex": "m",
      "age": 19,
      "id": "H-12B-chantarangsu-child-1",
@@ -7200,7 +7200,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Anong",
+     "given": "Dara",
      "sex": "f",
      "age": 17,
      "id": "H-12B-chantarangsu-child-2",
@@ -7213,7 +7213,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Anan",
+     "given": "Chai",
      "sex": "m",
      "age": 14,
      "id": "H-12B-chantarangsu-child-3",
@@ -7226,7 +7226,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Nuku",
+     "given": "Araya",
      "sex": "f",
      "age": 13,
      "id": "H-12B-chantarangsu-child-4",
@@ -7239,7 +7239,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Rafi",
+     "given": "Chakri",
      "sex": "m",
      "age": 10,
      "id": "H-12B-chantarangsu-child-5",
@@ -7298,7 +7298,7 @@
    "people": [
     {
      "id": "H-12C-tan-head",
-     "given": "Liang",
+     "given": "Tianyu",
      "sex": "m",
      "age": 50,
      "role": "current head",
@@ -7308,7 +7308,7 @@
     },
     {
      "id": "H-12C-tan-sibling",
-     "given": "Ming",
+     "given": "Haoran",
      "sex": "m",
      "age": 47,
      "role": "collateral succession candidate (legal status open)",
@@ -7366,7 +7366,7 @@
    "people": [
     {
      "id": "H-13A-maeva-head",
-     "given": "Manu",
+     "given": "Hemi",
      "sex": "m",
      "age": 46,
      "role": "current head",
@@ -7376,7 +7376,7 @@
     },
     {
      "id": "H-13A-maeva-spouse",
-     "given": "Anaha",
+     "given": "Sina",
      "sex": "f",
      "age": 44,
      "role": "spouse",
@@ -7385,7 +7385,7 @@
      "natal_house": null
     },
     {
-     "given": "Noa",
+     "given": "Matiu",
      "sex": "m",
      "age": 22,
      "id": "H-13A-maeva-child-1",
@@ -7398,7 +7398,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Moana",
+     "given": "Tamati",
      "sex": "m",
      "age": 19,
      "id": "H-13A-maeva-child-2",
@@ -7411,7 +7411,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Tama",
+     "given": "Rangi",
      "sex": "m",
      "age": 18,
      "id": "H-13A-maeva-child-3",
@@ -7424,7 +7424,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Rangi",
+     "given": "Kauri",
      "sex": "m",
      "age": 15,
      "id": "H-13A-maeva-child-4",
@@ -7437,7 +7437,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Tiare",
+     "given": "Tehani",
      "sex": "f",
      "age": 14,
      "id": "H-13A-maeva-child-5",
@@ -7451,7 +7451,7 @@
     },
     {
      "id": "H-13A-maeva-sibling",
-     "given": "Teiki",
+     "given": "Teva",
      "sex": "m",
      "age": 35,
      "role": "sibling; household adviser",
@@ -7503,7 +7503,7 @@
    "people": [
     {
      "id": "H-13A-tehei-head",
-     "given": "Moana",
+     "given": "Tane",
      "sex": "m",
      "age": 59,
      "role": "current head",
@@ -7513,7 +7513,7 @@
     },
     {
      "id": "H-13A-tehei-spouse",
-     "given": "Aroha",
+     "given": "Tehani",
      "sex": "f",
      "age": 56,
      "role": "spouse",
@@ -7522,7 +7522,7 @@
      "natal_house": null
     },
     {
-     "given": "Teiki",
+     "given": "Ari",
      "sex": "m",
      "age": 35,
      "id": "H-13A-tehei-child-1",
@@ -7535,7 +7535,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Hina",
+     "given": "Malia",
      "sex": "f",
      "age": 33,
      "id": "H-13A-tehei-child-2",
@@ -7548,7 +7548,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Tane",
+     "given": "Tama",
      "sex": "m",
      "age": 30,
      "id": "H-13A-tehei-child-3",
@@ -7561,7 +7561,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Maeva",
+     "given": "Tiare",
      "sex": "f",
      "age": 29,
      "id": "H-13A-tehei-child-4",
@@ -7574,7 +7574,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Rangi",
+     "given": "Kauri",
      "sex": "m",
      "age": 26,
      "id": "H-13A-tehei-child-5",
@@ -7587,7 +7587,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Anaha",
+     "given": "Leilani",
      "sex": "f",
      "age": 25,
      "id": "H-13A-tehei-child-6",
@@ -7600,7 +7600,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Noa",
+     "given": "Matiu",
      "sex": "m",
      "age": 22,
      "id": "H-13A-tehei-child-7",
@@ -7867,7 +7867,7 @@
    "people": [
     {
      "id": "H-13C-al-hakim-head",
-     "given": "Farid",
+     "given": "Amir",
      "sex": "m",
      "age": 50,
      "role": "current head",
@@ -7877,7 +7877,7 @@
     },
     {
      "id": "H-13C-al-hakim-spouse",
-     "given": "Farah",
+     "given": "Amira",
      "sex": "f",
      "age": 47,
      "role": "spouse",
@@ -7886,7 +7886,7 @@
      "natal_house": null
     },
     {
-     "given": "Nahla",
+     "given": "Nadia",
      "sex": "f",
      "age": 25,
      "id": "H-13C-al-hakim-child-1",
@@ -7899,7 +7899,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Mateo",
+     "given": "Yusuf",
      "sex": "m",
      "age": 22,
      "id": "H-13C-al-hakim-child-2",
@@ -7912,7 +7912,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Mariam",
+     "given": "Iman",
      "sex": "f",
      "age": 21,
      "id": "H-13C-al-hakim-child-3",
@@ -7926,7 +7926,7 @@
     },
     {
      "id": "H-13C-al-hakim-sibling",
-     "given": "Yusuf",
+     "given": "Malik",
      "sex": "m",
      "age": 45,
      "role": "sibling; household adviser",
@@ -7983,7 +7983,7 @@
    "people": [
     {
      "id": "H-13C-faraj-head",
-     "given": "Farid",
+     "given": "Ahmad",
      "sex": "m",
      "age": 58,
      "role": "current head",
@@ -7993,7 +7993,7 @@
     },
     {
      "id": "H-13C-faraj-spouse",
-     "given": "Leila",
+     "given": "Mariam",
      "sex": "f",
      "age": 56,
      "role": "spouse",
@@ -8003,7 +8003,7 @@
     },
     {
      "id": "H-13C-faraj-sibling",
-     "given": "Rafael",
+     "given": "Farid",
      "sex": "m",
      "age": 53,
      "role": "collateral succession candidate (legal status open)",
@@ -8126,7 +8126,7 @@
    "people": [
     {
      "id": "H-12A-penhaligon-head",
-     "given": "Ravi",
+     "given": "Hugh",
      "sex": "m",
      "age": 64,
      "role": "current head",
@@ -8136,7 +8136,7 @@
     },
     {
      "id": "H-12A-penhaligon-spouse",
-     "given": "Grace",
+     "given": "Victoria",
      "sex": "f",
      "age": 61,
      "role": "spouse",
@@ -8145,7 +8145,7 @@
      "natal_house": null
     },
     {
-     "given": "Elizabeth",
+     "given": "Catherine",
      "sex": "f",
      "age": 33,
      "id": "H-12A-penhaligon-child-1",
@@ -8158,7 +8158,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Indira",
+     "given": "Elizabeth",
      "sex": "f",
      "age": 30,
      "id": "H-12A-penhaligon-child-2",
@@ -8171,7 +8171,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Charlotte",
+     "given": "Agnes",
      "sex": "f",
      "age": 29,
      "id": "H-12A-penhaligon-child-3",
@@ -8389,7 +8389,7 @@
    "people": [
     {
      "id": "H-11A-vargas-head",
-     "given": "Gabriel",
+     "given": "Rafael",
      "sex": "m",
      "age": 46,
      "role": "current head",
@@ -8399,7 +8399,7 @@
     },
     {
      "id": "H-11A-vargas-spouse",
-     "given": "Amina",
+     "given": "Beatriz",
      "sex": "f",
      "age": 43,
      "role": "spouse",
@@ -8408,7 +8408,7 @@
      "natal_house": null
     },
     {
-     "given": "Elena",
+     "given": "Catalina",
      "sex": "f",
      "age": 20,
      "id": "H-11A-vargas-child-1",
@@ -8421,7 +8421,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Rafael",
+     "given": "Alejandro",
      "sex": "m",
      "age": 17,
      "id": "H-11A-vargas-child-2",
@@ -8434,7 +8434,7 @@
      "marriage_candidate": false
     },
     {
-     "given": "Marisol",
+     "given": "Inés",
      "sex": "f",
      "age": 16,
      "id": "H-11A-vargas-child-3",
@@ -8448,7 +8448,7 @@
     },
     {
      "id": "H-11A-vargas-sibling",
-     "given": "Diego",
+     "given": "Mateo",
      "sex": "m",
      "age": 35,
      "role": "sibling; household adviser",
@@ -8505,7 +8505,7 @@
    "people": [
     {
      "id": "H-12A-beaumont-head",
-     "given": "Anna",
+     "given": "Alice",
      "sex": "f",
      "age": 44,
      "role": "current head",
@@ -8515,7 +8515,7 @@
     },
     {
      "id": "H-12A-beaumont-spouse",
-     "given": "George",
+     "given": "Francis",
      "sex": "m",
      "role": "spouse",
      "status": "deceased",
@@ -8524,7 +8524,7 @@
      "age_if_alive_in_1942": 40
     },
     {
-     "given": "Indira",
+     "given": "Catherine",
      "sex": "f",
      "age": 20,
      "id": "H-12A-beaumont-child-1",
@@ -8537,7 +8537,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "James",
+     "given": "Richard",
      "sex": "m",
      "age": 17,
      "id": "H-12A-beaumont-child-2",
@@ -8599,7 +8599,7 @@
    "people": [
     {
      "id": "H-09A-khumalo-head",
-     "given": "Lwazi",
+     "given": "Sibusiso",
      "sex": "m",
      "age": 58,
      "role": "current head",
@@ -8609,7 +8609,7 @@
     },
     {
      "id": "H-09A-khumalo-spouse",
-     "given": "Amahle",
+     "given": "Naledi",
      "sex": "f",
      "age": 52,
      "role": "spouse",
@@ -8619,7 +8619,7 @@
     },
     {
      "id": "H-09A-khumalo-sibling",
-     "given": "Mandla",
+     "given": "Khaya",
      "sex": "m",
      "age": 52,
      "role": "collateral succession candidate (legal status open)",
@@ -8676,7 +8676,7 @@
    "people": [
     {
      "id": "H-10B-melikyan-head",
-     "given": "Tigran",
+     "given": "Vahan",
      "sex": "m",
      "age": 50,
      "role": "current head",
@@ -8686,7 +8686,7 @@
     },
     {
      "id": "H-10B-melikyan-spouse",
-     "given": "Lilit",
+     "given": "Arpi",
      "sex": "f",
      "age": 46,
      "role": "spouse",
@@ -8696,7 +8696,7 @@
     },
     {
      "id": "H-10B-melikyan-sibling",
-     "given": "Samvel",
+     "given": "Aram",
      "sex": "m",
      "age": 39,
      "role": "collateral succession candidate (legal status open)",
@@ -8748,7 +8748,7 @@
    "people": [
     {
      "id": "H-11C-petrovic-head",
-     "given": "Nikola",
+     "given": "Stefan",
      "sex": "m",
      "age": 54,
      "role": "current head",
@@ -8758,7 +8758,7 @@
     },
     {
      "id": "H-11C-petrovic-spouse",
-     "given": "Ana",
+     "given": "Milica",
      "sex": "f",
      "age": 49,
      "role": "spouse",
@@ -8768,7 +8768,7 @@
     },
     {
      "id": "H-11C-petrovic-late-child",
-     "given": "Jovan",
+     "given": "Petar",
      "sex": "m",
      "age_at_death": 5,
      "role": "deceased child",
@@ -8780,7 +8780,7 @@
     },
     {
      "id": "H-11C-petrovic-sibling",
-     "given": "Mate",
+     "given": "Milan",
      "sex": "m",
      "age": 44,
      "role": "collateral succession candidate (legal status open)",
@@ -8841,7 +8841,7 @@
    "people": [
     {
      "id": "H-12A-myint-head",
-     "given": "Arthur",
+     "given": "Kyaw",
      "sex": "m",
      "age": 48,
      "role": "current head",
@@ -8851,7 +8851,7 @@
     },
     {
      "id": "H-12A-myint-spouse",
-     "given": "Maya",
+     "given": "May",
      "sex": "f",
      "age": 44,
      "role": "spouse",
@@ -8860,7 +8860,7 @@
      "natal_house": null
     },
     {
-     "given": "Anna",
+     "given": "Thandar",
      "sex": "f",
      "age": 24,
      "id": "H-12A-myint-child-1",
@@ -8873,7 +8873,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Grace",
+     "given": "Hnin",
      "sex": "f",
      "age": 21,
      "id": "H-12A-myint-child-2",
@@ -8886,7 +8886,7 @@
      "marriage_candidate": true
     },
     {
-     "given": "Elizabeth",
+     "given": "Mya",
      "sex": "f",
      "age": 20,
      "id": "H-12A-myint-child-3",
