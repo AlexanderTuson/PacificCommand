@@ -48,8 +48,19 @@ The modern setting is approximately 1940. For conversion of relative dates and r
 
 See [the integrated chronicle](../WORLD_HISTORY_TIMELINE.md) for the detailed sequence and historical context.
 
+### Northeastern river and maritime history
+- C — c. 300–900: Age of the Early Ilaronic Kings; Aruan civilization and Nahrin develop upstream.
+- C — c. 1050–1350: Halumaian commercial empire, peak c. 1200–1270; Kamurua, Ilaron coastal towns, Kampong Rovel, Kampong Preal and Kalaputra.
+- C — 1188–1214: War of the Free Crowns; Ilaron and Thesara establish footholds including Westermark and Kom Kadar. Merekheti reconquest c. 1240–1268.
+- C — 1278–1292: Kamuruan War; Aruhanga recovers Kamuyotu and Kamurua during its regional ascendancy (c. 1270–1370).
+- C — c. 1300–1420: first unified Kingdom of Ilaron; war with Thesara, 1371–1386; succession crisis and fragmentation. Modern federal union in the nineteenth century.
+- C — c. 1270–1496: Lhasemer independent; Esvaran alliance c. 1330, trade war 1365–1374, later incorporated into Doramet. Samarvani trade influence during the Four Roads Empire.
+- C — 1574/1582: maritime conflict followed by the Aruan–Halumai dynastic union forming Nalaru.
+
+See [the regional chronicle](NORTHEASTERN_RIVER_AND_MARITIME_HISTORY.md) for the full sequence, battles and historical geography.
+
 ### Other imperial histories
-- C/U — Merekhet's former empire controls the Seyakaran archipelago and adjacent northern peninsula. Possible reach toward Vardburg remains provisional.
+- C/U — Merekhet's former empire controls the Seyakaran archipelago and adjacent northern peninsula. The empire conquers early Ilaronic kingdoms c. 1010–1080 and establishes authority over parts of the northern Aruan world.
 - C/D c.1240 — Japanese-associated Kurozade founders arrive across the sea and establish the Seyakaran dynasty, approximately seven centuries before the modern opening. Exact origin, founder and conquest dates are not fixed in the repository.
 - C/U — Repeated wars between Merekhet and Seyakara reshape the region. Merekhet loses the archipelago and northern peninsula tip; Seyakara holds the latter by the opening.
 - C/U — Samarvan's former empire encompasses Taluyr; Taluyr subsequently becomes a frontier possession of Nurakai and later gains independence. Dates, mechanisms and treaties are unknown (CANON_UPDATES).
@@ -126,7 +137,7 @@ Except where expressly stated, years below are arithmetic estimates from opening
 | 1921 | Zhaoren | Yao Weitian | D (established opening age 19) |
 | 1939 | Zhaoren | Infant sultan, unnamed | D (opening age one) |
 | Unknown | Mazheran | Rashid Makinen VII | U |
-| Unknown | Vardburg | Lorenzo ban Magdangal | U |
+| Unknown | Ilaron | Meklosh Arabayo | U |
 | Unknown | Orunaka | Rama Oyang | U |
 | Unknown | Navarisse | Natalia Naporov | U |
 | Unknown | Talumara | Willem | U |
@@ -140,7 +151,7 @@ Events are undated unless noted. Present ambitions are not completed historical 
 | Suravena | W: no specific dated personal event established | Zainal pursues legal and treasury reform |
 | Naviraya | W: formative security experience not dated | Vijaya fears vulnerability and prioritizes mobilization |
 | Mazheran | C: Rashid VI served as naval veteran; VII succeeded him | Indulgent successor faces national decline |
-| Vardburg | U: Lorenzo's formative milestones need chronology | Statesmanship and aristocratic politics |
+| Ilaron | U: Meklosh's formative milestones need chronology | Statesmanship and aristocratic politics |
 | Dunseol | W: Kang develops ties among powerful families | Crown must manage entrenched household influence |
 | Oravento | W: Sonny has a celebrated martial past | Former courage and charisma contrast with neglected government |
 | Seyakara | C: Akihiro inherits ongoing modernization | Industrial rivalry with Merekhet |

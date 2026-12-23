@@ -9,7 +9,7 @@
 | 01A | Suravena | Aureo |
 | 01B | Naviraya | Shahi |
 | 01C | Mazheran | Marka |
-| 02A | Vardburg (Ilaron redesign) | Mark |
+| 02A | Ilaron | Mark |
 | 02B | Dunseol | Nyang |
 | 02C | Oravento | Cruzado |
 | 03A | Seyakara | Koban |
@@ -45,7 +45,7 @@
 | 13B | Walaroa | Salu |
 | 13C | Nalaru | Marela |
 
-Realm IDs are stable across national renames. Realm 02A is still Vardburg in the current repository; Ilaron is the selected name for its upcoming cultural redesign. Its approved currency remains the Mark unless the owner revises it. Realm 11B uses Daranow, the current name in the ruler and world-history canon (older registers may say Daromir).
+Realm IDs are stable across national renames. Realm 02A is Ilaron (formerly Vardburg); its approved currency remains the Mark. Realm 11B uses Daranow, the current name in the ruler and world-history canon (older registers may say Daromir).
 
 ## International Currency Unit (CU)
 

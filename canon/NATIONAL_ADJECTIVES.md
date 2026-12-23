@@ -1,13 +1,13 @@
 # National Adjectives
 
-All 38 country names and national adjectives are established. Names identify states; adjectives do not define ethnicities or languages. Nurakai and Rakhthai are invariant. Ner is pronounced “nair,” one syllable. Vardburg uses **Vardish**. Aravela is Burmese–British; Tharawa is Taiwanese–Caribbean. Nouns for inhabitants remain unassigned. Veyland is the current map name for 09B; the older roster name Malvik is superseded in current references, but its newly preferred national adjective remains open.
+All 38 country names and national adjectives are established. Names identify states; adjectives do not define ethnicities or languages. Nurakai and Rakhthai are invariant. Ner is pronounced “nair,” one syllable. Ilaron (formerly Vardburg) uses **Ilaronic**; Vardish is a legacy historical label. Aravela is Burmese–British; Tharawa is Taiwanese–Caribbean. Nouns for inhabitants remain unassigned. Veyland is the current map name for 09B; the older roster name Malvik is superseded in current references, but its newly preferred national adjective remains open.
 
 | ID | Country | Adjective | Cultural identifier |
 |---|---|---|---|
 | 01A | Suravena | Suravenan | Italian–Gujarati |
 | 01B | Naviraya | Navirayan | Persian–Sinhala |
 | 01C | Mazheran | Mazherani | Finnish–Moroccan |
-| 02A | Vardburg | Vardish | Filipino–Hungarian–Yoruba |
+| 02A | Ilaron | Ilaronic | Hungarian–Yoruba (Halumaian coastal heritage) |
 | 02B | Dunseol | Dunseoli | Korean–Scottish |
 | 02C | Oravento | Oraventine | Brazilian–Mongolian |
 | 03A | Seyakara | Seyakaran | Japanese–Ottoman–Javanese |
@@ -43,4 +43,4 @@ All 38 country names and national adjectives are established. Names identify sta
 | 13B | Walaroa | Walaroan | Gowa–Torres Strait |
 | 13C | Nalaru | Nalaruan | Sudanese–Chamorro |
 
-Examples: the Vardish Navy; Neri diplomats; Farvikan officers; the Aravelan Navy; Tharawan ports; Rakhthai troops.
+Examples: the Ilaronic Navy; Neri diplomats; Farvikan officers; the Aravelan Navy; Tharawan ports; Rakhthai troops.

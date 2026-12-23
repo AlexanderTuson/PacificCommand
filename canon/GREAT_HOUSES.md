@@ -336,7 +336,9 @@ Before the Mazherani Civil War, the Ben Azzars were wealthy merchants without pa
 
 **Character-development possibilities (not named or fixed):** An aging patriarch proud of the family's economic achievement and a younger foreign-educated heir fascinated by the old Persian aristocracy that looks down on his family.
 
-## Vardburg
+## Ilaron
+
+House Arabayo is the reigning dynasty. Existing other house names and family relationships are preserved pending a separate naming review.
 
 ### House ban Dalisay — unification-era industrial nobility
 
@@ -344,17 +346,17 @@ Before the Mazherani Civil War, the Ben Azzars were wealthy merchants without pa
 
 **Power:** Railways, armaments, industrial production and military-administrative connections.
 
-The house rises during Vardburg's nineteenth-century unification and subsequent industrial modernization. It is broadly loyal to Kaiser Lorenzo ban Magdangal, whose state benefits from its capacity to supply and connect the armed forces. Its interests can press the imperial government toward defense expenditure, railway modernization and further industrial contracts. The house's wealth does not imply ownership of national divisions or fleets.
+The house rises during Ilaron's nineteenth-century unification and subsequent industrial modernization. It is broadly loyal to Meklosh Arabayo, whose state benefits from its capacity to supply and connect the armed forces. Its interests can press the imperial government toward defense expenditure, railway modernization and further industrial contracts. The house's wealth does not imply ownership of national divisions or fleets.
 
 ### House ban Salcedo — Electrical and modern engineering industrialists
 
-**Realm:** Vardburg.
+**Realm:** Ilaron.
 
 **Seat / base:** Szent Vornay, Szalavik.
 
 **Rise to power:** Late nineteenth century.
 
-Engineers and manufacturers rise through industrialization following Vardburg's unification, building electrical infrastructure, communications, industrial machinery and modern manufacturing. Their technical interests complement and sometimes compete with House ban Dalisay's railways, armaments and heavy industry. Their position comes from entrepreneurial and engineering expertise, not ancient estates; their modernization agenda can cut across traditional aristocratic boundaries.
+Engineers and manufacturers rise through industrialization following Ilaron's unification, building electrical infrastructure, communications, industrial machinery and modern manufacturing. Their technical interests complement and sometimes compete with House ban Dalisay's railways, armaments and heavy industry. Their position comes from entrepreneurial and engineering expertise, not ancient estates; their modernization agenda can cut across traditional aristocratic boundaries.
 
 **Character-development possibilities (not named or fixed):** An eldest daughter who may be an accomplished electrical engineer and finds inherited aristocratic conventions increasingly irrelevant.
 
@@ -540,7 +542,7 @@ A successful but relatively minor Tharawan commercial family before the War of t
 
 **Power:** Former royal descent, historic island charters, customs revenue and maritime commerce.
 
-The Matanais preserve the traditions of Halumai's formerly independent island monarchy, which joined the mainland crown through the 1582 dynastic union after a maritime dispute. Revenues and local privileges remain meaningful parts of that union.
+The Matanais preserve the traditions of Halumai's medieval commercial empire and its formerly independent island monarchy, which joined the mainland crown through the 1582 dynastic union after a maritime dispute. Revenues and local privileges remain meaningful parts of that union.
 
 They support the young heir and may cooperate with Regent Nahla Taitano, yet expect the mainland government to respect island rights and the allocation of customs revenue. Their political role is rooted in the dignity of a voluntarily united crown, not a predetermined desire for independence.
 

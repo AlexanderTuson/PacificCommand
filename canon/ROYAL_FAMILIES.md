@@ -13,11 +13,11 @@ Sultan Vijaya Farrokhzad, 67; son of the exiled Persian prince and his Jayawarda
 ## 01C — Mazheran: House Makinen
 Sultan Rashid Makinen VII, approximately 45 (exact age open); father Rashid VI, naval veteran; mother of House Rautanen. Wife Laila al-Mansuri, 43. Three children: Crown Prince Rashid, 20; Princess Soraya, 17; Prince Karim, 12. Younger sister Nadia, 39, married into House Ben Azzar. These marriages link the dynasty to different pillars of the modern state and the post-1862 coalition. Secure succession.
 
-## 02A — Vardburg: House ban Magdangal
-Kaiser Lorenzo ban Magdangal, approximately 60; mother of House ban Dalisay. Wife Kaiserin Kang Hye-rin, 48, younger sister of Dunseol's King Kang Seong-jun (twelve-year age gap). Two children: Crown Prince Rafael, 26; Princess Elena, 22. Younger brother Ferdinand, 54, influential in federal aristocracy; elder sister Amalia, 64, married into House ban Dalisay. The foreign marriage avoids favoring one newly federated house over another, while establishing an international tie. Rafael's eventual marriage could reopen the domestic balance question. Stable but comparatively narrow succession.
+## 02A — Ilaron: House Arabayo
+Sovereign Meklosh Arabayo, approximately 60; mother of House ban Dalisay. Consort Kang Hye-rin, 48, younger sister of Dunseol's King Kang Seong-jun (twelve-year age gap). Two children: Crown Prince Rafael, 26; Princess Elena, 22. Younger brother Ferdinand, 54, influential in federal aristocracy; elder sister Amalia, 64, married into House ban Dalisay. The foreign marriage avoids favoring one newly federated house over another, while establishing an international tie. Rafael's eventual marriage could reopen the domestic balance question. Stable but comparatively narrow succession.
 
 ## 02B — Dunseol: House Kang
-King Kang Seong-jun, 53; mother of House Yun. Wife Seong Min-hwa, 50, of former Aseruni royal House Seong. Two children: Crown Prince Kang Ji-hwan, 29; Princess Kang Hae-rin, 24 (prospective match for Akihiro). Younger sister Kaiserin Kang Hye-rin, 48, wife of Lorenzo of Vardburg; younger brother Prince Kang Min-ho, 46, married into House Yun; nephew Kang Min-jun, 20, son of Min-ho. The Seong marriage renews the connection established by Aserun's 1712 incorporation. Secure succession.
+King Kang Seong-jun, 53; mother of House Yun. Wife Seong Min-hwa, 50, of former Aseruni royal House Seong. Two children: Crown Prince Kang Ji-hwan, 29; Princess Kang Hae-rin, 24 (prospective match for Akihiro). Younger sister Consort Kang Hye-rin, 48, wife of Meklosh of Ilaron; younger brother Prince Kang Min-ho, 46, married into House Yun; nephew Kang Min-jun, 20, son of Min-ho. The Seong marriage renews the connection established by Aserun's 1712 incorporation. Secure succession.
 
 ## 02C — Oravento: House Batbold-Alcantara
 King Sonny Batbold-Alcantara, 40; mother of House Bataran. Wife Beatriz de Alvarenga, 34, from southern landed and commercial aristocracy. **Seven legitimate daughters and no legitimate sons:** Princess Gabriela, 15; Mariana, 12; Temira, 10; Catarina, 8; Augusta, 5; Isabelinha, 3; and Beatriz, 2. (Names and individual ages of the newly added daughters are working details.) Two acknowledged children born outside the marriage, unspecified gender and names, outside the ordinary succession. Younger sister Isabel, 35, married into Nurakai's House Hulan; younger brother Prince Henrique, 33; paternal uncle Prince Batu Alcantara, 65.
@@ -121,7 +121,7 @@ King Daeng Mabo, 51; mother from local navigator family. Wife Amina Lantara, 48.
 Queen Regent Nahla Taitano, 30, unmarried and childless. Late father unnamed; mother of House al-Nuri. Younger brother Rafael Taitano, 15, rightful heir; late elder sister Maria died childless; paternal aunt Josefina, 54; paternal uncle Joaquin, 57. **Preferred prospective match: Prince Adrian Matanai, 18**, senior branch of pre-union Halumai royal house, with a possible customary princely title (not sovereign). Their twelve-year age difference, his youth and approaching end of her regency complicate an otherwise attractive domestic match. Yosef Gebrenat, 34, is another possible candidate. No engagement. The Matanai marriage would renew the mainland–island partnership established in 1582, but could raise concerns over island influence. Rightful heir clear, regent's political future uncertain.
 
 ## Cross-realm links and succession guidance
-- Vardburg–Dunseol: Kang Hye-rin and Lorenzo.
+- Ilaron–Dunseol: Kang Hye-rin and Meklosh.
 - Savarene–Daranow: Marisol and Aleksander Warsame; both states remain sovereign.
 - Navarisse–Indravai: Ekaterina Naporov and Pierre Rao; Auguste's childlessness makes their children politically significant.
 - Suravena–Ner: Zainal and Eliana Sarakidis.

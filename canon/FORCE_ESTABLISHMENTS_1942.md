@@ -45,7 +45,7 @@ Source: the original [opening-force reference](../OPENING_FORCES.md). The table 
 | 03C | Merekhet | 43 | 255,000 | 14 | 1 | 2 | 5 | 22 | 1 | 3 | 5 | 8 | 17 |
 | 02C | Oravento | 30 | 190,000 | 10 | 1 | 3 | 3 | 17 | 1 | 3 | 4 | 9 | 17 |
 | 03B | Doramet | 27 | 150,000 | 10 | 0 | 1 | 3 | 14 | 0 | 1 | 3 | 5 | 9 |
-| 02A | Vardburg | 24 | 190,000 | 9 | 1 | 3 | 4 | 17 | 1 | 3 | 4 | 8 | 16 |
+| 02A | Ilaron | 24 | 190,000 | 9 | 1 | 3 | 4 | 17 | 1 | 3 | 4 | 8 | 16 |
 | 03A | Seyakara | 23 | 170,000 | 8 | 2 | 2 | 3 | 15 | 3 | 4 | 6 | 9 | 22 |
 | 02B | Dunseol | 20 | 125,000 | 7 | 1 | 1 | 3 | 12 | 0 | 2 | 4 | 7 | 13 |
 | 10A | Taluyr | 16 | 115,000 | 7 | 0 | 1 | 3 | 11 | 0 | 1 | 2 | 4 | 7 |
@@ -121,7 +121,7 @@ The represented division manpower is only a subset of the standing establishment
 - Samarvan (64M) and Nurakai (67M) are comparable demographic powers. Samarvan's overseas possessions and commercial interests justify a substantial 23-warship fleet, but it has a less militarized establishment than Nurakai's 29-warship navy and 420,000-person army. Timur Hakobyan prioritizes stable development over unnecessary conquest.
 - Seyakara is a smaller (23M), technologically ambitious naval power, with three battleships and an expensive but capable 22-warship fleet. It is not a demographic or aggregate superpower; its limited capacity for sustained continental war contrasts with its potent maritime forces.
 - Doramet (27M) has productive highland population centers and a credible territorial army, although a comparatively modest navy.
-- Vardburg prioritizes efficient army organization and industrial coordination. Taluyr, Doramet and Yaxara have terrain and defensive strengths not captured by simple force totals.
+- Ilaron prioritizes efficient army organization and industrial coordination. Taluyr, Doramet and Yaxara have terrain and defensive strengths not captured by simple force totals.
 - Nalaru maintains a meaningful fleet to connect mainland and island districts.
 
 ### Varmeyan continent and the Two Straits
@@ -149,7 +149,7 @@ The represented division manpower is only a subset of the standing establishment
 
 - Principal world powers: Navarisse, Varmeya, Nurakai, Aravela.
 - Other great powers: Samarvan, Talumara, Chavaran, Mazheran, Zhaoren, Indravai.
-- Formidable regional powers: Seyakara, Merekhet, Savarene, Koralen, Vardburg, Oravento, Suravena, Veyland.
+- Formidable regional powers: Seyakara, Merekhet, Savarene, Koralen, Ilaron, Oravento, Suravena, Veyland.
 - Other independent regional and specialized powers: the remaining crowns. Omarvik and Orunaka notably punch above their demographic weight at sea.
 
 This is not a fixed military score. Geography, technology, industrial productivity, treaties, readiness and the type of conflict matter. A smaller kingdom can be stronger at sea, in defense, or in a particular theater than a larger crown.

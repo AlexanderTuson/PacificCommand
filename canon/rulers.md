@@ -22,7 +22,7 @@ For the approved 1942 genealogies, political marriages and prospective matches, 
 | 01A | Suravena | Sultan Zainal Abidin Hang Rakai | Working design; 51 |
 | 01B | Naviraya | Sultan Vijaya Farrokhzad | Working design; 67 |
 | 01C | Mazheran | Sultan Rashid Makinen VII | Retained; see profile |
-| 02A | Vardburg | Kaiser Lorenzo ban Magdangal | Retained; see profile |
+| 02A | Ilaron | Meklosh Arabayo | Retained; see profile |
 | 02B | Dunseol | King Kang Seong-jun | Working design; 53 |
 | 02C | Oravento | King Sonny Batbold-Alcantara | Working design; 40 |
 | 03A | Seyakara | Prince Akihiro Kurozade | Retained; see profile |
@@ -94,9 +94,9 @@ His resolve has helped sustain the island's independence. He increasingly equate
 
 Confirmed current ruler. Father Rashid Makinen VI was the naval veteran. VII means well but is indulgent and only moderately effective, governing a dimming realm that requires unusually strong leadership. Do not turn his comfort into concealed strategic genius. Age, accession date and petroleum output remain open.
 
-### 02A — Vardburg: Kaiser Lorenzo ban Magdangal
+### 02A — Ilaron: Meklosh Arabayo
 
-Confirmed hereditary sovereign of House Magdangal; ban is the established fictional nobiliary particle. His core is formidable statesmanship within a Filipino-founded state with Austro-Hungarian aristocratic structures. Further personal and succession details from the previous discussion remain proposals unless expressly adopted.
+Confirmed hereditary sovereign of House Arabayo, formerly named Lorenzo ban Magdangal. His core remains formidable statesmanship within a Hungarian–Yoruba-inspired federal aristocratic state. His formal royal title is open; High King has been proposed. See [regional history](NORTHEASTERN_RIVER_AND_MARITIME_HISTORY.md). Further personal and succession details are unchanged unless expressly adopted.
 
 ### 02B — Dunseol: King Kang Seong-jun
 
@@ -106,7 +106,7 @@ Impeccably courteous, socially attentive and difficult to embarrass, Seong-jun k
 
 He can bring feuding houses into a common undertaking and protect constitutional custom under pressure. Yet he habitually treats organized families as the country's natural spokespeople. A tenant, officer or merchant without the right relatives can be perfectly correct and still struggle to reach him. His Korean-sounding name does not remove Dunseol's Scottish and Filipino cultural layers.
 
-**Political pressure and relationships:** He values Lorenzo's authority but distrusts the prospect of Vardburg setting the terms of regional order. He finds Sonny's informality both enjoyable and politically unnerving.
+**Political pressure and relationships:** He values Meklosh's authority but distrusts the prospect of Ilaron setting the terms of regional order. He finds Sonny's informality both enjoyable and politically unnerving.
 
 **A scene that reveals the character:** He knows precisely who has been excluded from a royal wedding invitation; his secretary must remind him who has been excluded from the land commission.
 

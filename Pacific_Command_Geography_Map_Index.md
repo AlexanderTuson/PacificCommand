@@ -179,3 +179,8 @@ The original coastal outline and the curved/connected region on the photograph g
 ## How to maintain this index
 
 When the user identifies a formerly uncertain territory, change the relevant row in this index and the **Canonical map anchor** note in its corresponding Atlas entry. Do not change the underlying historical lore without explicit user instruction. Keep the original photograph in Library as the master geography and avoid AI redraws when extracting borders.
+
+
+## Approved northeastern historical overlays (23 December 2026)
+
+Realm 02A is Ilaron (formerly Vardburg); current borders and IDs are unchanged. Halumaian historical holdings include essentially all Kamurua with Kamuyotu (modern Aruhanga), coastal Ilaron towns, Kampong Rovel and Kampong Preal (Varmeya), and Kalaputra (Talumara). Westermark's medieval principality was seated at Westerhaven; Kom Kadar was the old name of Per Mara, and remains the modern province name. Kefelbruck was Thesara's northern foothold; Rinchenat was the seat of Lhasemer. Dar Nahrin and Meret anchor the Upper River Aruan civilization. These are historical overlays, not edits to present-day territory or geometry. See [regional history](canon/NORTHEASTERN_RIVER_AND_MARITIME_HISTORY.md).
