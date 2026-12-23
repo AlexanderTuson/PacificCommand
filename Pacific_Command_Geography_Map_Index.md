@@ -56,7 +56,7 @@ The revised digital map `Pacific Command - 1942 - Rukhane History.atlas.json` (L
 | Kalven (01C-07) | Distinct Finnish-inspired Avarni forest polity, independent c. 830–1274; conquered by Nahravani Empire. |
 | Nianfara / Farsholm (Farvik) | Older African heritage and later Farvikan royal maritime center. |
 | Veyhavn, Raavik, Nordveir (Veyland) | Independent northern kingdoms, temporarily conquered in whole or part by Omarvik c. 1264–1278; unite c. 1300–1500. |
-| Dhonarvik, Maavelu, Karaveli (Veyland) | Southern peninsula and island possessions absorbed during Veyland's unification and expansion. |
+| Dhonarvik, Maavelu, Karaveli (Veyland) | Southern peninsula conquered and renamed c. 1485–1488; temporarily invaded by the Ainu Alliance, retained by Veyland alongside Maavelu in 1496; Karaveli conquered in 1530. |
 
 The traditional Rukhane imperial extent (c. 520 BCE–500 CE) includes all Isandlmarke, Sivane, Farvik, Omarvik, northern Veyland through Raavik, Kalven and Nahravan. The extent is semi-legendary, not a precisely mapped frontier. The Avarni ethnic-cultural crescent runs from Kalven up through Veyland, Omarvik and Farvik; it is not a single political state. Veyland is the map name of realm 09B; Malvik is an older roster variant.
 
@@ -187,3 +187,6 @@ Realm 02A is Ilaron (formerly Vardburg); current borders and IDs are unchanged. 
 
 
 **State-formation revision:** Doramet was the region encompassing Thesara and Lhasemer, not a third medieval crown. Its political foundation was Thesara's 1482–1496 conquest and reconciliation with Lhasemer. Esvaran was conquered by the southern Kingdom of Oravento in 1644–1658; Aserun became an allied protectorate and was incorporated into Dunseol in 1712. Tash Daire was a tribal frontier district (Qara Bel), not a mapped independent major kingdom. The Lower River imperial frontier was uneven and did not fully absorb Thesara. These historical overlays imply no changes to modern borders or province IDs.
+
+
+**Transoceanic historical overlays:** Kadalavai (Indravai outer islands, seat Motukadal) was independently sovereign until Indravan conquest in 1649; Vaitalua (seat Tafavai) is the nearer island group. Vairao was an Orunakan possession c. 1730–1905. Southern Veyland and Kadalavai have ancient Ainu-associated settlement connections. The Dhonarvik land campaign and Kadalavai war describe historical, not 1942, territorial control. See [transoceanic chronicle](canon/TRANSOCEANIC_HISTORY.md).
