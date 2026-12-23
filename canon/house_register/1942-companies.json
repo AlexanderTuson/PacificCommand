@@ -1,0 +1,1791 @@
+{
+ "schema_version": 1,
+ "scenario": 1942,
+ "status": "Proposed game entities, not newly generated economic output. A house's stake is deliberately not a monopoly, cap table, or fixed company value.",
+ "companies": [
+  {
+   "id": "C-07A-imperial-steel-engineering",
+   "name": "Imperial Steel & Engineering",
+   "realm_id": "07A",
+   "principal_house": "H-07A-volchenne",
+   "business": "steel, railways, armaments and foreign investment",
+   "hq_or_operating_base": "* Navarograd (imperial industrial and financial center).",
+   "province_ids": [
+    "07A-01"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-07A-bansharet-grain-exchange",
+   "name": "Bansharet Grain Exchange",
+   "realm_id": "07A",
+   "principal_house": "H-07A-choudharen",
+   "business": "private estates and agricultural rents",
+   "hq_or_operating_base": "* Agricultural estates around Nabapul, Bansharet.",
+   "province_ids": [
+    "07A-04"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-06C-lethain-maritime-lines",
+   "name": "Lethain Maritime Lines",
+   "realm_id": "06C",
+   "principal_house": "H-06C-tenriwana",
+   "business": "estates and inherited prestige",
+   "hq_or_operating_base": "* Lethain (chartered coast, maritime business and shipyards).",
+   "province_ids": [
+    "06C-04"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-12A-beacon-press",
+   "name": "Beacon Press",
+   "realm_id": "12A",
+   "principal_house": "H-12A-fairbourne",
+   "business": "industrial production; consumer",
+   "hq_or_operating_base": "* Brackenby, Crownleigh.",
+   "province_ids": [
+    "12A-06"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-06A-verdant",
+   "name": "Verdant",
+   "realm_id": "06A",
+   "principal_house": "H-06A-ravelo",
+   "business": "private estates and agricultural rents",
+   "hq_or_operating_base": "* Vohilana and agricultural estates in Andravolo.",
+   "province_ids": [
+    "06A-03"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-06A-vitoria-exchange",
+   "name": "Vitoria Exchange",
+   "realm_id": "06A",
+   "principal_house": "H-06A-de-noronha",
+   "business": "merchant trade, transport and distribution",
+   "hq_or_operating_base": "* Vitoria (acquired enclave on the Yara River).",
+   "province_ids": [
+    "46d0b8e791d144"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-08A-suryawan-mercantile-trust",
+   "name": "Suryawan Mercantile & Trust",
+   "realm_id": "08A",
+   "principal_house": "H-08A-suryawan",
+   "business": "shipping, investment and trade finance",
+   "hq_or_operating_base": "* Sulaya, Bandar Sulaya (coastal commerce and finance).",
+   "province_ids": [
+    "08A-03"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-08A-delta-civil-engineering",
+   "name": "Delta Civil Engineering",
+   "realm_id": "08A",
+   "principal_house": "H-08A-wibisana",
+   "business": "industrial production; refined",
+   "hq_or_operating_base": "* Sulaya, Bandar Sulaya.",
+   "province_ids": [
+    "08A-03"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-08C-crown-strait-shipyards",
+   "name": "Crown Strait Shipyards",
+   "realm_id": "08C",
+   "principal_house": "H-08C-dharanai",
+   "business": "industrial production; steel",
+   "hq_or_operating_base": "* Amaravang, Talungri (capital on the Lior and industrial maritime enterprises).",
+   "province_ids": [
+    "08C-03"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-08C-jandarei-trading",
+   "name": "Jandarei Trading",
+   "realm_id": "08C",
+   "principal_house": "H-08C-jandarei",
+   "business": "merchant trade, transport and distribution",
+   "hq_or_operating_base": "* Valaun, Virempa.",
+   "province_ids": [
+    "08C-02"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-04C-aster-lines",
+   "name": "Aster Lines",
+   "realm_id": "04C",
+   "principal_house": "H-04C-sarakidis",
+   "business": "merchant trade, transport and distribution",
+   "hq_or_operating_base": "* Keraklyon (island maritime base).",
+   "province_ids": [
+    "141059325a4642"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-01C-mezir-commercial-trust",
+   "name": "Mezir Commercial Trust",
+   "realm_id": "01C",
+   "principal_house": "H-01C-al-mansuri",
+   "business": "banking, investment and trade credit",
+   "hq_or_operating_base": "* Mezir, Dar Mezir (modern dynastic heartland and gulf city).",
+   "province_ids": [
+    "01C-01"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-01C-ben-azzar-investment-bank",
+   "name": "Ben Azzar Investment Bank",
+   "realm_id": "01C",
+   "principal_house": "H-01C-ben-azzar",
+   "business": "banking, investment and trade credit",
+   "hq_or_operating_base": "* Sahelabad, Mazralah.",
+   "province_ids": [
+    "01C-06"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-02A-federated-railway-armaments",
+   "name": "Federated Railway & Armaments",
+   "realm_id": "02A",
+   "principal_house": "H-02A-ban-dalisay",
+   "business": "railway engineering, armaments and heavy industry",
+   "hq_or_operating_base": "* Vornalaw, Ilawen (chartered port and industrial interests).",
+   "province_ids": [
+    "02A-06"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-02A-voltra",
+   "name": "Voltra",
+   "realm_id": "02A",
+   "principal_house": "H-02A-ban-salcedo",
+   "business": "electrical equipment, precision manufacturing",
+   "hq_or_operating_base": "* Szent Vornay, Szalavik.",
+   "province_ids": [
+    "02A-03"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-10B-four-roads-bank",
+   "name": "Four Roads Bank",
+   "realm_id": "10B",
+   "principal_house": "H-10B-vardanyan",
+   "business": "international finance and railway engineering",
+   "hq_or_operating_base": "* Samarakand, with commercial offices in Samarkent, Keshar.",
+   "province_ids": [
+    "10B-01",
+    "10B-04"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-10B-continental-railway-engineering",
+   "name": "Continental Railway & Engineering",
+   "realm_id": "10B",
+   "principal_house": "H-10B-vardanyan",
+   "business": "railway engineering and investments",
+   "hq_or_operating_base": "* Samarakand, with commercial offices in Samarkent, Keshar.",
+   "province_ids": [
+    "10B-01",
+    "10B-04"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-07B-tafavai-maritime-company",
+   "name": "Tafavai Maritime Company",
+   "realm_id": "07B",
+   "principal_house": "H-07B-talavasa",
+   "business": "merchant trade, transport and distribution",
+   "hq_or_operating_base": "* Tafavai, Vaitalua (inner island province).",
+   "province_ids": [
+    "07B-04"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-05C-raukura-fisheries",
+   "name": "Raukura Fisheries",
+   "realm_id": "05C",
+   "principal_house": "H-05C-te-raukura",
+   "business": "merchant trade, transport and distribution",
+   "hq_or_operating_base": "* Te Raukura, Raukai (maritime interests).",
+   "province_ids": [
+    "05C-05"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-05C-seven-standards-engineering",
+   "name": "Seven Standards Engineering",
+   "realm_id": "05C",
+   "principal_house": "H-05C-pradhan",
+   "business": "armaments and postwar engineering",
+   "hq_or_operating_base": "* Koralpur, Devakora.",
+   "province_ids": [
+    "05C-02"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-07C-darumara-river-forest",
+   "name": "Darumara River & Forest",
+   "realm_id": "07C",
+   "principal_house": "H-07C-maradain",
+   "business": "merchant trade, transport and distribution",
+   "hq_or_operating_base": "* Darumara (inland exchange district), with coastal commercial interests at Tumbay and in Darumara's historical forest/coastal sphere.",
+   "province_ids": [
+    "07C-06"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-07C-walim-trade-credit",
+   "name": "Walim Trade Credit",
+   "realm_id": "07C",
+   "principal_house": "H-07C-nambayar",
+   "business": "banking, investment and trade credit",
+   "hq_or_operating_base": "* Khoradan, Lantubara.",
+   "province_ids": [
+    "07C-03"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-11A-convoy-mercantile-bank",
+   "name": "Convoy Mercantile Bank",
+   "realm_id": "11A",
+   "principal_house": "H-11A-de-monteluz",
+   "business": "maritime finance and convoy commerce",
+   "hq_or_operating_base": "* Puerto Savre, Bandari Salena (maritime finance; additional historical holdings in Daranow).",
+   "province_ids": [
+    "11A-02"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-12C-four-harbors-trading",
+   "name": "Four Harbors Trading",
+   "realm_id": "12C",
+   "principal_house": "H-12C-lin",
+   "business": "merchant trade, transport and distribution",
+   "hq_or_operating_base": "* Manavira, Talivao (coastal crown valley).",
+   "province_ids": [
+    "12C-01"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-12C-carena-paper-works",
+   "name": "Carena Paper & Works",
+   "realm_id": "12C",
+   "principal_house": "H-12C-liang",
+   "business": "industrial production; consumer",
+   "hq_or_operating_base": "* Carena, East Carena, Tharawa.",
+   "province_ids": [
+    "12C-02"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-13C-halumai-charter-company",
+   "name": "Halumai Charter Company",
+   "realm_id": "13C",
+   "principal_house": "H-13C-matanai",
+   "business": "island charters, historic customs privileges, maritime commerce",
+   "hq_or_operating_base": "* Halumai (ancestral island seat).",
+   "province_ids": [
+    "13C-04"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-01A-meridian-assurance-corporation",
+   "name": "Meridian Assurance Corporation",
+   "realm_id": "01A",
+   "principal_house": "H-01A-vardesh",
+   "business": "marine insurance and trade credit; Suravena's 80% country share is not a company market share",
+   "hq_or_operating_base": "* Selvaria, Mandavena (lower river coast).",
+   "province_ids": [
+    "01A-05"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-01B-island-spice-shipping",
+   "name": "Island Spice & Shipping",
+   "realm_id": "01B",
+   "principal_house": "H-01B-wijesekara",
+   "business": "merchant trade, transport and distribution",
+   "hq_or_operating_base": "* Welimara, Kirilava.",
+   "province_ids": [
+    "01B-03"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-09A-highland-transport-engineering",
+   "name": "Highland Transport & Engineering",
+   "realm_id": "09A",
+   "principal_house": "H-09A-mavundla",
+   "business": "inland rail and engineering transport for minerals",
+   "hq_or_operating_base": "* Mkerini, Kwandara.",
+   "province_ids": [
+    "09A-01"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-09C-omarvik-navigation",
+   "name": "Omarvik Navigation",
+   "realm_id": "09C",
+   "principal_house": "H-09C-al-bahri",
+   "business": "merchant trade, transport and distribution",
+   "hq_or_operating_base": "* Askeborg, Omarshavn (crown harbor).",
+   "province_ids": [
+    "09C-01"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-09C-northern-passage-marine",
+   "name": "Northern Passage Marine",
+   "realm_id": "09C",
+   "principal_house": "H-09C-al-safri",
+   "business": "merchant trade, transport and distribution",
+   "hq_or_operating_base": "* Almhavn, Vikenhabn.",
+   "province_ids": [
+    "e9ba76de3f2a40"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-02C-aruun-land-stock-company",
+   "name": "Aruun Land & Stock Company",
+   "realm_id": "02C",
+   "principal_house": "H-02C-bataran",
+   "business": "ranches, livestock, officer networks",
+   "hq_or_operating_base": "* Aruun, Esvaran (historic upland province).",
+   "province_ids": [
+    "02C-01"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-02C-ibarava-river-estates",
+   "name": "Ibarava River Estates",
+   "realm_id": "02C",
+   "principal_house": "H-02C-de-alvarenga",
+   "business": "private estates and agricultural rents",
+   "hq_or_operating_base": "* Ibarava and surrounding river estates.",
+   "province_ids": [
+    "02C-03"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-03A-kinetra",
+   "name": "Kinetra",
+   "realm_id": "03A",
+   "principal_house": "H-03A-mizuhara",
+   "business": "modern engineering and military contracts",
+   "hq_or_operating_base": "* Kasenli, Kurohama; secondary interests in Menkarhisar, Ras Menkar.",
+   "province_ids": [
+    "03A-05",
+    "03A-06"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-03C-phoenix-reconstruction-company",
+   "name": "Phoenix Reconstruction Company",
+   "realm_id": "03C",
+   "principal_house": "H-03C-adler",
+   "business": "construction, warehouses and reconstruction",
+   "hq_or_operating_base": "* Westerhaven, Westermark.",
+   "province_ids": [
+    "03C-03"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-03B-high-river-agricultural-company",
+   "name": "High River Agricultural Company",
+   "realm_id": "03B",
+   "principal_house": "H-03B-gebrenat",
+   "business": "river estates, irrigation and agricultural commerce",
+   "hq_or_operating_base": "* Thesara (historic chartered river province).",
+   "province_ids": [
+    "03B-01"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-05B-polar-petroleum",
+   "name": "Polar Petroleum",
+   "realm_id": "05B",
+   "principal_house": "H-05B-kel-azaran",
+   "business": "petroleum and overseas investments",
+   "hq_or_operating_base": "* Azel Tazra, Tazranuq (historic inland trade and scholarship center).",
+   "province_ids": [
+    "05B-01"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-05B-azaran-overseas-trust",
+   "name": "Azaran Overseas Trust",
+   "realm_id": "05B",
+   "principal_house": "H-05B-kel-azaran",
+   "business": "overseas investment trust",
+   "hq_or_operating_base": "* Azel Tazra, Tazranuq (historic inland trade and scholarship center).",
+   "province_ids": [
+    "05B-01"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-11B-eastern-steel-works",
+   "name": "Eastern Steel Works",
+   "realm_id": "11B",
+   "principal_house": "H-11B-wierzbicki",
+   "business": "industrial production; steel",
+   "hq_or_operating_base": "* Darowice, Dekow (eastern ports).",
+   "province_ids": [
+    "11B-03"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-05A-compass-marine",
+   "name": "Compass Marine",
+   "realm_id": "05A",
+   "principal_house": "H-05A-arakachi",
+   "business": "merchant trade, transport and distribution",
+   "hq_or_operating_base": "* Mirisaki, Itsasava (river-port province).",
+   "province_ids": [
+    "05A-02"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-13A-pacific-nickel-corporation",
+   "name": "Pacific Nickel Corporation",
+   "realm_id": "13A",
+   "principal_house": "H-13A-tevarii",
+   "business": "nickel extraction and exports; royal consort Tane is a distinct canon member, not automatically business chairman",
+   "hq_or_operating_base": "* Vaihana, Tefara (coastal district).",
+   "province_ids": [
+    "13A-02"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-13B-walanga-coastal-company",
+   "name": "Walanga Coastal Company",
+   "realm_id": "13B",
+   "principal_house": "H-13B-lantara",
+   "business": "merchant trade, transport and distribution",
+   "hq_or_operating_base": "* Batu Roa, Walanga (royal coast).",
+   "province_ids": [
+    "13B-01"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-11C-free-mountain-press",
+   "name": "Free Mountain Press",
+   "realm_id": "11C",
+   "principal_house": "H-11C-radanovic",
+   "business": "industrial production; phosphates",
+   "hq_or_operating_base": "* Primorac, Wadi Illaq (west-slope district; industrial and publishing interests).",
+   "province_ids": [
+    "11C-03"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-01A-papyrus",
+   "name": "Papyrus",
+   "realm_id": "01A",
+   "principal_house": "H-01A-vellari",
+   "business": "paper and pulp",
+   "hq_or_operating_base": "Marevanti",
+   "province_ids": [
+    "01A-03"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-01A-aurea-bank",
+   "name": "Aurea Bank",
+   "realm_id": "01A",
+   "principal_house": "H-01A-da-costa",
+   "business": "banking, investment and trade credit",
+   "hq_or_operating_base": "Serravela",
+   "province_ids": [
+    "01A-06"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-01A-maris",
+   "name": "Maris",
+   "realm_id": "01A",
+   "principal_house": "H-01A-vasani",
+   "business": "merchant trade, transport and distribution",
+   "hq_or_operating_base": "Porto Lurena",
+   "province_ids": [
+    "01A-07"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-01B-lanka-commercial-bank",
+   "name": "Lanka Commercial Bank",
+   "realm_id": "01B",
+   "principal_house": "H-01B-perera",
+   "business": "banking, investment and trade credit",
+   "hq_or_operating_base": "Vijesena",
+   "province_ids": [
+    "01B-01"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-01B-prism-gem-credit",
+   "name": "Prism Gem Credit",
+   "realm_id": "01B",
+   "principal_house": "H-01B-shahvar",
+   "business": "gem trade credit, appraisal and export finance",
+   "hq_or_operating_base": "Shahnavel",
+   "province_ids": [
+    "01B-04"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-01C-petra-oil",
+   "name": "Petra Oil",
+   "realm_id": "01C",
+   "principal_house": "H-01C-navidi",
+   "business": "petroleum extraction and refining",
+   "hq_or_operating_base": "Nahravan",
+   "province_ids": [
+    "01C-04"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-01C-mezir-petroleum",
+   "name": "Mezir Petroleum",
+   "realm_id": "01C",
+   "principal_house": "H-01C-qasemi",
+   "business": "petroleum extraction",
+   "hq_or_operating_base": "Tisemrat",
+   "province_ids": [
+    "01C-05"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-02A-vektor-bank",
+   "name": "Vektor Bank",
+   "realm_id": "02A",
+   "principal_house": "H-02A-kovacs",
+   "business": "banking, investment and trade credit",
+   "hq_or_operating_base": "Kalivard",
+   "province_ids": [
+    "02A-01"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-02A-union-cement-stoneworks",
+   "name": "Union Cement & Stoneworks",
+   "realm_id": "02A",
+   "principal_house": "H-02A-adesina",
+   "business": "cement manufacture and construction",
+   "hq_or_operating_base": "Aranyal",
+   "province_ids": [
+    "02A-02"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-02A-orisun",
+   "name": "Orisun",
+   "realm_id": "02A",
+   "principal_house": "H-02A-afolayan",
+   "business": "merchant trade, transport and distribution",
+   "hq_or_operating_base": "Talikad",
+   "province_ids": [
+    "02A-08"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-02B-vantage-industrial-bank",
+   "name": "Vantage Industrial Bank",
+   "realm_id": "02B",
+   "principal_house": "H-02B-kim",
+   "business": "banking, investment and trade credit",
+   "hq_or_operating_base": "Hwayeon",
+   "province_ids": [
+    "02B-03"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-02B-north-coast-provisioning",
+   "name": "North Coast Provisioning",
+   "realm_id": "02B",
+   "principal_house": "H-02B-macrae",
+   "business": "merchant trade, transport and distribution",
+   "hq_or_operating_base": "Haejin",
+   "province_ids": [
+    "02B-04"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-02C-atlantica-petroleum",
+   "name": "Atlântica Petroleum",
+   "realm_id": "02C",
+   "principal_house": "H-02C-da-silveira",
+   "business": "petroleum extraction and refining",
+   "hq_or_operating_base": "Alvarim",
+   "province_ids": [
+    "02C-04"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-02C-saran-agricultural-credit",
+   "name": "Saran Agricultural Credit",
+   "realm_id": "02C",
+   "principal_house": "H-02C-de-moura",
+   "business": "banking, investment and trade credit",
+   "hq_or_operating_base": "Saran Baixo",
+   "province_ids": [
+    "02C-05"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-02C-marave-sugar-export",
+   "name": "Marave Sugar & Export",
+   "realm_id": "02C",
+   "principal_house": "H-02C-cavalcante",
+   "business": "merchant trade, transport and distribution",
+   "hq_or_operating_base": "Porto Marave",
+   "province_ids": [
+    "02C-06"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-03A-kera",
+   "name": "Kera",
+   "realm_id": "03A",
+   "principal_house": "H-03A-kobayashi",
+   "business": "ceramics manufacturing",
+   "hq_or_operating_base": "Tanjare",
+   "province_ids": [
+    "03A-01"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-03A-blue-anchor-fisheries",
+   "name": "Blue Anchor Fisheries",
+   "realm_id": "03A",
+   "principal_house": "H-03A-demir",
+   "business": "merchant trade, transport and distribution",
+   "hq_or_operating_base": "Banyusar",
+   "province_ids": [
+    "03A-04"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-03C-river-exchange-bank",
+   "name": "River Exchange Bank",
+   "realm_id": "03C",
+   "principal_house": "H-03C-el-masri",
+   "business": "banking, investment and trade credit",
+   "hq_or_operating_base": "Khepra",
+   "province_ids": [
+    "03C-01"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-03C-nitra-chemical",
+   "name": "Nitra Chemical",
+   "realm_id": "03C",
+   "principal_house": "H-03C-pranoto",
+   "business": "industrial production; food",
+   "hq_or_operating_base": "Sagara",
+   "province_ids": [
+    "03C-02"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-04A-kaldey-fish-cannery",
+   "name": "Kaldey Fish Cannery",
+   "realm_id": "04A",
+   "principal_house": "H-04A-traore",
+   "business": "merchant trade, transport and distribution",
+   "hq_or_operating_base": "Haldsey",
+   "province_ids": [
+    "04A-02"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-04B-lumen-ceramics",
+   "name": "Lumen Ceramics",
+   "realm_id": "04B",
+   "principal_house": "H-04B-zheng",
+   "business": "ceramics manufacturing",
+   "hq_or_operating_base": "Wenlu",
+   "province_ids": [
+    "04B-02"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-04B-united-steel-works",
+   "name": "United Steel Works",
+   "realm_id": "04B",
+   "principal_house": "H-04B-xu",
+   "business": "industrial production; steel",
+   "hq_or_operating_base": "Shanyuan",
+   "province_ids": [
+    "04B-03"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-04B-qingluo-commercial-bank",
+   "name": "Qingluo Commercial Bank",
+   "realm_id": "04B",
+   "principal_house": "H-04B-liang",
+   "business": "banking, investment and trade credit",
+   "hq_or_operating_base": "Qingluo",
+   "province_ids": [
+    "04B-05"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-04C-helios-stone-cement",
+   "name": "Helios Stone & Cement",
+   "realm_id": "04C",
+   "principal_house": "H-04C-manolis",
+   "business": "marble extraction and cement manufacture",
+   "hq_or_operating_base": "Sangavel",
+   "province_ids": [
+    "04C-03"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-05A-compass-trust",
+   "name": "Compass Trust",
+   "realm_id": "05A",
+   "principal_house": "H-05A-izawa",
+   "business": "banking, investment and trade credit",
+   "hq_or_operating_base": "Utakoro",
+   "province_ids": [
+    "05A-01"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-05A-kauri-paper",
+   "name": "Kauri Paper",
+   "realm_id": "05A",
+   "principal_house": "H-05A-te-aho",
+   "business": "paper and pulp",
+   "hq_or_operating_base": "Sayamori",
+   "province_ids": [
+    "05A-03"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-05B-north-basin-petroleum",
+   "name": "North Basin Petroleum",
+   "realm_id": "05B",
+   "principal_house": "H-05B-kalluk",
+   "business": "petroleum extraction",
+   "hq_or_operating_base": "Halivak",
+   "province_ids": [
+    "05B-02"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-05B-southern-reach-fisheries",
+   "name": "Southern Reach Fisheries",
+   "realm_id": "05B",
+   "principal_house": "H-05B-te-rangi",
+   "business": "merchant trade, transport and distribution",
+   "hq_or_operating_base": "Auqta Landing",
+   "province_ids": [
+    "05B-05"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-06A-rovel-refining",
+   "name": "Rovel Refining",
+   "realm_id": "06A",
+   "principal_house": "H-06A-chanthavong",
+   "business": "industrial production; refined",
+   "hq_or_operating_base": "Kampong Rovel",
+   "province_ids": [
+    "06A-02"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-06A-lotus-line",
+   "name": "Lotus Line",
+   "realm_id": "06A",
+   "principal_house": "H-06A-soares",
+   "business": "merchant trade, transport and distribution",
+   "hq_or_operating_base": "Varen Harbor",
+   "province_ids": [
+    "06A-06"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-06C-urenkai-oil-chemicals",
+   "name": "Urenkai Oil & Chemicals",
+   "realm_id": "06C",
+   "principal_house": "H-06C-sainbileg",
+   "business": "industrial production; refined",
+   "hq_or_operating_base": "Urenkai",
+   "province_ids": [
+    "06C-02"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-06C-general-metals",
+   "name": "General Metals",
+   "realm_id": "06C",
+   "principal_house": "H-06C-jang",
+   "business": "industrial production; steel",
+   "hq_or_operating_base": "Gala Bira",
+   "province_ids": [
+    "06C-03"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-06C-eastwind-timber",
+   "name": "Eastwind Timber",
+   "realm_id": "06C",
+   "principal_house": "H-06C-daeng-pabise",
+   "business": "merchant trade, transport and distribution",
+   "hq_or_operating_base": "Marewang",
+   "province_ids": [
+    "06C-05"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-06C-north-passage-provisioners",
+   "name": "North Passage Provisioners",
+   "realm_id": "06C",
+   "principal_house": "H-06C-chuluun",
+   "business": "merchant trade, transport and distribution",
+   "hq_or_operating_base": "Hafun",
+   "province_ids": [
+    "0fcc00aa69a047"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-06C-archipelago-credit",
+   "name": "Archipelago Credit",
+   "realm_id": "06C",
+   "principal_house": "H-06C-andi-pute",
+   "business": "banking, investment and trade credit",
+   "hq_or_operating_base": "Aisin Islands",
+   "province_ids": [
+    "264d7b17a42241"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-07A-union-fuel",
+   "name": "Union Fuel",
+   "realm_id": "07A",
+   "principal_house": "H-07A-levchenko",
+   "business": "industrial production; refined",
+   "hq_or_operating_base": "Sonavan",
+   "province_ids": [
+    "07A-03"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-07A-oceanic-supply",
+   "name": "Oceanic Supply",
+   "realm_id": "07A",
+   "principal_house": "H-07A-morozov",
+   "business": "merchant trade, transport and distribution",
+   "hq_or_operating_base": "Iles Jumelles",
+   "province_ids": [
+    "4145a3239c1b4c"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-07B-surya-textile-mills",
+   "name": "Surya Textile Mills",
+   "realm_id": "07B",
+   "principal_house": "H-07B-chatterjee",
+   "business": "industrial production; food",
+   "hq_or_operating_base": "Iraveli",
+   "province_ids": [
+    "07B-03"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-07C-canopy-aluminum-paper",
+   "name": "Canopy Aluminum & Paper",
+   "realm_id": "07C",
+   "principal_house": "H-07C-maruhom",
+   "business": "aluminum and paper production",
+   "hq_or_operating_base": "Lumawe",
+   "province_ids": [
+    "07C-04"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-08A-nusantara-tin",
+   "name": "Nusantara Tin",
+   "realm_id": "08A",
+   "principal_house": "H-08A-wijaya",
+   "business": "tin extraction and refining",
+   "hq_or_operating_base": "Sariva",
+   "province_ids": [
+    "08A-02"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-08A-spice-exchange",
+   "name": "Spice Exchange",
+   "realm_id": "08A",
+   "principal_house": "H-08A-namwena",
+   "business": "merchant trade, transport and distribution",
+   "hq_or_operating_base": "Nanua",
+   "province_ids": [
+    "08A-05"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-08A-coral-passage-shipping",
+   "name": "Coral Passage Shipping",
+   "realm_id": "08A",
+   "principal_house": "H-08A-sasongko",
+   "business": "merchant trade, transport and distribution",
+   "hq_or_operating_base": "Kautharan Archipelago",
+   "province_ids": [
+    "05a555a90c664b"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-08B-tide-pearl",
+   "name": "Tide & Pearl",
+   "realm_id": "08B",
+   "principal_house": "H-08B-tanaka",
+   "business": "merchant trade, transport and distribution",
+   "hq_or_operating_base": "Matashiri Landing",
+   "province_ids": [
+    "08B-04"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-08C-vela-commercial-finance",
+   "name": "Vela Commercial Finance",
+   "realm_id": "08C",
+   "principal_house": "H-08C-po-nagar",
+   "business": "commercial lending and finance for manufacturing",
+   "hq_or_operating_base": "Sarayun",
+   "province_ids": [
+    "08C-04"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-09A-crownveld-mineral-company",
+   "name": "Crownveld Mineral Company",
+   "realm_id": "09A",
+   "principal_house": "H-09A-ndlovu",
+   "business": "gold and mineral extraction",
+   "hq_or_operating_base": "Mahlberg",
+   "province_ids": [
+    "09A-02"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-09A-highland-mutual",
+   "name": "Highland Mutual",
+   "realm_id": "09A",
+   "principal_house": "H-09A-van-der-merwe",
+   "business": "banking, investment and trade credit",
+   "hq_or_operating_base": "Siberg",
+   "province_ids": [
+    "09A-03"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-09B-north-sea-credit",
+   "name": "North Sea Credit",
+   "realm_id": "09B",
+   "principal_house": "H-09B-njordsen",
+   "business": "banking, investment and trade credit",
+   "hq_or_operating_base": "Veyhavn",
+   "province_ids": [
+    "09B-01"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-09B-nord-paper-steel",
+   "name": "Nord Paper & Steel",
+   "realm_id": "09B",
+   "principal_house": "H-09B-sankara",
+   "business": "industrial production; paper",
+   "hq_or_operating_base": "Endenholt",
+   "province_ids": [
+    "09B-02"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-09C-sundemar-canning",
+   "name": "Sundemar Canning",
+   "realm_id": "09C",
+   "principal_house": "H-09C-keita",
+   "business": "merchant trade, transport and distribution",
+   "hq_or_operating_base": "Havnsund",
+   "province_ids": [
+    "09C-03"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-09C-strait-service",
+   "name": "Strait Service",
+   "realm_id": "09C",
+   "principal_house": "H-09C-nordin",
+   "business": "merchant trade, transport and distribution",
+   "hq_or_operating_base": "Ras Landing",
+   "province_ids": [
+    "09C-05"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-10A-passage-bank",
+   "name": "Passage Bank",
+   "realm_id": "10A",
+   "principal_house": "H-10A-uluq",
+   "business": "banking, investment and trade credit",
+   "hq_or_operating_base": "Talinagh",
+   "province_ids": [
+    "10A-01"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-10A-tamir-sulfur-works",
+   "name": "Tamir Sulfur Works",
+   "realm_id": "10A",
+   "principal_house": "H-10A-macaodha",
+   "business": "sulfur extraction and processing",
+   "hq_or_operating_base": "Tamir",
+   "province_ids": [
+    "10A-03"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-10B-araksar-industrial-credit",
+   "name": "Araksar Industrial Credit",
+   "realm_id": "10B",
+   "principal_house": "H-10B-petrosyan",
+   "business": "banking, investment and trade credit",
+   "hq_or_operating_base": "Sirvanak",
+   "province_ids": [
+    "10B-02"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-10B-southern-ocean-supply",
+   "name": "Southern Ocean Supply",
+   "realm_id": "10B",
+   "principal_house": "H-10B-arshakyan",
+   "business": "merchant trade, transport and distribution",
+   "hq_or_operating_base": "South Roadstead",
+   "province_ids": [
+    "10B-06"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-10C-vinh-saran-bauxite-company",
+   "name": "Vinh Saran Bauxite Company",
+   "realm_id": "10C",
+   "principal_house": "H-10C-canul",
+   "business": "bauxite extraction and aluminum supply",
+   "hq_or_operating_base": "Vinh Talo",
+   "province_ids": [
+    "10C-04"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-11A-solano-bank",
+   "name": "Solano Bank",
+   "realm_id": "11A",
+   "principal_house": "H-11A-de-la-vega",
+   "business": "banking, investment and trade credit",
+   "hq_or_operating_base": "Valmeria",
+   "province_ids": [
+    "11A-01"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-11A-sefu-coal-coke",
+   "name": "Sefu Coal & Coke",
+   "realm_id": "11A",
+   "principal_house": "H-11A-mwangi",
+   "business": "coal mining and coke",
+   "hq_or_operating_base": "Sefu",
+   "province_ids": [
+    "11A-04"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-11A-salina",
+   "name": "Salina",
+   "realm_id": "11A",
+   "principal_house": "H-11A-da-luz",
+   "business": "merchant trade, transport and distribution",
+   "hq_or_operating_base": "Sal Bay",
+   "province_ids": [
+    "11A-05"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-11B-union-credit",
+   "name": "Union Credit",
+   "realm_id": "11B",
+   "principal_house": "H-11B-kowalski",
+   "business": "banking, investment and trade credit",
+   "hq_or_operating_base": "Warsame Ford",
+   "province_ids": [
+    "11B-01"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-11B-birch-commercial-trust",
+   "name": "Birch Commercial Trust",
+   "realm_id": "11B",
+   "principal_house": "H-11B-osei",
+   "business": "banking, investment and trade credit",
+   "hq_or_operating_base": "Zlotyn",
+   "province_ids": [
+    "11B-02"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-11C-hadra-fisheries",
+   "name": "Hadra Fisheries",
+   "realm_id": "11C",
+   "principal_house": "H-11C-kovacevic",
+   "business": "merchant trade, transport and distribution",
+   "hq_or_operating_base": "Hadra",
+   "province_ids": [
+    "11C-04"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-12A-general-machinery",
+   "name": "General Machinery",
+   "realm_id": "12A",
+   "principal_house": "H-12A-whitcombe",
+   "business": "industrial production; steel",
+   "hq_or_operating_base": "Ashenford",
+   "province_ids": [
+    "12A-02"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-12A-atlas-industrial-credit",
+   "name": "Atlas Industrial Credit",
+   "realm_id": "12A",
+   "principal_house": "H-12A-macleod",
+   "business": "banking, investment and trade credit",
+   "hq_or_operating_base": "Palein",
+   "province_ids": [
+    "12A-03"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-12A-fenward-estate-bank",
+   "name": "Fenward Estate Bank",
+   "realm_id": "12A",
+   "principal_house": "H-12A-chandrawati",
+   "business": "banking, investment and trade credit",
+   "hq_or_operating_base": "Lumaholt",
+   "province_ids": [
+    "12A-04"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-12A-quay-chemical",
+   "name": "Quay Chemical",
+   "realm_id": "12A",
+   "principal_house": "H-12A-thant-zin",
+   "business": "industrial production; chemicals",
+   "hq_or_operating_base": "Thazin",
+   "province_ids": [
+    "12A-05"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-12A-ramang-mail-freight",
+   "name": "Ramang Mail & Freight",
+   "realm_id": "12A",
+   "principal_house": "H-12A-leilani",
+   "business": "merchant trade, transport and distribution",
+   "hq_or_operating_base": "Westera Road",
+   "province_ids": [
+    "0c21aaa63c024b"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-12A-fortareza-supply",
+   "name": "Fortareza Supply",
+   "realm_id": "12A",
+   "principal_house": "H-12A-de-sousa",
+   "business": "merchant trade, transport and distribution",
+   "hq_or_operating_base": "Fortareza Island",
+   "province_ids": [
+    "ee5fa99b6b0841"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-12B-mae-kharin-tin",
+   "name": "Mae Kharin Tin",
+   "realm_id": "12B",
+   "principal_house": "H-12B-kittisak",
+   "business": "tin extraction",
+   "hq_or_operating_base": "Kharin",
+   "province_ids": [
+    "12B-02"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-12B-seran-equipment-finance",
+   "name": "Seran Equipment Finance",
+   "realm_id": "12B",
+   "principal_house": "H-12B-abduraheem",
+   "business": "banking, investment and trade credit",
+   "hq_or_operating_base": "Seran",
+   "province_ids": [
+    "12B-03"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-12C-evergreen-timber-credit",
+   "name": "Evergreen Timber Credit",
+   "realm_id": "12C",
+   "principal_house": "H-12C-tan",
+   "business": "banking, investment and trade credit",
+   "hq_or_operating_base": "Luma",
+   "province_ids": [
+    "12C-03"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-13A-island-development-trust",
+   "name": "Island Development Trust",
+   "realm_id": "13A",
+   "principal_house": "H-13A-maeva",
+   "business": "banking, investment and trade credit",
+   "hq_or_operating_base": "Aoa Nui",
+   "province_ids": [
+    "13A-01"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-13A-kie-mara-fisheries",
+   "name": "Kie Mara Fisheries",
+   "realm_id": "13A",
+   "principal_house": "H-13A-tehei",
+   "business": "merchant trade, transport and distribution",
+   "hq_or_operating_base": "Kie Mara",
+   "province_ids": [
+    "13A-03"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-13B-rano-saltworks",
+   "name": "Rano Saltworks",
+   "realm_id": "13B",
+   "principal_house": "H-13B-rahman",
+   "business": "salt extraction and processing",
+   "hq_or_operating_base": "Rano",
+   "province_ids": [
+    "13B-03"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-13C-white-cane-sugar",
+   "name": "White Cane Sugar",
+   "realm_id": "13C",
+   "principal_house": "H-13C-faraj",
+   "business": "industrial production; food",
+   "hq_or_operating_base": "Naitasi",
+   "province_ids": [
+    "13C-03"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-13C-blue-sail-line",
+   "name": "Blue Sail Line",
+   "realm_id": "13C",
+   "principal_house": "H-13C-talonai",
+   "business": "merchant trade, transport and distribution",
+   "hq_or_operating_base": "Talonmai",
+   "province_ids": [
+    "13C-05"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-03C-western-consolidated-railway",
+   "name": "Western Consolidated Railway",
+   "realm_id": "03C",
+   "principal_house": "H-03C-szekely",
+   "business": "railway operations and concessions",
+   "hq_or_operating_base": "Westerhaven",
+   "province_ids": [
+    "03C-03"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-05C-standards-agricultural-company",
+   "name": "Standards Agricultural Company",
+   "realm_id": "05C",
+   "principal_house": "H-05C-altanbayar",
+   "business": "livestock estates and agricultural processing",
+   "hq_or_operating_base": "Alenkot",
+   "province_ids": [
+    "05C-02"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-01A-meridian-underwriting-trust",
+   "name": "Meridian Underwriting Trust",
+   "realm_id": "01A",
+   "principal_house": "H-01A-miravanti",
+   "business": "marine underwriting and trade credit; separate firm, no assigned market share",
+   "hq_or_operating_base": "Selvaria",
+   "province_ids": [
+    "01A-05"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-01C-safir-bank",
+   "name": "Safir Bank",
+   "realm_id": "01C",
+   "principal_house": "H-01C-shirazi",
+   "business": "oil-sector finance and trade credit",
+   "hq_or_operating_base": "Mezir",
+   "province_ids": [
+    "01C-01"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-02A-foundry-credit-trust",
+   "name": "Foundry Credit Trust",
+   "realm_id": "02A",
+   "principal_house": "H-02A-fekete",
+   "business": "banking, investment and trade credit",
+   "hq_or_operating_base": "Vornalaw",
+   "province_ids": [
+    "02A-06"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-02B-seorun-trade-bank",
+   "name": "Seorun Trade Bank",
+   "realm_id": "02B",
+   "principal_house": "H-02B-choe",
+   "business": "banking, investment and trade credit",
+   "hq_or_operating_base": "Taeryeon",
+   "province_ids": [
+    "02B-01"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-02C-southern-atlantic-bank",
+   "name": "Southern Atlantic Bank",
+   "realm_id": "02C",
+   "principal_house": "H-02C-ferreira",
+   "business": "banking, investment and trade credit",
+   "hq_or_operating_base": "Alvarim",
+   "province_ids": [
+    "02C-04"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-03A-crescent-commercial-trust",
+   "name": "Crescent Commercial Trust",
+   "realm_id": "03A",
+   "principal_house": "H-03A-aksoy",
+   "business": "banking, investment and trade credit",
+   "hq_or_operating_base": "Tanjare",
+   "province_ids": [
+    "03A-01"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-03C-delta-clearing-bank",
+   "name": "Delta Clearing Bank",
+   "realm_id": "03C",
+   "principal_house": "H-03C-van-dijk",
+   "business": "banking, investment and trade credit",
+   "hq_or_operating_base": "Khepra",
+   "province_ids": [
+    "03C-01"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-04B-unity-bank",
+   "name": "Unity Bank",
+   "realm_id": "04B",
+   "principal_house": "H-04B-sun",
+   "business": "banking, investment and trade credit",
+   "hq_or_operating_base": "Jinpu",
+   "province_ids": [
+    "04B-01"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-06A-varmeyan-trade-finance",
+   "name": "Varmeyan Trade Finance",
+   "realm_id": "06A",
+   "principal_house": "H-06A-de-freitas",
+   "business": "banking, investment and trade credit",
+   "hq_or_operating_base": "Varmanapura",
+   "province_ids": [
+    "06A-01"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-07A-continental-credit",
+   "name": "Continental Credit",
+   "realm_id": "07A",
+   "principal_house": "H-07A-rougemont",
+   "business": "banking, investment and trade credit",
+   "hq_or_operating_base": "Navarograd",
+   "province_ids": [
+    "07A-01"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-07B-indra-credit-union",
+   "name": "Indra Credit Union",
+   "realm_id": "07B",
+   "principal_house": "H-07B-deshmukh",
+   "business": "banking, investment and trade credit",
+   "hq_or_operating_base": "Rajamanu",
+   "province_ids": [
+    "07B-01"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-08A-maritime-investment-bank",
+   "name": "Maritime Investment Bank",
+   "realm_id": "08A",
+   "principal_house": "H-08A-hamengku",
+   "business": "banking, investment and trade credit",
+   "hq_or_operating_base": "Sulaya",
+   "province_ids": [
+    "08A-03"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-11A-convoy-bank",
+   "name": "Convoy Bank",
+   "realm_id": "11A",
+   "principal_house": "H-11A-vargas",
+   "business": "banking, investment and trade credit",
+   "hq_or_operating_base": "Salena",
+   "province_ids": [
+    "11A-02"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-12A-anchor-mutual",
+   "name": "Anchor Mutual",
+   "realm_id": "12A",
+   "principal_house": "H-12A-beaumont",
+   "business": "marine insurance and finance; country share Aravela 20%, not company ownership",
+   "hq_or_operating_base": "Avenbury",
+   "province_ids": [
+    "12A-06"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-05A-blue-current",
+   "name": "Blue Current",
+   "realm_id": "05A",
+   "principal_house": "H-05A-aramburu",
+   "business": "merchant trade, transport and distribution",
+   "hq_or_operating_base": "Mirisaki",
+   "province_ids": [
+    "05A-02"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-06A-general-shipping",
+   "name": "General Shipping",
+   "realm_id": "06A",
+   "principal_house": "H-06A-khemara",
+   "business": "merchant trade, transport and distribution",
+   "hq_or_operating_base": "Kampong Rovel",
+   "province_ids": [
+    "06A-02"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  },
+  {
+   "id": "C-12A-seaborne",
+   "name": "Seaborne",
+   "realm_id": "12A",
+   "principal_house": "H-12A-myint",
+   "business": "merchant trade, transport and distribution",
+   "hq_or_operating_base": "Balevan",
+   "province_ids": [
+    "12A-01"
+   ],
+   "ownership": "principal family interest proposed; company may have other shareholders; exact stakes and balance sheets unallocated",
+   "source_status": "narrative mapping only; no new economic output, units, cash, shares or capacity"
+  }
+ ]
+}
