@@ -1,6 +1,6 @@
 # Pacific Command — Realm Cultural Atlas
 
-**Status:** Developing 39 independent realms. Tayabas A, Calayan A, Calayan C, Greater Marudu B and Banyumas B (the Ainu–Tongan homeland) have user-specified foundations; 3 Malay Sultanate variants deferred at user request.
+**Status:** Developing 39 independent realms. Ilaron (02A), Calayan A, Calayan C, Greater Marudu B and Banyumas B (the Ainu–Tongan homeland) have user-specified foundations; 3 Malay Sultanate variants deferred at user request.
 
 **Provenance:** Imported from the earlier `Pacific_Command_Cultural_Atlas_v3.md` in the ChatGPT file library; new Calayan C decisions added 2026-11-06. This is the working, GitHub-tracked cultural atlas. No numerical cultural ratings have been assigned unless explicitly recorded.
 
@@ -52,7 +52,7 @@
 
 - **Geographic anchor:** The user's new map places the Javanese–German–Egyptian realm in a broad northern coastal river valley, near mountainous Javanese–Tibetan–Ethiopian and Balinese–Timurid–Armenian realms, with a Japanese–Ottoman–Javanese island principality offshore. A distinctive northern peninsula projects into the sea. The island power controls its tip.
 - **Watershed idea:** The user intentionally arranged Egyptian-, Ethiopian- and Sudanese-inspired regional labels to make a very large connected drainage system, emptying through an impressive Nile-like, fertile river valley in the ancient imperial heartland. The exact river courses and the identity of every upstream state remain to be resolved directly against the latest photographs.
-- **Deep-time political geography:** The present smaller states descend from an older configuration in which the German–Egyptian realm probably ruled as far south as the Hungarian–Yoruba realm (Tayabas A), held the northern peninsula, and controlled the entire offshore archipelago. Those historical imperial borders are proposed, not yet mapped.
+- **Deep-time political geography:** The present smaller states descend from an older configuration in which the Merekheti Lower River Empire extended as far south as the early Ilaronic kingdoms, held the northern peninsula, and controlled the offshore archipelago. The historical extent is established in broad outline, not yet mapped precisely.
 - **Repeated wars:** The continental river kingdom and the Japanese–Ottoman–Javanese island principality have waged a **long series of wars**, rather than a single exceptional war. The modern Calayan foothold at the peninsula tip and its independent archipelago exist within that long contest. Dates, outcomes and legal basis of individual territorial changes are undecided.
 - **Asymmetric prestige:** The older continental kingdom remains important and culturally prestigious, but politically and administratively less adaptable; its island rival is in a rapid Meiji-like modernization period. The **older China versus modernizing Japan** comparison is an analogy for the relationship, while Egypt and the Ottoman Empire are additional analogies for a declining ancient center—not a literal imported historical sequence.
 - **Upland/lowland distinction:** The Tibetan–Ethiopian and Timurid–Armenian neighbors are mountainous kingdoms, in contrast to the productive lowlands. The user imagines them as historically less developed as centralized great states, with their modern significance changing; their internal cultures, exact institutions and military abilities are **not** thereby decided.
@@ -157,34 +157,17 @@ Yaxara recovered its occupied mainland; Talumara annexed Vijaraya and Kautharan;
 
 ## 02. Tayabas
 
-### 02A — Tayabas A (formerly The Fiddle-and-Drum Commonwealth)
+### 02A — Ilaron (formerly Vardburg, Tayabas A and Banilao)
 
-**Canonical map anchor — matched:** Upper-right continental complex, southwest/southern edge: clearly written 'Hungary / Yoruba'; west of 'Sundan / Chamorro' and south of 'Tibet / Ethiopia'. The original user photo is authoritative; see [Canonical Map Geography Index](Pacific_Command_Geography_Map_Index.md).
+**Canonical map anchor:** Upper-right continental complex, southwest/southern edge: Hungarian / Yoruba label, west of Nalaru and south of Doramet. Realm ID 02A and present borders remain unchanged.
 
-**Status:** In development — foundations established, percentages not assigned.
+**Ruler:** Meklosh Arabayo, hereditary sovereign of House Arabayo. Exact royal title remains open (High King proposed).
 
-**Ruler:** Kaiser Lorenzo ban Magdangal, hereditary sovereign of Tayabas, House of Magdangal. The invented hereditary nobiliary particle **ban** is part of his established formal name (comparable in function to German *von*).
+**Cultural direction:** Hungarian and Yoruba are the principal inspirations, superseding the previous Filipino-first concept. The traditions of the inland early kingdoms, migrations from the northern Aruan and Dorameti/Merekheti world, and the Halumaian trading communities explain Ilaron's distinctive regional identity. Political inspiration remains a federal aristocratic monarchy entering industrial modernity while retaining influential noble houses.
 
-**Original inspiration labels:** Filipino; Hungarian; Yoruba.
-**Revised cultural direction:** Filipino cultural foundation; Austro-Hungarian-style landed aristocracy, nobles and court traditions; selected Yoruba cultural elements and practices. Political model also inspired by the German Empire entering the modern era.
+**Historical foundations:** Age of the Early Kings c. 300–900; conquest by the Lower River Empire c. 1010–1080; War of the Free Crowns alongside Thesara (1188–1214); northern principalities in Westermark and Kom Kadar, lost by 1268; first united kingdom c. 1300–1420; fragmentation and nineteenth-century federal unification. The Mark remains the national currency. See [regional history](canon/NORTHEASTERN_RIVER_AND_MARITIME_HISTORY.md) for the approved detailed account.
 
-**Overall cultural percentages:** Unknown (awaiting user allocation).
-
-**Specified domains:**
-- **Overall identity:** Filipino.
-- **State and society:** Resembles the German Empire before contemporary globalization: partly modern, but a landed hereditary aristocracy and noble families retain substantial influence.
-- **Aristocratic inspiration:** Austro-Hungarian nobility and institutions.
-- **Government:** Hereditary sovereign with the title **Kaiser**.
-- **Ruler's political inspiration:** Otto von Bismarck's statesmanship, embodied in a hereditary ruler; Frederick-like dynastic inspiration mentioned earlier.
-- **Yoruba influence:** Selective cultural elements and practices; specific features not yet defined.
-
-**Not yet specified:** Cultural percentages; exact constitutional arrangement; dynasty's founding history; individual Yoruba practices; religion, language, architecture, military organization, economy and external cultural relationships.
-
-**Do not infer:** Imported real-world ethnic history or ethnic tensions, German or Austrian ethnicity, Yoruba religion, or specific parliamentary/federal mechanisms without user's input.
-
-**Regional historical connection (new map):** The user proposes that the ancient Javanese–German–Egyptian empire once extended **as far south as this Hungarian–Yoruba-labeled realm**. This records a potential former imperial reach, **not** a decision that Tayabas was continuously governed, ethnically assimilated, or conquered in a specific way or era. Details of independence and historical relations are open.
-
-**User description:** “I'm imagining it like the German Empire before globalization, one foot in the modern era but they still have a landed aristocracy nobles etc. I like the name Lorenzo Magdangal. I think the title should be Kaiser.”
+**Open:** Exact cultural percentages, royal title, remaining family names, faith, language and constitutional mechanics.
 
 ### 02B — The Clan Federation
 
@@ -325,7 +308,7 @@ There is an important difference between **declining relative power** and **outr
 #### Former empire and long-term geopolitical history
 
 - **Ancient ascendancy:** The user proposes that this civilization **once ruled the entire neighboring archipelago**—including what is now the Japanese-inspired island principality—and **the northern peninsula**, not merely that it exerted soft cultural influence. The old state was significantly more extensive than its present territorial footprint.
-- **Southern reach:** At some point in antiquity the old kingdom's dominion **probably extended south all the way to the Hungarian–Yoruba-labeled realm** (Tayabas A in the existing 39-realm roster). This broad extent helps explain why its arts, prestige and traditions might have spread across multiple now-independent neighbors. Whether those lands were provinces, dynastic dependencies, tributaries or directly governed districts has **not** been established.
+- **Southern reach:** The Lower River Empire conquered early Ilaronic kingdoms c. 1010–1080, with a mixture of tributary and directly administered territories. This extent explains the spread of arts, prestige and traditions across modern independent states; precise historical borders remain open.
 - **Multiple wars, not a single defeat:** The mainland river kingdom and the neighboring island power have fought **a long series of wars**, over different periods, forming a **deeply rooted, multigenerational rivalry**. The empire's loss of its former archipelago and the present peninsula-tip possession fit within this history. **Do not invent a decisive battle, year, peace treaty, conquest sequence, or single clean moment of national reversal.**
 - **Cultural paradox:** The older state was historically the regional cultural standard-bearer; the island rival shares some of that cultural inheritance while now threatening to surpass its former overlord in technology and political coordination. Their intimacy and cultural overlap make the rivalry different from a conflict between unrelated civilizations.
 - **Present power balance:** The older realm retains great antiquity, prestige, resources and real power, yet is perceived as having fallen behind the rapid pace of Calayan's modernization. Its decline is **relative and institutional**. No exact ranking in total industrial output, army size, naval tonnage, population, or wealth has been chosen.
@@ -344,7 +327,7 @@ There is an important difference between **declining relative power** and **outr
 - **Japanese–Ottoman–Javanese island principality (Calayan A):** The outstanding **historic rival**. A culturally connected offshore power in a rapid, Meiji-like transformation, with its own hereditary monarch. Formerly inside the continental empire's archipelagic reach; now sovereign and in control of the northern peninsula's tip. Their rivalry is a series of wars spanning generations. It is plausible that the old court finds its rise especially galling, but **particular court attitudes have not been enacted as canon**.
 - **Tibetan–Ethiopian kingdom (Calayan B):** Mountainous neighbor and likely one of the geographic regions from which the great river receives water. Its own traditions, sovereignty, strength and past relations with the old empire remain to be detailed.
 - **Timurid–Armenian kingdom (Ponorogo B):** Another mountainous neighbor, part of the contrast with the river heartland. No specific war, feudal relationship or treaty has been established.
-- **Hungarian–Yoruba-labeled kingdom (Tayabas A):** Marks the **tentative southern limit of ancient imperial influence or rule**; the current diplomatic relationship and path to independence have not been described.
+- **Ilaron (02A, Hungarian–Yoruba):** Early kingdoms were conquered by the empire; later alliances, reconquest and independent crowns are detailed in the [regional chronicle](canon/NORTHEASTERN_RIVER_AND_MARITIME_HISTORY.md).
 - **Sudanese-inspired area(s):** The user explicitly positioned Sudanese, Ethiopian and Egyptian cultural labels with an integrated watershed in mind. **The exact mapping of the Sudanese label to the existing 39-persona identifiers has not yet been verified; do not assign an arbitrary realm ID.**
 - **Western Malay / Bruneian / Acehnese cultural sphere:** A wider maritime and Javanese-related cultural neighborhood, connected by some customs but not identical with this ancient kingdom.
 
@@ -1561,7 +1544,7 @@ Proper kingdom and dynasty names; monarch's identity; exact peninsula/islet outl
 
 ### 13C — Nalaru: The Unfinished Union
 
-**Current national direction — Nalaru, the unfinished union (December 2026):** Sudanese/Nubian mainland and Chamorro-inspired Halumai island traditions are the selected cultural foundations, superseding the older Sundanese ambiguity. The independent island kingdom of Halumai (working dates c. 1050–1582) and the mainland crown entered a marriage and succession settlement following the 1574 maritime dispute. The 1582 union preserved the dignity of two formerly sovereign crowns rather than annexing the islands. The island charter and customs-revenue disputes remain central to modern politics.
+**Current national direction — Nalaru, the unfinished union (December 2026):** Sudanese/Nubian mainland and Chamorro-inspired Halumai island traditions are the selected cultural foundations, superseding the older Sundanese ambiguity. The independent island kingdom of Halumai (c. 1050–1582), heir to a maritime trading empire that reached Kamurua, Ilaron and ports in Varmeya and Talumara, and the mainland Aruan crown entered a marriage and succession settlement following the 1574 maritime dispute. The 1582 union preserved the dignity of two formerly sovereign crowns rather than annexing the islands. The island charter and customs-revenue disputes remain central to modern politics.
 
 The national story is not a restoration empire or an industrialization campaign: it is the continuing negotiation of a common identity without erasing either inheritance. A proposed historical development is that centuries of intermarriage, commerce and shared royal ceremony produced a distinctive common culture while regional institutions and fiscal interests persisted. Industrial-era investment exposes the difference between shared identity and shared consent. Island customs financing mainland irrigation is the established example; reciprocal investment and representation arrangements remain to be developed. Nalaru's equal port rules in the Two Straits War, river mediation in 1920–1923 and cooperation with Doramet during the Peninsular War remain intact.
 

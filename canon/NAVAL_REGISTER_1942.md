@@ -38,7 +38,7 @@ The finalized battleship list, with individual name rationale and commissioning-
 | Samarvan | **The Four Roads** | 1937 | Established Samarvani imperial heritage and Timur's vision of integration; retained. |
 | Merekhet | **Meret** | 1927 | The civilizational river of the Lower River Empire; potential veteran of Peninsular War defense. Retained. |
 | Oravento | **União** | 1922 | Unity of Esvaran and the southern river crown; post-1913 national recovery. Retained. |
-| Vardburg | **Commonwealth** | 1938 | Celebrates Vardburg's federal union and common political institutions, not republican government or one constituent dynasty. |
+| Ilaron | **Commonwealth** | 1938 | Celebrates Ilaron's federal union and common political institutions, not republican government or one constituent dynasty. |
 | Seyakara | **Kurogane** | 1923 | Iron-inspired Japanese-style naming, older modernization-program capital ship; potential Peninsular War veteran. No exact technical characteristics fixed. |
 | Seyakara | **Demirkan** | 1933 | Proposed Ottoman-influenced historical admiral's name, biography to develop. Pre-war industrial expansion; possible Peninsular War service. |
 | Seyakara | **Gök Sancak** | 1941 | Ottoman-inspired working name associated with a celestial/martial standard, flagship of postwar expansion; linguistic form not fixed. |
@@ -297,7 +297,7 @@ CA: historic chartered crown; CL: river or highland civic centers.
 | 03B-CL-02 | CL | Gonde Tekel | 1935 |
 | 03B-CL-03 | CL | Rinchenat | 1941 |
 
-### Vardburg (02A) — 1 BB / 3 CA / 4 CL
+### Ilaron (02A) — 1 BB / 3 CA / 4 CL
 
 BB: federation; CA: constituent crown territories; CL: counties, cities and industrial ports.
 
