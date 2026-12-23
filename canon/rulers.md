@@ -104,9 +104,9 @@ Confirmed hereditary sovereign of House Arabayo, formerly named Lorenzo ban Magd
 
 Impeccably courteous, socially attentive and difficult to embarrass, Seong-jun knows how every great household is connected to every other. He is an affectionate father and an exhausting host: leaving his table early requires a convincing explanation. He wants a crown respected by powerful families without making the state their private property.
 
-He can bring feuding houses into a common undertaking and protect constitutional custom under pressure. Yet he habitually treats organized families as the country's natural spokespeople. A tenant, officer or merchant without the right relatives can be perfectly correct and still struggle to reach him. His Korean-sounding name does not remove Dunseol's Scottish and Filipino cultural layers.
+He can bring feuding houses into a common undertaking and protect constitutional custom under pressure. Yet he habitually treats organized families as the country's natural spokespeople. A tenant, officer or merchant without the right relatives can be perfectly correct and still struggle to reach him. His Korean identity does not remove Dunseol's Scottish and other established cultural layers. The Manchu-inspired Aseruni minority, formerly an independent crown, retains its own aristocratic identity after the controversial 1712 Act of Incorporation.
 
-**Political pressure and relationships:** He values Meklosh's authority but distrusts the prospect of Ilaron setting the terms of regional order. He finds Sonny's informality both enjoyable and politically unnerving.
+**Political pressure and relationships:** He values Meklosh's authority but distrusts the prospect of Ilaron setting the terms of regional order. He finds Sonny's informality both enjoyable and politically unnerving. Aseruni hereditary privileges reflect the protectorate and incorporation rather than a dynastic founding union.
 
 **A scene that reveals the character:** He knows precisely who has been excluded from a royal wedding invitation; his secretary must remind him who has been excluded from the land commission.
 
@@ -118,7 +118,7 @@ Sonny is boisterous, physically courageous and magnetic in company. He loves hun
 
 He increasingly delegates the exhausting work, rewards old companions and escapes into pleasures he can still understand. Ministers compete to manage his absences; the public sometimes sees flashes of the magnificent king he might have become. His warmth and courage remain real, but they no longer compensate for neglected decisions. This makes him distinct from Rashid: Sonny can be imposing and dangerous, even while failing at sustained government.
 
-**Political pressure and relationships:** He finds distant frontier campaigns more emotionally attractive than a difficult settlement with Yaxara. Competent advisers struggle to keep the desire for one more glorious undertaking from becoming national policy.
+**Political pressure and relationships:** The northern Esvarani military aristocracy, incorporated after the Oraventan conquest of 1644–1658, contrasts with the southern river merchant elite. He finds distant frontier campaigns more emotionally attractive than a difficult settlement with Yaxara. Competent advisers struggle to keep the desire for one more glorious undertaking from becoming national policy.
 
 **A scene that reveals the character:** He tells an uproarious story about an old campaign, then snaps at the treasurer whose report reminds him how badly the country's finances have deteriorated during the festivities.
 
@@ -134,7 +134,7 @@ Sekar's devotion structures her private life and public understanding of monarch
 
 She can show remarkable courage when convinced a policy is morally wrong, and takes suffering seriously even when relief brings no political advantage. Her vulnerability is difficulty compromising on something she regards as sacred duty. Spiritual counselors disagree, political actors can exploit sincere faith, and piety does not automatically supply an answer to a budget or engineering dispute.
 
-**Political pressure and relationships:** River negotiations with Merekhet and Nalaru test how she reconciles religious obligations, stewardship and practical needs. Her faith is genuinely hers, not a disguise for statecraft or proof that clergy control the throne.
+**Political pressure and relationships:** River negotiations with Merekhet and Nalaru test how she reconciles religious obligations, stewardship and practical needs. Her faith is genuinely hers, not a disguise for statecraft or proof that clergy control the throne. Doramet was founded by Thesara's conquest of Lhasemer and the 1496 reconciliation settlement; Sekar's highland cultural and religious inheritance and the Thesaran founding line of House Gebrenat represent distinct traditions, not two originally equal dynastic partners.
 
 **A scene that reveals the character:** Before authorizing a necessary but disruptive water project, she asks both engineers and religious counselors what obligations the crown owes the people who must leave their homes.
 
@@ -142,7 +142,7 @@ She can show remarkable courage when convinced a policy is morally wrong, and ta
 
 **Opening age:** 24 (user-confirmed), one year younger than Akihiro. **Provenance:** Adapted from the old prince-colonel; effortless modernization success replaced to fit current national canon.
 
-Arya is precise, ironic, conscientious and proud of his civilization. He admires professional excellence and dislikes inflated reports. He wants to recover national effectiveness without admitting that much of the establishment through which he governs obstructs it.
+Arya is precise, ironic, conscientious and proud of his civilization, heir to the ancient Lower River Empire that contracted over centuries into the Kingdom of Merekhet around 1560 rather than collapsing in a single uprising. He admires professional excellence and dislikes inflated reports. He wants to recover national effectiveness without admitting that much of the establishment through which he governs obstructs it.
 
 He can understand a military or administrative failure with painful clarity. Implementing the remedy is harder: every bureau has a patron, every command a seniority claim, and many of those loyalties sustain his crown. He repeatedly accepts a technically inferior compromise to preserve the machinery needed for the next reform.
 
@@ -236,7 +236,7 @@ Mappalarang is passionate, expressive and theatrical, not the austere disciplina
 
 Nurakai is experiencing mass industrialization, fervent nationalism, expansionist sentiment and nostalgia for Khoradai's old reach. Mappalarang is the charismatic embodiment of this movement, not its sole architect. Its momentum comes from wider society and institutions; his enthusiasm can amplify aspirations that he cannot necessarily control. The old Khoradai order fragmented in 1420–1480, and the 1549 union with the Lethaini coastal crown established the modern inland–maritime foundation. The recent Peninsular War (1934–1937) belongs to the geopolitical context of this resurgence.
 
-**Political pressure and relationships:** Lethaini maritime elites and inland military aristocrats can both champion the renaissance while disagreeing over its priorities, provincial charters and foreign policy. The former Khoradai sphere encompassed the ancestral political world of Taluyr, Dunseol and northern Oravento as well as Nurakai; modern nationalism may regard these legacies as significant without making territorial claims or future wars automatic. Nurakai supported Oravento in a limited late intervention in the War of the Two Straits, not as a founding belligerent. Its overseas holdings and commercial networks are central to its modern power.
+**Political pressure and relationships:** Lethaini maritime elites and inland military aristocrats can both champion the renaissance while disagreeing over its priorities, provincial charters and foreign policy. The multiethnic former Khoradai sphere encompassed the ancestral political world of Taluyr, Dunseol, Aserun and northern Oravento as well as inland Nurakai; modern nationalism may regard these legacies as significant without making territorial claims or future wars automatic. Nurakai supported Oravento in a limited late intervention in the War of the Two Straits, not as a founding belligerent. Its overseas holdings and commercial networks are central to its modern power.
 
 The approved genealogy and Lethaini marriage, including the two daughters and brother's branch, are in [Royal Families](ROYAL_FAMILIES.md). Exact succession law and policy decisions remain open.
 

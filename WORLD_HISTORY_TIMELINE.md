@@ -193,15 +193,15 @@ The ancient southern march history helps explain long-standing rivalry with **Ne
 
 ### IV. The older northeastern highlands: Khoradai, Nurakai, Dunseol and Oravento
 
-**Khoradai (c. 690–1480)** is a **separate** northern highland and trading-route kingdom or imperial order associated broadly with the ancestral political world of **Taluyr, Nurakai, Dunseol and northern Oravento**. Its core lies near Taluyr and the western approaches of Nurakai, **not in the modern Zhaoreni region**. It grows through military consolidation and marriages; from c. **930–1180**, its monarchy exercises extensive influence over plateau routes, fortified towns and neighboring houses, but cannot permanently absorb every coastal and southern principality.
+**Khoradai (c. 690–1480)** is a separate multiethnic northern highland and trading-route empire, originating in a tribal confederation gradually centralized by its monarchy. Its ancestral political world spans Manchu-inspired inland Nurakai and Aserun, Korean-inspired Dunseol, Mongolian-inspired Esvaran, and Uyghur-inspired Taluyr and Tash Daire. Its core lies near Taluyr and the western approaches of Nurakai, not the modern Zhaoreni region. At its height c. 930–1180 its influence includes plateau routes, fortified towns and hereditary houses, without permanently absorbing every peripheral crown.
 
-A **1420–1480 succession crisis** breaks Khoradai's common government. Nurakai's coastal houses recover their freedom; Taluyr's upland kings refuse further levy obligations; Dunseol supports factions willing to preserve provincial rights. Former Khoradai territory subsequently enters several distinct state-building processes.
+A **1420–1480 succession crisis** breaks Khoradai's common government through rival princes, disputed provincial loyalties and failing levies. Inland Nurakai becomes a principal political heir, Lethain retains its independent maritime traditions, and Dunseol, Aserun, Esvaran and Taluyri peoples follow distinct state-building paths. Tash Daire is a mountain district of autonomous tribes and frontier chiefs, not a major separate kingdom.
 
 **Lethain (c. 1180–1549)** was a wealthy **coastal crown** with significant ports and shipbuilding. It retained autonomy under some Khoradai arrangements and became fully sovereign as that order collapsed. A **1526 marriage** joined its ruling family to a powerful inland military dynasty. Their heirs inherited both crowns in **1549**, establishing much of modern **Nurakai's** political foundation: inland strength plus Lethain's commercial and maritime capacity. Lethaini aristocrats in 1940 can cite equal-union agreements against the centralizing pressures under **King Mappalarang Aisingkara**.
 
-**Aserun (c. 1320–1712)**, a distinct highland/valley crown between the later **Dunseol and Nurakai**, was protected in the **War of the Northern Valleys (1599–1605)** when Nurakai demanded permanent military transit. Dunseol intervened, ensuring Aserun survived at the price of closer ties. A subsequent succession led to **Aserun's dynastic incorporation into Dunseol in 1712**, with strong inherited provincial privileges. Nurakai regards the outcome as a lost chance for strategic consolidation; Dunseol regards it as a legitimate inheritance. Aseruni legal exceptions help explain Dunseol's powerful estates.
+**Aserun (c. 1320–1712)** was a Manchu-inspired highland/valley crown between more Korean-inspired Dunseol (which retains its Scottish cultural layers) and Nurakai. Dunseol protected Aserun in the **War of the Northern Valleys (1599–1605)** after Nurakai demanded permanent military transit. Subsequent military protection and economic dependence gradually yield a protectorate, with Dunseol influencing defense and diplomacy. The **1712 Act of Incorporation** accepts Dunseoli sovereignty in exchange for inherited estates, customary laws and political privileges. House Seong relinquishes its sovereign title while retaining prestige. Aseruni opinion is divided; Nurakai sees opportunistic annexation, Dunseol a legitimate political agreement. This is not a dynastic succession.
 
-**Esvaran (c. 1160–1658)** occupied an upland-to-river frontier between northern highland culture and southern trade. Its kings maintained relations with Khoradai's successors while competing intermittently with the precursors of **Yaxara** across the northern strait. Its **1658 dynastic union with a more populous southern river crown** forms the core of modern **Oravento**. The northern military houses and southern merchant cities continue debating frontier adventure against commercial peace. This tension appears in **King Sonny Batbold-Alcantara's** era.
+**Esvaran (c. 1160–1658)** was a Mongolian-inspired upland frontier kingdom with military nobles and Khoradai ties, competing intermittently with early Yaxaran crowns. The older southern river **Kingdom of Oravento**, a Brazilian-inspired agricultural and commercial civilization, becomes wealthier and better able to finance sustained warfare. The **War of Esvaran (1644–1658)** begins over commercial routes; Esvaran's experienced armies and terrain initially favor resistance, but Oravento's larger population and economy prevail. The Esvarani monarch surrenders in 1658; Oravento conquers the northern crown and incorporates its noble military families into the officer corps. House Bataran and the southern merchant houses represent these competing inheritances in Sonny Batbold-Alcantara's era.
 
 **Taluyr** retains its upland heritage and claims to preserve some of Khoradai's most venerable court customs. **Nurakai** may claim the most substantial political inheritance; **Dunseol** emphasizes the legal rights of former constituent houses. Shared heritage does not create a common nationality or fixed alliance.
 
@@ -213,11 +213,11 @@ A disputed succession around **1681** accelerates the loss of dependencies. Talu
 
 ### VI. The Merekheti river system: the Lower River Empire, Doramet and Nalaru
 
-The lower river civilization of **Merekhet** is distinct from Mazheran's **two-river Persian** world. Merekhet's extensive urban and agricultural antiquity precedes the **Lower River Empire (c. 920–1560)**, whose strongest period is approximately **920–1240**. Its officials command fertile lower reaches, river crossings and some upstream dependent valleys, and historically project power toward northern archipelagos. Its control over distant highlands is more uneven than over navigable lowlands. Its reach includes the early Ilaronic kingdoms conquered c. 1010–1080 and parts of the northern Aruan world.
+The lower river civilization of **Merekhet** is distinct from Mazheran's two-river Persian world. Its **Lower River Empire (c. 920–1560)** expanded c. 920–1100, reached its golden age c. 1100–1180, fought frontier wars and reconquests c. 1180–1280, contracted c. 1280–1450 and transitioned to the Kingdom of Merekhet c. 1450–1560. It directly governed its heartland, maritime possessions and some Ilaronic territories (conquests c. 1010–1080), while independent and semi-independent Thesaran frontier crowns, the Lhasemeri highlands and northern Aruan kingdoms experienced uneven authority. Its distant frontiers were not uniformly incorporated. Increasingly powerful neighboring kingdoms, autonomous governors, recurrent wars, alternative trade routes and later Samarvani commercial competition drove gradual decline, not a general uprising or destruction of the civilization.
 
 Around **1241–1260**, a distinct maritime **Kurozade** royal family conquers competing island principalities in the territory of future **Seyakara**, ending important Merekheti island holdings. This retains the roughly seven-century foreign-conqueror dynastic origin while allowing the Kurozades to become thoroughly Seyakaran over time. Continued rivalry later shifts toward coastal access and the northern peninsula.
 
-**Thesara (c. 980–1496)** was a middle-river kingdom with farms, towns, fortified crossings and powerful local royal institutions. It sometimes recognized Merekheti imperial overlordship, sometimes rebelled. A **1438 marriage** joined Thesara's crown to highland **Dorameti** interests. Combined lowland and highland forces resist Merekhet, and the **1496 independence settlement** unites Thesara with the emerging sovereign kingdom of **Doramet** while preserving old provincial privileges. Modern Dorameti river districts and mountain nobles may disagree about taxes, waterworks and legitimacy; Queen Tenzin Sekar's religious and administrative responsibilities span both traditions.
+**Thesara (c. 980–1496)** emerged from independent and semi-independent middle-river frontier kingdoms, with Ethiopian-inspired culture and Merekheti influence; it was never fully incorporated. The Free Crowns conflict (1188–1214) was a series of frontier wars and an alliance of independent Ilaronic and Thesaran crowns seeking territory. Merekhet recovered its lost continental holdings c. 1240–1268, but permanently lost the Seyakaran archipelago c. 1241–1260. **Doramet** was the region, not a separate kingdom; its other principal crown was Tibetan-inspired **Lhasemer** (c. 1270–1496). With Samarvani influence growing after 1460, Thesara invaded Lhasemer in the **Highland War (1482–1496)**, conquered Rinchenat, and founded the Kingdom of Doramet in the **1496 Dorameti settlement**, preserving highland religious and local noble privileges. Lhasemeri highland traditions later became highly influential; House Gebrenat descends from the Thesaran founders. The earlier 1438 marriage account is superseded.
 
 **Halumai (c. 1050–1582)** was an independent island kingdom near modern **Nalaru**, with a Phoenician-like trading empire c. 1050–1350, peaking c. 1200–1270. It controlled Kamurua and Kamuyotu (recovered by Aruhanga in 1278–1292), Ilaronic coastal settlements, Kampong Rovel and Kampong Preal in Varmeya, and Kalaputra in Talumara. The adjacent mainland Aruan crown held rich river districts; Nahrin and Meret were earlier political centers. A **1574 naval and commercial conflict** leads to a marriage settlement; their **1582 union** forms the modern Nalaruan river-and-archipelago monarchy. The older island charter remains cited when revenues from island customs are spent on mainland irrigation. Regent Nahla Taitano inherits a historic balance of *two voluntarily joined powers*, not simply a mainland province and insignificant islands.
 
@@ -225,7 +225,7 @@ Later Merekheti rulers retain a powerful lower-river heartland and considerable 
 
 ### VIa. Ilaron, the Aruan civilization and the Halumaian maritime network
 
-The [approved regional chronicle](canon/NORTHEASTERN_RIVER_AND_MARITIME_HISTORY.md) expands the Lower and Upper River histories, with the Age of Early Kings (c. 300–900), Halumaian Golden Age, War of the Free Crowns (1188–1214), the short-lived northern crown states of Westermark and Kom Kadar (lost by 1268), Aruhangan recovery of Kamurua (1278–1292), First Kingdom of Ilaron (c. 1300–1420), Ilaron–Thesara war (1371–1386), and Kingdom of Lhasemer (c. 1270–1496), including its diplomacy with Esvaran and later Samarvani trade. The 1582 Aruan–Halumai union founds Nalaru as before. Modern borders do not change.
+The [approved regional chronicle](canon/NORTHEASTERN_RIVER_AND_MARITIME_HISTORY.md) expands the Lower and Upper River histories, with the Age of Early Kings (c. 300–900), Halumaian Golden Age, War of the Free Crowns (1188–1214), the short-lived northern crown states of Westermark and Kom Kadar (lost by 1268), Aruhangan recovery of Kamurua (1278–1292), First Kingdom of Ilaron (c. 1300–1420), Ilaron–Thesara war (1371–1386), and Lhasemer (c. 1270–1496), including its diplomacy with Esvaran, Thesaran conquest in 1482–1496 and the Dorameti settlement. It also expands the multiethnic Khoradai world, Oravento's conquest of Esvaran and Dunseol's gradual incorporation of Aserun. The 1582 Aruan–Halumai union founds Nalaru as before. Modern borders do not change.
 
 ### VII. Varmeya's central continent and Aravela's colonial and dynastic history
 
@@ -337,23 +337,23 @@ Modern **Aravela, Savarene, Daranow and Tharawa** belong to the revised predomin
 
 ### X. Dynastic and political settlement ledger
 
-The dates and personal names in this table are **working genealogy prompts**. They explain changing sovereignty and alliances; they do not replace the established 1940 rulers or claim unapproved exact dynasty names.
+This ledger combines established political settlements and working genealogy prompts. The approved northeastern wars and political incorporations are canon, not hypothetical marriages. Other unconfirmed dates and personal names remain working prompts; they do not replace established rulers.
 
-| Year | Marriage, compact or succession | Enduring consequence |
+| Year | War, marriage, compact or political settlement | Enduring consequence |
 |---|---|---|
 | **1318** | Persian imperial heir marries into the former **Kalven** royal house | Kalveni privileges and northern aristocratic identity persist within Mazheran. |
 | **1396** | Marriage arrangement between **Ner and Suravena**'s rival classical branches | Failed attempt to reconcile Kesarine imperial authority and resurgent Nerian provincial claims before fragmentation by 1440. |
-| **1438** | **Thesara–Doramet** dynastic marriage | River crown supports highland independence and joins Doramet in 1496. |
+| **1482–1496** | **Highland War**, Thesara conquers Lhasemer; Dorameti settlement | Kingdom of Doramet founded; highland religious and noble privileges preserved. |
 | **1526 / 1549** | **Lethain** princess marries inland dynasty; heirs inherit both crowns | Nurakai's modern coastal-inland polity originates in a royal union, not solely conquest. |
 | **1543–1544** | **Darumara–Qashir** marriage and Pact of Wells and Harbors | Indigenous forest and dryland monarchies form united **Walim**. |
 | **1574 / 1582** | **Halumai–mainland Nalaru** maritime peace and succession union | Island/mainland autonomy compromise becomes the foundation of Nalaru's present constitution. |
 | **1591** | Working **Samarvan–Taluyr** dynastic marriage | Old Samarvani route/precedence claims survive after its imperial contraction. |
 | **1604** | **Eshavara–Indravai** royal succession settlement | Eshavaran separate monarchy gradually becomes part of Indravai. |
-| **1658** | **Esvaran** joined to southern river crown | Forms the modern composite frontier kingdom of Oravento. |
+| **1644–1658** | **War of Esvaran**, Oravento conquers Esvaran | Northern military nobility incorporated into the southern crown. |
 | **1668** | Naporov dynasty consolidates modern **Navarisse** | Legitimate long-established dynasty, not Natalia's newly installed personal faction. |
 | **1692 / 1718** | **King of Varmeya** marries **princess of Aravela**; **their son** inherits both crowns | The Crown of the Two Seas and conflict over “restoration” versus equal dual sovereignty. |
 | **1706 / 1752** | Walim–Indravai marriage and later **Three-Crown Concord** | Indigenous Walim joins northern diplomatic institutions without being colonized. |
-| **1712** | **Aserun** royal succession to Dunseol | Aseruni provincial noble rights survive a separate sovereign crown. |
+| **1599–1605 / 1712** | Northern Valleys War, gradual protectorate, **Act of Incorporation** | Aserun accepts Dunseoli sovereignty while retaining aristocratic privileges. |
 | **1723** | **Westera** dynasty joined to Tharawa | Former separate island rights survive under Tharawa, then become contested after Aravelan conquest in 1932. |
 | **1762** | Farvik–Omarvik settlement and intertwined Solvaran claims | Competing legitimacies survive even after Solvara's partition. |
 | **1811** | Zhaoreni courts reunited | Present powerful sultanate rests on reconciliation of older rival dynasty claims. |
@@ -377,17 +377,17 @@ These are **working historical states**, not additional 1940 sovereign countries
 | **Lian** | 1442–1657 | Northern Lian annexed by Shanlu in 1602; southern Lian united with early Ner in 1657 | Mixed Nerian–Zhaoreni inheritance; Lian Marches and Lian's Gate |
 | **Khoradai** | c. 690–1480 | Succession-led breakup | Nurakai, Dunseol, Taluyr and Oravento's differing roots |
 | **Lethain** | c. 1180–1549 | Inheritance union | Nurakai's powerful coastal aristocracy |
-| **Aserun** | c. 1320–1712 | Succession union | Dunseoli provincial guarantees and Nurakai grievance |
-| **Esvaran** | c. 1160–1658 | Dynastic union | Northern component of Oravento |
+| **Aserun** | c. 1320–1712 | Protectorate and Act of Incorporation | Dunseoli provincial guarantees and Nurakai grievance |
+| **Esvaran** | c. 1160–1658 | Oraventan conquest | Northern component of Oravento |
 | **Empire of the Four Roads** | c. 1550–1730 | Outer dependencies independent | Samarvan's lost route claims and wealthy surviving core |
-| **Lower River Empire** | c. 920–1560 | Upper dependencies and islands lost | Merekhet, Doramet, Nalaru, Seyakara rivalry |
-| **Thesara** | c. 980–1496 | Joined Doramet | Lowland river estates within a highland crown |
+| **Lower River Empire** | c. 920–1560 | Gradual contraction into Kingdom of Merekhet | Merekhet, Doramet, Nalaru, Seyakara rivalry |
+| **Thesara** | c. 980–1496 | Conquers Lhasemer; adopts Doramet name | Lowland river estates within a highland crown |
 | **Halumai** | c. 1050–1582 | Overseas empire declines c. 1270–1350; joins mainland Nalaru in 1582 | Island autonomy, historic commercial diaspora and revenue-sharing disputes |
 | **Nahrin** | Early Aruan era | Mainland consolidation | Upper River heritage of Nalaru |
 | **Westermark** | c. 1200–1268 | Reabsorbed by Merekhet | Westerhaven and Ilaronic cultural layer |
 | **Kom Kadar** | c. 1200–1255 | Reabsorbed by Merekhet | Old city name of Per Mara |
 | **First Kingdom of Ilaron** | c. 1300–1420 | Fragments after succession crisis | Dangalon, Szalavik and Ilawen; later federal unification |
-| **Lhasemer** | c. 1270–1496 | United with Doramet | Trade, dynastic ties to Esvaran and provincial identity |
+| **Lhasemer** | c. 1270–1496 | Conquered by Thesara; incorporated into Doramet | Trade, dynastic ties to Esvaran and provincial identity |
 | **Kadamar** | c. 1180–1602 | Varmeyan conquest | Highland noble transit privileges |
 | **Velasora** | 1330–1638 | Chavari conquest; eastern portion (Vijaraya) ceded in 1913 | Contested Talumaran province and former royal houses |
 | **Tirasen** | c. 1240–1616 | Chavari conquest; remaining outposts recovered in 1913 | Yaxaran reclaimed coast and noble rivalries |

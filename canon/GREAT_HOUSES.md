@@ -676,7 +676,7 @@ Descendants of the former island crown partitioned in 1762. Extended branches su
 
 **Seat / base:** Proposed modern seat near Soryeong, Baekryeon; the ancient Aserun royal seat remains unresolved.
 
-Descended from the independent highland crown incorporated by succession in 1712. Influential in the border districts through old estates and inherited constitutional privileges. Historic relations with Nurakai make its position sensitive.
+Descended from the Manchu-inspired independent highland crown of Aserun. Following Dunseoli protection in the Northern Valleys War (1599–1605), Aserun gradually became a protectorate; the controversial Act of Incorporation in 1712 ended its sovereignty in exchange for hereditary estates, customary law and political privileges. House Seong relinquished its royal title but retains prestige. Historic relations with Nurakai and Aseruni traditionalists make its position sensitive.
 
 ### House Yun — Court aristocracy
 
@@ -694,7 +694,7 @@ Korean-inspired family of ministers, scholars, legal and administrative official
 
 **Seat / base:** Aruun, Esvaran (historic upland province).
 
-Descended from the military nobility of the former kingdom of Esvaran, with Khoradai-associated cultural and cavalry traditions, frontier estates and officer networks. Some members consider the War of the Two Straits a national humiliation requiring reversal.
+Descended from the military nobility of the former Mongolian-inspired kingdom of Esvaran, conquered by Oravento in the War of Esvaran (1644–1658). The conquering southern crown integrated the northern noble families into its officer corps rather than dismantling them. They retain Khoradai-associated cultural and cavalry traditions, frontier estates and military networks; some members consider the War of the Two Straits a national humiliation requiring reversal.
 
 ### House de Alvarenga — Southern river aristocracy
 
@@ -712,7 +712,7 @@ Brazilian-inspired family of agricultural estates, river enterprises and maritim
 
 **Seat / base:** Qara Bel, Tash Daire (frontier pass district).
 
-Old highland aristocracy with cultural and genealogical connections to the Khoradai period. Strategic mountain estates and ties in Nurakai and Samarvan. Champions Taluyr's independence and may be skeptical of Timur Hakobyan's regional integration ambitions.
+Old highland aristocracy with cultural and genealogical connections to the Khoradai period, descended from the frontier elite of Tash Daire's relatively autonomous tribal communities. Tash Daire was a strategic district, not an established major kingdom. Strategic mountain estates and ties in Nurakai and Samarvan. Champions Taluyr's independence and may be skeptical of Timur Hakobyan's regional integration ambitions.
 
 ## Seyakara
 
@@ -774,7 +774,7 @@ The Adlers lose commercial property and businesses in Ras Menkar following the S
 
 **Seat / base:** Thesara (historic chartered river province).
 
-Descended from the middle-river kingdom incorporated in the 1496 independence settlement. Productive agricultural estates, river commerce and water administration make it a counterweight and partner to the highland establishment. Potential ally of Tenzin Sekar in balancing modernization with historical rights.
+Descended from the Thesaran kings who conquered Lhasemer in the Highland War (1482–1496) and founded Doramet through the 1496 settlement, adopting the wider regional name and preserving highland religious and noble privileges. Productive agricultural estates, river commerce and water administration make the house a counterweight and partner to the Lhasemeri highland establishment. Potential ally of Tenzin Sekar in balancing modernization with historical rights.
 
 ## Yaxara
 
