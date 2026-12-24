@@ -22,7 +22,7 @@ For the approved 1942 genealogies, political marriages and prospective matches, 
 | 01A | Suravena | Sultan Zainal Abidin Hang Rakai | Working design; 51 |
 | 01B | Naviraya | Sultan Vijaya Farrokhzad | Working design; 67 |
 | 01C | Mazheran | Sultan Rashid Makinen VII | Retained; see profile |
-| 02A | Vardburg | Kaiser Lorenzo ban Magdangal | Retained; see profile |
+| 02A | Ilaron | Meklosh Arabayo | Retained; see profile |
 | 02B | Dunseol | King Kang Seong-jun | Working design; 53 |
 | 02C | Oravento | King Sonny Batbold-Alcantara | Working design; 40 |
 | 03A | Seyakara | Prince Akihiro Kurozade | Retained; see profile |
@@ -94,9 +94,9 @@ His resolve has helped sustain the island's independence. He increasingly equate
 
 Confirmed current ruler. Father Rashid Makinen VI was the naval veteran. VII means well but is indulgent and only moderately effective, governing a dimming realm that requires unusually strong leadership. Do not turn his comfort into concealed strategic genius. Age, accession date and petroleum output remain open.
 
-### 02A — Vardburg: Kaiser Lorenzo ban Magdangal
+### 02A — Ilaron: Meklosh Arabayo
 
-Confirmed hereditary sovereign of House Magdangal; ban is the established fictional nobiliary particle. His core is formidable statesmanship within a Filipino-founded state with Austro-Hungarian aristocratic structures. Further personal and succession details from the previous discussion remain proposals unless expressly adopted.
+Confirmed hereditary sovereign of House Arabayo, formerly named Lorenzo ban Magdangal. His core remains formidable statesmanship within a Hungarian–Yoruba-inspired federal aristocratic state. His formal royal title is open; High King has been proposed. See [regional history](NORTHEASTERN_RIVER_AND_MARITIME_HISTORY.md). Further personal and succession details are unchanged unless expressly adopted.
 
 ### 02B — Dunseol: King Kang Seong-jun
 
@@ -104,9 +104,9 @@ Confirmed hereditary sovereign of House Magdangal; ban is the established fictio
 
 Impeccably courteous, socially attentive and difficult to embarrass, Seong-jun knows how every great household is connected to every other. He is an affectionate father and an exhausting host: leaving his table early requires a convincing explanation. He wants a crown respected by powerful families without making the state their private property.
 
-He can bring feuding houses into a common undertaking and protect constitutional custom under pressure. Yet he habitually treats organized families as the country's natural spokespeople. A tenant, officer or merchant without the right relatives can be perfectly correct and still struggle to reach him. His Korean-sounding name does not remove Dunseol's Scottish and Filipino cultural layers.
+He can bring feuding houses into a common undertaking and protect constitutional custom under pressure. Yet he habitually treats organized families as the country's natural spokespeople. A tenant, officer or merchant without the right relatives can be perfectly correct and still struggle to reach him. His Korean identity does not remove Dunseol's Scottish and other established cultural layers. The Manchu-inspired Aseruni minority, formerly an independent crown, retains its own aristocratic identity after the controversial 1712 Act of Incorporation.
 
-**Political pressure and relationships:** He values Lorenzo's authority but distrusts the prospect of Vardburg setting the terms of regional order. He finds Sonny's informality both enjoyable and politically unnerving.
+**Political pressure and relationships:** He values Meklosh's authority but distrusts the prospect of Ilaron setting the terms of regional order. He finds Sonny's informality both enjoyable and politically unnerving. Aseruni hereditary privileges reflect the protectorate and incorporation rather than a dynastic founding union.
 
 **A scene that reveals the character:** He knows precisely who has been excluded from a royal wedding invitation; his secretary must remind him who has been excluded from the land commission.
 
@@ -118,11 +118,13 @@ Sonny is boisterous, physically courageous and magnetic in company. He loves hun
 
 He increasingly delegates the exhausting work, rewards old companions and escapes into pleasures he can still understand. Ministers compete to manage his absences; the public sometimes sees flashes of the magnificent king he might have become. His warmth and courage remain real, but they no longer compensate for neglected decisions. This makes him distinct from Rashid: Sonny can be imposing and dangerous, even while failing at sustained government.
 
-**Political pressure and relationships:** He finds distant frontier campaigns more emotionally attractive than a difficult settlement with Yaxara. Competent advisers struggle to keep the desire for one more glorious undertaking from becoming national policy.
+**Political pressure and relationships:** The northern Esvarani military aristocracy, incorporated after the Oraventan conquest of 1644–1658, contrasts with the southern river merchant elite. He finds distant frontier campaigns more emotionally attractive than a difficult settlement with Yaxara. Competent advisers struggle to keep the desire for one more glorious undertaking from becoming national policy.
 
 **A scene that reveals the character:** He tells an uproarious story about an old campaign, then snaps at the treasurer whose report reminds him how badly the country's finances have deteriorated during the festivities.
 
 ### 03A — Seyakara: Prince Akihiro Kurozade
+
+**Historical context:** The Kurozade crown's Ainu Alliance with Aruhanga involved a costly overseas land campaign against Veyland (1488–1496); it withdrew from the subsequent island wars as benefits failed to justify costs, but renewed cooperation against the threat of a permanent Indravan foothold in 1663–1672.
 
 Established age 25, secretive industrial modernizer completing an inherited modernization process. Kurozade dynasty and broad character are already established. The user's recent shadow-sultan description emphasizes atmosphere; final formal title and any intended spelling change remain open rather than inferred from voice transcription.
 
@@ -134,7 +136,7 @@ Sekar's devotion structures her private life and public understanding of monarch
 
 She can show remarkable courage when convinced a policy is morally wrong, and takes suffering seriously even when relief brings no political advantage. Her vulnerability is difficulty compromising on something she regards as sacred duty. Spiritual counselors disagree, political actors can exploit sincere faith, and piety does not automatically supply an answer to a budget or engineering dispute.
 
-**Political pressure and relationships:** River negotiations with Merekhet and Nalaru test how she reconciles religious obligations, stewardship and practical needs. Her faith is genuinely hers, not a disguise for statecraft or proof that clergy control the throne.
+**Political pressure and relationships:** River negotiations with Merekhet and Nalaru test how she reconciles religious obligations, stewardship and practical needs. Her faith is genuinely hers, not a disguise for statecraft or proof that clergy control the throne. Doramet was founded by Thesara's conquest of Lhasemer and the 1496 reconciliation settlement; Sekar's highland cultural and religious inheritance and the Thesaran founding line of House Gebrenat represent distinct traditions, not two originally equal dynastic partners.
 
 **A scene that reveals the character:** Before authorizing a necessary but disruptive water project, she asks both engineers and religious counselors what obligations the crown owes the people who must leave their homes.
 
@@ -142,7 +144,7 @@ She can show remarkable courage when convinced a policy is morally wrong, and ta
 
 **Opening age:** 24 (user-confirmed), one year younger than Akihiro. **Provenance:** Adapted from the old prince-colonel; effortless modernization success replaced to fit current national canon.
 
-Arya is precise, ironic, conscientious and proud of his civilization. He admires professional excellence and dislikes inflated reports. He wants to recover national effectiveness without admitting that much of the establishment through which he governs obstructs it.
+Arya is precise, ironic, conscientious and proud of his civilization, heir to the ancient Lower River Empire that contracted over centuries into the Kingdom of Merekhet around 1560 rather than collapsing in a single uprising. He admires professional excellence and dislikes inflated reports. He wants to recover national effectiveness without admitting that much of the establishment through which he governs obstructs it.
 
 He can understand a military or administrative failure with painful clarity. Implementing the remedy is harder: every bureau has a patron, every command a seniority claim, and many of those loyalties sustain his crown. He repeatedly accepts a technically inferior compromise to preserve the machinery needed for the next reform.
 
@@ -166,6 +168,8 @@ He is experienced, conscientious and capable of quiet generosity. Yet he fears t
 
 ### 04B — Zhaoren: Dowager Sultanah Yao Weitian, regent for her infant son
 
+**Historical context:** The Great Northern Voyages (1386–1412) and older merchant trade connected Zhaoren to Lethain, Dunseol, Khoradai and Esvaran; formal expeditions stopped in 1425, while private commerce persisted.
+
 **Historical context (confirmed):** Weitian's Zhaoren retains Lian Marches, former northern Lian, but not the southern kingdom that joined early Ner in 1657. This historical frontier shapes the 1915 crisis and present tension.
 
 Confirmed age 19; the hereditary sovereign is her one-year-old son. Newly widowed, underestimated by experienced officials, and intent on exercising real power. Her late husband was Sultan Li Zhenwei; her infant son, the sovereign, is Li Weiren. No predetermined coup or late husband's death circumstances. Preserve selective Ashanti influence and the majority Chinese-inspired national foundation.
@@ -185,6 +189,8 @@ He is energetic, demanding and willing to confront privileged interests that obs
 **A scene that reveals the character:** He leaves a mass address to visit a foundry, praises the workers' achievement, and then demands a production target that his engineers doubt can safely be met.
 
 ### 05A — Orunaka: Rama Oyang, hereditary monarch
+
+**Historical context:** Orunaka's maritime networks were independent of the Ainu Alliance. Vairao's negotiated 1905 independence leaves a culturally close sovereign partner and improved Varmeyen relations, not a lasting revanchist dispute.
 
 Confirmed exact personal name and monarchical role. Intended to have been the designated heir with substantial naval service. Long service as crown prince followed by accession in middle age and a substantial reign is a proposed chronology, not a fixed date sequence. Final royal title, dynasty and age remain open.
 
@@ -236,7 +242,7 @@ Mappalarang is passionate, expressive and theatrical, not the austere disciplina
 
 Nurakai is experiencing mass industrialization, fervent nationalism, expansionist sentiment and nostalgia for Khoradai's old reach. Mappalarang is the charismatic embodiment of this movement, not its sole architect. Its momentum comes from wider society and institutions; his enthusiasm can amplify aspirations that he cannot necessarily control. The old Khoradai order fragmented in 1420–1480, and the 1549 union with the Lethaini coastal crown established the modern inland–maritime foundation. The recent Peninsular War (1934–1937) belongs to the geopolitical context of this resurgence.
 
-**Political pressure and relationships:** Lethaini maritime elites and inland military aristocrats can both champion the renaissance while disagreeing over its priorities, provincial charters and foreign policy. The former Khoradai sphere encompassed the ancestral political world of Taluyr, Dunseol and northern Oravento as well as Nurakai; modern nationalism may regard these legacies as significant without making territorial claims or future wars automatic. Nurakai supported Oravento in a limited late intervention in the War of the Two Straits, not as a founding belligerent. Its overseas holdings and commercial networks are central to its modern power.
+**Political pressure and relationships:** Lethaini maritime elites and inland military aristocrats can both champion the renaissance while disagreeing over its priorities, provincial charters and foreign policy. The multiethnic former Khoradai sphere encompassed the ancestral political world of Taluyr, Dunseol, Aserun and northern Oravento as well as inland Nurakai; modern nationalism may regard these legacies as significant without making territorial claims or future wars automatic. Nurakai supported Oravento in a limited late intervention in the War of the Two Straits, not as a founding belligerent. Its overseas holdings and commercial networks are central to its modern power.
 
 The approved genealogy and Lethaini marriage, including the two daughters and brother's branch, are in [Royal Families](ROYAL_FAMILIES.md). Exact succession law and policy decisions remain open.
 
@@ -249,6 +255,8 @@ The approved genealogy and Lethaini marriage, including the two daughters and br
 Confirmed House Naporov. Capable, authoritative and deeply sheltered by a lavish court; rules an exceptionally populous, wealthy, modern and militarily formidable empire. Her problem is managing competing interests and understanding ordinary lives, not rescuing a generally failing state. Original age 39 remains provisional.
 
 ### 07B — Indravai: Emperor Auguste Rao
+
+**Historical context:** Indravai's conquest of Kadalavai (1638–1649) and major naval conflict with the renewed Ainu Alliance (1663–1672) established an expeditionary tradition; Indravai retained Kadalavai but failed to acquire a permanent Aruhangan harbor.
 
 **Historical context (confirmed):** Indravai interweaves ancient Samoan-inspired settlement with Kesarine imperial colonial settlement (960–1150), followed by independent state formation from c. 1220.
 
@@ -275,6 +283,8 @@ The late king's brother, sister and uncle remain influential royal relatives. He
 Portrait retained with restrained royal accessories and suit-and-tie public appearances. Former elected presidency is superseded. Practical engineering-minded kingship is the recommended development direction. Full biography, royal title and Saliendra versus legacy Sailendra spelling remain open.
 
 ### 08B — Aruhanga: Queen Mele Kamui
+
+**Historical context:** Mele inherits a maritime civilization that recovered Kamurua in 1292, contested southern Veyland through actual overseas campaigns with Seyakara and later preserved homeland sovereignty against Indravai in the 1663–1672 war.
 
 **Opening age:** 63 (proposed). **Provenance:** Reworks the old elder-chairman's memory, patience and historical interests into a hereditary queen.
 
@@ -313,6 +323,8 @@ He insists on rigorous training, reliable logistics and commanders who earn auth
 **A scene that reveals the character:** He receives a foreign envoy with impeccable courtesy, then turns to an aristocratic commander and calmly explains why lineage will not excuse the regiment's poor performance.
 
 ### 09B — Veyland: Sultanah Safiyya Didi
+
+**Historical context:** Veyland's southern expansion involved land campaigns against invading allies Aruhanga and Seyakara, conquest of Maavelu (1496) and Karaveli (1530), subsequent reciprocal maritime raids, and later neutrality during the Indravan–Aruhangan War.
 
 **Historical context (confirmed):** Veyland (same realm as older Malvik roster) is an Avarni–Rukhane maritime successor, united c. 1300–1500 following the reversal of Omarvikan conquest; later southern expansion explains its mixed northern and island heritage.
 
@@ -470,6 +482,8 @@ He can keep an uneasy coalition together by refusing to condescend to it. Yet hi
 **A scene that reveals the character:** He tells an entertaining story at supper, then asks an ally to explain why its proposed naval visit requires conditions Tharawa would never receive in return.
 
 ### 13A — Vairao: Queen Mareva Nuku
+
+**Historical context:** Vairao's 1902–1905 sovereignty movement ends in a negotiated peaceful independence agreement with Orunaka, supported by Varmeya's diplomatic and commercial interests in iron and nickel. Mareva's generation witnessed the establishment of sovereignty.
 
 **Opening age:** 54 (proposed). **Provenance:** New Tahitian-style queen reusing the old gentle resident's personal correspondence and hospitality.
 

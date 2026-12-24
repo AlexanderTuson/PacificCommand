@@ -5,7 +5,7 @@ Reconstructed 17 December 2026 from the repository. This is a living chronology,
 The game opens in **1942**. Relative dates and ruler ages are converted from 1942. C = established in current sources; W = working design or provisional biography; D = derived approximate date; U = undated or unresolved. Relative order is preferred to invented years. Modern names follow canon/NATIONAL_ADJECTIVES.md. CANON_UPDATES.md takes precedence over older biographies. Historical analogies are not fictional events.
 
 ## I. Deep antiquity — dates unknown
-- C/U — Aruhanga becomes an ancestral homeland of Ainu-associated oceanic wayfinders. Their descendants disperse north toward Japanese-associated populations and south toward Ryukyuan-associated populations; modern Orunaka retains close ancestral and maritime links. No common political sovereignty is implied.
+- C/U — Aruhanga becomes an ancestral homeland of Ainu-associated oceanic wayfinders. Their descendants disperse toward Japanese-associated and Ryukyuan-associated populations, southern Veyland and Kadalavai; modern Orunaka retains close ancestral and maritime links. No common political sovereignty is implied.
 - W/U — Ancient Polynesian-associated settlers populate much of the southern continent, including ancestral populations of Koralen and Indravai; Tamaruq's connection is plausible but unconfirmed. Separate Ainu and Polynesian migrations must not be conflated.
 - W/U — Cossack-associated communities inhabit the southern plains of what becomes Navarisse before later northern migration; relationship to Koralen's steppe communities remains open.
 - C/U — Merekhet develops an exceptionally ancient river civilization, centralized institutions, agricultural wealth and imperial traditions. Doramet and other upland realms occupy neighboring watershed regions.
@@ -29,7 +29,7 @@ The game opens in **1942**. Relative dates and ruler ages are converted from 194
 - C — 1100–1220: Kesarine golden age; 1220–1440 imperial contraction and colonial autonomy; Suravena survives in 1440, while Ner fragments into sovereign city-states.
 - C — 1262–1274: Nahravani conquest of Kalven, the Finnish-inspired Avarni forest crown established c. 830; 1318 dynastic marriage embeds its old aristocracy.
 - C — c. 1264–1278: Omarvikan warrior-king conquers Veyhavn, Raavik and parts of Nordveir; his death precipitates the reversal of those conquests.
-- C — c. 1300–1500: Veyland unites Veyhavn, Nordveir and Raavik; later conquers and renames Dhonarvik and incorporates Maavelu and Karaveli.
+- C — c. 1300–1500: Veyland unites Veyhavn, Nordveir and Raavik; conquers and renames Dhonarvik c. 1485–1488; the Seyakaran–Aruhangan land invasion and counteroffensive of the War of Maavelu (1488–1496) end with Veyland retaining Dhonarvik and Maavelu; Karaveli conquered in 1521–1530.
 - C — 1518: annexation of Darsala; c. 1530: Nahravani conquest of Naviraya, thereafter a peripheral possession.
 - C — 1750s: independent highland kingdoms consolidate as Isandlmarke, named for the Isandli; unified Isandlmarke never controls Sivane.
 - C — 1425–1672: Zhaoreni Warring States, including Beiyang, Shanlu and Lian (1442–1657).
@@ -48,8 +48,35 @@ The game opens in **1942**. Relative dates and ruler ages are converted from 194
 
 See [the integrated chronicle](../WORLD_HISTORY_TIMELINE.md) for the detailed sequence and historical context.
 
+### Northeastern river and maritime history
+- C — c. 300–900: Age of the Early Ilaronic Kings; Aruan civilization and Nahrin develop upstream.
+- C — c. 1050–1350: Halumaian commercial empire, peak c. 1200–1270; Kamurua, Ilaron coastal towns, Kampong Rovel, Kampong Preal and Kalaputra.
+- C — 1188–1214: War of the Free Crowns, frontier wars of independent crowns rather than a rebellion; Ilaronic and Thesaran kings establish footholds including Westermark and Kom Kadar. Merekheti reconquest c. 1240–1268.
+- C — 1278–1292: Kamuruan War; Aruhanga recovers Kamuyotu and Kamurua during its regional ascendancy (c. 1270–1370).
+- C — c. 1300–1420: first unified Kingdom of Ilaron; war with Thesara, 1371–1386; succession crisis and fragmentation. Modern federal union in the nineteenth century.
+- C — c. 1270–1496: Lhasemer independent; Esvaran alliance c. 1330, trade war 1365–1374, Thesaran conquest in the Highland War (1482–1496), followed by the 1496 Dorameti settlement. Doramet was the region, not a separate pre-unification crown. Samarvani trade influence during the Four Roads Empire.
+- C — c. 920–1560: Lower River Empire expands c. 920–1100, golden age c. 1100–1180, frontier wars c. 1180–1280, contraction c. 1280–1450, transition to Kingdom of Merekhet c. 1450–1560.
+- C — c. 690–1480: multiethnic Khoradai empire, fragmented in 1420–1480. Manchu-inspired Aserun/inland Nurakai, Korean-inspired Dunseol, Mongolian-inspired Esvaran and Uyghur-inspired Taluyri peoples share imperial heritage without a common nationality.
+- C — 1526/1549: Lethain marriage and inheritance union with inland Khoradai successor crown forms Nurakai.
+- C — 1599–1605: Dunseol defends Aserun in Northern Valleys War; Aserun gradually becomes a protectorate, incorporated politically in 1712 by Act of Incorporation.
+- C — 1644–1658: War of Esvaran; southern Kingdom of Oravento conquers Esvaran and incorporates its military aristocracy.
+- C — Tash Daire: autonomous tribal frontier district, eventually Taluyri; not an established separate kingdom.
+- C — 1574/1582: maritime conflict followed by the Aruan–Halumai dynastic union forming Nalaru.
+
+See [the regional chronicle](NORTHEASTERN_RIVER_AND_MARITIME_HISTORY.md) for the full sequence, battles and historical geography.
+
+### Transoceanic commerce, wars and independence
+- C — c. 1150–1425: northern Zhaoreni maritime commerce; Great Northern Voyages (1386–1412) to Lethain, Dunseol, Khoradai and Esvaran. State voyages end in 1425; private commerce persists.
+- C — 1292 onward: Aruhangan maritime renaissance. 1488–1496: War of Maavelu, including actual Seyakaran–Aruhangan land invasion of Dhonarvik and eventual defeat; limited late Omarvikan naval and Mazherani commercial support for Veyland. 1521–1530: Karaveli War; Seyakara ceases intervention. Reciprocal maritime raids c. 1530–1570, no Veylandic mainland Aruhangan occupation.
+- C — 1638–1649: Indravai conquers independent Kadalavai; trade crisis follows.
+- C — 1658 onward: Esvarani exiles settle primarily in Kezh-Orda and Torghan in the 1660s through Lethaini and Orunakan commerce; integrated descendants fight for the Seven Standards and later resist Navarisse.
+- C — 1663–1672: large naval conflict between Indravai, with limited Navarissian participation, and the renewed Ainu Alliance (Aruhanga and Seyakara). Veyland and Orunaka stay neutral; Varmeya supports Aruhanga and Rakhthai mediates. Indravai keeps Kadalavai, no permanent foothold in Aruhanga.
+- C — c. 1680–1730: Vairao gradually becomes an Orunakan possession. 1902–1905 independence movement; peaceful negotiated sovereignty restored in 1905, with Varmeyen diplomatic and commercial support and continuing friendly Orunakan relations.
+
+See [the transoceanic chronicle](TRANSOCEANIC_HISTORY.md) for the detailed chronology and motivations.
+
 ### Other imperial histories
-- C/U — Merekhet's former empire controls the Seyakaran archipelago and adjacent northern peninsula. Possible reach toward Vardburg remains provisional.
+- C/U — Merekhet's former empire controls the Seyakaran archipelago and adjacent northern peninsula; its Thesaran and Lhasemeri frontiers are uneven and never uniformly incorporated. The empire conquers early Ilaronic kingdoms c. 1010–1080 and establishes authority over parts of the northern Aruan world.
 - C/D c.1240 — Japanese-associated Kurozade founders arrive across the sea and establish the Seyakaran dynasty, approximately seven centuries before the modern opening. Exact origin, founder and conquest dates are not fixed in the repository.
 - C/U — Repeated wars between Merekhet and Seyakara reshape the region. Merekhet loses the archipelago and northern peninsula tip; Seyakara holds the latter by the opening.
 - C/U — Samarvan's former empire encompasses Taluyr; Taluyr subsequently becomes a frontier possession of Nurakai and later gains independence. Dates, mechanisms and treaties are unknown (CANON_UPDATES).
@@ -98,7 +125,7 @@ Except where expressly stated, years below are arithmetic estimates from opening
 | 1875 | Naviraya | Vijaya Farrokhzad | D/W |
 | 1879 | Aruhanga | Mele Kamui | D/W |
 | 1880 | Omarvik | Mansur Syah | D/W |
-| c. 1882 | Vardburg | Lorenzo ban Magdangal | D/W (approximate age) |
+| c. 1882 | Ilaron | Meklosh Arabayo | D/W (approximate age) |
 | c. 1884 | Orunaka | Rama Oyang | D/W (approximate age) |
 | 1885 | Rakhthai | Nuku Siraya | D/W |
 | 1888 | Vairao | Mareva Nuku | D/W |
@@ -141,7 +168,7 @@ Events are undated unless noted. Present ambitions are not completed historical 
 | Suravena | W: no specific dated personal event established | Zainal pursues legal and treasury reform |
 | Naviraya | W: formative security experience not dated | Vijaya fears vulnerability and prioritizes mobilization |
 | Mazheran | C: Rashid VI served as naval veteran; VII succeeded him | Indulgent successor faces national decline |
-| Vardburg | U: Lorenzo's formative milestones need chronology | Statesmanship and aristocratic politics |
+| Ilaron | U: Meklosh's formative milestones need chronology | Statesmanship and aristocratic politics |
 | Dunseol | W: Kang develops ties among powerful families | Crown must manage entrenched household influence |
 | Oravento | W: Sonny has a celebrated martial past | Former courage and charisma contrast with neglected government |
 | Seyakara | C: Akihiro inherits ongoing modernization | Industrial rivalry with Merekhet |

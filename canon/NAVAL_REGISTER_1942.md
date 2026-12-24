@@ -49,9 +49,9 @@ A machine-readable copy is in [NAVAL_REGISTER_1942.csv](NAVAL_REGISTER_1942.csv)
 | Merekhet | **Kemet** | 1941 | The realm's ancient heartland name; postwar replacement ship. |
 | Oravento | **Esvaran** | 1922 | The northern crown that united with the southern river crown; recovery after 1913. |
 | Oravento | **The Seven Princesses** | 1941 | King Sonny Alcantara's seven daughters. |
-| Vardburg | **Ilawen** | 1929 | Constituent province. |
-| Vardburg | **Kalivard** | 1938 | Constituent province. |
-| Vardburg | **Olaraya** | 1941 | Constituent province; map spelling. |
+| Ilaron | **Ilawen** | 1929 | Constituent province. |
+| Ilaron | **Kalivard** | 1938 | Constituent province. |
+| Ilaron | **Olaraya** | 1941 | Constituent province; map spelling. |
 | Seyakara | **Kurogane** | 1923 | Iron-inspired Japanese-style naming, older modernization-program capital ship; potential Peninsular War veteran. No exact technical characteristics fixed. |
 | Seyakara | **Prince Akihiro** | 1933 | The present sovereign, then heir. Brother ship to Prince Osmanobu; in service for the Peninsular War. |
 | Seyakara | **Prince Osmanobu** | 1933 | Akihiro's younger brother. Brother ship to Prince Akihiro; in service for the Peninsular War. |

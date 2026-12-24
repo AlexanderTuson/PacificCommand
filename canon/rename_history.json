@@ -70,5 +70,13 @@
     "name": "Maravia",
     "adjective": "Maravian",
     "status": "user_confirmed"
+  },
+  {
+    "realm_id": "02A",
+    "previous_name": "Vardburg",
+    "previous_adjective": "Vardish",
+    "name": "Ilaron",
+    "adjective": "Ilaronic",
+    "status": "user_confirmed"
   }
 ]

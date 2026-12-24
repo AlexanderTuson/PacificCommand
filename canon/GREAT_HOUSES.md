@@ -18,7 +18,7 @@ Power arises from land, ports, hereditary privileges, industrial concerns, publi
 
 **Power:** Great agricultural estates, cavalry traditions, inherited aristocratic prestige and military appointments.
 
-The Temirzhans descend from the indigenous sovereigns of the wealthy plains kingdom conquered in the Kezh-Ordan War (1768–1781). Rather than extinguishing the house, the imperial settlement preserves titles and estates. Members enter Navarissian service, others maintain ties to Koralen, and some remember the lost crown as a living political grievance. Kezh-Ordan cavalry traditions help form the empire's own military aristocracy.
+The Temirzhans descend from the indigenous sovereigns of the wealthy plains kingdom conquered in the Kezh-Ordan War (1768–1781), a leading great indigenous power of the Seven Standards. The kingdom had invited Esvarani exile communities into service in the 1660s, some of whose descendants later fled to the remaining Koraleni crowns. Rather than extinguishing the house, the imperial settlement preserves titles and estates. Members enter Navarissian service, others maintain ties to Koralen, and some remember the lost crown as a living political grievance. Kezh-Ordan cavalry traditions help form the empire's own military aristocracy.
 
 In 1942 the family's senior figure is envisaged as a respected Navarissian officer and proud Kezh-Ordan patriot, not a simple rebel. There are loyalist, provincial-autonomist and restorationist sympathies within the extended family. Empress Natalia Naporov needs their cooperation to govern Kezh-Orda and mobilize its wealth and military traditions. Their ancestral legitimacy, ties across the Koraleni border and influence at the imperial court make them major international players. The exact identities and affiliations of individual branches remain open.
 
@@ -336,7 +336,9 @@ Before the Mazherani Civil War, the Ben Azzars were wealthy merchants without pa
 
 **Character-development possibilities (not named or fixed):** An aging patriarch proud of the family's economic achievement and a younger foreign-educated heir fascinated by the old Persian aristocracy that looks down on his family.
 
-## Vardburg
+## Ilaron
+
+House Arabayo is the reigning dynasty. Existing other house names and family relationships are preserved pending a separate naming review.
 
 ### House ban Dalisay — unification-era industrial nobility
 
@@ -344,17 +346,17 @@ Before the Mazherani Civil War, the Ben Azzars were wealthy merchants without pa
 
 **Power:** Railways, armaments, industrial production and military-administrative connections.
 
-The house rises during Vardburg's nineteenth-century unification and subsequent industrial modernization. It is broadly loyal to Kaiser Lorenzo ban Magdangal, whose state benefits from its capacity to supply and connect the armed forces. Its interests can press the imperial government toward defense expenditure, railway modernization and further industrial contracts. The house's wealth does not imply ownership of national divisions or fleets.
+The house rises during Ilaron's nineteenth-century unification and subsequent industrial modernization. It is broadly loyal to Meklosh Arabayo, whose state benefits from its capacity to supply and connect the armed forces. Its interests can press the imperial government toward defense expenditure, railway modernization and further industrial contracts. The house's wealth does not imply ownership of national divisions or fleets.
 
 ### House ban Salcedo — Electrical and modern engineering industrialists
 
-**Realm:** Vardburg.
+**Realm:** Ilaron.
 
 **Seat / base:** Szent Vornay, Szalavik.
 
 **Rise to power:** Late nineteenth century.
 
-Engineers and manufacturers rise through industrialization following Vardburg's unification, building electrical infrastructure, communications, industrial machinery and modern manufacturing. Their technical interests complement and sometimes compete with House ban Dalisay's railways, armaments and heavy industry. Their position comes from entrepreneurial and engineering expertise, not ancient estates; their modernization agenda can cut across traditional aristocratic boundaries.
+Engineers and manufacturers rise through industrialization following Ilaron's unification, building electrical infrastructure, communications, industrial machinery and modern manufacturing. Their technical interests complement and sometimes compete with House ban Dalisay's railways, armaments and heavy industry. Their position comes from entrepreneurial and engineering expertise, not ancient estates; their modernization agenda can cut across traditional aristocratic boundaries.
 
 **Character-development possibilities (not named or fixed):** An eldest daughter who may be an accomplished electrical engineer and finds inherited aristocratic conventions increasingly irrelevant.
 
@@ -432,7 +434,7 @@ Māori-inspired aristocratic family associated with the former coastal crown of 
 
 **Seat / base:** Torghan (historic mountain crown).
 
-Nepalese-inspired house of the former mountain kingdom of Torghan. Highland estates, military service and historic defense of indigenous sovereignty provide national prestige, especially among veterans.
+Nepalese-inspired house of the former mountain kingdom of Torghan, which received a smaller Esvarani exile community in the 1660s and later refugees from Kezh-Orda after 1781. The specific family descent of those refugees remains open. Highland estates, military service and historic defense of indigenous sovereignty provide national prestige, especially among veterans.
 
 ### House Pradhan — Defense industry and postwar reconstruction
 
@@ -540,7 +542,7 @@ A successful but relatively minor Tharawan commercial family before the War of t
 
 **Power:** Former royal descent, historic island charters, customs revenue and maritime commerce.
 
-The Matanais preserve the traditions of Halumai's formerly independent island monarchy, which joined the mainland crown through the 1582 dynastic union after a maritime dispute. Revenues and local privileges remain meaningful parts of that union.
+The Matanais preserve the traditions of Halumai's medieval commercial empire and its formerly independent island monarchy, which joined the mainland crown through the 1582 dynastic union after a maritime dispute. Revenues and local privileges remain meaningful parts of that union.
 
 They support the young heir and may cooperate with Regent Nahla Taitano, yet expect the mainland government to respect island rights and the allocation of customs revenue. Their political role is rooted in the dignity of a voluntarily united crown, not a predetermined desire for independence.
 
@@ -674,7 +676,7 @@ Descendants of the former island crown partitioned in 1762. Extended branches su
 
 **Seat / base:** Proposed modern seat near Soryeong, Baekryeon; the ancient Aserun royal seat remains unresolved.
 
-Descended from the independent highland crown incorporated by succession in 1712. Influential in the border districts through old estates and inherited constitutional privileges. Historic relations with Nurakai make its position sensitive.
+Descended from the Manchu-inspired independent highland crown of Aserun. Following Dunseoli protection in the Northern Valleys War (1599–1605), Aserun gradually became a protectorate; the controversial Act of Incorporation in 1712 ended its sovereignty in exchange for hereditary estates, customary law and political privileges. House Seong relinquished its royal title but retains prestige. Historic relations with Nurakai and Aseruni traditionalists make its position sensitive.
 
 ### House Yun — Court aristocracy
 
@@ -692,7 +694,7 @@ Korean-inspired family of ministers, scholars, legal and administrative official
 
 **Seat / base:** Aruun, Esvaran (historic upland province).
 
-Descended from the military nobility of the former kingdom of Esvaran, with Khoradai-associated cultural and cavalry traditions, frontier estates and officer networks. Some members consider the War of the Two Straits a national humiliation requiring reversal.
+Descended from the military nobility of the former Mongolian-inspired kingdom of Esvaran, conquered by Oravento in the War of Esvaran (1644–1658). The conquering southern crown integrated the northern noble families into its officer corps rather than dismantling them. They retain Khoradai-associated cultural and cavalry traditions, frontier estates and military networks; some members consider the War of the Two Straits a national humiliation requiring reversal.
 
 ### House de Alvarenga — Southern river aristocracy
 
@@ -710,7 +712,7 @@ Brazilian-inspired family of agricultural estates, river enterprises and maritim
 
 **Seat / base:** Qara Bel, Tash Daire (frontier pass district).
 
-Old highland aristocracy with cultural and genealogical connections to the Khoradai period. Strategic mountain estates and ties in Nurakai and Samarvan. Champions Taluyr's independence and may be skeptical of Timur Hakobyan's regional integration ambitions.
+Old highland aristocracy with cultural and genealogical connections to the Khoradai period, descended from the frontier elite of Tash Daire's relatively autonomous tribal communities. Tash Daire was a strategic district, not an established major kingdom. Strategic mountain estates and ties in Nurakai and Samarvan. Champions Taluyr's independence and may be skeptical of Timur Hakobyan's regional integration ambitions.
 
 ## Seyakara
 
@@ -772,7 +774,7 @@ The Adlers lose commercial property and businesses in Ras Menkar following the S
 
 **Seat / base:** Thesara (historic chartered river province).
 
-Descended from the middle-river kingdom incorporated in the 1496 independence settlement. Productive agricultural estates, river commerce and water administration make it a counterweight and partner to the highland establishment. Potential ally of Tenzin Sekar in balancing modernization with historical rights.
+Descended from the Thesaran kings who conquered Lhasemer in the Highland War (1482–1496) and founded Doramet through the 1496 settlement, adopting the wider regional name and preserving highland religious and noble privileges. Productive agricultural estates, river commerce and water administration make the house a counterweight and partner to the Lhasemeri highland establishment. Potential ally of Tenzin Sekar in balancing modernization with historical rights.
 
 ## Yaxara
 

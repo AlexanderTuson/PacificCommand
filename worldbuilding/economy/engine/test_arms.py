@@ -1,3 +1,4 @@
+import json
 import re
 import unittest
 from collections import Counter
@@ -61,6 +62,9 @@ class OpeningTests(unittest.TestCase):
             cells = [c.strip() for c in line.strip("|").split("|")]
             if len(cells) == 14 and re.fullmatch(r"\d\d[A-Z]", cells[0]):
                 canon[cells[1]] = tuple(int(q) for q in cells[4:8])
+        for row in json.loads(CANON.with_name("rename_history.json").read_text(encoding="utf8")):      # the game may still use a nation's former name
+            if row["name"] in set(canon) - set(arms.DIVISIONS) and row["previous_name"] in arms.DIVISIONS:
+                canon[row["previous_name"]] = canon.pop(row["name"])
         self.assertEqual(arms.DIVISIONS, canon)
 
     def test_recipes_use_goods_that_exist_and_leave_room_for_wages(self):
