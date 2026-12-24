@@ -1115,7 +1115,13 @@ With the switch off, two years match the world without rulers exactly. All 341 u
 
 ## Run it
 
-From `engine`:
+From `engine`. After a fresh download, run this once. It makes two map files that are too large to keep in the repository, and several tests and every run need them. Routes already found are read from `Known Routes 1942.txt.gz`, so nothing has to be searched again:
+
+```powershell
+python warfighting_lab.py prepare
+```
+
+Then:
 
 ```powershell
 python warfighting_lab.py run stage2 --stage 2 --features exports circulation foreign_bonds contracts industry yards payrolls recycle lifeline licensing gold

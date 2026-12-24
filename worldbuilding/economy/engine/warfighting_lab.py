@@ -4,9 +4,10 @@ Every variant starts from the same 1942 opening. Only compact yearly figures are
 several ten-year runs fit in memory side by side.
 
   python warfighting_lab.py prepare --prior <campaign folder>   build the shared map cache once
+  python warfighting_lab.py routes                              save the routes found so far for the repository
   python warfighting_lab.py run NAME --stage 2 --features yards --months 120 --fleets approved
 """
-import argparse, contextlib, copy, gzip, io, json, pickle, time
+import argparse, ast, contextlib, copy, gzip, io, json, pickle, time
 from collections import Counter, defaultdict
 from functools import lru_cache
 from pathlib import Path
@@ -25,6 +26,7 @@ from run_recovery import network_setup
 from build_trade_atlas import read_json
 
 HERE = Path(__file__).resolve().parent
+ROUTES = HERE / "Known Routes 1942.txt.gz"      # routes already found on the fixed 1942 map, so a fresh copy need not search again
 OUTPUT = ("steel fabricated_steel machinery machine_tools marine_engines military tanks artillery ammunition small_arms oil refined coal "
           "electrical_equipment chemicals explosives textiles food").split()
 FUEL = ("coal", "oil", "refined", "gas")
@@ -46,11 +48,35 @@ def prepare(cache, prior):
                     and all(ports[k]["point"] == list(rounded(net.ports[k]["point"])) for k in (x, y))):
                 seed[x, y, mode] = {**q, "path": []}
         del old
+    if not seed and ROUTES.exists():
+        seed, *known = ast.literal_eval(gzip.decompress(ROUTES.read_bytes()).decode("utf8"))
+        with open(Path(cache).parent / "paths-known.pickle", "wb") as f:
+            pickle.dump(tuple(known), f, protocol=5)
     net.__dict__.pop("sea", None)
     source(8)
     with open(cache, "wb") as f:
         pickle.dump((net, seed), f, protocol=5)
     print("Cached", len(seed), "routes", flush=True)
+
+
+def share_routes(cache, target=ROUTES):
+    """Write every route found so far into one small text file for the repository."""
+    def plain(x):
+        if isinstance(x, dict):
+            return {plain(k): plain(v) for k, v in sorted(x.items(), key=lambda kv: repr(kv[0]))}
+        if isinstance(x, (list, tuple)):
+            return type(x)(plain(v) for v in x)
+        return float(x) if isinstance(x, float) else x
+    with open(cache, "rb") as f:
+        seed = pickle.load(f)[1]
+    known = {}, {}
+    for path in sorted(Path(cache).parent.glob("paths-*.pickle")):
+        with open(path, "rb") as f:
+            for store, found in zip(known, pickle.load(f)):
+                for key, value in found.items():
+                    store.setdefault(key, value)
+    target.write_bytes(gzip.compress(repr(plain((seed, *known))).encode("utf8"), 9, mtime=0))
+    print("Shared", len(seed) + sum(map(len, known)), "routes", flush=True)
 
 
 def yearly(m, months):
@@ -253,7 +279,7 @@ def run(name, cache, out, stage, features, months, fleets, changes=None, war=Non
 
 def main():
     a = argparse.ArgumentParser()
-    a.add_argument("action", choices=("prepare", "run"))
+    a.add_argument("action", choices=("prepare", "run", "routes"))
     a.add_argument("name", nargs="?")
     a.add_argument("--cache", type=Path, default=HERE / "Warfighting Test" / "network.pickle")
     a.add_argument("--out", type=Path, default=HERE / "Warfighting Test")
@@ -270,6 +296,8 @@ def main():
     a.out.mkdir(parents=True, exist_ok=True)
     if a.action == "prepare":
         prepare(a.cache, a.prior)
+    elif a.action == "routes":
+        share_routes(a.cache)
     else:
         run(a.name, a.cache, a.out, a.stage, a.features, a.months, a.fleets, a.changes, a.war, a.world)
 
