@@ -43,8 +43,7 @@ def active(m):
 
 
 def buying(config, table, world):
-    """What the world's families buy on top of the old figures. The world total stays what farms and factories can make,
-    but instead of a list set by hand every nation's usual purchases of a good rise by the same percentage."""
+    """What the world's families buy on top of the old figures."""
     if "means" not in config.get("warfighting_features", ()):
         return table
     from trade_economy import DEMAND_FACTORS
@@ -82,8 +81,6 @@ def open_means(m):
     luxury = {r: sum(buys(r, c) for c in known if c in m.luxury and c not in COMFORTS) / people[r] for r in m.realms}
     m.basic = dial(m, "BASIC") * median(everyday.values())
     m.everyday = everyday
-    # Comfort level at which a nation is down to the basic basket, or up to plenty. A nation that opened below the basics
-    # has a lowest level above 1, so its people are brought up to them.
     m.least = {r: 1 - (everyday[r] - m.basic) / pull[r] for r in m.realms}
     m.most = {r: 1 + max(0, dial(m, "PLENTY") * m.basic - everyday[r]) / pull[r] for r in m.realms}
     m.swing = {r: pull[r] + dial(m, "LUXURY_PULL") * luxury[r] for r in m.realms}   # dollars a person a month, for one whole step

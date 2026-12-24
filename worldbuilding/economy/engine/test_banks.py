@@ -4,7 +4,6 @@ from types import SimpleNamespace
 
 import banks
 import currency
-import free_market
 import modern_economy as modern
 
 NAMES = {"s": "Suravena", "o": "Oravento", "w": "Walim", "rich": "Rich", "poor": "Poor", "foe": "Foe"}

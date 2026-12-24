@@ -1,6 +1,6 @@
 # New 1942: starting conditions and a working market
 
-**Design approved by Alexander on 22 December 2026. Steps 1 to 4 are built and tested; steps 5 to 7 are not.** Results are in the [build log](README%20-%20Modern%20Economy.md). Money is in game dollars per year. "Today" means the 1942 test year with the new farms and fertilizer works. GDP and balance estimates are arithmetic on that year, not a simulation.
+**Design approved by Alexander on 22 December 2026. Steps 1 to 4 are built and tested. Step 5 became the [banks plan](Banks%20-%20Plan.md).** Results are in the [build log](README%20-%20Modern%20Economy.md). Money is in game dollars per year. "Today" means the 1942 test year with the new farms and fertilizer works. GDP and balance estimates are arithmetic on that year, not a simulation.
 
 ## 1. What is wrong today
 
@@ -59,7 +59,7 @@
 | Merekhet | 43 | 3.8 → 3.8 | -1% → -1% → **-1%** | Turn about half its idle fertilizer works into chemicals. Explosives later | Rebuilding after the lost foothold |
 | Suravena | 32 → **34** | 3.0 → 3.2 | 0% → -2% → **+1%** | Real banking and insurance income, small refinery | Mediator and commercial lawgiver |
 | Oravento | 30 → **32** | 3.7 → 3.9 | +22% → +19% → **+5%** | Sells about half as much refined fuel and more crude. Buys machinery and cement | Oil money and foreign lending; still wants Vitoria back |
-| Vardburg | 24 → **28** | 2.9 → 3.4 | +11% → +5% → **+2%** | Machine tools and electrical equipment | Engineers, railways and arms houses |
+| Ilaron | 24 → **28** | 2.9 → 3.4 | +11% → +5% → **+2%** | Machine tools and electrical equipment | Engineers, railways and arms houses |
 | Seyakara | 23 → **27** | 2.2 → 2.6 | -4% → -8% → **-3%** | Restart idle chemicals, more machinery. Radio and optics later | Ambitious, small in numbers, costly fleet and garrison |
 | Doramet | 27 | 2.1 → 2.1 | -3% → -3% → **0%** | Meat packing. Water-powered metals if the map supports it | Highland faith and valley farms |
 | Veyland | 25 → **27** | 2.7 → 2.9 | +9% → +6% → **+2%** | Refine its own oil. Buys more machinery and cloth | Largest of the three Avarni crowns |
@@ -106,7 +106,7 @@ Items marked "later" belong to industries from the approved 1940s plan that don'
 Some nations would open 1942 owing money, which gives the world a past. My suggestions:
 
 - **Owing:** Navarisse (Koralen War), Seyakara (Peninsular War), Farvik (Northern Passage War), Savarene (Eastern Crowns War), Chavaran (rearmament).
-- **Lending:** Oravento, Suravena, Samarvan, Vardburg.
+- **Lending:** Oravento, Suravena, Samarvan, Ilaron.
 
 Each would be small enough to repay, at most 10% of GDP.
 

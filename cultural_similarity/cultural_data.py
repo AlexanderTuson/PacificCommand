@@ -1,11 +1,4 @@
-"""Hand-coded cultural profiles for the 38 personas in PERSONAS.md.
-
-Edit the tag strings below to change the model; build_similarity.py reads this
-module and nothing else. Tags are space-separated and drawn from a loose shared
-vocabulary so that overlaps mean something. Four dimensions are coded by hand
-(institutions, values, material, economy); the fifth (ancestral heritage) is
-computed from root/extra cultures and the neighbourhood table.
-"""
+"""Hand-coded cultural profiles for the 38 personas in PERSONAS.md."""
 
 # Neighbourhoods, copied from PERSONAS.md.
 NEIGHBOURHOODS = {
@@ -34,8 +27,6 @@ MACRO = {
     "europe": "euro_americas", "americas": "euro_americas",
 }
 
-# How close two *root* cultures are before looking at anything else.
-# Equal roots = 1.0. Otherwise the best matching group below, else 0.
 ROOT_GROUPS = [
     ({"Malay", "Bruneian", "Acehnese", "Javanese", "Balinese", "Filipino"}, 0.60),
     ({"Maori", "Fijian"}, 0.50),

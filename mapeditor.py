@@ -1,17 +1,4 @@
-"""The map editor: draw the rivers and roads yourself.
-
-The generator lays down a workable map. This is for when you want your own.
-Turn the editor on, pick a tool, and click along the chart; the stroke goes
-down where you put it and the island it was drawn on stops being generated,
-so what you see from then on is your work and not a mixture of the two.
-
-Everything is kept in map_ink.json beside the game and keyed to the map seed,
-which never changes, so a map drawn once stays drawn.
-
-Nothing here touches the ground itself — the coastlines, the hills, the
-biomes, the provinces and the harbours are all still computed. Only what is
-drawn on top of the ground is yours.
-"""
+"""The map editor: draw the rivers and roads yourself."""
 import math
 import pygame as pg
 
@@ -128,12 +115,7 @@ class MapEditor:
         return island_under(self.world.board, *point)
 
     def blank_all(self):
-        """Clear every island at once, for drawing the whole map yourself.
-
-        Asked twice, because it takes the generated rivers and roads off the
-        entire board. Nothing drawn is lost — only generated work goes — and
-        Restore all puts it back.
-        """
+        """Clear every island at once, for drawing the whole map yourself."""
         if not self.confirm_blank:
             self.confirm_blank = True
             self.message('Blank the whole map? Click again to confirm.')
@@ -199,12 +181,7 @@ class MapEditor:
                 self.message(f'Could not write map_ink.json: {err}')
 
     def save_map(self):
-        """Write the drawn map out and say plainly what that means.
-
-        It is saved after every stroke anyway, but a map is a lot of work
-        and it should be possible to be told in so many words that the work
-        is safe and which campaigns it applies to.
-        """
+        """Write the drawn map out and say plainly what that means."""
         self.ink.dirty = True
         self.commit_ink()
         rivers, roads = len(self.ink.rivers), len(self.ink.roads)
@@ -261,8 +238,6 @@ class MapEditor:
     def draw_ink_overlay(self):
         """The line being drawn, and markers on everything already drawn."""
         colour = INK_RIVER if self.ink_tool == RIVER else INK_ROAD
-        # Everything the player has drawn gets a small handle, so it is
-        # obvious what is yours and what the generator put there.
         for item in self.ink.rivers:
             self._ink_dots(item['path'], INK_RIVER)
         for item in self.ink.roads:
@@ -312,8 +287,6 @@ class MapEditor:
                 self.toggle_ink_erase(); return True
             if e.key == pg.K_s and pg.key.get_mods() & pg.KMOD_CTRL:
                 self.save_map(); return True
-            # Arrow keys pan, for anyone without a middle mouse button and
-            # for nudging the view a little without losing the cursor.
             step = 60/max(.2, self.scale)
             if e.key in (pg.K_LEFT, pg.K_RIGHT, pg.K_UP, pg.K_DOWN):
                 dx = -step if e.key == pg.K_LEFT else step if e.key == pg.K_RIGHT else 0
@@ -326,9 +299,6 @@ class MapEditor:
             if any(rect.collidepoint(e.pos) for rect, _fn in self.buttons):
                 return False
             if e.button == 1:
-                # Held, not acted on yet: a press that turns into a drag is a
-                # pan and a press that does not is a point. That way the chart
-                # still moves under the pen without a middle mouse button.
                 self.ink_press = e.pos
                 self.ink_dragged = False
                 return True
@@ -352,8 +322,6 @@ class MapEditor:
             self.ink_dragged = False
             return True
         if e.type == pg.MOUSEBUTTONUP and e.button == 3:
-            # Swallow the release so the usual handling does not also issue
-            # a move order to whatever is selected.
             return self.map.collidepoint(e.pos)
         return False
 

@@ -1,16 +1,4 @@
-"""Losing: a capital, a country, and what the rest of the sector does.
-
-Phase 3 took the victory condition out on purpose — there is no "win
-the sector" any more — but a game where nothing can end is a game
-where nothing is at stake. These are the two endings that are left.
-A country driven out of its capital stops fighting, because what it
-was fighting over is gone. A country driven off every acre it held
-stops existing, and its treaties go with it. Both can happen to you.
-
-The doctrine tests belong here for the same reason: the repertoire a
-staff will attempt follows the weight of the country behind it, and
-the weight now moves as the ground does.
-"""
+"""Losing: a capital, a country, and what the rest of the sector does."""
 import os
 os.environ['SDL_VIDEODRIVER'] = 'dummy'
 os.environ['SDL_AUDIODRIVER'] = 'dummy'
@@ -50,11 +38,7 @@ class CapitulationTests(unittest.TestCase):
         self.assertEqual(self.w.stance(self.realm.key, self.foe), PEACE)
 
     def test_it_sues_to_everybody_it_is_fighting_at_once(self):
-        """There is no foreign office yet, so there are no terms.
-
-        A country with its capital in enemy hands is not in a position
-        to go on fighting one war because it only lost the other.
-        """
+        """There is no foreign office yet, so there are no terms."""
         third = next(s for s in self.w.powers
                      if s not in (self.realm.key, self.foe))
         self.w.set_stance(self.realm.key, third, WAR, 'test')
@@ -68,10 +52,6 @@ class CapitulationTests(unittest.TestCase):
         self.assertEqual(seat.side, self.realm.key)
         self.assertTrue(seat.capital)
         self.assertNotEqual(seat.id, self.seat.id)
-        # And a seat has a slipway, which is the whole of what the
-        # capital floor in `grade_ports` is for. A realm that cannot
-        # lay down a hull anywhere is a realm that has been beaten
-        # twice for losing once.
         if not seat.landlocked:
             self.assertGreaterEqual(seat.level, PORT_MIN_BUILD)
 
@@ -138,11 +118,7 @@ class StrikingOffTests(unittest.TestCase):
         self.assertAlmostEqual(self.w.money[self.small.key], before)
 
     def test_its_ships_are_still_where_they_were(self):
-        """Being overrun does not sink a squadron at sea.
-
-        It leaves one with nowhere to refuel, which settles the matter
-        soon enough and settles it where the player can watch.
-        """
+        """Being overrun does not sink a squadron at sea."""
         afloat = [s for s in self.w.ships
                   if s.side == self.small.key and s.alive]
         self.overrun()
@@ -181,11 +157,8 @@ class WeightTests(unittest.TestCase):
         self.assertEqual(loser.tier, tier_of(len(holdings(self.w, loser.key))))
 
     def test_taking_ground_moves_a_country_into_a_bigger_band(self):
-        """What conquest buys is no longer a larger establishment —
-        there is none — but a larger *band*, and above all the trade
-        to build with. The band is what a fresh campaign would deal
-        this country if it opened at this size.
-        """
+        """What conquest buys is no longer a larger establishment — there is none — but a larger
+        *band*, and above all the trade to build with."""
         side = 'Blue'
         before = sum(hi for _lo, hi in self.w.naval_band(side).values())
         loser = next(p for p in self.w.powers.values()
@@ -197,30 +170,8 @@ class WeightTests(unittest.TestCase):
             sum(hi for _lo, hi in self.w.naval_band(side).values()), before)
 
 
-# `EstablishmentTests` and `DemobilisationTests` stood here, and both
-# went with the establishment itself. They pinned a staff building up
-# to a target and discharging back down to it: one division garrisoning
-# every settlement, a ceiling on the whole army, a peacetime cadre, and
-# men sent home when a realm lost the ground that paid for them.
-#
-# None of that exists. A realm opens on a roll inside its band and then
-# grows for as long as its trade will carry it, with nothing to come
-# back down to — so losing ground costs a country the trade and the
-# towns, not the troops it has already raised. What the opening roll
-# guarantees is pinned in `tests/test_chancellery.py`
-# (`OrderOfBattleTests`) and what the depots raise afterwards in
-# `tests/test_army_command.py` (`RaisingPolicyTests`); neither belongs
-# in a module about losing.
-
-
 class TruceTests(unittest.TestCase):
-    """A capitulation the winner undoes on the next tick is not one.
-
-    The first shot being the declaration cuts both ways: it is what
-    lets a war begin without a foreign office, and it is what would
-    restart one the instant a besieging division pressed home against
-    the country that had just given in.
-    """
+    """A capitulation the winner undoes on the next tick is not one."""
 
     def setUp(self):
         self.w = quiet()
@@ -244,9 +195,6 @@ class TruceTests(unittest.TestCase):
 
     def test_a_landing_during_a_truce_is_called_off(self):
         port = next(i for i in holdings(self.w, self.realm.key) if i.naval)
-        # Nothing opens loaded now: the whole sector's army starts
-        # ashore, so the troops have to be put aboard to make a
-        # landing to call off.
         ship = next(s for s in self.w.ships
                     if s.side == self.foe and s.kind == 'AP')
         unit = next(u for u in self.w.infantry if u.side == self.foe)
@@ -275,15 +223,7 @@ class TruceTests(unittest.TestCase):
 
 
 class MarchingOrdersTests(unittest.TestCase):
-    """An army takes ground from somebody it is already fighting.
-
-    This was `i.side != side`, which is the same thing only while
-    'not mine' and 'the enemy's' mean the same. With thirteen
-    countries it meant every army marched on its neighbours' towns and
-    `provoke` turned each one into a war nobody chose: seven wars by
-    the second day of a measured campaign, and ten of the thirteen
-    countries in one.
-    """
+    """An army takes ground from somebody it is already fighting."""
 
     def setUp(self):
         self.w = quiet()
@@ -311,22 +251,6 @@ class MarchingOrdersTests(unittest.TestCase):
     def test_nobody_marches_on_his_own_ground(self):
         own = next(i for i in self.w.islands if i.side == 'Blue')
         self.assertFalse(self.w.may_march_on('Blue', own))
-
-
-# `EstablishmentTests` and `DemobilisationTests` stood here, and both
-# went with the establishment itself. They pinned a staff building up
-# to a target and discharging back down to it: one division garrisoning
-# every settlement, a ceiling on the whole army, a peacetime cadre, and
-# men sent home when a realm lost the ground that paid for them.
-#
-# None of that exists. A realm opens on a roll inside its band and then
-# grows for as long as its trade will carry it, with nothing to come
-# back down to — so losing ground costs a country the trade and the
-# towns, not the troops it has already raised. What the opening roll
-# guarantees is pinned in `tests/test_chancellery.py`
-# (`OrderOfBattleTests`) and what the depots raise afterwards in
-# `tests/test_army_command.py` (`RaisingPolicyTests`); neither belongs
-# in a module about losing.
 
 
 class DoctrineTests(unittest.TestCase):
@@ -399,13 +323,7 @@ class Marker(ChartArtwork):
 
 
 class StandingMarkTests(unittest.TestCase):
-    """Colour says who they are; the ring says where you stand.
-
-    Thirteen national colours cannot also carry blue-for-friendly and
-    red-for-enemy, and several of them are reddish, so the two markings
-    differ in shape as well as in hue: a friend wears a closed ring and
-    an enemy a broken one.
-    """
+    """Colour says who they are; the ring says where you stand."""
 
     def setUp(self):
         self.w = quiet()

@@ -1,13 +1,4 @@
-"""Tayabas (root: Filipino). A creole provincial administration, highland capital.
-
-Persona A, The Fiddle-and-Drum Commonwealth   (+ Hungarian, Yoruba)
-Persona B, The Clan Federation                (+ Korean, Scottish)
-Persona C, The Frontier Captaincy             (+ Brazilian, Mongolian)
-
-Filipino officers come from `officer_names`; its ship names are written below.
-The other six cultures are new. Destroyer themes: A instruments, B trees,
-C beasts.
-"""
+"""Tayabas (root: Filipino)."""
 
 CULTURES = {
 

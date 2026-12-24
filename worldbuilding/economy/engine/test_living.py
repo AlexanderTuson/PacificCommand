@@ -41,7 +41,6 @@ def go(m, first, last):
         dynasties.start_month(m, None, n)
 
 
-
 class LivingTests(unittest.TestCase):
     def setUp(self):
         # The small test map has no cities, so every find enlarges a mine that exists.

@@ -1,12 +1,4 @@
-"""Provinces, sea areas and where the settlements go.
-
-All of this is generated, so there is nothing in the game's behaviour that
-would tell you it had gone wrong. A province boundary that drifts into the
-water, two neighbours that stop agreeing where their shared border runs, or
-an island that quietly fills up with harbours a few miles apart are all
-things you would only notice by looking at the chart — which is exactly the
-kind of thing worth pinning down here.
-"""
+"""Provinces, sea areas and where the settlements go."""
 import collections
 import math
 import unittest
@@ -21,21 +13,12 @@ class MapTests(unittest.TestCase):
     def setUpClass(cls):
         # The generated map, never whatever the player has drawn over it.
         geography._INK = mapink.MapInk(geography.MAP_SEED)
-        # And never a landform some earlier module left lying about. It is a
-        # process-wide singleton carrying the provinces' produce and their
-        # census, and a World built on top of one another campaign has
-        # already worked over is not the map this module means to measure:
-        # the settlement allowance is read off that census, so the sector
-        # comes out with a different list of harbours than it would alone.
         geography._LANDFORM = None
         cls.world = World()
         cls.board = cls.world.board
         cls.landform = cls.board.landform
 
     def setUp(self):
-        # The landform is computed once and shared by every Board in the
-        # process, so any test that builds a World of its own re-points
-        # the provinces at *that* World's settlements. Put them back.
         self.world.assign_deposits(grade=False)
 
     # -- boundaries ------------------------------------------------------
@@ -51,8 +34,6 @@ class MapTests(unittest.TestCase):
         self.assertEqual(stray[:5], [], f'{len(stray)} sea border points ashore')
 
     def test_neighbouring_provinces_share_their_border_exactly(self):
-        # Smoothed one at a time, two provinces drew the same boundary as two
-        # slightly different curves and left a sliver of nothing between them.
         seen = collections.Counter()
         for province in self.landform.provinces:
             for v in province['polygon']:
@@ -95,8 +76,6 @@ class MapTests(unittest.TestCase):
         self.assertEqual(doubled, [])
 
     def test_most_provinces_are_just_called_something(self):
-        # A province is a district before it is a landscape. 'Rokan Tangle'
-        # and 'Deep of Pembuang' were neither names nor descriptions.
         plain = sum(1 for p in self.landform.provinces if p['name'] == p['root'])
         self.assertGreater(plain, len(self.landform.provinces)*.35)
 
@@ -147,8 +126,6 @@ class MapTests(unittest.TestCase):
                                      min(p['shore'] for p in group))
 
     def test_a_water_named_for_an_island_is_beside_that_island(self):
-        # A chart with the Java Sea four hundred miles from Java is a list
-        # of words, not a place.
         islands = {l['name'].split()[0]: l for l in self.board.land}
         for region in self.board.regions:
             first = region['name'].split()[0]
@@ -172,8 +149,6 @@ class MapTests(unittest.TestCase):
         order = [lands[i]['name'].replace(' Island', '').replace(' Islet', '')
                  for i, _ in by_island.most_common()]
         self.assertEqual(order[:2], ['Natuna', 'Siargao'], order[:4])
-        # Calayan is the densest ground in the sector and still not the
-        # biggest: too small to be, however hard it is farmed.
         density = {}
         for land_id, people in by_island.items():
             acres = sum(p['area'] for p in self.landform.provinces
@@ -229,8 +204,6 @@ class MapTests(unittest.TestCase):
             self.assertLess(average[lower], average[higher])
 
     def test_output_does_not_follow_the_head_count_off_a_cliff(self):
-        # The sector holds a hundred times the people it used to; a cargo
-        # must not be a hundred times the size.
         tons = [p['output'] for p in self.landform.provinces if p['resource']]
         self.assertTrue(tons)
         self.assertLess(max(tons), 120, 'a single field out-ships a convoy')
@@ -267,8 +240,6 @@ class MapTests(unittest.TestCase):
         self.assertEqual(len(names), len(set(names)))
 
     def test_one_island_keeps_one_naming_tradition(self):
-        # Districts on an island have to read as divisions of one country,
-        # which is what tells a reader where in the sector a report is from.
         by_island = collections.defaultdict(list)
         for base in self.world.islands:
             if base.district:
@@ -309,8 +280,6 @@ class MapTests(unittest.TestCase):
                                     f"{province['name']} says nothing but its size")
 
     def test_no_two_districts_in_sight_of_each_other_read_alike(self):
-        # A phrase used twenty districts apart is one nobody sees twice;
-        # the same phrase next door is the thing that reads as generated.
         touching = self.landform._province_neighbours()
         by_id = {p['id']: p for p in self.landform.provinces}
 
@@ -344,8 +313,6 @@ class MapTests(unittest.TestCase):
     # -- settlements -----------------------------------------------------
 
     def test_no_two_settlements_are_within_a_morning_of_each_other(self):
-        # The two home islands are the exception: a developed heartland is
-        # allowed to pack its four harbours in a little closer.
         home = set(self.board.home_land.values())
         close = []
         for n, a in enumerate(self.world.islands):
@@ -373,8 +340,6 @@ class MapTests(unittest.TestCase):
             self.assertLessEqual(n, cap, f"{land['name']} carries {n} settlements")
 
     def test_each_side_opens_with_four_harbours_on_its_own_island(self):
-        # Inland towns on the home island belong to that side too, so count
-        # the harbours rather than everything flying the flag.
         for side in ('Blue', 'Red'):
             own = [i for i in self.world.islands if i.side == side]
             self.assertEqual(sum(1 for i in own if i.naval), self.world.HOME_PORTS)
@@ -382,18 +347,12 @@ class MapTests(unittest.TestCase):
             self.assertEqual(len({i.geo_id for i in own}), 1)
 
     def test_most_settlements_are_on_the_major_islands(self):
-        # The chart used to be a necklace of anchors round empty country:
-        # a third of the harbours sat on islets of two hundred square
-        # miles because every island was guaranteed one.
         lands = {l['id']: l for l in self.board.land}
         on_islets = [i.name for i in self.world.islands
                      if self.world.island_acres(lands[i.geo_id]) < self.world.HABITABLE]
         self.assertLess(len(on_islets), len(self.world.islands)*.12, on_islets)
 
     def test_island_capacity_is_measured_in_land_not_in_circles(self):
-        # Sized off the circle round an island, a crescent measured five
-        # times the ground it had, so sprawling islands filled with
-        # harbours while compact ones of the same acreage stayed empty.
         lands = {l['id']: l for l in self.board.land}
         rates = []
         for land in lands.values():
@@ -409,9 +368,6 @@ class MapTests(unittest.TestCase):
     # -- inland towns ----------------------------------------------------
 
     def test_the_big_islands_all_have_an_interior(self):
-        # Blanking an island in the map editor used to delete its towns as
-        # well as its roads, so a single stroke anywhere emptied every
-        # interior on the map.
         lands = {l['id']: l for l in self.board.land}
         for land in lands.values():
             want = self.world.inland_cap(land)
@@ -431,8 +387,6 @@ class MapTests(unittest.TestCase):
         self.board.apply_ink(ink)
         after = sum(1 for s in self.board.inland_sites
                     if s['settlement'] in ('Town', 'Village'))
-        # Hamlets are gone from the game entirely; nothing should produce
-        # one, blanked island or not.
         hamlets = sum(1 for s in self.board.inland_sites
                       if s['settlement'] == 'Hamlet')
         self.board.apply_ink(_mapink.MapInk(geography.MAP_SEED))
@@ -470,9 +424,6 @@ class MapTests(unittest.TestCase):
     # -- what the ground holds -------------------------------------------
 
     def test_every_province_answers_to_a_settlement_on_its_own_island(self):
-        # Country belongs to a town on the same island, never to one across
-        # a strait — except on an island nobody lives on, which is held as
-        # a dependency by whoever is nearest.
         homes = {i.id: i.geo_id for i in self.world.islands}
         peopled = set(homes.values())
         for province in self.landform.provinces:
@@ -492,8 +443,6 @@ class MapTests(unittest.TestCase):
                              f"{province['name']} is a colony of an inhabited island")
 
     def test_one_landmass_is_one_island(self):
-        # Nearest island centre put cells of one physical island under four
-        # different ids, which had settlements holding ground across straits.
         solid = self.board._solid
         seen = set()
         for start in solid:
@@ -527,16 +476,9 @@ class MapTests(unittest.TestCase):
         self.assertEqual(set(levels.values()), {1, 2, 3, 4, 5})
         from simulation import PORT_MIN_BUILD
         for base in self.world.islands:
-            # The eight harbours the two sides open with are rated off a
-            # fixed ladder instead, so that neither side is dealt a better
-            # dockyard than the other. Everywhere else follows the census.
             if base.home_rank >= 0:
                 continue
             if base.capital and not base.landlocked:
-                # A seat of government has a slipway whatever the census
-                # made of its population: a country whose capital the
-                # census rated a jetty could never lay down a hull, and
-                # that is most of the sector.
                 self.assertGreaterEqual(base.level, PORT_MIN_BUILD)
                 self.assertEqual(base.level, max(levels.get(base.id, 0),
                                                  PORT_MIN_BUILD))
@@ -544,8 +486,6 @@ class MapTests(unittest.TestCase):
             self.assertEqual(base.level, levels.get(base.id, 0))
 
     def test_bigger_settlements_hold_more_country(self):
-        # Leaving out the few places that are deliberately bigger than
-        # their hinterland, the way Jakarta is.
         rank = {'Anchorage': 0, 'Village': 1, 'Town': 2, 'City': 3}
         weight = collections.defaultdict(list)
         for base in self.world.islands:

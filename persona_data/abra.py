@@ -1,12 +1,4 @@
-"""The Abran Empire (root: French). Negros, a home island.
-
-Persona A, The Exile Empire              (+ Russian, Bengali)
-Persona B, The Tea-and-Tattoo Court      (+ Indian, Samoan)
-Persona C, The Duelling Empire           (+ Bedouin, Maguindanao)
-
-French, Indian, Samoan and Maguindanao officers come from `officer_names`;
-their ship names are written below. Russian, Bengali and Bedouin are new.
-"""
+"""The Abran Empire (root: French)."""
 
 CULTURES = {
 

@@ -1,12 +1,4 @@
-"""Ponorogo City (root: Balinese). A one-town principality.
-
-Persona A, The Caravan Court             (+ Uyghur, Irish)
-Persona B, The Illuminators' Court       (+ Timurid, Armenian)
-Persona C, The Mandarin Court            (+ Vietnamese, Mexican)
-
-Balinese and Vietnamese officers come from `officer_names`; their ship
-names are written below. Uyghur, Irish, Timurid, Armenian and Mexican are new.
-"""
+"""Ponorogo City (root: Balinese)."""
 
 CULTURES = {
 

@@ -1,12 +1,4 @@
-"""Besuki (root: Dutch). The smallest power: a Dutch-forms residency on one jetty.
-
-Persona A, The Clove-and-Frangipani Station  (+ Tidore, Tahitian)   birds
-Persona B, The Reef Station                  (+ Gowa, Torres Strait) winds
-Persona C, The Boat-Builders' Station        (+ Sundanese, Chamorro) coins
-
-The Dutch bank lives in banyumas.py; it already offers winds, coins and birds.
-Tidore, Gowa and Sundanese officers come from `officer_names`.
-"""
+"""Besuki (root: Dutch)."""
 
 CULTURES = {
 

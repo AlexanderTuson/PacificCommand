@@ -3,7 +3,6 @@ from collections import Counter, defaultdict
 from types import SimpleNamespace
 
 import arms
-import currency
 import war
 
 BASE = {"warfighting_features": ["war", "uses", "factories", "currency"], "warfighting_reform_stage": 1}

@@ -1,16 +1,7 @@
-"""The guns you hear, and the pad under them.
-
-Everything is synthesised at startup, so these tests check the synthesis
-produces sound of the right length and shape, that distance makes it
-quieter, and that both switches actually switch something off. They must
-also pass on a machine with no audio device at all, which is the normal
-case on a test runner — the whole thing degrades to silence rather than
-refusing to start.
-"""
+"""The guns you hear, and the pad under them."""
 import os
 os.environ['SDL_VIDEODRIVER'] = 'dummy'
 os.environ['SDL_AUDIODRIVER'] = 'dummy'
-import math
 import unittest
 import numpy as np
 import pygame as pg
@@ -38,9 +29,6 @@ class SynthesisTests(unittest.TestCase):
     def test_every_sample_is_the_length_it_asked_for(self):
         if not self.a.audio_ok:
             self.skipTest('no audio device')
-        # The mixer may already be open at its own rate when we arrive; if
-        # we do not adopt the rate it actually gave us, every gun plays at
-        # double speed and the thunder becomes a slammed door.
         for name, want in (('gun', 4.2), ('near', 2.4), ('shore', 4.2), ('hit', 2.0)):
             for sound in self.a._bank[name]:
                 with self.subTest(name):
@@ -59,13 +47,7 @@ class SynthesisTests(unittest.TestCase):
                 float(loud[-1]-loud[0])/self.a.rate)
 
     def test_a_distant_gun_is_thunder_and_not_a_bang(self):
-        """Three things make the difference, and all three are checked.
-
-        A bang is a fast attack, a short sound and a bright one. Thunder
-        swells, rolls for seconds as the report comes back off the sea
-        and the cloud base, and has had its top end eaten by the miles of
-        air in between.
-        """
+        """Three things make the difference, and all three are checked."""
         if not self.a.audio_ok:
             self.skipTest('no audio device')
         centroid, attack, roll = self.shape(self.a._bank['gun'][0])
@@ -74,13 +56,7 @@ class SynthesisTests(unittest.TestCase):
         self.assertLess(centroid, 110, 'it is too bright to be far away')
 
     def test_but_it_is_not_pure_sub_bass_either(self):
-        """Filtered to nothing but the bottom octave it stops being a gun.
-
-        A twenty-hertz tone carries almost all the energy in a sample and
-        almost no speaker can reproduce it, so overdoing the low end
-        makes the report quieter rather than deeper. There has to be real
-        rumble in the band a laptop can actually produce.
-        """
+        """Filtered to nothing but the bottom octave it stops being a gun."""
         if not self.a.audio_ok:
             self.skipTest('no audio device')
         data = pg.sndarray.array(self.a._bank['gun'][0]).astype(np.float64)

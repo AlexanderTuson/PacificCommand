@@ -1,8 +1,4 @@
-"""Fictional fleet naming palettes inspired by regional places and polities.
-
-All factions use identical rules and equipment. These are alternate-history
-flavor choices, not claims about historical fleets, borders, or ship names.
-"""
+"""Fictional fleet naming palettes inspired by regional places and polities."""
 NATIONS = [
     ('British Empire', 'Port Victoria', 'Warspite,Defiant,Exeter,Valiant,Kent,Arrow,Pioneer,Mercury,Heron,Petrel'),
     ('Australia', 'Port Sydney', 'Australia,Canberra,Hobart,Perth,Adelaide,Arunta,Warramunga,Brisbane,Darwin,Swan'),
@@ -50,8 +46,6 @@ def nation(index):
     name, port, ships = NATIONS[index % len(NATIONS)]
     return {'name':name, 'port':port, 'ships':ships.split(',')}
 
-# Additional regional roots. Compound names below are explicitly fictional
-# alternate-history fleet names; they are not historical ship registries.
 EXTRA_ROOTS = [
  'Ark Royal,Illustrious,Indomitable,Renown,Repulse,Ajax,Achilles,Neptune,Orion,Dauntless',
  'Melbourne,Sydney,Newcastle,Parramatta,Yarra,Derwent,Torrens,Diamantina,Geelong,Bunbury',
@@ -95,64 +89,7 @@ EXTRA_ROOTS = [
  'Vimaladharmasuriya,Rajasinha,Kundasale,Hanguranketha,Badulla,Welimada,Monaragala,Nuwara Eliya,Kurunegala,Anuradhapura',
 ]
 
-# Each class follows its own naming convention, the way real navies do, so a
-# name tells you what kind of ship you are looking at. Pools are large enough
-# that a long campaign rarely repeats; when one is exhausted the next ship of
-# that name takes a numeral, which is how navies reuse a name in practice.
 
-BATTLE_HONOURS = (
- 'Thunderer Conqueror Vanguard Sovereign Monarch Dominion Imperator Leviathan Colossus Goliath Titan Olympus '
- 'Invincible Indomitable Irresistible Implacable Inflexible Formidable Redoubtable Magnificent Majestic Imperial '
- 'Agamemnon Achilles Ajax Hector Perseus Orion Atlas Hyperion Theseus Odysseus Prometheus Hercules '
- 'Warlord Overlord Paramount Supreme Regent Crown Scepter Diadem Bastion Citadel Rampart Keystone '
- 'Avalanche Earthquake Volcano Maelstrom Cyclone Hurricane Typhoon Monsoon Tempest Thunderbolt Firestorm Ironside '
- 'Resolution Revenge Retribution Vengeance Nemesis Reckoning Judgement Verdict Sentinel Warden Guardian Protector'
-).split()
-
-CITY_HONOURS = (
- 'Ashford Bellhaven Carrowmore Dunbarton Eastmarch Fairhaven Goldport Harrowgate Ironhaven Jamestown Kingsbridge '
- 'Lancaster Marchford Newhaven Oakhaven Pinebluff Queensport Ravenhall Stonegate Thornbury Ulverston Vinemont '
- 'Westmarch Yorkhaven Amberfield Brightwater Crosshaven Deepwater Elmridge Foxhaven Greenmoor Highcastle '
- 'Ivorygate Junipers Kestrelton Longreach Millbrook Northgate Orchards Palisade Quarryhill Redhaven Southmoor '
- 'Templeton Underhill Valemont Whitestone Yewbridge Alderford Briarcliff Clearwater Dovecote Edgewater'
-).split()
-
-RIVER_HONOURS = (
- 'Alder Brandywine Clearbrook Dovewater Eddystone Fallowbrook Greenwater Hazelbrook Inchbrook Jadewater Kingfisher '
- 'Larkwater Mallowbrook Nightwater Otterbrook Pearlwater Quickwater Rushbrook Silverwater Thornwater Umberbrook '
- 'Verdewater Willowbrook Yarrowbrook Amberflow Bluewater Coldspring Deepford Elmwater Foxwater Glimmerbrook '
- 'Harrowwater Icebrook Junewater Kelpwater Lilywater Mistwater Northflow Oakwater Pineflow Quietwater Reedwater '
- 'Stillwater Tidebrook Underflow Violetbrook Westflow Yellowbrook Ashwater Birchbrook Cedarflow Driftwater'
-).split()
-
-VIRTUE_HONOURS = (
- 'Dauntless Valiant Vigilant Relentless Intrepid Audacious Resolute Tenacious Steadfast Undaunted Fearless Gallant '
- 'Ardent Zealous Defiant Stalwart Unyielding Indefatigable Persistent Enduring Doughty Spirited Rousing Earnest '
- 'Swift Nimble Fleet Rapid Headlong Hasty Quickstep Sprightly Lively Agile Deft Keen '
- 'Falcon Hawk Osprey Kestrel Merlin Harrier Shrike Peregrine Gannet Petrel Skua Tern '
- 'Sabre Cutlass Rapier Javelin Lance Halberd Partisan Glaive Broadsword Claymore Falchion Scimitar '
- 'Lightning Comet Meteor Starfall Nova Pulsar Quasar Aurora Zenith Eclipse Twilight Daybreak '
- 'Hussar Dragoon Lancer Grenadier Fusilier Cuirassier Rifleman Highlander Bowman Yeoman Ranger Scout'
-).split()
-
-SUMMIT_HONOURS = (
- 'Highwatch Stormcrest Cloudspire Snowcrown Frostpeak Greyridge Ironcrest Silverspire Goldcrest Blackridge '
- 'Whitecrown Redcrest Thunderpeak Eaglecrest Falconridge Ravencrest Wolfridge Bearcrest Lionridge Stagcrest '
- 'Pineridge Cedarcrest Ashridge Elmcrest Oakridge Birchcrest Willowridge Alderpeak Hazelcrest Rowanridge '
- 'Sunspire Moonridge Starcrest Dawnpeak Duskridge Nightcrest Mistpeak Rainridge Windcrest Skyreach'
-).split()
-
-TRADE_HONOURS = (
- 'Northern Star,Southern Cross,Eastern Light,Western Wind,Morning Star,Evening Star,Polaris,Vega,Altair,Sirius,'
- 'Rigel,Deneb,Antares,Arcturus,Capella,Procyon,Aldebaran,Bellatrix,Spica,Regulus,'
- 'Providence,Endeavour,Enterprise,Industry,Commerce,Prosperity,Bounty,Harvest,Granary,Wellspring,'
- 'Faithful Trader,Honest Merchant,Fair Exchange,Steady Keel,Full Measure,Safe Passage,Long Haul,Mainstay,'
- 'Cornucopia,Abundance,Increase,Surplus,Reserve,Stockpile,Lifeline,Freehold,Keelson,Dockland,Quayside,Tidewater'
-).split(',')
-
-# A third tranche of names per nation, in the same order as NATIONS. Together
-# with each nation's own two lists this gives every fleet its own vocabulary,
-# so a Hawaiian fleet never sails under Cornish names.
 FURTHER_ROOTS = [
  'Barham,Rodney,Nelson,Hood,Howe,Anson,Tiger,Lion,Dragon,Danae,Dauntless,Diomede,Emerald,Enterprise,Frobisher,Hawkins,Cornwall,Suffolk,Berwick,Devonshire',
  'Shropshire,Quiberon,Quickmatch,Bataan,Anzac,Tobruk,Vendetta,Voyager,Vampire,Stuart,Waterhen,Nizam,Nestor,Napier,Norman,Gascoyne,Barcoo,Lachlan,Hawkesbury,Murchison',
@@ -196,17 +133,7 @@ FURTHER_ROOTS = [
  'Senkadagala,Dambadeniya,Yapahuwa,Kurunegala,Gampola,Kotte,Sitawaka,Ruhuna,Mahiyangana,Badulla,Bibile,Monaragala,Wellawaya,Buttala,Kataragama,Hambantota,Tangalle,Matara,Galle,Beruwala',
 ]
 
-# Each class draws its own slice of the nation's names, so a battleship and a
-# destroyer never sound alike, and nothing is ever borrowed from another fleet.
 CLASS_ORDER = ['BB', 'CA', 'CL', 'DD', 'AP', 'AK']
-CLASS_SCHEME = {
- 'BB': "the realm's great names",
- 'CA': 'its cities and provinces',
- 'CL': 'its waters and lesser towns',
- 'DD': 'its captains, peoples and places',
- 'AP': 'its heights and landfalls',
- 'AK': 'its harbours and trading posts',
-}
 def _roman(number):
     numerals = ((10,'X'),(9,'IX'),(5,'V'),(4,'IV'),(1,'I'))
     text = ''
@@ -216,8 +143,6 @@ def _roman(number):
     return text
 
 
-# A reused name takes the next numeral, the way navies pass a name down to a
-# successor. Enough of them that the smallest naming pool still clears 400.
 SERIES = [''] + [f' {_roman(n)}' for n in range(2, 16)]
 
 
@@ -229,21 +154,6 @@ def national_roots(index):
     return list(dict.fromkeys(r.strip() for r in roots if r.strip()))
 
 
-# What each nation calls each class of ship.
-#
-# There used to be one pool a nation drew from for everything, rotated by a
-# class offset so that every class could reach every name. The offset only
-# changed where a class started looking, which is how a destroyer came to
-# be called Indiana and a battleship Petrel.
-#
-# Where a navy really had a convention it is followed: American states for
-# battleships and cities for cruisers, Japanese provinces and mountains for
-# the line and weather for destroyers, Dutch admirals for destroyers,
-# British fighting words for the capital ships and classical names for the
-# light cruisers. Where a name is a place and nothing more — which is most
-# of the sector — the rule is the one small navies actually used: the realm
-# and its rulers to the capital ships, the great provinces to the cruisers,
-# the rivers and small towns to the destroyers, the rest to the auxiliaries.
 CLASS_ROOTS = {
  0: {'BB': 'Warspite,Valiant,Barham,Rodney,Nelson,Hood,Howe,Anson,Renown,Repulse,Ark Royal,Illustrious,Indomitable',
      'CA': 'Exeter,Kent,Cornwall,Suffolk,Berwick,Devonshire,Frobisher,Hawkins',
@@ -484,12 +394,7 @@ CLASS_ROOTS = {
 
 
 def class_names(index, kind):
-    """The name bank for one nation and one class: its own first.
-
-    A class that outlives its own bank falls back on the rest of the
-    nation's names rather than running out, so the partition decides what
-    a ship is *likely* to be called, not what is possible.
-    """
+    """The name bank for one nation and one class: its own first."""
     roots = national_roots(index)
     listed = CLASS_ROOTS.get(index % len(NATIONS), {}).get(kind, '')
     bank = [n.strip() for n in listed.split(',') if n.strip()]

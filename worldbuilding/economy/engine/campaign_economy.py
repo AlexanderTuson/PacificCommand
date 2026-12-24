@@ -230,10 +230,7 @@ class CampaignEconomy:
                 m.transfer(month, "clearing_dividend", bank, (realm, "fx"), pool * p["credit_limit"] / shares)
 
     def stabilize_clearing(self,month,number,bank):
-        """Fund multilateral short-term working balances with real creditor deposits.
-        Deposits are creditor assets; the clearing union does not mint currency.
-        Legacy negotiated service settlement restores commercially negotiated circulation.
-        """
+        """Fund multilateral short-term working balances with real creditor deposits."""
         m=self.market
         # Restore the broad commercial settlement market; named services remain separately priced.
         self.clear_services(month,number,bank)
@@ -259,10 +256,7 @@ class CampaignEconomy:
                     m.transfer(month,'clearing_depositor_income',bank,(r,'fx'),income)
 
     def recover_settlement(self, month, number, bank):
-        """Common-CU funded clearing: repatriate actual surplus domestic cash, not minted FX.
-        Export payment is cash-settled, not fictional invoice netting. Member claims are
-        redeemable subject to cash liquidity; no claim is also counted as liquid reserves.
-        """
+        """Common-CU funded clearing: repatriate actual surplus domestic cash, not minted FX."""
         m=self.market
         claims=sum(self.clearing_deposits.values())
         for r,p in m.profiles.items():
@@ -272,8 +266,6 @@ class CampaignEconomy:
             if gap and self.clearing_deposits[r]:
                 q=m.transfer(month,'clearing_claim_redemption',bank,(r,'fx'),min(gap,max(0,self.clearing_deposits[r]-self.bank_clearing_claims[r]),max(0,m.cash[bank]-.12*claims)))
                 self.clearing_deposits[r]-=q;gap-=q;claims-=q
-            # All wallets use the same unit of account. Fund conversion from actual merchant and firm cash.
-            # Preserve payroll/working balances and never convert household deposits or tax receipts automatically.
             base=p['services_value_month'];
             for actor,floor,rate in () if m.floating else (('merchants',.20,.45),('estates_firms',.65,.16)):
                 amount=min(max(0,gap),max(0,m.cash[r,actor]-floor*base)*rate)
@@ -281,8 +273,6 @@ class CampaignEconomy:
             # Surplus hard-currency balance is still deposited only through the existing funded pool.
             self.clearing_funds[r]=min(target,m.cash[r,'fx'])
             if m.config.get('recovery_stage',0)>=8 and m.debt[r]<.15*p['credit_limit']:
-                # Commercial savings can fund the international clearing institution directly.
-                # Contributions remain backed by real local common-unit cash and recorded claims.
                 merchant=(r,'merchants');firm=(r,'estates_firms');
                 for actor,floor,rate in ((merchant,.95,.09),(firm,1.8,.035)):
                     excess=max(0,m.cash[actor]-floor*base)
@@ -341,9 +331,7 @@ class CampaignEconomy:
             m.transfer(month, "retained_earnings_"+actor if m.config.get("recovery_stage",0)>=8 else "retained_earnings_distribution", firms, (realm, actor), excess * fraction)
 
     def settle_local(self,month,realm,gross,intermediate,services):
-        """Settle the same month's real obligations over multiple funded passes.
-        No wage, tax or purchase is booked twice; cash can circulate intra-month.
-        """
+        """Settle the same month's real obligations over multiple funded passes."""
         m=self.market;p=m.profiles[realm];hh=(realm,'households');firm=(realm,'estates_firms');mer=(realm,'merchants');crown=(realm,'crown')
         va=max(0,gross-intermediate)
         if m.config.get('military_industrial_revision',0)>=2:

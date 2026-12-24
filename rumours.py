@@ -1,24 +1,6 @@
-"""Whispers from the sector: fragmentary intelligence about the enemy.
-
-A rumour is almost never invented out of nothing. It starts from something
-that is really happening — a task force at sea, a garrison being built up, a
-hull on the slip — and then gets the details wrong on the way to you. Where a
-source is good you hear roughly the truth; where it is poor the position
-drifts, the count is off, or the destination is the wrong harbour in the right
-direction. Occasionally you hear about something that was true last week and
-is not true now.
-
-Nothing here reveals a contact or grants vision. A rumour is a hint, written
-down, that you may act on or ignore.
-"""
+"""Whispers from the sector: fragmentary intelligence about the enemy."""
 import math
 
-# Who talks, how good they are, and what they tend to know.
-#
-#   fidelity: 0 to 1, how close to the truth their details land
-#   reach:    how far from the informant the subject can be, in nautical miles
-#   tells:    which claims this source is capable of making
-# A lead ending in '|p' takes a plural verb.
 SOURCES = [
  {'key':'coastwatcher','fidelity':(.64,.92),'reach':70,'needs':'island',
   'tells':('position','strength','heading'),
@@ -201,8 +183,6 @@ class Rumours:
         subjects = self.rumour_subjects()
         if not subjects:
             return None
-        # Favour ships at sea over dockyard gossip, and avoid dwelling on
-        # whatever we talked about last time.
         recent = [r.get('about') for r in self.rumours[-4:]]
         weights = []
         for s in subjects:
@@ -212,8 +192,6 @@ class Rumours:
             weights.append(weight)
         subject = self.rng.choices(subjects, weights=weights)[0]
         stale = None
-        # Now and then the report is real but out of date: the force was there,
-        # and is not any more. Outright invention is rarer still.
         if self.rng.random() < .10 and subject['kind'] == 'force':
             drift = self.rng.uniform(40, 110)
             angle = self.rng.uniform(0, math.tau)
@@ -398,5 +376,3 @@ class Rumours:
                 'mission':force.mission,
                 'destination':getattr(target,'name',None)}
 
-    def rumour_age(self, report):
-        return self.time-report['time']

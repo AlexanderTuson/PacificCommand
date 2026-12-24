@@ -7,7 +7,7 @@ from types import SimpleNamespace
 import currency
 import modern_world as world
 import new_1942 as new
-from build_trade_atlas import read_json
+from base_1942 import opening_world
 from trade_economy import DEMAND_FACTORS, Month
 
 HERE = Path(__file__).resolve().parent
@@ -15,7 +15,7 @@ STEPS = ["fold", "materials", "ports", "farms", "fertilizer"]
 
 
 def opening(*more):
-    w = read_json(HERE / "Military Industrial Stage 8.atlas.json")["frames"][0]["world"]
+    w = opening_world()
     world.apply(w, {"world_steps": [*STEPS, *more], "policies": [], "balance_rules": True})
     return w["economy"]
 

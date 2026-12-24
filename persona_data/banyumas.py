@@ -1,13 +1,4 @@
-"""The Banyumas Republic (root: Dutch). Belitung, a home island.
-
-Persona A, The Guild-and-Stone Republic   (+ Srivijaya, Micronesian)
-Persona B, The Elders' Assembly           (+ Ainu, Tongan)
-Persona C, The Highland Republic          (+ Cham, Melanesian)
-
-Dutch is also the root of Besuki, so it is defined here once.
-Dutch, Tongan and Cham officers come from `officer_names`; their ship names
-are written below.
-"""
+"""The Banyumas Republic (root: Dutch)."""
 
 CULTURES = {
 

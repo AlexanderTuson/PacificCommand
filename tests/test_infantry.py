@@ -1,11 +1,4 @@
-"""Regiments: raising them, marching them, and taking ground with them.
-
-Ground used to change hands only where a ship could park off the beach,
-and the nine landlocked towns could never be taken by anybody at all.
-A transport now carries actual regiments rather than a quantity called
-`marines`; she puts them ashore and they fight on their own feet, which
-is also what lets them walk inland afterwards.
-"""
+"""Regiments: raising them, marching them, and taking ground with them."""
 import os
 os.environ['SDL_VIDEODRIVER'] = 'dummy'
 os.environ['SDL_AUDIODRIVER'] = 'dummy'
@@ -13,7 +6,7 @@ import math
 import tempfile
 import unittest
 from pathlib import Path
-from simulation import World, Division, Ship, LIFT, TROOPS, DAY
+from simulation import World, Division, LIFT, TROOPS, DAY
 
 
 def quiet(seed=77):
@@ -84,9 +77,6 @@ class RaisingTests(unittest.TestCase):
 
     def test_raising_men_does_not_queue_behind_a_battleship(self):
         w = self.w
-        # Where Blue builds, which is no longer the harbour the map
-        # generator flagged: `main` is a fact about the map now and the
-        # slipway follows the seat of government.
         home = w.home_port('Blue')
         w.money['Blue'] = 99999
         for m in w.stock['Blue']:
@@ -175,15 +165,7 @@ class EmbarkationTests(unittest.TestCase):
         self.w = quiet()
 
     def loaded(self, side='Blue'):
-        """A transport carrying two of her three berths.
-
-        Every hull used to open that way, and the sector's whole army
-        was that rule applied to whatever transports a country
-        happened to own: no soldier anywhere stood on land. The
-        armies are written out now and start ashore, so a transport
-        dealt in the opening order of battle sails empty and a test
-        about carriage has to load her itself.
-        """
+        """A transport carrying two of her three berths."""
         ship = next(s for s in self.w.ships
                     if s.kind == 'AP' and s.side == side)
         ship.hold = []
@@ -198,12 +180,7 @@ class EmbarkationTests(unittest.TestCase):
                 self.assertEqual(self.w.lift(ship), LIFT['AP'])
 
     def test_a_transport_built_in_the_war_sails_with_her_regiments(self):
-        """Two of her three berths, so there is one for the staff to fill.
-
-        Berths are counted in regiments. A transport that came out of
-        the yard full would give the land staff no reason to march
-        anybody down to the water.
-        """
+        """Two of her three berths, so there is one for the staff to fill."""
         w = self.w
         home = next(i for i in w.islands if i.side == 'Blue' and i.main)
         ship = w.add_ship('Trial', 'AP', 'Blue', None,
@@ -281,16 +258,7 @@ class CaptureTests(unittest.TestCase):
                     and i.naval and not i.landlocked)
 
     def undefend(self, place, reach=6.0):
-        """Draw the division holding this town off it.
-
-        Every settlement in the sector now opens with one standing in
-        it, which is the point of the garrison rule and is a real
-        force: three thousand men. These tests are about the
-        *mechanism* — that a landing puts men ashore and that they can
-        take a place, that ground no ship can reach can be taken on
-        foot — not about whether one division beats another, so the
-        defence is cleared the same way the battery already was.
-        """
+        """Draw the division holding this town off it."""
         w = self.w
         held = [u for u in w.infantry
                 if u.alive and not u.embarked
@@ -344,12 +312,7 @@ class CaptureTests(unittest.TestCase):
         self.assertLess(u.strength, full)
 
     def test_an_inland_town_can_be_taken_on_foot(self):
-        """The nine towns no ship could ever reach.
-
-        This is the point of the whole feature: ground that was
-        permanently neutral because the only way to take anything was to
-        park a transport off its beach, and these have no beach.
-        """
+        """The nine towns no ship could ever reach."""
         w = self.w
         lf = w.board.landform
         pair = None
@@ -375,13 +338,7 @@ class CaptureTests(unittest.TestCase):
                          'a regiment could not take an inland town on foot')
 
     def test_taking_a_capital_breaks_the_realm_and_not_the_campaign(self):
-        """A seat of government falling is an ending for one country.
-
-        It used to be the ending for everybody: `main` was the only
-        capture that set `winner`, which made two of the sector's
-        thirteen harbours the whole of the war. The realm now moves
-        its government to whatever it has left and sues for peace.
-        """
+        """A seat of government falling is an ending for one country."""
         w = self.w
         enemy = next(i for i in w.islands if i.capital and i.side == 'Red')
         enemy.battery = enemy.garrison = 0
@@ -408,11 +365,7 @@ class CaptureTests(unittest.TestCase):
         self.assertEqual(plane.status, 'Lost')
 
     def test_a_siege_keeps_the_beachhead_alive(self):
-        """The decay loop runs on every settlement every tick.
-
-        It takes 1.6 points a minute off any capture nobody has touched
-        for an hour. A regiment standing in the town is touching it.
-        """
+        """The decay loop runs on every settlement every tick."""
         w = self.w
         target = self.beach(w)
         target.battery = 0
@@ -435,8 +388,6 @@ class PersistenceTests(unittest.TestCase):
         w.hurt_division(u, u.strength-812.5)
         u.order, u.target = 'Besiege', home.id
         ship = next(s for s in w.ships if s.kind == 'AP' and s.side == 'Blue')
-        # Opening transports sail empty now, so put somebody aboard
-        # before asking whether she survives the round trip.
         riding = w.add_infantry('Blue', ship.x, ship.y,
                                 aboard=ship, regiments=1).id
         with tempfile.TemporaryDirectory() as tmp:
@@ -453,13 +404,7 @@ class PersistenceTests(unittest.TestCase):
         self.assertIn(riding, back.entity(ship.id).hold)
 
     def test_a_save_from_before_troops_existed_gets_its_transports_loaded(self):
-        """An old campaign must not resume with hulls that can land nothing.
-
-        Those transports were carrying an abstract 180 marines, a field
-        that no longer exists, so they come back from a version 7 save
-        with empty holds — and the staff would never plan another
-        landing for the rest of the war.
-        """
+        """An old campaign must not resume with hulls that can land nothing."""
         w = quiet()
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp)/'old.json'
@@ -477,8 +422,6 @@ class PersistenceTests(unittest.TestCase):
             with self.subTest(ship.name):
                 self.assertEqual(len(ship.hold), LIFT['AP'])
                 self.assertEqual(len(back.embarked(ship)), LIFT['AP'])
-        # And nothing was loaded onto a wreck, which would drown on the
-        # next tick.
         for unit in back.infantry:
             carrier = back.entity(unit.aboard)
             with self.subTest(unit.name):

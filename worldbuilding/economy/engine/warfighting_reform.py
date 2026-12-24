@@ -61,10 +61,7 @@ def close_month(m, month):
 
 
 def foreign_bonds(m, month, number):
-    """Recycle trade surpluses: idle household savings buy the bonds of treasuries that lack cash.
-
-    A treasury may owe foreigners at most seven months of its national service output (under half of GDP). Every loan is recorded lender by lender, pays interest and is repaid from spare treasury cash.
-    """
+    """Recycle trade surpluses: idle household savings buy the bonds of treasuries that lack cash."""
     import modern_economy as modern
     d = m.development
     wary = {r: modern.strain(m, r) for r in m.realms}
@@ -84,8 +81,6 @@ def foreign_bonds(m, month, number):
             # Borrow abroad when the foreign reserve runs low, and less as falling money makes the debt heavier.
             thin = max(0, 1 - modern.currency.reserve_cover(m, r))
             base[r] *= min(1, m.rate[r])
-        # Lenders look at the size of the economy, not at this month's taxes; otherwise one bad year
-        # would close the market exactly when a nation needs it.
         room[r] = min(max(0, 7 * base[r] - owed[r]), thin * .12 * base[r]) * (1 - modern.dial(m, "BRAKE_LOANS") * wary[r])
     for lender in m.realms:
         idle = max(0, m.cash[lender, "households"] - .6 * base[lender]) * .12
@@ -317,11 +312,7 @@ def appropriation(m, r):
 
 
 def outlay_reserve(m, r, n=None, month=None):
-    """Treasury cash that programs and public works must leave untouched.
-
-    Pay and forces goods are settled at month end, after most of the month's taxes arrive, so only the
-    part those taxes will not cover has to be held back beforehand.
-    """
+    """Treasury cash that programs and public works must leave untouched."""
     full = reserve(m, r, n, month)
     return max(m.profiles[r]["services_value_month"] * .005, full - .85 * monthly_revenue(m, r)) if on(m, "contracts") else full
 
@@ -373,8 +364,6 @@ def settle(m, month, r, va, services, obligations):
         tax=m.transfer(month,"direct_tax",hh,crown,earned*p["tax_rate"]);levy+=tax
         m.transfer(month,"household_transfers",crown,hh,min(tax*.34,max(0,m.cash[crown]-sum(q[4] for q in obligations if q[0] in priority))))
         if circulating:
-            # Realized service profit, after wages and a 12% working allowance, reaches its owners
-            # within the month. The shares are those the original monthly surplus rule already used.
             receipts=paid["household_services"]+paid["public_services"]
             profit=max(0,receipts*.88-paid["commercial_wages"]-distributed)
             profit=min(profit,max(0,m.cash[mer]-.30*services))
@@ -382,8 +371,6 @@ def settle(m, month, r, va, services, obligations):
                 amount=m.transfer(month,"commercial_income_"+actor,mer,(r,actor),profit*share);distributed+=amount
                 if actor=="households":
                     levy+=m.transfer(month,"direct_tax",hh,crown,amount*p["tax_rate"])
-        # Only goods-sector wages are deducted from goods-sector profits.
-        # Tax commercial cash receipts separately, after paid wages and operating allowance.
         if k==(11 if circulating else 7):
             goods_profit=max(0,va-paid["production_wages"]-paid["estate_and_private_income"])
             goods_tax=m.transfer(month,"enterprise_tax",firm,crown,goods_profit*p["tax_rate"]*.38)

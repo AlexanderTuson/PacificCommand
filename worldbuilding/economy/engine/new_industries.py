@@ -32,13 +32,13 @@ STAGE = {"alloy_steel": 1, "canned_food": 1}     # when in the month they are ma
 WORLD = {}    # tonnes a year the world's factories can make in 1942; filled in below
 # Share of each world industry, in percent. Approved in the build plan and the real uses plan.
 MAKERS = {
-    "motor_vehicles": {"Navarisse": 24, "Samarvan": 17, "Aravela": 12, "Nurakai": 12, "Varmeya": 10, "Chavaran": 8, "Zhaoren": 6, "Vardburg": 6, "Savarene": 5},
-    "electrical_equipment": {"Zhaoren": 22, "Varmeya": 16, "Seyakara": 14, "Aravela": 12, "Talumara": 10, "Vardburg": 8, "Nurakai": 8, "Navarisse": 6, "Dunseol": 4},
-    "precision_instruments": {"Vardburg": 25, "Seyakara": 20, "Zhaoren": 12, "Aravela": 10, "Dunseol": 9, "Varmeya": 8, "Talumara": 6, "Savarene": 5, "Samarvan": 5},
-    "pharmaceuticals": {"Talumara": 24, "Varmeya": 14, "Zhaoren": 10, "Seyakara": 10, "Mazheran": 9, "Aruhanga": 9, "Aravela": 8, "Vardburg": 6, "Indravai": 6, "Savarene": 4},
+    "motor_vehicles": {"Navarisse": 24, "Samarvan": 17, "Aravela": 12, "Nurakai": 12, "Varmeya": 10, "Chavaran": 8, "Zhaoren": 6, "Ilaron": 6, "Savarene": 5},
+    "electrical_equipment": {"Zhaoren": 22, "Varmeya": 16, "Seyakara": 14, "Aravela": 12, "Talumara": 10, "Ilaron": 8, "Nurakai": 8, "Navarisse": 6, "Dunseol": 4},
+    "precision_instruments": {"Ilaron": 25, "Seyakara": 20, "Zhaoren": 12, "Aravela": 10, "Dunseol": 9, "Varmeya": 8, "Talumara": 6, "Savarene": 5, "Samarvan": 5},
+    "pharmaceuticals": {"Talumara": 24, "Varmeya": 14, "Zhaoren": 10, "Seyakara": 10, "Mazheran": 9, "Aruhanga": 9, "Aravela": 8, "Ilaron": 6, "Indravai": 6, "Savarene": 4},
     "alloy_steel": {"Chavaran": 20, "Dunseol": 16, "Nurakai": 14, "Farvik": 12, "Zhaoren": 10, "Navarisse": 10, "Aravela": 8, "Veyland": 5, "Isandlmarke": 5},
     "explosives": {"Merekhet": 22, "Chavaran": 18, "Navarisse": 15, "Mazheran": 12, "Talumara": 10, "Zhaoren": 8, "Seyakara": 8, "Koralen": 7},
-    "marine_engines": {"Aravela": 18, "Varmeya": 16, "Chavaran": 14, "Nurakai": 14, "Talumara": 11, "Savarene": 10, "Seyakara": 9, "Vardburg": 8},
+    "marine_engines": {"Aravela": 18, "Varmeya": 16, "Chavaran": 14, "Nurakai": 14, "Talumara": 11, "Savarene": 10, "Seyakara": 9, "Ilaron": 8},
     "rubber_products": {"Talumara": 20, "Navarisse": 18, "Varmeya": 15, "Samarvan": 12, "Veyland": 10, "Nurakai": 10, "Aravela": 8, "Yaxara": 7},
     "canned_food": {"Koralen": 14, "Omarvik": 12, "Navarisse": 12, "Seyakara": 10, "Naviraya": 8, "Farvik": 8, "Merekhet": 8, "Doramet": 8, "Talumara": 8, "Isandlmarke": 6, "Taluyr": 6},
 }
@@ -225,10 +225,8 @@ def open_buyers(m):
 
 
 def richer(m, r, growth):
-    """People with higher incomes want more vehicles and electrical goods, paid for with a little less of the rest.
-
-    growth is how far ordinary purchases for each person have risen since 1942.
-    """
+    """People with higher incomes want more vehicles and electrical goods, paid for with a little
+    less of the rest."""
     if growth <= 0:
         return
     extra = {c: m.demand.get((r, c), 0) * ((1 + growth) ** power - 1) for c, power in APPETITE.items()}
@@ -254,10 +252,7 @@ def held(used, now, place, k, full, unused):
 
 
 def liner_room(m, port, size, n, c):
-    """Quay space this cargo may not take, because machines, medicine and the like are using it.
-
-    A few thousand tonnes of valuable goods would otherwise wait behind shiploads of coal and fish.
-    """
+    """Quay space this cargo may not take, because machines, medicine and the like are using it."""
     import crowding
     if not active(m) or m.anchor[c] >= VALUABLE or crowding.free_now(m, n):
         return 0

@@ -36,12 +36,10 @@ RAW = ("coffee", "tea", "timber", "iron", "copper")  # folded into the raw mater
 OUTPUTS = ("potential_output_tonnes_year", "output_tonnes_year")
 INPUTS = ("potential_inputs_tonnes_year", "inputs_tonnes_year", "optional_market_inputs")
 
-# Stage 4. World target in tonnes a year, then each grower's share of it in percent. No nation is ever cut:
-# one that already makes more than its share keeps what it has, so the final shares differ slightly from these.
 GROWERS = {
     "rubber": (1_140_000, {"Yaxara": 22, "Talumara": 18, "Veyland": 16, "Navarisse": 10, "Indravai": 8, "Varmeya": 8,
                            "Naviraya": 6, "Aruhanga": 5, "Walim": 4}),
-    "tobacco": (796_000, {"Oravento": 27, "Suravena": 14, "Vardburg": 12, "Nalaru": 12, "Merekhet": 10, "Samarvan": 10,
+    "tobacco": (796_000, {"Oravento": 27, "Suravena": 14, "Ilaron": 12, "Nalaru": 12, "Merekhet": 10, "Samarvan": 10,
                           "Indravai": 10, "Walim": 5}),
     "cocoa": (411_000, {"Yaxara": 34, "Walaroa": 18, "Talumara": 13, "Oravento": 11, "Chavaran": 10, "Naviraya": 8,
                         "Aruhanga": 6}),
@@ -61,8 +59,6 @@ GROWERS = {
                            "Doramet": 5, "Nurakai": 4, "Navarisse": 4, "Savarene": 4, "Orunaka": 4, "Farvik": 3, "Walim": 3}),
 }
 PORT_GROWTH = 1.25  # for the ports in Harbour Upgrades 1942.json
-# Teluk Ramba is a great natural bay, like San Francisco's: its deep mouth never holds up the cities on it. The size guessed from the
-# width of the water was wrong for it, so it is made far larger than the harbors inside could ever fill.
 DREDGED = {"Teluk Ramba approach": 40}
 STRAIT_GROWTH = 2.5  # every passage except those already dredged
 # Extra food grown at home, in thousand tonnes a year. "food" is mills and canneries, not land.
@@ -198,8 +194,6 @@ def fold(world, config):
     gone = set(FOLD) | {"uranium"}
     e["balances"] = [b for b in e["balances"] if b["commodity"] not in gone]
 
-    # Factories. Each small line hands its capacity, by value, to the works it was carved out of. Small lines had
-    # also copied their parent's whole order for optional inputs such as silk; that double count goes with them.
     plants = {p["id"]: p for p in e["industries"]}
     keep = []
     for p in e["industries"]:

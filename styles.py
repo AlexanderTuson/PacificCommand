@@ -1,45 +1,5 @@
-"""How an officer prefers to carry out an order.
+"""How an officer prefers to carry out an order."""
 
-A style changes decisions, never statistics. High command says what is to
-be done — raid his commerce, take that harbour, bring his fleet to action
-— and the officer holding the command decides how. Two commanders given
-the same order should visibly do it differently and both should still
-carry it out.
-
-Styles are expressed as *knobs* rather than as branches, for two reasons.
-Branching on style names produces contradictions the moment an officer has
-two of them ("Bold" and "Preserving" both rewriting the same if); and a
-knob composes — Bold lowers the margin he needs before engaging, Preserving
-pulls damaged ships out sooner, and an officer who is both fights early
-and sends his cripples home, which is a coherent person rather than a
-broken one.
-
-Every knob has a neutral value. An officer with no styles reads exactly as
-the fleet average, which is also what an officer from an older save gets.
-"""
-
-# The knobs, with what they mean and the value that means 'no opinion'.
-#
-#   margin        superiority wanted before accepting action (lower = bolder)
-#   break_off     how readily he disengages when outmatched (lower = sooner)
-#   stand_off     preferred engagement range, as a share of gun range
-#   pursue        willingness to chase a retreating enemy
-#   detach        hull share at which a damaged ship is sent home (higher = sooner)
-#   endurance     how long he will stay out before going back for stores
-#   concentrate   preference for mass over coverage
-#   disperse      preference for several independent squadrons
-#   screen_first  how far he goes after escorts before their charges
-#   capital       how far out of his way he goes for heavy ships
-#   flank         appetite for sending a division round the enemy's flank
-#   reserve       share of the force held back to strike after the enemy commits
-#   ambush        prefers waiting on a chokepoint to searching
-#   objective     how firmly he ignores targets that are not the mission
-#   adapt         how readily he changes plan once made
-#   opportunism   how far he will go for an isolated or weakened enemy
-#   protect       weight given to covering the vulnerable and the damaged
-#   mutual        how closely he keeps his divisions in support
-#   staged        prepares and executes in deliberate phases
-#   fast          prefers speed over weight when choosing ships
 NEUTRAL = {
     'margin': 1.00, 'break_off': 1.00, 'stand_off': 1.00, 'pursue': 1.00,
     'detach': 1.00, 'endurance': 1.00, 'concentrate': 1.00, 'disperse': 1.00,
@@ -48,10 +8,6 @@ NEUTRAL = {
     'protect': 0.0, 'mutual': 0.0, 'staged': 0.0, 'fast': 0.0,
 }
 
-# Each style nudges a few knobs and leaves the rest alone. Nothing here
-# sets a knob far enough to make a commander suicidal or to let him walk
-# away from the job he was given: 'margin' never goes below .62, and no
-# style touches whether the mission is carried out at all.
 STYLES = {
     'Bold': (
         'accepts greater risk and commits on a smaller margin',
@@ -116,8 +72,6 @@ STYLES = {
         {'capital': 1.0, 'margin': .92}),
 }
 
-# Pairs that would describe one officer as two opposite people. Never
-# issued together.
 INCOMPATIBLE = (
     {'Bold', 'Preserving'}, {'Concentrating', 'Dispersing'},
     {'Stand-off', 'Close-action'}, {'Flanking', 'Mutual-support'},
@@ -126,9 +80,6 @@ INCOMPATIBLE = (
     {'Raiding', 'Concentrating'}, {'Bold', 'Stand-off'},
 )
 
-# How far a knob may be pushed by any combination of styles, so two
-# compatible styles pulling the same way cannot produce a commander who
-# refuses every action or takes every one.
 LIMITS = {
     'margin': (.62, 1.45), 'break_off': (.60, 1.55), 'stand_off': (.68, 1.30),
     'pursue': (.55, 1.70), 'detach': (.70, 1.50), 'endurance': (.70, 2.0),

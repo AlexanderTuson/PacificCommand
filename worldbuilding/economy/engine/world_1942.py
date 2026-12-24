@@ -36,11 +36,11 @@ Rashid-the-Younger m20 +Rashid+Laila heir
 Soraya f17 +Rashid+Laila
 Karim m12 +Rashid+Laila
 Nadia f39 +~ >Ben Azzar
-@Vardburg | ban Magdangal | sons
-Lorenzo m60 ruler +~
-Hye-rin f48 =Lorenzo <Kang@Dunseol>
-Rafael m26 +Lorenzo+Hye-rin heir
-Elena f22 +Lorenzo+Hye-rin
+@Ilaron | Arabayo | sons
+Meklosh m60 ruler +~
+Hye-rin f48 =Meklosh <Kang@Dunseol>
+Rafael m26 +Meklosh+Hye-rin heir
+Elena f22 +Meklosh+Hye-rin
 Ferdinand m54 +~ >?
 Amalia f64 +~ >ban Dalisay
 @Dunseol | Kang | sons
@@ -329,7 +329,7 @@ HOUSES = {
     "Zhaoren": "Lu land 7 2",
     "Ner": "Shen–Senaris land 6 0, Argyrenos land 7 -1, Sarakidis sea 7 1, Drenakis army 7 5",
     "Mazheran": "Rautanen land 6 1, al-Mansuri army 9 5, Darveshan land 5 -3, Ben Azzar finance 7 4",
-    "Vardburg": "ban Dalisay industry 9 5, ban Salcedo industry 7 4",
+    "Ilaron": "ban Dalisay industry 9 5, ban Salcedo industry 7 4",
     "Samarvan": "Vardanyan finance 8 5, Aramyan army 7 5",
     "Indravai": "Senavira land 7 2, Venkataran court 7 5, Talavasa sea 6 1",
     "Koralen": "Khoravan army 8 5, Te Raukura sea 6 4, Thaparan land 6 5, Pradhan industry 6 5",
@@ -363,7 +363,7 @@ HOUSES = {
 # Ambition, caution, honor, temper, love of open trade, skill: 1 to 10.
 TRAITS = ("ambition", "caution", "honor", "temper", "trade", "skill")
 CHARACTER = {
-    "Suravena": (3, 8, 9, 2, 9, 7), "Naviraya": (5, 6, 5, 8, 4, 7), "Mazheran": (3, 5, 6, 4, 6, 3), "Vardburg": (7, 7, 7, 4, 6, 9),
+    "Suravena": (3, 8, 9, 2, 9, 7), "Naviraya": (5, 6, 5, 8, 4, 7), "Mazheran": (3, 5, 6, 4, 6, 3), "Ilaron": (7, 7, 7, 4, 6, 9),
     "Dunseol": (4, 8, 7, 3, 6, 6), "Oravento": (7, 2, 5, 8, 6, 3), "Seyakara": (8, 5, 4, 4, 6, 9), "Doramet": (2, 6, 10, 4, 4, 5),
     "Merekhet": (8, 6, 6, 7, 6, 6), "Farvik": (4, 8, 7, 3, 7, 7), "Zhaoren": (6, 6, 5, 5, 6, 5), "Ner": (10, 2, 5, 9, 4, 6),
     "Orunaka": (4, 7, 8, 3, 8, 7), "Tamaruq": (4, 6, 8, 4, 6, 8), "Koralen": (4, 7, 10, 5, 3, 7), "Varmeya": (4, 7, 8, 2, 7, 4),
@@ -375,14 +375,12 @@ CHARACTER = {
     "Walaroa": (4, 8, 6, 6, 4, 7), "Nalaru": (4, 3, 5, 5, 6, 3),
 }
 
-# Culture: how open to foreigners (1 to 5), how martial (1 to 5), and the roots a nation shares with others.
-# Each shared root is worth its points in ROOTS.
 ROOTS = {"nine_sultanates": 1, "rukhane": 1, "avarni": 1, "kesarine": 1.5, "classical_east": 1, "four_roads": 1.5, "banner_lands": 1,
          "northern_crowns": 1, "great_river": 1, "highland_springs": 1, "seven_standards": 1.5, "southern_first_peoples": 1, "southern_courts": 1.5,
          "desert_wells": 1, "wayfinders": 2, "island_seas": 1, "varman": 2, "eastern_isles": 1, "westeran": 1}
 CULTURE = {
     "Suravena": (5, 1, "nine_sultanates kesarine"), "Naviraya": (2, 4, "nine_sultanates"), "Mazheran": (3, 2, "nine_sultanates rukhane avarni"),
-    "Vardburg": (3, 4, "northern_crowns"), "Dunseol": (3, 3, "northern_crowns banner_lands"), "Oravento": (4, 4, "northern_crowns banner_lands"),
+    "Ilaron": (3, 4, "northern_crowns"), "Dunseol": (3, 3, "northern_crowns banner_lands"), "Oravento": (4, 4, "northern_crowns banner_lands"),
     "Seyakara": (3, 4, "great_river"), "Doramet": (2, 2, "great_river highland_springs"), "Merekhet": (2, 4, "great_river"),
     "Farvik": (3, 3, "nine_sultanates rukhane avarni"), "Zhaoren": (2, 3, "nine_sultanates"), "Ner": (3, 5, "nine_sultanates kesarine"),
     "Orunaka": (5, 3, "wayfinders southern_first_peoples island_seas"), "Tamaruq": (3, 2, "southern_first_peoples desert_wells"),
@@ -405,7 +403,7 @@ OLD_TIES = {
     ("Suravena", "Mazheran"): -1.5,    # Meziran rule, long ago
     ("Suravena", "Isandlmarke"): -.5, ("Merekhet", "Seyakara"): -2, ("Seyakara", "Doramet"): -1, ("Seyakara", "Samarvan"): -1,   # Peninsular War
     ("Mazheran", "Zhaoren"): -.5, ("Navarisse", "Tamaruq"): -1.5, ("Navarisse", "Orunaka"): 0,
-    ("Vardburg", "Dunseol"): 2.5,      # Kaiserin Kang Hye-rin
+    ("Ilaron", "Dunseol"): 2.5,      # Kang Hye-rin is Ilaron's queen consort
     ("Samarvan", "Oravento"): -1,      # the customs clash of the 1920s
     ("Walaroa", "Savarene"): -1, ("Walaroa", "Aravela"): .5,      # the detained merchantman
     ("Rakhthai", "Chavaran"): 1, ("Rakhthai", "Yaxara"): 1,       # brokered the 1913 peace

@@ -2,11 +2,7 @@ I’m continuing work on **Pacific Command**, my fictional, roughly WWII-era wor
 
 **Where to start**
 
-The campaign folders named here are large generated output kept outside this repository. Read these local files if you can access them. I can attach them if needed.
-
-- `1942-1951 Campaign/Campaign Overview.html` and `Campaign Summary.json` in the same folder for the ten-year baseline.
-- `1942-1951 Campaign/1951/Atlas - Pacific Command Markets.html` for the final-year markets. Each campaign year has a `Market ledger.json.gz` for detailed shipments, port traffic, and commodity balances.
-- `1942 Realm Motivations.md` for historical grievances, claims, and what rulers privately want. `1942 Public Relations Matrix.csv` for public diplomatic stances. Use the campaign ledgers for current trade figures, since the motivations file includes older figures.
+The trade figures below come from an early test of the economy and are out of date; the stories still stand. For current results see the [build log](README%20-%20Modern%20Economy.md). For grievances and private aims see the [realm motives](../realms/README.md).
 
 **Threads to carry forward**
 

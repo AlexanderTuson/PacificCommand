@@ -10,15 +10,7 @@ class SurfaceTests(unittest.TestCase):
         self.w.ai_purchase_at=99999
 
     def load(self,ap,regiments=2):
-        """Put men in a transport's hold.
-
-        A transport commissioned at the founding sails empty — the
-        sector's opening army stands in its towns, and the staff has to
-        embark it before anything can be landed. These tests are about
-        what happens on the beach once it has, so they load the hull
-        themselves rather than wait a week for a staff that is switched
-        off in the fixture.
-        """
+        """Put men in a transport's hold."""
         for _ in range(regiments):
             self.w.add_infantry(ap.side,ap.x,ap.y,regiments=1,aboard=ap)
         return ap
@@ -31,14 +23,7 @@ class SurfaceTests(unittest.TestCase):
         self.assertFalse(any(v[2]=='Aircraft' for v in CATALOG.values()))
 
     def _assault_force(self, target, kinds=('BB','CA','CA','CL')):
-        """Put some ships in the harbour mouth with orders to engage it.
-
-        The sea is cleared of enemy warships first. These tests are about
-        whether guns laid on a base ashore can see it, and a harbour with
-        the enemy's fleet still lying in it is a fleet action: a ship now
-        answers a cruiser two miles off rather than going on shelling the
-        beach, which is right, and would make this prove nothing.
-        """
+        """Put some ships in the harbour mouth with orders to engage it."""
         import math
         w=self.w;ax,ay=target.anchor;force=[]
         for e in w.ships:
@@ -80,23 +65,7 @@ class SurfaceTests(unittest.TestCase):
         self.assertEqual(shore,[],'a battery at zero should not be shooting')
 
     def test_a_beachhead_collapses_when_the_troops_are_gone(self):
-        """Ground is held by the men standing on it, not by the ship.
-
-        This used to be about the transport: steam her away and the
-        beachhead fell in, because she *was* the landing force. She no
-        longer is — she puts regiments ashore and they hold what they
-        take, so sailing off leaves them there and the siege goes on.
-        What still collapses a beachhead is having nobody left on it.
-
-        The island is cleared first, the way the gunnery tests zero a
-        battery: two regiments put on a town that keeps a garrison are
-        two regiments killed — measured, both were gone inside half an
-        hour and the meter never moved off zero — and what that would
-        prove is that a landing needs a landing force, which is a
-        different test. An ordinary town, not a seat of government,
-        for the same reason.
-        """
-        import math
+        """Ground is held by the men standing on it, not by the ship."""
         w=self.w
         target=next(i for i in w.islands if i.side not in ('Blue','Red')
                     and i.naval and not i.landlocked and not i.capital)
@@ -136,8 +105,6 @@ class SurfaceTests(unittest.TestCase):
         red=self.load(next(s for s in w.ships
                            if s.side=='Red' and s.kind=='AP'))
         red.x,red.y=target.anchor
-        # Called directly: a full tick would let the opponent's staff re-task
-        # a loose transport, which is its own correct behaviour.
         w.landing(red,target,1.0)
         self.assertEqual(target.capture_side,'Red')
         self.assertLess(target.capture,5,'Red started from where Blue left off')
@@ -163,9 +130,6 @@ class SurfaceTests(unittest.TestCase):
         self.assertEqual([s.order for s in ships],orders)
 
     def test_ai_runs_campaigns_and_tells_forces_off_to_them(self):
-        # The old brain refused to let two forces want the same objective,
-        # which pushed them apart on purpose. The new one opens campaigns
-        # that last weeks and concentrates on them.
         w=self.w
         for _ in range(4):w.operational_ai();w.time+=120
         live=[c for c in w.campaigns if c.side=='Red' and c.state not in ('Won','Abandoned')]
@@ -180,9 +144,6 @@ class SurfaceTests(unittest.TestCase):
                                              if f.campaign is not None)))
 
     def test_a_ship_sent_to_the_yard_is_not_ordered_straight_back(self):
-        # send_to_dock and the campaign steps run on the same cycle, so the
-        # staff used to countermand its own withdrawal and nothing damaged
-        # ever reached a dock.
         w=self.w
         f=next(f for f in w.formations if f.side=='Red' and w.members(f))
         hurt=w.members(f)[0]
@@ -198,9 +159,6 @@ class SurfaceTests(unittest.TestCase):
     def test_convoy_loss_applies_once_and_survives_save(self):
         w=self.w;w.time=max(w.convoy_at.values());w.tick_convoys()
         convoys=[s for s in w.ships if s.convoy]
-        # Every power in the sector runs its own coastal traffic, not
-        # only the two fighting over it — which is what makes the sea
-        # lanes worth raiding once a war with one of them begins.
         self.assertTrue({'Blue','Red'} <= {s.side for s in convoys})
         self.assertTrue(all(s.side in w.powers for s in convoys))
         ship=convoys[0];base=w.entity(ship.convoy_destination)
@@ -209,8 +167,6 @@ class SurfaceTests(unittest.TestCase):
         w.damage(ship,999);w.damage(ship,999)
         # The charter, and the cargo if she was carrying trade.
         self.assertEqual(w.money[ship.side],money-180-ship.trade_value)
-        # A harbour is rated by level now, so a lost convoy leaves it short of
-        # stores and disrupts its battery; it does not demolish the wharves.
         self.assertEqual(base.port,port)
         self.assertEqual(base.supplies,max(0,supplies-40))
         self.assertEqual(base.battery,max(0,battery-4))
@@ -253,8 +209,6 @@ class SurfaceTests(unittest.TestCase):
         self.assertTrue(all(w.board.water([u.x,u.y]) for u in w.ships))
         # Bases stand ashore; their anchorages are the navigable part.
         self.assertTrue(all(not w.board.water([i.x,i.y]) for i in w.islands))
-        # Inland towns have no anchorage at all — that is the point of them —
-        # so only the harbours have to be reachable from the sea.
         harbours=[i for i in w.islands if i.naval]
         self.assertTrue(harbours)
         self.assertTrue(all(w.board.water(i.anchor) for i in harbours))

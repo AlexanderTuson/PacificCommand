@@ -1,12 +1,4 @@
-"""The Kelabit Confederacy (root: Maori). Upland communities, no king; a speaker chosen by council.
-
-Persona A, The Longhouse Canoes          (+ Ryukyuan, Basque)      theme: trees
-Persona B, The Dreaming Confederacy      (+ Inuit, Tuareg)         theme: moons
-Persona C, The Contract League           (+ Nepali, Cossack)       theme: beasts
-
-Maori and Ryukyuan officers come from `officer_names`; their ship names are
-written below. Basque, Inuit, Tuareg, Nepali and Cossack are new.
-"""
+"""The Kelabit Confederacy (root: Maori)."""
 
 CULTURES = {
 

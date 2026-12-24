@@ -1,13 +1,12 @@
 """Sample the active Atlas frame with the same offline terrain engine used by the map."""
 
 import json
+import re
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
 import numpy as np
 from playwright.sync_api import sync_playwright
-
-from build_economic_atlas import embed_project, replace_once
 
 
 TERRAIN_EXPORT = """
@@ -26,6 +25,20 @@ TERRAIN_EXPORT = """
     download(new Blob([annual.h, annual.rain, annual.temp, ...samples, annual.land, annual.bio]), "terrain.bin");
   };
 """
+
+
+def replace_once(source, before, after):
+    if source.count(before) != 1:
+        raise ValueError(f"The Atlas build has an unexpected layout near {before!r}")
+    return source.replace(before, after, 1)
+
+
+def embed_project(atlas, serialized):
+    match = re.search(r'<script\b(?=[^>]*\bid="campaign")(?=[^>]*\btype="application/json")[^>]*>(.*?)</script>', atlas, re.DOTALL)
+    if match is None:
+        raise ValueError("Missing embedded data: campaign")
+    first, last = match.span(1)
+    return atlas[:first] + serialized.replace("<", r"\u003c") + atlas[last:]
 
 
 def sample_terrain(atlas, project, *, chrome=None):

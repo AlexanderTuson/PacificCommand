@@ -1,10 +1,4 @@
-"""Torpedo discipline, prize selection and keeping clear of the batteries.
-
-The last campaign's raiders put a quarter of their torpedoes into cargo
-hulls, held their attack runs until the last fish had gone, and took most of
-the damage that killed them from harbour defences they ran past. These are
-the rules that answer that.
-"""
+"""Torpedo discipline, prize selection and keeping clear of the batteries."""
 import copy
 import math
 import unittest
@@ -38,12 +32,7 @@ class RaidingTests(unittest.TestCase):
         return red, blue
 
     def run_in(self, red, blue, ticks=40):
-        """Tubes ready every tick, and the quarry kept afloat throughout.
-
-        This is about how many torpedoes are spent and when the run breaks
-        off, not about whether the target sinks, so she is patched up after
-        every exchange rather than being given an impossible hull.
-        """
+        """Tubes ready every tick, and the quarry kept afloat throughout."""
         for _ in range(ticks):
             red.torpedo_cooldown = 0
             blue.hp = blue.max_hp
@@ -130,8 +119,6 @@ class RaidingTests(unittest.TestCase):
         w.ships = [red]
         f = Formation(11000, 'Raider', 'Red', 'Task force', members=[red.id])
         w.formations = [f]
-        # A threat on the far side of the battery: running straight away
-        # from it is running straight at the guns.
         threat = [gun.anchor[0]-70, gun.anchor[1]]
         away = w.away_from(f, threat)
         self.assertTrue(w.battery_clear(away, 'Red'),

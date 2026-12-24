@@ -1,21 +1,10 @@
-"""Regiments fighting each other in the open.
-
-Three things decide a field action: how many men are in front of you, what
-the ground is worth to you, and how many directions they are coming from.
-Losses go with the enemy's numbers rather than with the difference between
-the two sides, so an unequal fight runs away from the weaker side instead
-of grinding to a draw.
-
-Terrain and flanking work on what a regiment *takes*, never on what she
-deals — holding a jungle ridge does not improve your fire, it worsens
-theirs.
-"""
+"""Regiments fighting each other in the open."""
 import os
 os.environ['SDL_VIDEODRIVER'] = 'dummy'
 os.environ['SDL_AUDIODRIVER'] = 'dummy'
 import math
 import unittest
-from landform import BIOMES, COVER
+from landform import COVER
 from simulation import World
 
 
@@ -105,14 +94,7 @@ class ContactTests(unittest.TestCase):
         self.assertGreater(battle.forces[str(a.id)]['health'], 0)
 
     def test_a_land_action_is_named_after_the_ground_not_the_sea(self):
-        """'Battle off Ziegler Point' for a fight two miles inland.
-
-        The sea namer picks the nearest cape, strait or shelf, which is
-        right for a fleet action and absurd for a column — it names the
-        fight after a headland nobody involved can see. Ashore the
-        province is the name of the ground itself, and 'of' replaces the
-        nautical 'off'.
-        """
+        """'Battle off Ziegler Point' for a fight two miles inland."""
         w = self.w
         a = w.add_infantry('Blue', *self.spot)
         b = w.add_infantry('Red', self.spot[0]+1, self.spot[1])
@@ -200,8 +182,6 @@ class GroundTests(unittest.TestCase):
         lf = w.board.landform
         self.assertGreater(COVER[3], COVER[5], 'jungle should beat plains')   # B_JUNGLE/B_PLAINS
         self.assertLess(COVER[2], COVER[5], 'a marsh is no place to defend')  # B_MARSH
-        # And the two tables genuinely disagree somewhere: a marsh is slow
-        # to cross *and* bad to hold, which the going alone cannot say.
         from landform import GOING, B_MARSH, B_PLAINS
         self.assertGreater(GOING[B_MARSH], GOING[B_PLAINS])
         self.assertLess(COVER[B_MARSH], COVER[B_PLAINS])

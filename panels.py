@@ -46,14 +46,8 @@ class CommandPanels:
         self.text(self.compact(line2,w-18,12),x+9,y+23,12,MUTED)
         self.buttons.append((rect,fn))
 
-    # Great first, then down to the city-states, which is the order a
-    # staff would read them in rather than alphabetical.
     TIER_ORDER=('Great','Middle','Small','City state')
 
-    # What a standing reads as. The number behind it runs -100 to 100
-    # and is no use to anybody at a glance; the word is what a foreign
-    # office would actually write in the margin, and it is what the
-    # player needs in order to guess whether an offer will be taken.
     STANDINGS=((60,'cordial'),(25,'friendly'),(-10,'correct'),
                (-40,'strained'),(-101,'hostile'))
 
@@ -62,14 +56,7 @@ class CommandPanels:
         return next(word for mark,word in self.STANDINGS if regard>=mark)
 
     def draw_powers(self,x,y,w):
-        """The sector's other countries, and where you stand with each.
-
-        Still read-only: a proposal is answered on the card it arrives
-        on, and the negotiating table where the player makes his own
-        is Phase 6. What this adds over the Phase 2 list is the
-        standing — the thing that decides whether anybody will deal
-        with him at all — and whatever has actually been signed.
-        """
+        """The sector's other countries, and where you stand with each."""
         world=self.world
         ground={}
         for i in world.islands:
@@ -101,8 +88,6 @@ class CommandPanels:
                       + f' • {note} • {self.standing_word(p.key)}',
                       x,y,w,lambda p=p:self.locate_power(p),
                       world.at_war(world.me,p.key),accent=tint)
-            # A swatch down the left edge, so the card and the chart
-            # agree about which country is which colour.
             pg.draw.rect(self.screen,tuple(p.colour),
                          pg.Rect(x+1,y+1,5,41),border_radius=2)
             y+=47
@@ -150,12 +135,7 @@ class CommandPanels:
         self.zoom=max(2,self.zoom)
 
     def treasury_line(self):
-        """The balance, and whether it is a balance or a debt.
-
-        Your treasury can be overdrawn — a cargo sunk is charged whatever is
-        in hand — so the figure has to be able to say so rather than quietly
-        stopping at nought.
-        """
+        """The balance, and whether it is a balance or a debt."""
         money=self.world.money[self.world.me]
         if money<0:
             return f'OVERDRAWN {-money:,.0f}  +{INCOME*1440:.0f}/day'
@@ -238,9 +218,6 @@ class CommandPanels:
                 affiliation=('Your base' if self.world.mine(i.side) else 'Enemy base'
                      if self.world.at_war(self.world.me,i.side)
                      else self.holder(i.side).capitalize())
-                # Every realm has a seat of government; only yours is a
-                # headquarters. 'Enemy base' likewise follows the
-                # register rather than the literal 'Red'.
                 self.card(i.name+('  /  HEADQUARTERS' if i.capital and self.world.mine(i.side)
                                   else '  /  SEAT OF GOVERNMENT' if i.capital else ''),f'{affiliation}  •  {i.port_name} (level {i.level})'+(f'  •  {i.resource}' if i.resource else ''),x,y,w,lambda i=i:self.choose([i.id]),i.id in self.selected)
                 y+=47
@@ -249,12 +226,7 @@ class CommandPanels:
         self.draw_inspector(x,y,w)
 
     def draw_province_card(self,x,y,w):
-        """The district under the pointer: who lives there and what it makes.
-
-        The country is going to be fought over on foot before long, so it
-        is worth being able to ask what a given stretch of it actually is
-        without owning anything near it.
-        """
+        """The district under the pointer: who lives there and what it makes."""
         province=self.province_chosen()
         if province is None:return False
         land=self.world.board.landform
@@ -263,10 +235,6 @@ class CommandPanels:
         self.text(province['name'],x,y,18,GOLD);y+=27
         where=island['name'] if island else 'the sector'
         self.text(f"{province['terrain']} province of {where}",x,y,14,MUTED);y+=24
-        # Everything above the rule is the province itself. Nothing about
-        # the district it belongs to appears up here, because a figure for
-        # the district's people beside a figure for the province's is read
-        # as one number twice.
         rows=[('People',f"{province['people']:,}"),
               ('Ground',f"{province['area']:,} sq mi"),
               ('Highest ground',f"{int(province['height']*2600):,} ft")]
@@ -360,9 +328,6 @@ class CommandPanels:
                 self.text(f'Administrative centre of {unit.district}',x,y,12,GOLD);y+=21
             battery=('silenced' if unit.battery<=0 else f'{unit.battery:.0f}%')
             if unit.landlocked:
-                # An inland town has no sea to defend against and no water
-                # to launch into. Saying its battery is 'silenced' implied
-                # it had one, and that it might be worth shooting at.
                 rows=['Inland town — no harbour, no yard, no shore guns',
                       f'Garrison {unit.garrison:.0f}    Supplies {unit.supplies:.0f} tons',
                       'Reached overland only; no ship can touch it.']
@@ -371,9 +336,6 @@ class CommandPanels:
                       f'Garrison {unit.garrison:.0f}    Supplies {unit.supplies:.0f} tons']
             for row in rows:
                 self.text(row,x,y,14,RED if unit.battery>0 and 'Coastal' in row and unit.side=='Red' else TEXT);y+=24
-            # The district this place administers, and what is in it.
-            # Everything here comes with the settlement if you take it,
-            # which is the whole reason to want the place.
             land=getattr(self.world.board,'landform',None)
             held=land.provinces_of(unit.id) if land else []
             if held:
@@ -392,11 +354,6 @@ class CommandPanels:
                 y+=4
             if unit.exports:
                 worth=self.world.trade_value(unit)
-                # A strategic material used to be marked only 'material',
-                # which told you nothing: a cargo of iron and a cargo of
-                # oil read alike whatever the harbour was worth. Both
-                # kinds now show what one landed sailing actually brings
-                # in, tons against credits.
                 load=self.world.material_yield(unit.side if unit.side!=UNCLAIMED else self.world.me,unit)
                 self.text('SHIPS OUT  /  one landed cargo',x,y,12,GOLD);y+=19
                 for item in unit.exports:
@@ -405,8 +362,6 @@ class CommandPanels:
                     self.text(self.compact(f"{item['resource']}  —  {item['feature']}, "
                                            f"{item['province']}",w-70),x+4,y,12,TEXT)
                     self.text(kind,x+w-62,y,12,GOLD if strategic else MUTED);y+=18
-                # What the harbour is worth over time, which is the number
-                # that actually decides whether it is worth defending.
                 rate=1440.0/((TRADE_INTERVAL[0]+TRADE_INTERVAL[1])/2.0)
                 any_strategic=any(i['resource'] in MATERIALS for i in unit.exports)
                 any_sold=any(i['resource'] not in MATERIALS for i in unit.exports)
@@ -435,8 +390,6 @@ class CommandPanels:
             if unit.supplies<60 and unit.side!='Neutral':
                 y=self.wrap('Short of supplies: no repairs here until a convoy gets through.',x,y,w,12)+4
             if self.world.mine(unit.side):
-                # Keep both actions visible beneath a resource-rich port card
-                # at the smallest supported window height.
                 half=(w-8)//2;y=min(y,self.panel.bottom-34)
                 self.button('Build at this island',x,y,half,30,lambda:self.open_build(unit.id))
                 self.button('Center map here',x+half+8,y,w-half-8,30,self.focus_selected)
@@ -453,8 +406,6 @@ class CommandPanels:
                           f'{unit.trade_value+180:.0f} credits off your treasury. Escort her.',x,y,w,14)
                 return
             if unit.material:
-                # An export sailing carries no general cargo, only its own
-                # produce, so quoting her hold in tons of supplies read '0'.
                 self.wrap(f'{unit.name}, carrying {unit.material_amount:.0f} tons of '
                           f'{unit.material.lower()} for {dest.name if dest else "an unknown port"}. '
                           f'Sunk, the yards never see it, and that is 180 credits off '
@@ -511,8 +462,6 @@ class CommandPanels:
                             f'  •  {unit.marched:.0f} nm marched')
                 if lf.punishing(int(unit.x),int(unit.y)):
                     rows.append('On the high ground — losing men to it.')
-                # What the ground and her posture are worth if it comes to
-                # a fight, and whether it already has.
                 foes=[e for e in self.world.infantry
                       if e.alive and not e.embarked and e.side!=unit.side
                       and math.dist([e.x,e.y],[unit.x,unit.y])<=self.world.CONTACT]
@@ -541,13 +490,6 @@ class CommandPanels:
                         f'Endurance {unit.endurance:.0f} min  •  Payload '+('Ready' if unit.load else 'Expended')]:
                 self.text(self.compact(row,w),x,y,14);y+=22
         else:
-            # A harbour can be in here too. Shift-clicking one on the chart
-            # appends it to the selection the same as a ship, and so does a
-            # plain click while the box tool is up, and an Island has no
-            # spec: the summary used to crash the whole panel on the next
-            # frame, which took the game down with it.
-            # Troops can be in here as well, and have neither a spec[0]
-            # that reads as a ship class nor a harbour's port name.
             roles={}
             for u in friendly:
                 key=(u.role if isinstance(u,Plane) else
@@ -608,12 +550,7 @@ class CommandPanels:
             self.button('Delegate / Take over',x+w//2+3,y,w//2-3,29,self.delegate)
 
     def draw_regiments(self,unit,x,y,w):
-        """What a division is made of, and what is left of each of it.
-
-        Casualties fall on one regiment at a time rather than being
-        smeared across the roster, so this reads as a history: a
-        regiment struck off, one cut about, one still fresh.
-        """
+        """What a division is made of, and what is left of each of it."""
         self.text(f'REGIMENTS — {len(unit.regiments)}',x,y,12,GOLD);y+=19
         for r in unit.regiments:
             share=r['men']/max(1.0,r['max'])
@@ -628,20 +565,11 @@ class CommandPanels:
             self.text('None left.',x+8,y,12,RED);y+=18
         return y+4
 
-    def select_based(self,base_id):
-        self.air_home=base_id;self.air_status='All active';self.air_role='All types';self.pick_role('All types')
 
     def open_build(self,base_id):self.build_base=base_id;self.change_tab('Build')
 
     def build_sites(self):
-        """Where you could order this. Troops are the odd one out.
-
-        A yard needs water to launch into, so ships and works are only
-        offered at a harbour. Men are not launched: any settlement you
-        hold can raise them, and the inland towns — which can build
-        nothing else at all — are the whole reason that distinction
-        exists.
-        """
+        """Where you could order this."""
         troops=self.build_category=='Troops'
         return [i for i in self.world.islands
                 if self.world.mine(i.side) and (troops or i.naval)]
@@ -679,15 +607,10 @@ class CommandPanels:
             error=self.world.build_error(self.world.me,self.build_base,item)
             bill=self.world.material_bill(self.world.me,item)
             needs='  '.join(f'{k[:4]} {v:.0f}' for k,v in bill.items())
-            # Food is the one cost payable in either grain, so it is
-            # shown as one figure rather than as rice and wheat apart.
             grain=self.world.food_bill(self.world.me,item)
             if grain:
                 needs=(f'Food {grain:.0f} (rice or wheat)'
                        +('  '+needs if needs else ''))
-            # A tenth of a day where it matters: the small hulls are under
-            # a day now, and rounding them all to '1 d' hid the difference
-            # between a cargo ship and a transport.
             days=span_days(minutes)
             spell=f'{days:.0f} d' if days>=2 else f'{days:.1f} d'
             self.button(f'{item_name(item)}  •  {cost} cr  •  {spell}',
@@ -770,12 +693,6 @@ class CommandPanels:
             pg.draw.line(self.screen,(34,48,60),(x,y-8),(x+w,y-8))
         self.pager(x,self.panel.bottom-40,w,len(entries),per)
 
-    # Every rate the economy runs on, adjustable in play. Label, tuning key,
-    # and what one notch is worth.
-    # One dial per rate. There used to be a pair for income and a pair
-    # for convoy yield, yours and the opponent's, which cannot be asked
-    # of a sector with thirteen countries in it: every rate now applies
-    # to everybody and a power's own weight scales it.
     DIALS=[('Income (all powers)','income',.1),
            ('Material per convoy','material_yield',.1),
            ('Credits per trade convoy','trade_credits',.1),

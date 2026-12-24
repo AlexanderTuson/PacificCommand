@@ -1,11 +1,4 @@
-"""What a task force actually does: campaign steps and battle plans.
-
-The campaign says what the force is for. This says what it does about it
-this afternoon, and — when there is an enemy in sight — under what plan it
-fights. A plan is held for a while rather than reconsidered every cycle,
-because a force that changes its mind every five minutes never carries
-anything out.
-"""
+"""What a task force actually does: campaign steps and battle plans."""
 import math
 
 WARSHIPS = ('BB', 'CA', 'CL', 'DD')
@@ -21,8 +14,6 @@ class FleetTactics:
 
     # -- running the campaigns -------------------------------------------
 
-    # How near an enemy has to be before the campaign waits and the force
-    # fights. Beyond this the staff's intent still governs.
     ACTION_RANGE = 34.0
 
     def combat_members(self,f):
@@ -45,17 +36,7 @@ class FleetTactics:
                    and math.dist([s.x,s.y],pos)<=25 for s in guns)
 
     def force_fit(self,f):
-        """Worth telling off to a campaign at all: the loose test.
-
-        These are two different questions and one gate was answering both.
-        Allocation demanded that every ship be above seventy per cent and
-        closed up within twenty-five miles, which a force with one tired
-        destroyer in it can never be — and nothing was sending that
-        destroyer home, so the whole fleet was permanently ineligible and
-        every landing the staff proposed starved for want of anybody to
-        do it. Fitness to be *given* a job is judged on the force as a
-        whole; fitness to *start* it is force_ready, tested later.
-        """
+        """Worth telling off to a campaign at all: the loose test."""
         guns=self.combat_members(f)
         if len(guns)<2:return False
         health=sum(s.hp for s in guns)/sum(s.max_hp for s in guns)
@@ -68,15 +49,7 @@ class FleetTactics:
                                       for s in guns)>=2 for t in transports)
 
     def assemble(self,f):
-        """Send the force to a rendezvous and then leave it alone.
-
-        A rendezvous is a standing order. Working it out afresh every five
-        minutes moved the whole station a little each time — the group's
-        centre shifts as the ships close on it, which shifts the station
-        they were steering for — so they chased a point that kept walking
-        away and the formation never came together. Half of all the orders
-        the staff issued in a campaign came out of this one call.
-        """
+        """Send the force to a rendezvous and then leave it alone."""
         units=[s for s in self.members(f) if s.order!='Repair']
         if not units:return
         base=self.staging_base(f.side,self.tactical_position(f))
@@ -95,10 +68,6 @@ class FleetTactics:
             if not forces:
                 continue
             step = getattr(self, 'step_'+campaign.kind.lower(), None)
-            # An enemy in sight settles the matter for now. Whatever the
-            # force was sent out to do, it fights the action in front of
-            # it under a proper plan first — except a raider, whose whole
-            # business is not fighting, and a beaten fleet told to rebuild.
             fighting = campaign.kind not in ('Raid', 'Rebuild')
             if not self.start_operation(campaign,forces):
                 continue
@@ -142,12 +111,7 @@ class FleetTactics:
             self.move_group(units, base.anchor, manual=False, f=f)
 
     def step_seize(self, campaign, forces):
-        """Take a harbour: reduce the battery, land, then hold the ground.
-
-        The phases matter. Sending the transport in before the guns are
-        down is how a landing force gets shot off the beach, and the old
-        brain did exactly that every time.
-        """
+        """Take a harbour: reduce the battery, land, then hold the ground."""
         island = self.entity(campaign.target)
         if island is None:
             campaign.state = 'Abandoned'
@@ -191,12 +155,6 @@ class FleetTactics:
                     self.order_ships([s.id], 'Land marines', target=island.id,
                                      manual=False)
                 elif have < want:
-                    # Empty, the place is not taken and there are not
-                    # enough men ashore to take it: she is the second
-                    # wave. Home, load, and come back — which is the
-                    # difference between a landing and a raid, and the
-                    # thing the old pipeline never did. Her troops are
-                    # ashore fighting for the island she is leaving.
                     self.fetch_reinforcements(campaign, s)
             if escorts:
                 self.screen(escorts, island.anchor, self.threat_axis(f, island.anchor))
@@ -207,13 +165,7 @@ class FleetTactics:
             campaign.state = 'Pressing'
 
     def fetch_reinforcements(self,campaign,ship):
-        """Send an emptied transport back for the next wave.
-
-        She goes to the nearest harbour of ours with troops standing at
-        it, failing that to the staging base, and takes on whatever is
-        waiting on the quay when she gets there. The land staff is
-        meanwhile walking divisions down to the water for exactly this.
-        """
+        """Send an emptied transport back for the next wave."""
         waiting=[u for u in self.infantry
                  if u.alive and not u.embarked and u.side==ship.side
                  and u.order in ('Hold','Fortify','Embark')]
@@ -250,20 +202,11 @@ class FleetTactics:
             f.raid_kills_base=self.raid_kills(f)
             return
         for ship in units:
-            # Already going there. Re-ordering her every cycle for the days
-            # a refit takes is six thousand orders a campaign that change
-            # nothing.
             if ship.order=='Repair' and ship.target==base.id:continue
             self.order_ships([ship.id],'Repair',target=base.id,manual=False)
 
     def step_raid(self, campaign, forces):
-        """Commerce warfare: find his shipping, sink it, avoid his fleet.
-
-        A raider is not a battle squadron. She goes where the trade is,
-        takes what she can and runs from anything that can hurt her —
-        which is what makes a single heavy ship loose in the sea lanes
-        worth more than her tonnage.
-        """
+        """Commerce warfare: find his shipping, sink it, avoid his fleet."""
         region = next((r for r in self.board.regions if r['id'] == campaign.target), None)
         for f in forces:
             units = self.members(f)
@@ -281,10 +224,6 @@ class FleetTactics:
                         credited.append(key)
             campaign.metrics['merchant_kills']=len(credited)
             elapsed=self.time-f.raid_started
-            # Take a prize and go. A sinking tells him exactly where she is
-            # and he will send something to deal with her, so the sortie
-            # that pays is the short one: the squadron that stayed to find
-            # a second ship is the squadron that met the hunting group.
             success=f.raid_prizes>=1
             if success or elapsed>=2160:
                 f.raid_returning=True
@@ -293,10 +232,6 @@ class FleetTactics:
             f.mission = 'Raid trade'
             base=self.staging_base(f.side,self.tactical_position(f))
             batteries=[i for i in self.islands if self.at_war(f.side,i.side) and i.battery>0]
-            # A raider's worth is in going out again. She comes home when
-            # she is hurt, when her magazines are low, or when her tubes are
-            # empty — not when she is sunk. One squadron that makes four
-            # sorties is worth four that each make one.
             worn=any(s.kind in WARSHIPS
                      and (s.hp<s.max_hp*.75 or s.ammo<35
                           or (s.spec[5] and s.torpedoes<=s.spec[5]*.25))
@@ -308,8 +243,6 @@ class FleetTactics:
             prey = self.nearest_merchant(f)
             danger = self.heavier_force_near(f)
             if danger is not None:
-                # Decline action and open the range. A raider that trades
-                # broadsides with a cruiser squadron is a raider wasted.
                 f.plan = 'Evade'
                 f.plan_until = self.time+self.PLAN_HOLD
                 away = self.away_from(f, danger)
@@ -326,12 +259,7 @@ class FleetTactics:
                 self.sweep(f, region)
 
     def scout_ahead(self, f, toward):
-        """Push the fastest light ship out in front of the force.
-
-        A squadron steaming in one lump sees exactly as far as one ship.
-        Putting a destroyer twenty miles ahead on the line of advance is
-        the cheapest way there is to stop walking into something.
-        """
+        """Push the fastest light ship out in front of the force."""
         units = self.members(f)
         light = [s for s in units if s.kind in ('DD', 'CL') and s.hp/max(1, s.max_hp) > .6]
         if len(units) < 4 or not light:
@@ -396,12 +324,7 @@ class FleetTactics:
     # -- the pieces campaigns are built from ------------------------------
 
     def waiting_room(self, island, ship):
-        """Where a transport loiters while the escorts silence the guns.
-
-        On the friendly side of the objective, out of reach of its battery,
-        and out of reach of any other harbour's guns if there is water to be
-        had: a transport full of marines has nothing to answer them with.
-        """
+        """Where a transport loiters while the escorts silence the guns."""
         anchor = island.anchor
         home = self.home_port(ship.side)
         away = list(home.anchor) if home else [anchor[0]+1,anchor[1]]
@@ -438,12 +361,7 @@ class FleetTactics:
         return [near[0], near[1]]
 
     def screen(self, ships, point, threat):
-        """Station a force between what it is guarding and where trouble is.
-
-        Screening is the thing the old brain never did: it piled every ship
-        onto one spot, so a force covering a landing had its destroyers
-        astern of its battleships and nobody looking the right way.
-        """
+        """Station a force between what it is guarding and where trouble is."""
         dx, dy = threat[0]-point[0], threat[1]-point[1]
         span = math.hypot(dx, dy) or 1
         dx, dy = dx/span, dy/span
@@ -508,12 +426,7 @@ class FleetTactics:
                        if self.at_war(side, i.side) and i.battery > 0)
 
     def away_from(self, f, threat):
-        """Open the range — and not across the front of somebody's batteries.
-
-        The last campaign's raiders took most of the damage that killed them
-        from harbour defences they ran past while escaping something at sea,
-        so a bearing that clears the guns is worth a few miles of detour.
-        """
+        """Open the range — and not across the front of somebody's batteries."""
         pos = self.tactical_position(f)
         dx, dy = pos[0]-threat[0], pos[1]-threat[1]
         span = math.hypot(dx, dy) or 1
@@ -529,22 +442,14 @@ class FleetTactics:
 
     # -- who is out there --------------------------------------------------
 
-    # A laden cargo against an empty coaster. Sinking the one that is
-    # carrying something is what makes a sortie pay.
     PRIZE_WORTH = 22.0
 
     def nearest_merchant(self, f):
-        """The merchantman worth going for: near, and carrying something.
-
-        Taking whatever happened to be nearest sent raiders past loaded
-        material cargoes to sink empty coasters.
-        """
+        """The merchantman worth going for: near, and carrying something."""
         pos = self.tactical_position(f)
         prey = [s for s in self.ships if s.alive and s.convoy and self.at_war(f.side, s.side)
                 and s.id in self.visible[f.side]
                 and self.battery_clear([s.x,s.y],f.side)]
-        # Do not chase a rich cargo into a known stronger escort. Only current
-        # sightings count; the raider does not know unseen fleet positions.
         mine=sum(u.hp for u in self.combat_members(f))
         prey=[s for s in prey if sum(c[4] for c in self.contacts[f.side].values()
               if c[3] in WARSHIPS and self.time-c[2]<120
@@ -563,18 +468,11 @@ class FleetTactics:
         return min(seen, key=lambda s: math.dist(pos, [s.x, s.y]), default=None)
 
     def heavier_force_near(self, f, reach=48):
-        """A sighted enemy strong enough that this force should not fight it.
-
-        Where the threshold sits is the commander's own judgement. A Bold
-        officer takes on odds a Preserving one would turn away from, and
-        both are carrying out the same order.
-        """
+        """A sighted enemy strong enough that this force should not fight it."""
         pos = self.tactical_position(f)
         combat=self.combat_members(f)
         if pos is None or not combat:
             return None
-        # Count support that can contribute within twenty minutes, including
-        # nearby friends from other formations, rather than remote roster hulls.
         def contribution(s):
             gap=max(0,math.dist([s.x,s.y],pos)-s.gun_range)
             arrival=gap/max(.05,self.ship_speed(s)/60)
@@ -598,29 +496,10 @@ class FleetTactics:
                 where = [c[0], c[1]]
                 strongest=c[4]*weight
         knobs = self.command_style(f)
-        # A low margin means he needs little superiority to accept action,
-        # so it *raises* the odds he will stand and fight. Multiplying by
-        # it instead of dividing made every bold officer timid.
         bar = self.BREAK_OFF*knobs['break_off']/max(.4, knobs['margin'])
-        # A force that can still run has the luxury of choosing to fight; one
-        # whose speed has already gone cannot leave later, so it has to decide
-        # now. Speed falls hard with damage — a destroyer that has taken one
-        # substantial hit no longer outruns a battleship — and waiting for the
-        # hull percentage to drop meant the decision to withdraw arrived after
-        # withdrawing had become impossible. The odds this force will accept
-        # therefore fall with the knots it has left.
         if combat:
             legs = min(self.ship_speed(s)/max(1.0, s.spec[1]) for s in combat)
             bar *= .55+.45*max(0.0, min(1.0, legs))
-        # The margin deliberately does *not* apply here. It governs what the
-        # staff brings to a fight, not whether it will have one: putting it
-        # in this test as well produced an opponent that concentrated three
-        # task forces and then declined every action they found, and twelve
-        # days of a campaign passed without a shot. Weight is the point of
-        # the margin; timidity is not.
-        #
-        # However bold, nobody fights at three to one, and however careful,
-        # nobody runs from an even match.
         bar = max(1.05, min(2.40, bar))
         return where if theirs > mine*bar else None
 
@@ -642,12 +521,7 @@ class FleetTactics:
     # -- battle plans ------------------------------------------------------
 
     def break_off(self, f, units):
-        """Should this force disengage, and if so, do it properly.
-
-        Not a rout. The cripples go first and the strongest ship covers
-        them, which is the difference between losing a battle and losing a
-        squadron.
-        """
+        """Should this force disengage, and if so, do it properly."""
         danger = self.heavier_force_near(f)
         committed=self.time<f.withdraw_until and f.withdraw_point is not None
         if danger is None and not committed:
@@ -656,8 +530,6 @@ class FleetTactics:
             f.withdraw_point=self.away_from(f,danger)
             f.withdraw_until=self.time+90
         f.mission='Withdraw';f.plan='Fighting withdrawal';f.plan_until=f.withdraw_until
-        # Everyone makes way. Guns still answer while moving; no stationary
-        # rearguard is left behind to be destroyed after the others escape.
         for s in units:
             threats=[c[:2] for c in self.contacts[f.side].values()
                      if self.time-c[2]<30 and c[3] in WARSHIPS
@@ -678,14 +550,7 @@ class FleetTactics:
                 self.plan_line_of_battle)(f, units, quarry)
 
     def choose_plan(self, f, units, quarry):
-        """How this commander means to fight this action.
-
-        The ships available and the odds decide what is possible; the
-        officer's style decides which of the possibilities he reaches for
-        first. Given the same squadron and the same enemy, a Close-action
-        man goes in with torpedoes where a Stand-off man forms line and
-        holds the range, and a Flanking man sends a division round.
-        """
+        """How this commander means to fight this action."""
         knobs = self.command_style(f)
         heavy = [s for s in units if s.kind in ('BB', 'CA')]
         tubes = [s for s in units if s.kind in ('DD', 'CL') and s.torpedoes > 0]
@@ -715,12 +580,7 @@ class FleetTactics:
         return 'Line of battle'
 
     def plan_reserve_and_counterattack(self, f, units, quarry):
-        """Hold a division back and send it in once the enemy is committed.
-
-        The leading division fights at normal range; the reserve stands
-        off until the enemy has closed with it, then comes in on the
-        quarter.
-        """
+        """Hold a division back and send it in once the enemy is committed."""
         pos = self.tactical_position(f)
         bearing = math.atan2(quarry.y-pos[1], quarry.x-pos[0])
         line = sorted([s for s in units if s.kind in WARSHIPS
@@ -728,8 +588,6 @@ class FleetTactics:
                       key=lambda s: -self.ship_speed(s))
         keep = max(1, len(line)//3)
         reserve, leading = line[:keep], line[keep:]
-        # Commit the fast wing when the enemy is engaged with the fixing group,
-        # rather than measuring from a centre that includes the reserve itself.
         committed = any(math.dist([quarry.x,quarry.y],[s.x,s.y]) < min(12,s.gun_range)
                         for s in leading)
         for s in leading or line:
@@ -755,14 +613,9 @@ class FleetTactics:
         """Heavies in line on a bearing across his course, light ships astern."""
         pos = self.tactical_position(f)
         bearing = math.atan2(quarry.y-pos[1], quarry.x-pos[0])
-        # Lie across his track rather than running straight at him, so the
-        # whole broadside bears instead of the forward turrets only.
         across = bearing+math.pi/2
         line = sorted([s for s in units if s.kind in WARSHIPS],
                       key=lambda s: -self.TARGET_WORTH.get(s.kind, 1))
-        # Where the line chooses to lie is the commander's taste: a
-        # Stand-off officer fights at the top of his range, a Close-action
-        # one brings the squadron in.
         hold = self.command_style(f)['stand_off']
         stand = max((self.fighting_range(s,quarry,hold) for s in line),default=10)
         centre = [quarry.x-math.cos(bearing)*stand, quarry.y-math.sin(bearing)*stand]
@@ -796,15 +649,11 @@ class FleetTactics:
             if s.kind not in WARSHIPS:
                 self.order_ships([s.id],'Move',self.away_from(f,[quarry.x,quarry.y]),manual=False)
         for n, s in enumerate(runners):
-            # Stage the faster wing until nearby attackers can arrive together.
-            # A run already committed is never cancelled by a late straggler.
             wait=(s.attack_run!='in' and len(local)>1 and s.id in arrival
                   and latest-arrival[s.id]>6
                   and math.dist([s.x,s.y],[quarry.x,quarry.y])>9)
             s.tactical_role='rally' if wait else 'torpedo'
             s.tactical_range=max(10,quarry.gun_range+1) if wait else 5.5
-            # Come in on the bow rather than straight down the throat, so
-            # the tubes bear when she gets there.
             side = 1 if n % 2 else -1
             a = bearing+side*math.radians(32)
             stand=s.tactical_range

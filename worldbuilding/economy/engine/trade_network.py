@@ -2,7 +2,7 @@
 
 from collections import defaultdict
 from functools import lru_cache
-from math import ceil, dist, hypot
+from math import ceil, dist
 
 import numpy as np
 import shapely as geo
@@ -227,8 +227,6 @@ class FreightNetwork:
             if not all(self.land.buffer(.02).covers(Point(p)) for p in value["gate"]):
                 raise ValueError(f'Passage {value["id"]} does not connect two shores')
             self.gates[value["id"]] = {**value, "point": rounded(line.interpolate(.5, normalized=True).coords[0])}
-        # Identify sheltered water between two nearby shores. Record the cross-section,
-        # then treat it as infrastructure shared by all the routes that cross it.
         if not self.config.get("estimate_passages", True):
             return
         sea = self.trees["general"][0]

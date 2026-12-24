@@ -1,12 +1,4 @@
-"""Greater Marudu (root: Bruneian). Natuna, the greater half.
-
-Persona A, The Ancestor Claim      (+ Mandinka, Icelandic)
-Persona B, The Gold-Stool Court    (+ Ashanti, Chinese)
-Persona C, The Orators' Court      (+ Greek, Punjabi)
-
-Bruneian and Chinese officers come from `officer_names`; their ship names are
-written below. Mandinka, Icelandic, Ashanti, Greek and Punjabi are new.
-"""
+"""Greater Marudu (root: Bruneian)."""
 
 CULTURES = {
 

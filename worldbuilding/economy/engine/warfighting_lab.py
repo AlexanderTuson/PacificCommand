@@ -3,7 +3,7 @@
 Every variant starts from the same 1942 opening. Only compact yearly figures are kept, so
 several ten-year runs fit in memory side by side.
 
-  python warfighting_lab.py prepare --prior <campaign folder>   build the shared map cache once
+  python warfighting_lab.py prepare                             build the shared map cache once
   python warfighting_lab.py routes                              save the routes found so far for the repository
   python warfighting_lab.py run NAME --stage 2 --features yards --months 120 --fleets approved
 """
@@ -20,10 +20,7 @@ import free_market
 import market_response
 import modern_world
 import new_1942
-from trade_network import rounded
-from run_military_industrial import source, scenario
-from run_recovery import network_setup
-from build_trade_atlas import read_json
+from base_1942 import network, opening_world, read_json, scenario
 
 HERE = Path(__file__).resolve().parent
 ROUTES = HERE / "Known Routes 1942.txt.gz"      # routes already found on the fixed 1942 map, so a fresh copy need not search again
@@ -35,25 +32,13 @@ TAXES = ("direct_tax_received", "enterprise_tax_received", "export_duty_received
          "import_tariff_received", "commercial_business_tax_received")
 
 
-def prepare(cache, prior):
-    net = network_setup()
+def prepare(cache):
+    net = network()
     seed = {}
-    for path in sorted(prior.glob("*/Market ledger.json.gz")) if prior else ():
-        with gzip.open(path, "rt", encoding="utf8") as f:
-            old = json.load(f)
-        ports = {p["id"]: p for p in old["ports"]}
-        for q in old["routes"]:
-            x, y, mode = q.get("from_port"), q.get("to_port"), q.get("mode")
-            if (x in net.ports and y in net.ports and x in ports and y in ports and q["id"] == f"{x}/{y}/{mode}"
-                    and all(ports[k]["point"] == list(rounded(net.ports[k]["point"])) for k in (x, y))):
-                seed[x, y, mode] = {**q, "path": []}
-        del old
-    if not seed and ROUTES.exists():
+    if ROUTES.exists():
         seed, *known = ast.literal_eval(gzip.decompress(ROUTES.read_bytes()).decode("utf8"))
         with open(Path(cache).parent / "paths-known.pickle", "wb") as f:
             pickle.dump(tuple(known), f, protocol=5)
-    net.__dict__.pop("sea", None)
-    source(8)
     with open(cache, "wb") as f:
         pickle.dump((net, seed), f, protocol=5)
     print("Cached", len(seed), "routes", flush=True)
@@ -164,10 +149,7 @@ def by_good(m, months):
 
 
 def remember_geometry(net, seed, cache):
-    """Reuse sea and land paths found by earlier runs. They depend only on the fixed 1942 map.
-
-    Only distances, costs, ports and passages matter here, so the drawn line of each route is left out.
-    """
+    """Reuse sea and land paths found by earlier runs."""
     def plain(found):
         if isinstance(found, dict):
             return {**found, "path": []}
@@ -207,7 +189,7 @@ def load(cache, conf, fleets):
         net, seed = pickle.load(f)
     slim(net)
     remember_geometry(net, seed, Path(cache))
-    world = read_json(HERE / "Military Industrial Stage 8.atlas.json")["frames"][0]["world"]
+    world = opening_world()
     modern_world.apply(world, conf)
     if fleets == "approved":
         approved = read_json(HERE / "Approved Fleets 1942.json")["warships"]
@@ -226,8 +208,7 @@ def load(cache, conf, fleets):
 
 def add_war(conf, sides, first, last):
     """Put two nations at war and fully mobilize both, as a test of the economy rather than of history."""
-    ids = {row["name"]: row["id"] for row in read_json(HERE / "Military Industrial Stage 8.atlas.json")
-           ["frames"][0]["world"]["economy"]["nations"]}
+    ids = {row["name"]: row["id"] for row in opening_world()["economy"]["nations"]}
     a, b = (ids[name] for name in sides)
     conf["relations"] = [*conf["relations"], {"a": a, "b": b, "stance": "war", "score": -10, "first_month": first, "last_month": last}]
     conf["realms"] = dict(conf.get("realms", {}))
@@ -239,7 +220,7 @@ def run(name, cache, out, stage, features, months, fleets, changes=None, war=Non
     unknown = set(features) - set(FEATURES) - set(MODERN_FEATURES)
     if unknown or (features and not stage):
         raise ValueError(f"Unknown features {unknown}, or features used without stage 1 or 2")
-    conf = scenario(8, 10)
+    conf = scenario()
     conf.update(military_industrial_revision=2, warfighting_reform_stage=stage, warfighting_features=list(features),
                 world_steps=list(world), name=name, **(changes or {}))
     if war:
@@ -283,7 +264,6 @@ def main():
     a.add_argument("name", nargs="?")
     a.add_argument("--cache", type=Path, default=HERE / "Warfighting Test" / "network.pickle")
     a.add_argument("--out", type=Path, default=HERE / "Warfighting Test")
-    a.add_argument("--prior", type=Path)
     a.add_argument("--stage", type=int, default=0)
     a.add_argument("--features", nargs="*", default=[])
     a.add_argument("--world", nargs="*", default=[], choices=modern_world.WORLD_STEPS)
@@ -295,7 +275,7 @@ def main():
     a.cache.parent.mkdir(parents=True, exist_ok=True)
     a.out.mkdir(parents=True, exist_ok=True)
     if a.action == "prepare":
-        prepare(a.cache, a.prior)
+        prepare(a.cache)
     elif a.action == "routes":
         share_routes(a.cache)
     else:

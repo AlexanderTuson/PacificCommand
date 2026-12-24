@@ -1,9 +1,4 @@
-"""Closing the gaps in a hand-drawn map.
-
-The point of these is the restraint as much as the joining: a drawn map is
-the player's work, and the only thing the game is allowed to move is an
-endpoint that plainly meant to touch something.
-"""
+"""Closing the gaps in a hand-drawn map."""
 import math
 import unittest
 
@@ -37,11 +32,7 @@ def dry_run(lf, land, length=40, angle=0.0):
 
 
 def seaward_run(lf, land, short_by=5):
-    """A straight course from the middle of an island towards a coast.
-
-    Stops a few miles inland of the water, which is what a drawn river
-    does and what the snapping is there to finish.
-    """
+    """A straight course from the middle of an island towards a coast."""
     best = []
     for k in range(24):
         a = math.tau*k/24
@@ -213,7 +204,6 @@ class SnapTests(unittest.TestCase):
     def test_real_drawing_keeps_smoothing_and_interior_coordinates(self):
         import copy,json,hashlib
         from pathlib import Path
-        from unittest.mock import patch
         path=Path(mapink.INK_FILE);digest=hashlib.sha256(path.read_bytes()).hexdigest()
         raw=json.loads(path.read_text());ink=mapink.MapInk.load(geography.MAP_SEED)
         w=World(23,13,15);lf=w.board.landform

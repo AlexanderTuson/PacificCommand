@@ -1,14 +1,4 @@
-"""The four arms, and what they cost.
-
-Each arm has to be worth raising for a reason that is not simply "it is
-better". Marines land unscathed where infantry are cut up on the way in.
-Armour wants open country and is a liability in the jungle. Artillery
-kills what cannot reach it and dies to anything that can.
-
-The yardstick throughout is the even infantry fight: two divisions on the
-same ground wreck each other over several hours and both give way. Every
-claim below is measured against that rather than asserted.
-"""
+"""The four arms, and what they cost."""
 import os
 os.environ['SDL_VIDEODRIVER'] = 'dummy'
 os.environ['SDL_AUDIODRIVER'] = 'dummy'

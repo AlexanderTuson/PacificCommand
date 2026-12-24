@@ -1,18 +1,4 @@
-"""The campaign chronicle: a structured record of everything that happened.
-
-The game already keeps a human-readable log and a battle archive. Those are
-written for a player reading the screen. This is written for a reader — human
-or machine — reconstructing the war afterwards: who moved where, who shot whom
-how many times, how long a ship was at sea, and what state the theatre was in
-when each engagement opened.
-
-Everything here is observational. The chronicle never influences the simulation.
-
-Storage is bounded on purpose. Position tracks are sampled rather than
-continuous, a sample is only kept when a ship has actually moved, and gunnery
-is aggregated into one record per attacker/victim/weapon rather than one per
-shell. A long campaign lands in the low megabytes.
-"""
+"""The campaign chronicle: a structured record of everything that happened."""
 import json
 import math
 
@@ -38,10 +24,6 @@ class Chronicle:
         self._observations = {}
         self._last_snapshot = {}
         self._last_order = {}
-        # Set by the flight recorder while it is armed, so everything that
-        # already passes through here lands in the recording too without
-        # every call site having to know the recorder exists. Never saved:
-        # it is a live callback, not part of the record.
         self.mirror = None
 
     # ---------------------------------------------------------------- events
@@ -147,12 +129,7 @@ class Chronicle:
     # ----------------------------------------------------------------- orders
 
     def ordered(self, world, ship, order, point, target):
-        """Record a change of orders, not the automatic nudges that restate one.
-
-        Station-keeping re-issues the same order every few minutes with a
-        slightly different berth; logging each one would bury the real
-        decisions and bloat the file for no gain.
-        """
+        """Record a change of orders, not the automatic nudges that restate one."""
         entry = self.dossier(ship)
         entry['orders'] += 1
         previous = self._last_order.get(ship.id)
@@ -279,8 +256,6 @@ class Chronicle:
     # ----------------------------------------------------------- persistence
 
     def data(self):
-        # The dedup and sampling clocks are part of the state: without them a
-        # reloaded campaign would re-record orders it had already filed.
         return {'version': VERSION, 'events': self.events, 'dossiers': self.dossiers,
                 'tracks': self.tracks, 'duels': self.duels, 'snapshots': self.snapshots,
                 'next_sample': self.next_sample, 'observations': self._observations,

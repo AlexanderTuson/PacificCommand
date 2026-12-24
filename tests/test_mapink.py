@@ -1,17 +1,10 @@
-"""The map editor's ink: drawn rivers and roads over the generated map.
-
-Worth testing because none of it is visible from the game's own behaviour. A
-drawn road that quietly fails to be filed under the right island, or ink that
-survives a change of map seed, would both look like the drawing simply did not
-happen — and the player would have lost work without being told.
-"""
+"""The map editor's ink: drawn rivers and roads over the generated map."""
 import math
 import os
 import tempfile
 import unittest
 
 import geography
-import mapink
 from mapink import MapInk, RIVER, ROAD, island_under
 from simulation import World
 
@@ -39,9 +32,6 @@ class InkFileTests(unittest.TestCase):
         self.assertEqual(back.roads[0]['path'], [[10, 10], [20, 22], [31, 30]])
 
     def test_ink_from_another_map_is_ignored(self):
-        # The strokes are positions on one particular coastline. Laid over a
-        # different map they would be meaningless, so they are dropped
-        # rather than drawn in the wrong place.
         ink = MapInk(4242)
         ink.add_stroke(ROAD, [[10, 10], [20, 20]], 1)
         ink.save(self.path)
@@ -139,8 +129,6 @@ class InkOnTheMapTests(unittest.TestCase):
                          before)
 
     def test_the_pen_draws_rivers_and_roads_and_nothing_else(self):
-        # Hamlets were a third kind of mark and are gone. Drawing on an
-        # island must not invent any settlement at all.
         ink = MapInk(geography.MAP_SEED)
         ink.add_stroke(ROAD, self.drawn_line(), self.land['id'])
         self.board.apply_ink(ink)
@@ -162,9 +150,6 @@ class InkOnTheMapTests(unittest.TestCase):
         self.assertGreater(self.board.ink_stamp, first)
 
     def test_a_point_on_land_belongs_to_the_island_it_is_on(self):
-        # Taken from the nearest island centre, a point near the edge of a
-        # big island was filed under a small neighbour, and the stroke then
-        # vanished. The land raster is the authority.
         point = self.inland_point(2.1)
         self.assertEqual(island_under(self.board, *point), self.land['id'])
 

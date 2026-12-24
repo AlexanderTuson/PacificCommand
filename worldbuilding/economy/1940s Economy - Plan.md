@@ -1,6 +1,6 @@
 # A real 1940s economy: approved design
 
-**Approved by Alexander on 22 December 2026, including engineering and tourism. Nothing here is built or tested yet.** The [build plan](1940s%20Economy%20-%20Build%20Plan.md) explains how, and replaces this file where they differ. It gives every industry several rivals.
+**Approved by Alexander on 22 December 2026, including engineering and tourism.** Its main stages are now built; see the [build log](README%20-%20Modern%20Economy.md). The [build plan](1940s%20Economy%20-%20Build%20Plan.md) explains how, and replaces this file where they differ. It gives every industry several rivals.
 
 "Today" figures come from the current 1942 simulation, in game dollars per year. Anything marked *guess* is a starting number to argue about.
 
@@ -140,7 +140,7 @@ Quinine already exists as a crop in your older game.
 | Talumara | **Chemicals and medicine**, rubber | Coal, steel, food |
 | Samarvan | **Railways and trucks**, copper | Fuel, food |
 | Aravela | **Shipbuilding**, merchant shipping | Oil |
-| Vardburg | **Precision engineering**: tools for everyone's factories | Fuel |
+| Ilaron | **Precision engineering**: tools for everyone's factories | Fuel |
 | Seyakara | **Radio, optics and instruments** | Food, oil, steel |
 | Indravai | **Textiles**, with a rival film industry | Fuel, steel |
 | Savarene | **Wine and spirits**, shipbuilding, insurance | Oil, cotton |

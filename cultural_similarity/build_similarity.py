@@ -1,8 +1,4 @@
-"""Build the 38 x 38 cultural similarity matrix and cluster it.
-
-Run:  python cultural_similarity/build_similarity.py
-Writes to output/cultural_similarity/.
-"""
+"""Build the 38 x 38 cultural similarity matrix and cluster it."""
 import csv
 import os
 import sys

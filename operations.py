@@ -1,90 +1,26 @@
 """Persistent formations, patrols, local battles and operational AI."""
-from dataclasses import dataclass,field,asdict
+from dataclasses import dataclass, field
 import math
-from geography import inside, within, WIDTH, HEIGHT
-from nations import nation
+from geography import within, WIDTH, HEIGHT
 
-# Which produce is a strategic material rather than something to sell. These
-# are the keys of simulation.MATERIALS, repeated here rather than imported
-# because simulation imports this module. Rice and wheat belong on the list:
-# they are stockpiled and drawn on like anything else, and until they were
-# added a rice harbour paid credits while the sector's food came from
-# nowhere but the home island's own fields.
 MATERIALS = ('Oil', 'Iron', 'Rubber', 'Copper', 'Coal', 'Rice', 'Wheat')
 
-# Repeated here for the same reason MATERIALS is: simulation imports
-# this module, and the four files that already carry this tuple carry
-# it as a literal rather than reach across the import.
 WARSHIPS = ('BB', 'CA', 'CL', 'DD')
 
-# The economy, in one place. This is the only copy of these numbers: there
-# used to be a second PORT_TRADE in simulation.py and the two drifted, so
-# the table that was being tuned was not the table being paid out from.
-#
-# The sector runs on shipping. A harbour earns nothing by being owned —
-# it earns when a hull gets through — so the figures below are set low
-# enough that no fleet can be funded by sitting still, and the sailings
-# are frequent enough that the sea lanes are always carrying something
-# worth sinking.
-#
-# Credits a landed mercantile cargo is worth, by the level of the port it
-# sailed from. Many small cargoes rather than a few large ones: losing one
-# should sting without being a catastrophe, and raiding should be a steady
-# bleed rather than a lottery.
 PORT_TRADE = {0: 0, 1: 38, 2: 62, 3: 92, 4: 130, 5: 175}
-# Tons of a strategic material a landed cargo brings in: a base load, plus
-# a share of it again for every level of the harbour's works.
 MATERIAL_CARGO = 11.0
 MATERIAL_PER_LEVEL = .556
-# How long a harbour waits between sailings, in minutes: a little under
-# half a day, against the two to three days it used to be. The point of
-# the change is that a harbour's worth is now spread over many small
-# cargoes. Sinking one is a nuisance rather than a disaster, but a lane
-# left unpatrolled for a week bleeds badly, and a blockade that holds is
-# worth more than any single prize.
 TRADE_INTERVAL = (450, 750)
-# How many laden cargoes one side may have at sea at once. The cap, not the
-# interval, is what really limits the trade once the sailings are frequent,
-# so it has to rise with them or the extra hulls are never chartered.
 TRADE_AFLOAT = 12
-# The coastal traffic between two of your own bases: no cargo that pays, but
-# it is hulls on the water, so it is what a raider finds and what a screen
-# has to cover. Kept busier than the paying trade for exactly that reason.
 COASTER_INTERVAL = (420, 900)
 COASTER_AFLOAT = 8
 
-# -- the merchant marine ---------------------------------------------------
-#
-# Hulls are on a register, not conjured for each voyage. Every cargo at sea
-# is holding one of a finite number of bottoms; one that arrives goes back on
-# the register and can be chartered again, and one that is sunk comes off it
-# for good. A replacement is laid down, takes days, and costs money, and
-# until she swims the side simply carries less however much its harbours
-# produce. That is what makes commerce raiding worth the voyage: it does not
-# only cost the cargo, it costs the carrying.
-#
-# The register a side's economy can support is what it holds. Four harbours
-# keep a dozen bottoms busy; a sector's worth keeps the ceiling.
 MERCHANT_BASE = 7
 MERCHANT_PER_PORT = 1.4
 MERCHANT_MAX = 24
-# How long a yard takes over a replacement, and what she costs when she
-# joins the register. A larger economy turns one round quicker, which is
-# the whole of the difference now: these were two fixed pairs naming Blue
-# and Red, the opponent's being half again as quick because he was the
-# opponent. A power's `scale` divides the wait.
 MERCHANT_REPLACEMENT = (2250.0, 3350.0)
 MERCHANT_REPLACEMENT_COST = 110
-# What the seat of government's own fields pay, against what the same
-# produce would be worth brought in by sea. It is less because it cannot
-# be sunk: see `work_hinterland`.
 HINTERLAND_SHARE = .5
-# How far a treasury may be overdrawn. Spending the last credit before a
-# raider finds your shipping used to cost nothing at all, which made
-# running the balance down to nothing the correct play; now the bill is
-# presented whatever is in hand, and nothing is built until it is worked off.
-# It stops at about the price of a battleship: a fortnight of building lost
-# is a punishment, and a debt nothing could ever repay is only a dead game.
 OVERDRAFT_LIMIT = 1500.0
 
 @dataclass
@@ -110,9 +46,6 @@ class Formation:
     heavy:str='Centre'
     facing:str='Auto'
     flagship:int|None=None   # the ship the force's flag flies in
-    # The campaign this force is serving, and the battle plan it is
-    # fighting under. A plan is held until plan_until so a force commits to
-    # it instead of changing its mind every time the staff reconsiders.
     campaign:int|None=None
     plan:str=''
     plan_until:float=0.0
@@ -125,14 +58,7 @@ class Formation:
 
 @dataclass
 class Campaign:
-    """A thing the high command is trying to achieve, over weeks.
-
-    Everything above the level of a single engagement. A campaign names an
-    intent, holds the forces told off for it, and is reviewed on a slow
-    clock rather than reconsidered every five minutes — which is what lets
-    the AI see a landing through instead of turning for home the first time
-    a cruiser appears on the horizon.
-    """
+    """A thing the high command is trying to achieve, over weeks."""
     id:int
     side:str
     kind:str                 # Seize / Raid / Hunt / Escort / Rebuild
@@ -185,38 +111,11 @@ class Operations:
     def init_operations(self):
         self.formations=[];self.battles=[];self.battle_serial={}
         self.battle_notice=None;self.operation_timer=0
-        # The campaigns each side is prosecuting, and when its staff next
-        # sits down to reconsider them.
-        # The staff does not meet on the opening tick. A war plan drafted,
-        # forces told off and a squadron at sea inside the first five
-        # minutes is how the opponent used to put a raider on the player's
-        # home anchorage before the player had seen a single enemy hull.
-        # The player's own staff is on call from the first minute — it does
-        # nothing until he hands it task forces. Everybody else's waits.
         self.campaigns=[];self.staff_at={side:(0.0 if p.player else self.FIRST_CONFERENCE)
                                          for side,p in self.powers.items()}
         self.fleet_names={side:set() for side in self.powers}
-        # Five fields lived here — ai_strategy, ai_reason,
-        # ai_enemy_estimate, ai_assessment_at and ai_budget — written
-        # every cycle, saved every save, and read by nothing. They were
-        # the old single-opponent brain's assessment of a single enemy,
-        # and what replaced it is `aicommand.war_picture`, which makes
-        # the same judgement per side and does it from the contacts
-        # that side actually has. One sector-wide 'strategy' cannot
-        # mean anything with thirteen staffs in it.
-        # The difficulty dict lived here: a 35% income bonus, a 12%
-        # purchase discount, two extra reserve fleets, yards that worked
-        # a third faster and a second slipway nobody else could have —
-        # all of it for Red, because Red was the only opponent. The
-        # sector has twelve now and the tier does the job instead: a
-        # sultanate on eight settlements is an easy game and a city
-        # state on one jetty is a brutal one. Kept as an empty dict so
-        # a save written before this still loads.
         self.difficulty={}
 
-    # Fleets are named the way fleets are named: for the water they are meant
-    # to hold, for where they sit in the line of battle, for what they are for,
-    # or by a number that means nothing to anyone outside the staff.
     CARDINALS=('Northern Force','Southern Force','Eastern Force','Western Force','Centre Force',
                'Van Force','Rear Force','Detached Force')
     PURPOSES=('Expeditionary Force','Invasion Force','Covering Force','Striking Force',
@@ -248,7 +147,7 @@ class Operations:
         self.fleet_names.setdefault(side,set()).discard(name)
 
     def members(self,f,alive=True):
-        from simulation import Ship,Plane
+        from simulation import Ship
         return [u for uid in f.members if (u:=self.entity(uid)) is not None and (not alive or (u.alive if isinstance(u,Ship) else u.status!='Lost'))]
 
     def formation_for(self,uid):return next((f for f in self.formations if uid in f.members),None)
@@ -329,11 +228,7 @@ class Operations:
         return [round(place[0],1),round(place[1],1)]
 
     def gather_stations(self,ships,point,f=None):
-        """Assign each ship a berth around one point, in formation if ordered.
-
-        Ships converge on the destination instead of holding whatever spacing
-        they happened to have, so a newly joined ship closes up with the rest.
-        """
+        """Assign each ship a berth around one point, in formation if ordered."""
         if f is None:f=self.formation_for(ships[0].id) if ships else None
         shaped=self.shaped_stations(ships,point,f)
         if shaped is not None:return shaped
@@ -341,12 +236,7 @@ class Operations:
         rings={}
         for s in ships:rings.setdefault(self.STATION_RING.get(s.kind,2),[]).append(s)
         berth=self.berth
-        # The screen is oriented by where the force is coming from, but each ship's
-        # berth within it depends only on its id. Stations must be stable: if they
-        # drift every time the AI re-plans, every ship re-runs its pathfinder.
         cx=sum(s.x for s in ships)/len(ships);cy=sum(s.y for s in ships)/len(ships)
-        # Snap the approach bearing to 45 degrees so closing on the point does not
-        # nudge every berth, and round the berths themselves for the same reason.
         facing=round(math.atan2(cy-point[1],cx-point[0])/(math.pi/4))*(math.pi/4)
         for ring,members in rings.items():
             if ring==0 and len(members)==1:
@@ -412,8 +302,6 @@ class Operations:
         rendezvous=self.formation_position(f) if f.members else None
         self.detach(uid)
         f.members.append(uid)
-        # A flag officer's drills reach the ships under his command, so the
-        # moment a ship joins or leaves a force, what she is worth changes.
         self.roster_changed()
         if isinstance(unit,Ship):
             unit.group=f.name
@@ -449,28 +337,7 @@ class Operations:
         return 'Escort Squadron'
 
     def post_to_squadron(self,ship):
-        """Post a newly commissioned hull to a force that wants her.
-
-        **Nothing did this.** Task forces were made once, at the
-        founding, out of the groups `found_realm_navies` dealt; every
-        hull built afterwards was commissioned into the group
-        'Independent', which is not a formation but the interface's
-        word for belonging to none. So a replacement was invisible to
-        `allocate`, to `requisition` and to `force_fitness`, and a
-        realm's fighting navy was frozen at whatever it opened with
-        however much it built.
-
-        Measured on seed 1, which is how it was found: Red lost its
-        three transports by the third day, rebuilt all three by the
-        fifth — and never mounted another landing for the rest of the
-        campaign, because `landing_party` asks for a force holding
-        both troops and two escorts and the new transports were in no
-        force at all. Six regiments sat in their holds for six days
-        while twenty-six divisions stood on Hold ashore.
-
-        A destroyer goes where the screen is thinnest, the landing
-        force first; everything else joins the squadron of its class.
-        """
+        """Post a newly commissioned hull to a force that wants her."""
         from simulation import Ship
         if not isinstance(ship,Ship) or ship.convoy:return None
         if self.formation_for(ship.id) is not None:return None
@@ -507,8 +374,6 @@ class Operations:
             groups=list(dict.fromkeys(s.group for s in self.ships if s.side==side and not s.convoy))
             for group in groups:
                 units=[s.id for s in self.ships if s.side==side and s.group==group]
-                # Ships start moored where they lie; they do not steam into a
-                # heap the moment the campaign opens.
                 if units:self.make_formation(units,group,side=side,gather=False)
             homes=sorted({p.home for p in self.planes if p.side==side})
             for home in homes:
@@ -557,12 +422,7 @@ class Operations:
         return True,'Patrol assigned. Ships follow navigable routes between the corners.'
 
     def patrol_area(self,f,region):
-        """Patrol a named sea area: a circuit inside it, engaging what turns up.
-
-        The force works round a ring of stations set inside the area's own
-        boundary rather than a box drawn over it, so patrolling the Banda Sea
-        means actually covering the Banda Sea.
-        """
+        """Patrol a named sea area: a circuit inside it, engaging what turns up."""
         if f.kind!='Task force':return False,'Select a task force first.'
         polygon=[list(p) for p in region['polygon']]
         cx,cy=region['x'],region['y']
@@ -644,8 +504,6 @@ class Operations:
             battle.ended=None;battle.result='Ongoing';battle.final_states={}
             battle.events.append([self.time,'Action resumed.'])
         if battle is None:
-            # A fight ashore is named for the ground it was fought over,
-            # not for the nearest headland out at sea.
             where=(self.board.land_place(x,y) if category in self.ASHORE
                    else self.board.battle_place(x,y))
             stem=('Raid ' if category=='Air raid' else 'Battle ')+where
@@ -653,11 +511,6 @@ class Operations:
             name=stem if number==1 else f'{stem} — engagement {number}'
             battle=Battle(self.ident(),name,x,y,self.time,self.time,category=category)
             self.battles.append(battle)
-            # Fighting in the same water as an action still running or only
-            # just finished is the next phase of that fight, not news. It
-            # gets its own entry in the archive, because a siege is written
-            # up as a sequence of engagements, but the commander has already
-            # been called to the bridge once and that is enough.
             if nearby:battle.announced=True
             if self.mine(a.side) or self.mine(b.side):self.note(name+' has begun.')
             self.chronicle.battle_opened(self,battle)
@@ -671,10 +524,6 @@ class Operations:
                 health=getattr(u,'hp',None)
                 if health is None:health=getattr(u,'strength',getattr(u,'garrison',0))
                 battle.forces[str(u.id)]={'name':u.name,'type':kind,'side':u.side,'health':health,'joined':self.time}
-        # Only an action worth leaving the bridge for interrupts the commander.
-        # Shelling a shore that cannot shoot back goes in the log and nowhere
-        # else; so does a brush that only grows into a battle later, which is
-        # announced on the tick the second fleet actually joins it.
         if not battle.announced and self.worth_announcing(battle):
             battle.announced=True
             self.battle_notice=battle.id;self.alert='Battle begun: '+battle.name
@@ -684,29 +533,16 @@ class Operations:
         return battle
 
     def worth_recording(self,a,b):
-        """Is this an engagement, or just a ship firing at scenery?
-
-        Two forces that can both hurt each other are a battle. A cruiser
-        shelling a silenced jetty is not, however loud it is, and the archive
-        is worth more when it holds the former and not the latter.
-        """
+        """Is this an engagement, or just a ship firing at scenery?"""
         from simulation import Island
         for one,other in ((a,b),(b,a)):
             if not isinstance(one,Island):continue
-            # A shore is a combatant while its guns or its garrison are in the
-            # fight: it can answer, or there are marines ashore contesting it.
             contested=one.capture>0 and one.capture_side==other.side
             if one.battery<=0 and not contested:return False
         return True
 
     def worth_announcing(self,battle):
-        """Does this stop the clock and put a card on the chart?
-
-        Only the commander's own war does. His ships in action against an
-        enemy warship, or a landing he is making or suffering. The opponent
-        storming a neutral harbour on the far side of the sector is news for
-        the log; it is not a reason to take him off whatever he is doing.
-        """
+        """Does this stop the clock and put a card on the chart?"""
         from simulation import Island
         ships={'Blue':0,'Red':0}
         ours=False
@@ -723,17 +559,7 @@ class Operations:
         if not ours:return False
         return landing or bool(ships['Blue'] and ships['Red'])
 
-    # How long after an action falls quiet it can flare up again and still be
-    # the same battle. An assault on a harbour goes quiet for hours at a
-    # stretch; treating each lull as a fresh engagement turned one landing
-    # into hundreds of records. A battle still closes after twenty-five
-    # minutes, so the clock is released back to strategic pace either way.
     SAME_BATTLE_WINDOW=900
-    # ...but no action runs longer than this all told. Without a ceiling a
-    # harbour that is fought over for a fortnight became one battle "lasting
-    # 14,077 minutes", which is no use to anybody reading the history. Past
-    # it the fighting is a fresh engagement with a number of its own, which
-    # is how a siege is actually written up.
     MAX_BATTLE_SPAN=960
 
     def update_battles(self):
@@ -855,11 +681,6 @@ class Operations:
         if arrived:
             if base and self.trades_with(ship.side,base.side):
                 base.supplies+=max(0.0,ship.cargo)
-                # What the shipper keeps. A domestic sailing is `split`
-                # 1.0 and `consignee` empty, so it keeps all of it and
-                # this is the arithmetic it always did; a cargo lifted
-                # out of a partner's ground pays him the remainder on
-                # the terms that were signed.
                 share=ship.split if ship.consignee else 1.0
                 other=ship.consignee if self.is_power(ship.consignee) else ''
                 if ship.material:
@@ -900,29 +721,10 @@ class Operations:
                     self.note(f'{ship.side} convoy {ship.name} arrived at {base.name} '
                               f'({base.supplies:.0f} tons in hand).')
         else:
-            # A cargo that never arrives is a cargo you paid to raise and did
-            # not sell, which is the whole point of commerce raiding. The hull
-            # goes with it: she comes off the register and the yards have to
-            # make her good before that bottom carries anything again.
             loss=180+ship.trade_value*self.tuning['trade_credits']
             self.lose_merchantman(ship.side)
-            # A treasury can be overdrawn. Spending the last credit the
-            # moment before a raider finds your shipping used to mean the
-            # loss cost nothing at all; now it goes on the books and
-            # nothing is built until the debt is worked off.
-            #
-            # The loss falls on the side that owned the cargo. Until the
-            # sector had realms in it this branch read `self.money['Red']`
-            # outright, on the reasoning that anyone who was not the player
-            # was the opponent. Measured over ten days with thirteen powers
-            # on the board, that charged Red for thirteen other countries'
-            # sunk cargoes and took its treasury *down* 1,103 credits while
-            # it was winning the war.
             self.money[ship.side]=max(-OVERDRAFT_LIMIT,
                                       self.money.get(ship.side,0.0)-loss)
-            # And the lane is not worked again at once. A harbour that has
-            # just had a cargo taken off it waits for the next sailing rather
-            # than feeding the same raider a fresh hull within the hour.
             if base is not None and base.side==ship.side:
                 base.convoy_wait=max(base.convoy_wait,
                                      self.time+self.rng.uniform(*TRADE_INTERVAL))
@@ -933,8 +735,6 @@ class Operations:
                 self.note(f'{ship.side} convoy lost: {loss:.0f} credits and a bottom off '
                           'the register.')
             if self.mine(ship.side) and self.money[ship.side]<0:
-                # Only the commander is told; everybody else's exchequer is
-                # their own business until the Foreign Office exists.
                 self.note(f'The treasury is overdrawn by {-self.money[ship.side]:.0f} credits. '
                           'Nothing can be ordered until it is in hand again.')
 
@@ -944,14 +744,6 @@ class Operations:
         """How many bottoms this economy can keep on the register."""
         ports=sum(1 for i in self.islands
                   if i.side==side and i.naval and i.level>=1)
-        # Scaled by the power's standing. A city-state with one jetty
-        # supporting the same eight bottoms as a home island would put
-        # most of the sector's shipping in the hands of its smallest
-        # countries, and a good share of the tick budget with it.
-        # It only ever cuts: a realm with eight producing harbours has
-        # honestly earned the bottoms the port count gives it, and
-        # scaling that *up* put most of the sector's register in the
-        # hands of two countries with no navy to escort it.
         held=self.powers.get(side)
         scale=min(1.0,held.scale) if held is not None else 1.0
         return max(1,int(min(MERCHANT_MAX,
@@ -973,19 +765,10 @@ class Operations:
             self.merchant_pool.setdefault(side,cap)
             self.merchant_yard.setdefault(side,0.0)
             if self.merchant_pool[side]>=cap:
-                # A register over its ceiling — ground lost — simply stops
-                # being replaced; the bottoms already afloat are not scuttled.
                 self.merchant_yard[side]=0.0
                 continue
             if not self.merchant_yard[side]:
-                # A yard with one gap to fill takes its time over it. A yard
-                # with half the register gone is on an emergency programme
-                # and turns them out a good deal faster, or a bad fortnight
-                # of raiding would end the side's shipping for the war.
                 short=cap-self.merchant_pool[side]
-                # A larger economy turns one round quicker. This read the
-                # opponent's figures for anybody who was not Blue, so every
-                # city-state replaced its shipping at a great power's rate.
                 held=self.powers.get(side)
                 weight=max(.25,held.scale if held is not None else 1.0)
                 wait=self.rng.uniform(*MERCHANT_REPLACEMENT)/(1+.35*(short-1))/weight
@@ -993,8 +776,6 @@ class Operations:
                 continue
             if self.time<self.merchant_yard[side]:continue
             cost=MERCHANT_REPLACEMENT_COST
-            # Nobody lays one down they cannot pay for except the commander,
-            # whose exchequer may go into the red: see OVERDRAFT_LIMIT.
             if not self.mine(side) and self.money.get(side,0.0)<cost:continue
             self.merchant_yard[side]=0.0
             self.money[side]-=cost
@@ -1020,14 +801,7 @@ class Operations:
 
     def sail_convoy(self,side,source,dest,cargo=110,trade=0,goods='',material='',
                     amount=0,consignee='',split=1.0):
-        """Charter a hull and send it.
-
-        Returns the ship, or None if there is no route — or no bottom left on
-        the register to put the cargo in.
-
-        `consignee` and `split` are the terms a cargo is lifted under
-        when the harbour belongs to somebody else: see `resolve_convoy`.
-        """
+        """Charter a hull and send it."""
         if self.merchant_free(side)<=0:return None
         start=self.board.sea_point(source.anchor)
         if not self.board.route(start,dest.anchor):return None
@@ -1051,13 +825,7 @@ class Operations:
         return ship
 
     def home_port(self,side):
-        """Where a power's trade is landed: a headquarters, or a capital.
-
-        The seat of government, for all thirteen alike. This used to
-        prefer `main` and fall back to the capital, from when two of
-        them had a headquarters and the rest had only a capital; the
-        two are the same thing now.
-        """
+        """Where a power's trade is landed: a headquarters, or a capital."""
         return next((i for i in self.islands
                      if i.side==side and i.capital and i.naval),
                     next((i for i in self.islands
@@ -1073,16 +841,7 @@ class Operations:
         return PORT_TRADE.get(min(5,island.level+1),0)
 
     def tick_trade(self):
-        """Run the sector's trade: a sailing to every harbour that produces.
-
-        This is what owning ground is for. A ship goes out from the
-        headquarters to each settlement you hold, and the voyage pays only
-        when it arrives — a strategic material goes into the stockpile the
-        yards draw on, mercantile produce comes back as credits. So a
-        captured harbour is worth exactly as much as your ability to keep the
-        sea lane to it open, and raiding the enemy's trade is a way of
-        beating him that never fires a shot at his fleet.
-        """
+        """Run the sector's trade: a sailing to every harbour that produces."""
         for side in self.powers:
             home=self.home_port(side)
             if home is None:continue
@@ -1092,15 +851,6 @@ class Operations:
                        if s.convoy and s.alive and not s.convoy_resolved
                        and s.side==side and (s.trade_value or s.material))
             if afloat>=TRADE_AFLOAT:continue
-            # One foreign lane per treaty, and no more. Without a
-            # ceiling of its own, a partner's harbours are simply more
-            # harbours: every power could always find one off cooldown
-            # somewhere in the sector, so all thirteen sat permanently
-            # at `TRADE_AFLOAT` instead of occasionally reaching it,
-            # cargoes afloat went 28 to 70 and the campaign day from
-            # 52s to 66s. Tying it to the number of pacts signed is
-            # also the honest coupling: what a treaty buys you is a
-            # lane, so two treaties buy two.
             working=sum(1 for s in self.ships
                         if s.convoy and s.alive and not s.convoy_resolved
                         and s.side==side and s.consignee)
@@ -1108,39 +858,17 @@ class Operations:
             plan=self.procurement_plan.get(side,{})
             need=dict(self.material_shortfall(side,plan['item'])) if plan.get('item') and self.time<plan.get('until',0) else {}
             ports=sorted(self.islands,key=lambda i:-max((need.get(e['resource'],0) for e in i.exports),default=0)) if need else self.islands
-            # **Your own produce first, and a partner's only with the
-            # shipping your own harbours have left idle.** This is what
-            # a pact is for — until now the only thing a signed one did
-            # was change a stance, because the lane itself was shut by
-            # two side-equality guards, so eight pacts a campaign were
-            # worth precisely nothing to either signatory.
-            #
-            # Ordering it this way rather than throwing every harbour
-            # in the sector into one list is what keeps a pact a
-            # *redirection* of a country's merchant marine instead of a
-            # second one. Measured with the ports pooled: cargoes
-            # afloat went from 28 to 70, every power sat permanently at
-            # its `TRADE_AFLOAT` ceiling instead of occasionally, and
-            # the wall clock went from 52s a campaign day to 66s — a
-            # treaty is not supposed to conjure bottoms out of nothing.
             ports=([i for i in ports if i.side==side]
                    +[i for i in ports if i.side!=side])
             self.work_hinterland(side,home)
             for island in ports:
                 if island is home or not island.resource:continue
-                # A harbour loads one cargo at a time whoever is lifting
-                # it, so working a partner's port puts his own sailing
-                # from it back — the shipping of two countries competes
-                # for the same quay, which is the right constraint and
-                # costs nothing to express.
                 if island.side!=side and working>=lanes:continue
                 share=1.0 if island.side==side else self.pact_share(side,island.side)
                 if share is None:continue
                 if self.time<max(island.trade_at,island.convoy_wait):continue
                 if island.id in inbound:continue
                 island.trade_at=self.time+self.rng.uniform(*TRADE_INTERVAL)
-                # A harbour works its fields in turn, so a port with oil and
-                # rice sends both rather than only ever the first.
                 if island.exports:
                     pick=(max(island.exports,key=lambda e:need.get(e['resource'],0))
                           if need and island.export_turn%3!=2 and any(need.get(e['resource'],0)>0 for e in island.exports)
@@ -1162,22 +890,7 @@ class Operations:
                 break
 
     def work_hinterland(self,side,home):
-        """Book the seat of government's own produce, carried overland.
-
-        Trade sails *to* the capital, so the capital's own fields were
-        never worked by anybody: the loop below skips `island is home`.
-        For a country with harbours to spare that is a rounding error.
-        For a city-state it is the whole economy — measured over ten
-        days, Ponorogo, Abra and Banyumas each finished on exactly their
-        opening balance, having sailed nothing and earned nothing,
-        because their one settlement was the one trade came home to.
-
-        What comes in overland cannot be sunk, and a cargo that cannot
-        be sunk is worth less than one that can: pay it in full and a
-        compact realm would be strictly better off than a dispersed one
-        with the same ground, which is the wrong lesson about seapower.
-        HINTERLAND_SHARE is what it pays instead.
-        """
+        """Book the seat of government's own produce, carried overland."""
         if not home.resource or self.time<home.trade_at:return
         home.trade_at=self.time+self.rng.uniform(*TRADE_INTERVAL)
         if home.exports:
@@ -1195,45 +908,24 @@ class Operations:
                 value*self.tuning['trade_credits']*HINTERLAND_SHARE)
 
     def material_yield(self,side,island,level=None):
-        """Tons of a strategic material one completed sailing brings in.
-
-        ``level`` overrides the harbour's own rating, which is how the
-        panel can show what improving the works would be worth.
-        """
+        """Tons of a strategic material one completed sailing brings in."""
         rating=island.level if level is None else min(5,max(0,level))
         base=MATERIAL_CARGO*(1+rating*MATERIAL_PER_LEVEL)
-        # One figure for everybody. This was `blue_yield` or `red_yield`
-        # by whose cargo it was, which among thirteen powers meant every
-        # realm in the sector was quietly paid at the opponent's rate.
         return base*self.tuning['material_yield']
 
     def tick_convoys(self):
         for ship in self.ships[:]:
             if not ship.convoy or not ship.alive or ship.convoy_resolved:continue
             base=self.entity(ship.convoy_destination)
-            # A lane is open while we may land a cargo there, which is
-            # our own ground or a trade partner's. This read
-            # `base.side!=ship.side` and was one of the two places that
-            # made a border impassable to commerce; the other is in
-            # `resolve_convoy`. A pact that lapses, or a war that
-            # starts, closes the lane and the hull turns for home.
             if not base or not self.trades_with(ship.side,base.side):
                 self.note(f'{ship.name} recalled after its destination changed ownership.')
                 self.chronicle.convoy(self,ship,'recalled',base)
                 ship.convoy_resolved=True;self.ships.remove(ship);continue
             if math.dist([ship.x,ship.y],base.anchor)<5:
                 self.resolve_convoy(ship,True);self.ships.remove(ship)
-        # Ordinary trade, over and above the supply runs. It is what makes the
-        # sea lanes worth raiding and worth protecting.
         for side in self.powers:
-            # setdefault, not a bare index: a power without a clock yet is
-            # one nobody has scheduled, which is a reason to start it, not
-            # a reason to bring the whole tick down.
             if self.time<self.convoy_at.setdefault(side,self.time):continue
             self.convoy_at[side]=self.time+self.rng.uniform(*COASTER_INTERVAL)
-            # Only the coasters count against their own cap: the paying
-            # trade keeps a separate one, so a busy export season no longer
-            # empties the coastal lanes of anything to escort.
             afloat=sum(1 for s in self.ships
                        if s.convoy and s.alive and not s.convoy_resolved
                        and s.side==side and not (s.trade_value or s.material))
@@ -1252,14 +944,7 @@ class Operations:
             if self.sail_convoy(side,source,dest,cargo=cargo):source.supplies-=cargo
 
     def tick_logistics(self):
-        """Keep the bases fed without the commander having to think about it.
-
-        The staff watches the stock at every harbour and charters a hull when
-        one runs low, drawing on whichever well-found port is nearest. It is
-        not generous: a base on the far side of the sector from any supply can
-        and will run dry, and then nothing there repairs until a ship gets
-        through. That is a problem to plan around, not to micromanage.
-        """
+        """Keep the bases fed without the commander having to think about it."""
         for side in self.powers:
             if self.time<self.logistics_at.setdefault(side,self.time):continue
             self.logistics_at[side]=self.time+self.rng.uniform(260,460)
@@ -1268,9 +953,6 @@ class Operations:
             # A harbour already expecting a delivery is not short twice over.
             inbound={s.convoy_destination for s in self.ships
                      if s.convoy and s.alive and not s.convoy_resolved and s.side==side}
-            # A harbour that has just had a relief convoy taken off it waits
-            # as well: feeding hull after hull down a lane a raider is
-            # sitting on is how a merchant marine is destroyed piecemeal.
             short=sorted([i for i in owned if i.supplies<240 and i.id not in inbound
                           and i.level>=1 and self.time>=i.convoy_wait],
                          key=lambda i:i.supplies)
@@ -1288,53 +970,9 @@ class Operations:
                     self.note(f'Supply run ordered: {source.name} to {need.name} '
                               f'({need.supplies:.0f} tons in hand there).')
 
-    def fleet_strength(self,side):
-        return sum(s.hp for s in self.ships
-                   if s.side==side and s.alive and not s.convoy and s.kind in ('BB','CA','CL','DD'))
 
-    # `ai_recovery` and `assess_ai` stood here. The first gave the
-    # opponent a war budget that rose as he fell behind — a handicap
-    # keyed on being called Red, and it went with the rest of them in
-    # 3b. The second judged one fleet against one enemy and wrote the
-    # five dead fields `init` describes. Both read 'Red' and 'Blue' as
-    # literals, which is the tell: they were written for a duel.
-
-    # Named for the fleet. `ArmyCommand` used to carry a bare
-    # `ESTABLISHMENT` of its own and World inherits this mixin first,
-    # so an unqualified name here fed the land staff a dict of ship
-    # classes and it died looking for 'Infantry'. Both tables are
-    # named for their service, which is the rule the mixins want:
-    # three name collisions across them so far, every one silent.
-
-    # **Everybody puts to sea with three transports, whatever size the
-    # country is.** A transport is what turns a navy into something
-    # that can take ground, and nine regiments is three divisions —
-    # comfortably more than the two a defended town costs. Measured
-    # before this: a single transport lifts three regiments, the
-    # cheapest objective in the sector costs six, and so eight of the
-    # thirteen realms could reach no objective anywhere, ever.
     TRANSPORTS=3
 
-    # **What a navy opens with, rolled inside a band.**
-    #
-    # The counts used to be exact, so every campaign dealt the same
-    # thirteen fleets and the politics of the sector never varied.
-    # They are drawn per campaign now, which is what gives a save its
-    # own flavour, and the bands **overlap all the way up**: a
-    # one-harbour realm at the top of its band matches an eight-
-    # settlement power at the bottom of its. A great power is reliably
-    # stronger and never reliably safe.
-    #
-    # Parity is the point. A ladder of 15 down to 3 made the bottom of
-    # the sector spectators; this is nearer 1.7 to 1 on the midpoints,
-    # and what separates a great power from a small one over a
-    # campaign is no longer what it was handed but what its trade will
-    # buy — see `buy_hulls`, which has no ceiling to build up to.
-    #
-    # One battleship each, deliberately, and it is the one count that
-    # is not rolled. A capital ship decides an action against anything
-    # that has not got one, so a realm without one is not weaker, it is
-    # out of the fight entirely.
     NAVAL_BANDS=(
         (8,{'BB':(1,1),'CA':(1,3),'CL':(2,4),'DD':(4,7)}),
         (7,{'BB':(1,1),'CA':(1,3),'CL':(2,4),'DD':(4,6)}),
@@ -1345,11 +983,6 @@ class Operations:
         (0,{'BB':(1,1),'CA':(0,1),'CL':(1,2),'DD':(2,4)}),
     )
 
-    # And the kind of navy a realm has a taste for, rolled once at the
-    # founding. It leans the opening draw and then goes on deciding
-    # what the yards lay down for the rest of the campaign, so a realm
-    # that opened as a flotilla stays a flotilla as it grows. Weights
-    # are the shape it builds toward, not a quota.
     NAVAL_CHARACTER={
         'Battle fleet':  {'BB':2.6,'CA':2.0,'CL':1.0,'DD':1.2,'AP':0.8},
         'Cruiser navy':  {'BB':1.0,'CA':2.4,'CL':2.4,'DD':1.4,'AP':0.8},
@@ -1366,12 +999,7 @@ class Operations:
         return next(row for floor,row in self.NAVAL_BANDS if seats>=floor)
 
     def roll_within(self,lo,hi,weight):
-        """A count inside its band, leaning the way the realm leans.
-
-        A taste of 3.0 draws from the upper half of the band and one of
-        0.7 from the lower, so a realm's character shows in its opening
-        order of battle and not only in what it buys afterwards.
-        """
+        """A count inside its band, leaning the way the realm leans."""
         if hi<=lo:return lo
         lean=max(0.0,min(1.0,(weight-0.7)/2.3))
         pos=(self.rng.random()+lean)/2.0
@@ -1392,12 +1020,6 @@ class Operations:
         return self.NAVAL_CHARACTER.get(name,
                                         self.NAVAL_CHARACTER['Cruiser navy'])
 
-    # `payable_off`, `lay_up` and `lay_up_fleet` stood here, and they
-    # went with the establishment. Paying hulls off only made sense
-    # while there was a ceiling to come back down to; a realm now keeps
-    # whatever it has built until somebody sinks it, which is both
-    # simpler and truer. What a reverse costs you is the ground and the
-    # trade that was paying for the fleet, not the fleet itself.
 
     def ai_purchase(self):
         """Every staff in the sector orders hulls, each to its own taste."""
@@ -1405,45 +1027,22 @@ class Operations:
             if not self.automatic(side):continue
             self.buy_hulls(side)
 
-    # How long a staff will hold money back for a hull it cannot yet
-    # afford before giving up and buying something it can. Six days:
-    # long enough to save for a capital ship out of a middling
-    # treasury, short enough that a realm which will never afford one
-    # is not idle for the whole campaign.
     SAVING_PATIENCE=6*1440.0
 
     def fleet_shape(self,side):
-        """What this navy is trying to look like, as shares of itself.
-
-        **There is no establishment and no ceiling.** A realm wants a
-        bigger fleet for as long as it can pay for one; what its
-        character decides is the *shape* it grows into, not the size it
-        stops at. The size is settled by trade and by conquest, which
-        is the one dial worth tuning.
-        """
+        """What this navy is trying to look like, as shares of itself."""
         taste=self.naval_character(side)
         total=sum(taste.values()) or 1.0
         return {kind:weight/total for kind,weight in taste.items()}
 
     def next_hull(self,side,counts):
-        """The class this navy most wants laid down next.
-
-        Whichever is furthest below its share of the fleet the realm
-        is building toward. With nothing afloat at all that is the
-        heaviest thing it has a taste for, which is why a staff will
-        save for a battleship rather than fill the yard with escorts.
-        """
+        """The class this navy most wants laid down next."""
         shape=self.fleet_shape(side)
         afloat=sum(counts.values())+1
         return max(shape,key=lambda kind:shape[kind]*afloat-counts.get(kind,0))
 
     def cheaper_than(self,item,barred=None):
-        """Hull classes a staff might settle for, heaviest first.
-
-        What `SAVING_PATIENCE` running out is for: the realm wanted a
-        battleship, waited six days and still cannot pay, so it buys
-        the best thing it can instead of nothing at all.
-        """
+        """Hull classes a staff might settle for, heaviest first."""
         from simulation import CATALOG
         ceiling=CATALOG[item][0]
         return sorted((k for k in ('BB','CA','CL','DD')
@@ -1459,20 +1058,6 @@ class Operations:
             queued=[q['item'] for q in self.build_queue if q['side']==side]
             counts={kind:sum(s.kind==kind for s in ships)+queued.count(kind)
                     for kind in ('AP','DD','CL','CA','BB')}
-            # Lift is the floor whatever the taste says. A navy that
-            # has lost its transports and goes on building destroyers
-            # to escort shipping it no longer has can never take
-            # anything again — measured over a twenty-day war, thirteen
-            # days of it with no landing possible.
-            #
-            # Provided there is something to escort them with. A navy
-            # beaten down to nothing filled its yards with fourteen
-            # transports and not one warship, which is the same
-            # inability the other way round: a troopship that sails
-            # alone is a troopship lost.
-            # Afloat, not queued: a hull on the stocks escorts nothing
-            # for weeks, and the navy that needed this rule had ordered
-            # its screen and its troopships in the same breath.
             screen=sum(1 for s in ships if s.kind!='AP')
             if counts['AP']<self.TRANSPORTS and screen>=self.LANDING_SCREEN:
                 ok,_why=self.yard_purchase(side,base.id,'AP')
@@ -1484,20 +1069,12 @@ class Operations:
             if plan.get('item') and self.time>=plan.get('until',0):
                 self.chronicle.record(self.time,'procurement_reservation_expired',
                                       side=side,item=plan['item'])
-                # Giving up has to mean something. Clearing the plan on
-                # its own did not: the next line asked `next_hull` the
-                # same question and got the same unaffordable answer, so
-                # the staff re-reserved the hull it had just abandoned
-                # and the yard stood empty for the rest of the campaign.
-                # The class it gave up on is barred until `retry_at`.
                 plan={'gave_up':plan['item'],
                       'retry_at':self.time+self.SAVING_PATIENCE}
                 self.procurement_plan[side]=plan
             item=plan.get('item') or self.next_hull(side,counts)
             ok,reason=self.yard_purchase(side,base.id,item)
             if not ok and self.time<plan.get('retry_at',0):
-                # Take what it can get, heaviest first, skipping the
-                # class it has just given up on.
                 for fallback in self.cheaper_than(item,plan.get('gave_up')):
                     ok,reason=self.yard_purchase(side,base.id,fallback)
                     if ok:item=fallback;break
@@ -1505,16 +1082,9 @@ class Operations:
                 if plan.get('item'):
                     self.chronicle.record(self.time,'procurement_fulfilled',
                                           side=side,item=item,base=base.id)
-                # The bar outlives the purchase it forced, or the staff
-                # would reserve the same hull again on the next cycle.
                 self.procurement_plan[side]={
                     k:plan[k] for k in ('gave_up','retry_at') if k in plan}
                 continue
-            # **It saves.** A staff that cannot afford what it wants
-            # puts the money aside and waits rather than spending it on
-            # the next thing down, which is the whole of how a small
-            # realm ever lays down a capital ship. It gives up after
-            # `SAVING_PATIENCE` and takes what it can get.
             if not plan.get('item') and self.time>=plan.get('retry_at',0):
                 self.procurement_plan[side]={'item':item,'opened':self.time,
                                              'until':self.time+self.SAVING_PATIENCE,
@@ -1529,18 +1099,7 @@ class Operations:
                                       item=item,reason=reason)
 
     def yard_purchase(self,side,base_id,item):
-        """A hull, bought out of what is left after the army's share.
-
-        The yards and the barracks draw on one treasury, and the yards
-        are quicker off the mark: they are asked every four hours and
-        they buy the first thing they can afford. Left alone they spend
-        every credit as it arrives and the land staff, which will not
-        order a division it cannot pay for, never orders one.
-
-        Lift is exempt. A transport is the army's ship in everything but
-        which list it is bought from, and holding money back from it in
-        the army's name would be absurd.
-        """
+        """A hull, bought out of what is left after the army's share."""
         from simulation import CATALOG
         if item!='AP':
             cost=round(CATALOG[item][0])
@@ -1556,13 +1115,7 @@ class Operations:
         return self.raise_officer(side,'Rear Admiral')
 
     def staff_formation(self,f,side):
-        """A force the staff raised answers to the staff.
-
-        A side that has handed its fleet over keeps handing it over: new
-        groups formed out of reinforcements join the same command. Without
-        this a player on auto, and the harness, watched every freshly
-        built squadron sit at its moorings for the rest of the war.
-        """
+        """A force the staff raised answers to the staff."""
         if f is None:return f
         if self.automatic(side) or any(o.auto for o in self.formations
                               if o.side==side and o.kind=='Task force' and o is not f):
@@ -1590,37 +1143,12 @@ class Operations:
             self.order_ships([ship.id],'Move',home.anchor,manual=False)
 
     def operational_ai(self):
-        """Run the opponent: staff conference on a slow clock, then orders.
-
-        The whole of the old brain was a single if/elif ladder evaluated
-        from scratch every five minutes. It had no memory, so a force
-        oscillated between engaging and withdrawing on the threat
-        boundary; no intent, so a landing was abandoned the moment a
-        cruiser appeared; and it deliberately pushed its task forces apart
-        by refusing to let two of them want the same objective.
-
-        What replaces it is in aicommand.py and aitactics.py: campaigns
-        that last weeks, forces told off to them, and battle plans held
-        long enough to be carried out.
-        """
+        """Run the opponent: staff conference on a slow clock, then orders."""
         for side in self.staff_order():
             bases=[i for i in self.islands if i.side==side and i.level>=1]
             if not bases:continue
-            # The player's side only has a staff if he has handed forces
-            # over to it. Planning campaigns for a fleet that will never
-            # be told off to them just churns the list.
             driven=self.automatic(side) or any(f.auto and f.kind=='Task force' and self.members(f)
                                       for f in self.formations if f.side==side)
-            # Sweeping loose ships into forces is the same job whoever is
-            # doing it. Running it for Red only meant a player who handed
-            # his fleet to the staff got a worse staff than the enemy.
-            # A reserve that has come together is released by allocate(),
-            # which already lets a ready Assemble force be told off to a
-            # campaign. Calling it 'Hold' here as well only started a
-            # quarrel: the staff marked it ready, the campaign step found
-            # it still short of a transport and ordered it to assemble
-            # again, and the two swapped the mission back and forth every
-            # five minutes, which was half of all the orders Red issued.
             for f in self.formations:
                 if f.side==side and f.raid_returning and (self.automatic(side) or f.auto):
                     self.return_raider(f)
@@ -1632,26 +1160,13 @@ class Operations:
             if conference:
                 self.staff_at[side]=self.time+self.THINK_EVERY
                 self.think(side)
-            # The land staff sits on the same two clocks as the fleet's:
-            # what to raise is a question for the conference, what the
-            # divisions do this afternoon is asked every cycle. Using the
-            # troops is the same job whoever is doing it, so any side the
-            # staff is driving gets it; spending the treasury is not, for
-            # the same reason ai_purchase is the opponent's alone — a
-            # player who has handed his task forces over has not handed
-            # over his money. `army_sides` is what says who may buy.
             if driven:
                 self.run_army(side,buying=conference and side in self.army_sides)
             self.send_to_dock(side,bases)
             self.run_campaigns(side)
 
     def send_to_dock(self,side,bases):
-        """Pull a ship out when she can no longer fight — but not mid-action.
-
-        Peeling a ship off the moment she drops under forty per cent fed
-        them out of a battle one at a time. She finishes the fight she is
-        in and goes when the shooting stops, unless she is nearly gone.
-        """
+        """Pull a ship out when she can no longer fight — but not mid-action."""
         for f in self.formations:
             if f.side!=side or f.kind!='Task force':continue
             if not self.automatic(side) and not f.auto:continue
@@ -1660,17 +1175,10 @@ class Operations:
             pos=self.formation_position(f)
             base=min(bases,key=lambda i:math.dist(pos,[i.x,i.y]))
             engaged=any(s.firing is not None for s in units)
-            # When a damaged ship is sent home is a commander's decision.
-            # A Preserving officer gets her out while she still floats; a
-            # Persistent one keeps her in the line while she is any use.
             eye=self.command_style(f)['detach']
             for s in units:
                 share=s.hp/max(1,s.max_hp)
                 spent=share<.22*eye or s.ammo<6
-                # A ship at half health is half a ship, and the old mark of
-                # 42% left a dozen destroyers limping round the sector at
-                # 53–57% for a whole campaign, never fit enough for the
-                # staff to use and never hurt enough to be sent home.
                 worn=share<.55*eye or s.ammo<14
                 if spent or (worn and not engaged):
                     self.order_ships([s.id],'Repair',target=base.id,manual=False)

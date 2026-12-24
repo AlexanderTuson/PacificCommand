@@ -7,8 +7,6 @@ import arms
 import new_industries
 
 
-# Program units represent aggregate yard work and public procurement. The
-# scenario can institute a budget or redefine quantities without altering the map.
 NAVAL = {
     "escort": {"months": 7, "tier": 2, "monthly_cost": 950_000,
                "monthly_goods": {"steel": 260, "machinery": 36, "textiles": 7, "refined": 50}},

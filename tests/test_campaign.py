@@ -2,7 +2,7 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
-from simulation import World, CATALOG, INCOME, SPECS, ROLES
+from simulation import World, CATALOG, INCOME
 from nations import NATIONS, CLASS_ROOTS, class_names, nation
 
 
@@ -11,52 +11,18 @@ class CampaignTests(unittest.TestCase):
         self.w=World(101,20)
         self.w.ai_timer=99999
         self.w.ai_purchase_at=99999
-        # Where Blue can actually lay down a hull, which is its seat of
-        # government — not the harbour the map generator flagged. The
-        # two stopped being the same thing when `main` lost its
-        # privileges and the seat moved to the larger town.
         self.base=self.w.home_port('Blue')
 
     def test_the_opening_establishment(self):
-        """What the two belligerents sail with, which is the same thing.
-
-        They used to open 24 hulls against 37: the opponent took a
-        cruiser and a destroyer over the standard establishment in each
-        of his three fleets and kept two reserve fleets besides. That
-        was the Veteran handicap, and with eleven other countries on
-        the board there is nobody for it to be a handicap against — a
-        sultanate holding eight settlements was being outweighed three
-        to one by a power holding five.
-
-        Fifteen apiece replaced that, against an establishment of
-        eleven — identical to each other but still half again what
-        either country's ground supported, while the eleven realms
-        opened at seven tenths of theirs. That was the last of the
-        handicap, surviving as a separate order of battle rather than
-        as a multiplier, which is why deleting the multipliers never
-        reached it.
-
-        What is pinned now is neither an exact fleet nor an identical
-        one. Every realm's opening is **rolled inside its band**, so
-        two campaigns deal two different sectors and Blue and Red are
-        no more alike than any other pair of five-settlement powers.
-        What holds for all thirteen is the floor: one battleship,
-        three transports, and a count inside the band its ground puts
-        it in.
-        """
+        """What the two belligerents sail with, which is the same thing."""
         from collections import Counter
         w=self.w
         counts={}
         for side in ('Blue','Red'):
             counts[side]=Counter(s.kind for s in w.ships
                                  if s.side==side and not s.convoy)
-        # No cargo ship in a fighting formation: her only order had no
-        # button, her hold never refilled, and she held the force to 14
-        # knots. The chartered civilian hulls do the sector's carrying.
         self.assertNotIn('AK',[q for q in CATALOG if CATALOG[q][2]=='Ships'])
         self.assertEqual(counts['Blue']['AK'],0)
-        # Blue and Red read the same band as Marudu, which also holds
-        # five settlements. The band, not the roll.
         self.assertEqual(w.naval_band('Blue'),w.naval_band('Red'))
         self.assertEqual(w.naval_band('Blue'),w.naval_band('Marudu'))
         for side in w.powers:
@@ -79,8 +45,6 @@ class CampaignTests(unittest.TestCase):
 
     def test_the_belligerents_open_on_equal_terms(self):
         w=self.w
-        # Each side opens holding four harbours on its own island and
-        # whatever inland towns stand behind them, and nothing else.
         self.assertEqual(sum(i.side=='Blue' and i.naval for i in w.islands),w.HOME_PORTS)
         self.assertEqual(sum(i.side=='Red' and i.naval for i in w.islands),w.HOME_PORTS)
         self.assertGreater(sum(i.side not in ('Blue','Red') for i in w.islands),6)
@@ -89,13 +53,6 @@ class CampaignTests(unittest.TestCase):
                             for i in w.islands if i.side=='Blue'))
         self.assertTrue(all(lands[i.geo_id]['name']=='Negros Island'
                             for i in w.islands if i.side=='Red'))
-        # The same band and the same purse — not the same fleet. The
-        # opponent used to open with half again the ships and draw a
-        # 35% income bonus on top; both were the Veteran handicap and
-        # both are gone. What replaced "identical" is "drawn from the
-        # same band", because every realm's opening is rolled and a
-        # sector where two of the thirteen were always exactly matched
-        # would be the odd thing now.
         self.assertEqual(w.naval_band('Blue'),w.naval_band('Red'))
         self.assertEqual(w.army_band('Blue'),w.army_band('Red'))
         self.assertEqual(w.planes,[])
@@ -104,16 +61,11 @@ class CampaignTests(unittest.TestCase):
         rate=INCOME*60*w.powers['Blue'].scale
         self.assertAlmostEqual(w.money['Blue'],1200+rate)
         self.assertAlmostEqual(w.money['Red'],1200+rate)
-        # And a city-state on one harbour is paid on exactly the same
-        # terms, scaled only by the ground it holds.
         small=min(w.powers.values(),key=lambda p:p.scale)
         self.assertAlmostEqual(w.money[small.key],
                                round(1200.0*small.scale)+INCOME*60*small.scale)
 
     def test_both_sides_open_with_the_same_harbours(self):
-        # The census once rated the opening harbours by population, which
-        # left Red with a port that could lay down a warship and Blue with
-        # four that could not — an advantage nothing in the game declared.
         from simulation import PORT_MIN_BUILD
         for seed in (0, 7, 23):
             w=World(seed,seed+3,seed+5)
@@ -125,17 +77,12 @@ class CampaignTests(unittest.TestCase):
                              f'seed {seed} deals the sides different harbours')
             self.assertEqual(levels['Blue'],sorted(w.HOME_PORT_LADDER,reverse=True))
             for side in ('Blue','Red'):
-                # The seat of government, which is where the slipway
-                # floor is applied — and no longer necessarily the
-                # harbour `main` is set on.
                 hq=w.home_port(side)
                 self.assertIsNotNone(hq,f'{side} has no port to build at')
                 self.assertGreaterEqual(hq.level,PORT_MIN_BUILD,
                                         f'{side} cannot build a warship anywhere')
 
     def test_a_bought_harbour_improvement_sits_above_the_opening_rating(self):
-        # The ladder fixes what a harbour starts at. It must not also pin it
-        # there, or Port works would be money thrown into the sea.
         w=self.w
         hq=next(i for i in w.islands if i.side=='Blue' and i.main)
         was=hq.level
@@ -151,11 +98,6 @@ class CampaignTests(unittest.TestCase):
         for n in range(40):
             w=World(n,n)
             self.assertNotEqual(w.nations['Red'],n)
-            # The first hull raised is the battleship leading the
-            # player's Battle Squadron — every realm in the sector has
-            # exactly one — so she is named out of the nation's
-            # battleship bank rather than off the top of one
-            # undifferentiated list.
             first=w.ships[0]
             self.assertEqual(first.kind,'BB')
             self.assertIn(first.name,class_names(n,'BB'))
@@ -168,9 +110,6 @@ class CampaignTests(unittest.TestCase):
         w=self.w
         ok,_=w.purchase('Blue',self.base.id,'DD');self.assertTrue(ok)
         self.assertEqual(w.money['Blue'],800)
-        # Building takes days, and over that many days the sector charters
-        # and pays off merchantmen the whole time. Count the warships: a
-        # headcount of every hull afloat was measuring the trade, not the yard.
         w.convoy_at={side:10**9 for side in w.powers}
         fighting=lambda:[s for s in w.ships if not s.convoy]
         before=fighting()
@@ -186,8 +125,6 @@ class CampaignTests(unittest.TestCase):
         self.assertLess(math.dist([delivered.x,delivered.y],self.base.anchor),12)
 
 
-
-
     def test_production_validation_and_cancel_refund(self):
         w=self.w
         enemy=next(i for i in w.islands if i.side=='Red')
@@ -200,8 +137,6 @@ class CampaignTests(unittest.TestCase):
         self.assertTrue(w.cancel_build(q['id'],'Blue'))
         self.assertEqual(w.money['Blue'],1200)
         self.assertFalse(w.build_queue)
-
-
 
 
     def test_repair_order_restores_ship_at_specified_port(self):
@@ -227,16 +162,7 @@ class CampaignTests(unittest.TestCase):
         self.assertEqual(entry['time'],w.time)
 
     def test_every_staff_pays_the_price_you_pay(self):
-        """List price, for all thirteen.
-
-        The opponent used to buy at .88 — and so, after the sector was
-        founded, did every realm in it, because the discount was keyed
-        on not being Blue.
-
-        Every realm now opens at its establishment rather than short
-        of it, so nothing at all is wanted until something is lost:
-        sink a hull apiece and the yards have a reason to quote.
-        """
+        """List price, for all thirteen."""
         w=self.w;w.ai_purchase_at=w.time
         for side in list(w.powers)[:5]:
             victim=next((s for s in w.ships

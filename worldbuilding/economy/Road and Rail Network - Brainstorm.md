@@ -17,7 +17,7 @@ Mountains, coasts, rivers, and passes are handled by the cost surface. Cities, r
 | Data | Where it lives | Use for roads |
 |---|---|---|
 | Elevation, rain, temperature, land mask, biome | Terrain engine, already sampled by `atlas_resource_terrain.py` (~15 km cells) | Slope, altitude, relief, swamp, desert, forest costs |
-| Coast distance, river distance, height above river, local relief | `resource_geography.py` (`ResourceGeography`) | Coastal and valley corridors, flood-risk penalties |
+| Coast distance, river distance, height above river, local relief | Not kept in the repository; to be worked out again | Coastal and valley corridors, flood-risk penalties |
 | 89 rivers with width and basin | `features` of type River | Valley following, bridge and ford placement |
 | 256 cities | `features` of kind city | Main network nodes. Population is 0 everywhere, so importance must come from other signals |
 | 195 province seats, 214 provinces, 38 nations | `provinces`, `nations`, `pieces` | Administrative hierarchy, borders, who builds what |
@@ -219,7 +219,7 @@ Following the pattern of the resource scripts:
 | `transport_demand.py` | Gravity, freight, administrative, and strategic pairs |
 | `plan_network.py` | Backbone, corridor reuse, redundancy, classes. Writes Atlas line features |
 | `network_audit.py` | Checks and statistics, written to a JSON audit and a short review note |
-| `build_economic_atlas.py` | Existing builder, embeds the new save into the HTML |
+| `embed_project` in `atlas_resource_terrain.py` | Existing; embeds the new save into the HTML |
 
 Start with two or three pilot regions, check them visually in the Atlas, tune the weights, then run the whole map.
 

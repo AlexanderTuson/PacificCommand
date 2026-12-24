@@ -1,26 +1,5 @@
-"""Officer names, by naming tradition.
+"""Officer names, by naming tradition."""
 
-Each of the forty nations draws on one of these traditions. A tradition holds
-given names and a handwritten stock of family names, plus a *builder* that
-composes further family names the way that tradition actually forms them —
-English place-element surnames (Ash + worth), Japanese compounds (Yama +
-moto), Thai Sanskrit compounds, Sinhala compounds (Wickrama + singhe),
-Polynesian prefixed forms (Ka + hale), Malay title-names (Daeng + root),
-Vietnamese lineage branches (Nguyen + Huu), Okinawan place-surnames.
-
-The builder exists because no two officers may carry the same surname, so the
-surname stock, not the number of name combinations, is what a long campaign
-actually consumes. The handwritten core is always drawn first; composed names
-only appear once a navy has outlived it.
-
-In the data below a '~' in a builder element stands for a space, so that each
-element survives split().
-"""
-
-# --------------------------------------------------------------------------
-# male given names | female given names | handwritten surnames | builder
-# builder is (joiner, left elements, right elements)
-# --------------------------------------------------------------------------
 
 TRADITIONS = {
 
@@ -173,10 +152,6 @@ TRADITIONS = {
     'de~Aguiar de~Bulhao de~Cunha de~Eca de~Gusmao de~Linhares de~Portugal de~Valente'),
  },
 
- # Modern Hawaii is a mixed place and its names say so: Hawaiian families
- # alongside the Japanese, Chinese, Portuguese, Filipino, Korean and Samoan
- # names that came with the plantations, and the haole names that came with
- # everything else. An officer list drawn from the islands looks like this.
  'hawaiian': {
   'male':
     'Kamehameha Kalakaua Keoni Makoa Kaimana Hekili Kanoa Lani Nainoa Pekelo Kawika Ikaika Keanu '
@@ -748,12 +723,7 @@ def _elements(text):
 
 
 def surname_tiers(key):
-    """(handwritten stock, composed overflow) for this tradition, deduplicated.
-
-    A navy draws the handwritten names first and only reaches the composed
-    ones after it has buried several hundred officers, so what a player
-    actually reads is the written-out stock.
-    """
+    """(handwritten stock, composed overflow) for this tradition, deduplicated."""
     if key in _BANKS:
         return _BANKS[key]
     tradition = TRADITIONS.get(key) or TRADITIONS['british']
@@ -808,7 +778,3 @@ def tradition_for(nation_index):
 def surname_count(nation_index):
     return len(surname_bank(tradition_key(nation_index)))
 
-
-def name_count(nation_index):
-    male, female, surnames = tradition_for(nation_index)
-    return (len(male)+len(female))*len(surnames)

@@ -1,12 +1,4 @@
-"""The Malay Sultanate (root: Malay). Dumaguete, the senior court.
-
-Persona A, The Contract Empire           (+ Italian, Gujarati)    spices
-Persona B, The Astronomers' Court        (+ Persian, Sinhala)     stars
-Persona C, The Mint-Tea Sultanate        (+ Finnish, Moroccan)    waves
-
-Malay and Sinhala officers come from `officer_names`; their ship names are
-written below. Italian, Gujarati, Persian, Finnish and Moroccan are new.
-"""
+"""The Malay Sultanate (root: Malay)."""
 
 CULTURES = {
 

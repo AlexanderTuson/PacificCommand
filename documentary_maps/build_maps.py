@@ -80,8 +80,6 @@ def paneltext(fig, y, title, body, color=INK):
     fig.text(.705, y-.027, body, fontsize=10.5, linespacing=1.5, va='top')
 
 
-# 1. A theatre chart: locations are exact; ownership is deliberately not a
-# blanket colouring of territory that would imply unchanged wartime borders.
 fig, ax = canvas('01  |  The sea they fought over',
                  'The whole theatre • western Hawaiian bases, eastern Samoan bases, and the contested centre',
                  (20, 930, 0, 640))

@@ -26,8 +26,6 @@ class NavalHonours:
                                              f'{len(o.battles)} actions, {o.kills} credited sinkings.'})
         if kind in ('CA', 'BB'):
             for b in self.battles:
-                # An archived action can reopen during the existing merge window.
-                # Wait until its result is settled before immortalizing a victory.
                 if b.ended is None or self.time-b.ended < self.SAME_BATTLE_WINDOW:
                     continue
                 if not b.result.startswith(side+' '):

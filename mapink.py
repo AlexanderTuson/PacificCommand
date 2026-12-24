@@ -1,22 +1,4 @@
-"""Hand-drawn rivers and roads, kept beside the save and laid over the map.
-
-The generator makes a passable map. It does not make *your* map. This holds
-whatever you draw on the chart and puts it in place of what was generated,
-island by island: the moment you draw on an island, that island is yours and
-nothing is generated there again.
-
-What is stored is only what you drew — strokes as lists of points in nautical
-miles — and the list of islands you have taken
-over. Everything derived from them (which cells count as water to cross,
-where a road meets a river and therefore needs a bridge, how wide a river
-draws) is recomputed on the way in, so the drawn features behave exactly like
-the generated ones everywhere else in the game.
-
-The file is keyed to the map seed. The map never changes from campaign to
-campaign, so a drawing made today is still in the right place next year; if
-the seed ever does change, the old ink is ignored rather than scattered over
-the wrong coastline.
-"""
+"""Hand-drawn rivers and roads, kept beside the save and laid over the map."""
 import json
 import math
 import os
@@ -24,11 +6,6 @@ import os
 INK_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'map_ink.json')
 
 RIVER, ROAD = 'river', 'road'
-# Hamlets were a third kind of mark. They were never places anything
-# happened at and they cluttered the chart, so the tool is gone. The field
-# stays so an ink file written when they existed still loads; whatever is
-# in it is read and ignored.
-HAMLET = 'hamlet'
 KINDS = (RIVER, ROAD)
 
 
@@ -45,10 +22,6 @@ class MapInk:
 
     # -- the file --------------------------------------------------------
 
-    # The path is resolved when the call is made, not when the method is
-    # defined, so pointing INK_FILE somewhere else actually works. Bound as
-    # a default argument it did not, and a test run quietly overwrote the
-    # real map.
     @classmethod
     def load(cls, seed, path=None):
         path = path or INK_FILE
@@ -63,9 +36,6 @@ class MapInk:
             return ink
         ink.rivers = _strokes(data.get('rivers'))
         ink.roads = _strokes(data.get('roads'))
-        # Hamlets are no longer part of the game. An older file may still
-        # carry some; they are dropped on the way in rather than refused,
-        # so a map drawn before they went still loads whole.
         ink.hamlets = []
         ink.hand = set(data.get('hand', ()))
         return ink
@@ -160,16 +130,7 @@ def _strokes(raw):
 
 
 def island_under(board, x, y, reach=40.0):
-    """Which landmass a chart position belongs to, or None if it is open sea.
-
-    The land raster answers this exactly wherever the point is actually on
-    land, which is what matters: a stroke laid near the edge of a big island
-    used to be filed under whichever small neighbour happened to have the
-    nearer centre, and then vanished when that island was not the one being
-    drawn on. Only a point in the water falls back to a guess, and that
-    guess is biased by island size so a big coastline wins over a distant
-    islet's middle.
-    """
+    """Which landmass a chart position belongs to, or None if it is open sea."""
     land = getattr(board, 'landform', None)
     if land is not None:
         owner = getattr(land, 'owner', None)

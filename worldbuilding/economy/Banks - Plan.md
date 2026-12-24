@@ -21,7 +21,7 @@ Some nations receive in one month and give in another. After netting that out, a
 | Navarisse | $5.8bn | Aravela | $3.3bn |
 | Chavaran | $4.1bn | Mazheran | $2.9bn |
 | Talumara | $3.7bn | Yaxara | $2.3bn |
-| Varmeya | $2.4bn | Vardburg | $1.7bn |
+| Varmeya | $2.4bn | Ilaron | $1.7bn |
 
 ### The debts are on the wrong nations
 
@@ -98,7 +98,7 @@ A banking center takes in other nations' savings and lends them on, so it can be
 |---|---|---|
 | **Suravena** | 21% | Already approved. Mediator and commercial lawgiver |
 | **Oravento** | 15% | Already approved. Oil money |
-| **Vardburg** | 12% | Already approved. Profits from arms and engineering |
+| **Ilaron** | 12% | Already approved. Profits from arms and engineering |
 | **Samarvan** | 11% | *New.* House Vardanyan, the crossroads financiers, but it is short of money itself |
 | **Talumara** | 10% | *New.* House Suryawan, in shipping and banking |
 | **Rakhthai** | 9% | Already approved. Neutral, trusted by both sides |

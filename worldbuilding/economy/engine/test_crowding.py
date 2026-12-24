@@ -4,8 +4,6 @@ from types import SimpleNamespace
 
 import crowding
 import modern_world as world
-import new_industries
-import pacts
 
 
 def market(*features):

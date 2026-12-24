@@ -1,10 +1,8 @@
 """Development edition: explicit manufacturing, transferable finance and persistent human capital.
 All quantities are scenario estimates in the original Atlas units, not historical data.
 """
-import csv, json, math
+import math
 from collections import Counter, defaultdict
-from copy import deepcopy
-from pathlib import Path
 import currency
 import market_response
 import war
@@ -50,7 +48,6 @@ GOODS = {
  'leather':('Leather products','consumer',1.1,{'livestock':1.35,'chemicals':.12},1),
 }
 SERVICES={'retail':.23,'freight':.10,'port_services':.045,'banking':.075,'clearing':.025,'insurance':.025,'professional':.09,'telecom':.055,'education':.115,'healthcare':.105,'construction':.105,'hospitality':.035}
-FOOD_SPECIAL={k for k,v in GOODS.items() if v[1]=='food'}
 PROJECT_MATERIALS={
  'farm':{'fertilizer':.075,'machinery':.035},'education':{'paper':.035,'lumber':.035},
  'health':{'paper':.025,'chemicals':.035},'sanitation':{'cement':.08,'steel':.045},
@@ -63,56 +60,6 @@ PROJECT_MATERIALS={
 
 SPECIALTIES={
 '01A':'banking clearing professional food paper','01B':'food preserves refined_sugar packed_tea port_services','01C':'refined petrochemicals chemicals fertilizer paper','02A':'machinery machine_tools electrical_equipment rail_equipment cement','02B':'steel machinery fabricated_steel machine_tools','02C':'refined petrochemicals lubricants machinery banking','03A':'precision_instruments machinery ceramics marine_engines','03B':'food flour milled_rice fertilizer textiles','03C':'fertilizer industrial_chemicals textiles chemicals','04A':'lumber pulp paper ore_concentrate','04B':'steel machinery electrical_equipment textiles','04C':'ceramics cement edible_oils port_services professional','05A':'insurance freight port_services food','05B':'refined petrochemicals lubricants healthcare education','05C':'ore_concentrate steel refined_copper fabricated_steel farm_equipment','06A':'machinery clothing textiles marine_engines','06C':'steel machinery marine_engines fabricated_steel','07A':'steel machinery rail_equipment farm_equipment','07B':'textiles clothing consumer refined_sugar','07C':'food flour cement freight','08A':'rubber_products clothing freight banking textiles','08B':'food roasted_coffee lumber canned_fish port_services','08C':'aluminum marine_engines machinery fabricated_steel','09A':'ore_concentrate refined_copper rail_equipment meat_dairy','09B':'paper pulp aluminum marine_engines','09C':'port_services insurance freight clearing','10A':'freight rail_equipment food machinery','10B':'banking clearing rail_equipment machinery chemicals','10C':'preserves food lumber milling ore_concentrate','11A':'banking professional food fabricated_steel','11B':'food flour meat_dairy farm_equipment cement','11C':'cement preserves refined_copper food','12A':'marine_engines precision_instruments machinery steel','12B':'food preserves port_services industrial_chemicals','12C':'lumber canned_fish packed_tea paper','13A':'precision_instruments port_services insurance refined_copper','13B':'paper lumber refined_sugar marine_engines','13C':'clothing textiles refined_sugar food'}
-
-def prepare(project, config, directory):
-    e=project['frames'][0]['world']['economy']; cat=e['catalog']; names={n['name']:n['id'] for n in e['nations']}
-    with open(directory/'1942 Relationship Scores.csv',encoding='utf-8-sig',newline='') as f: rows=list(csv.DictReader(f))
-    scores={(names[row['Realm']],names[k]):int(v) for row in rows for k,v in row.items() if k in names and v}
-    for rel in config['relations']:
-        rel['score']=scores.get((rel['a'],rel['b']),0)
-        if {rel['a'],rel['b']}=={'05C','12A'}: rel.update(score=4,stance='trade',basis='Approved commercial rapprochement',public_note='Nonexclusive iron, fuel and industrial trade; not a military alliance.')
-    config['relationship_scale']={'min':-10,'max':10,'neutral':0,'symmetric':True,'status_separate':True}
-    config['name']='1942–1951 Development Economy'; config['development_enabled']=True
-    config['campaign_years']=10
-    # Allocate small opening market shares to new lines; these are not extra free base output.
-    groups=defaultdict(list)
-    for k,(label,parent,mult,recipe,stage) in GOODS.items():
-        groups[parent].append(k)
-        cat[k]={'id':k,'name':label,'category':'Manufactured','reference_value_per_tonne':round(cat[parent]['reference_value_per_tonne']*mult,3),'kg_per_person_year':0,'unit':'metric tonnes/year','inputs_tonnes_per_output_tonne':recipe}
-    if config.get("stabilization_stage",0)>=2:
-        for _ in range(3):
-            for k,(_,parent,mult,recipe,stage) in GOODS.items():
-                raw=sum(cat[c]['reference_value_per_tonne']*q for c,q in recipe.items())
-                margin=.22 if stage==0 else .30 if stage==1 else .38
-                cat[k]['reference_value_per_tonne']=round(max(raw/(1-margin),cat[parent]['reference_value_per_tonne']*mult*.80),3)
-    old_bal=list(e['balances']); e['balances']=[]
-    for row in old_bal:
-        parent=row['commodity']; keys=groups.get(parent,[])
-        if keys:
-            # 12% of original final demand moves to specific output lines, by value.
-            qty=row['civilian_and_public_demand_tonnes_year']; ratio=.035 if config.get("stabilization_stage",0)>=2 else .12
-            row['civilian_and_public_demand_tonnes_year']=qty*(1-ratio)
-            for k in keys:
-                d=qty*ratio*cat[parent]['reference_value_per_tonne']/cat[k]['reference_value_per_tonne']/len(keys)
-                e['balances'].append({**row,'commodity':k,'production_tonnes_year':0,'civilian_and_public_demand_tonnes_year':d,'industrial_input_demand_tonnes_year':0,'total_demand_tonnes_year':d,'surplus_tonnes_year':-d,'indicative_exports_tonnes_year':0,'indicative_imports_tonnes_year':d*.35,'unserved_tonnes_year':d,'remaining_surplus_tonnes_year':0})
-        e['balances'].append(row)
-    initial=list(e['industries']); additions=[]
-    for r in names.values():
-        realm=[p for p in initial if p['realm_id']==r]; priorities=SPECIALTIES.get(r,'').split()
-        for p in realm:
-            choices=[k for k in groups.get(p['commodity'],[]) if k in priorities]
-            if not choices and p['commodity'] in groups:
-                # Match material inputs to the preexisting facility's specialization.
-                choices=sorted(groups[p['commodity']],key=lambda k:-len(set(GOODS[k][3])&set(p['potential_inputs_tonnes_year'])))[:1]
-            if not choices: continue
-            k=choices[0]; share=(.055 if k in priorities else .025) if config.get("stabilization_stage",0)>=2 else .10; cap=p['potential_output_tonnes_year']*share*cat[p['commodity']]['reference_value_per_tonne']/cat[k]['reference_value_per_tonne'];
-            if cap<1: continue
-            for field in ('output_tonnes_year','potential_output_tonnes_year'): p[field]*=1-share
-            for field in ('inputs_tonnes_year','potential_inputs_tonnes_year'):
-                p[field]={c:n*(1-share) for c,n in p[field].items()}
-            ins={c:cap*n for c,n in GOODS[k][3].items()}; new={**p,'id':'D-'+p['id'],'commodity':k,'output_tonnes_year':cap,'potential_output_tonnes_year':cap,'inputs_tonnes_year':ins,'potential_inputs_tonnes_year':ins,'market_recipe_revision':'balanced','development_project':True}; additions.append(new)
-    e['industries']+=additions; e['development_services']=SERVICES; e['development_specialties']=SPECIALTIES
-    return project,config
 
 POLICY_SECTORS={'naval':{'yard','yard_expansion','heavy_slip','repair_yard','merchant','marine_engines','fabricated_steel','steel','machinery'},'continental':{'military','tanks','artillery','ammunition','small_arms','motor_vehicles','rail','rail_equipment','steel'},'agriculture':{'farm','irrigation','fertilizer','farm_equipment','storage','food'},'heavy_industry':{'steel','machine_tools','power','machinery','fabricated_steel'},'commerce':{'port','bulk_terminal','oil_terminal','merchant','storage','service_cap'},'resources':{'extraction','oil_terminal','bulk_terminal','refined','petrochemicals','chemicals','fertilizer'},'technology':{'research','precision_instruments','machine_tools','education'},'self_sufficiency':set()}
 
@@ -347,8 +294,6 @@ class Development:
                 for c,q in self.project_bill(o).items():target[r,c]+=q
         for key in set(target)|set(self.reserved):
             r,c=key; stock=m.stocks[key]; old=min(stock,self.reserved[key],target[key]);
-            # Existing reservations survive arrivals and monthly production. Reserve new units only
-            # above basic local operating requirements, with no claim on household food.
             floor=(sum(m.needs(r,c,n))*.35+m.working_inputs(key)*.35)
             self.reserved[key]=max(0,min(target[key],stock,max(old,stock-floor)))
         # The order planner buys missing physical requirements; no claim of ownership until delivered.

@@ -1,12 +1,4 @@
-"""Officer traits and command styles: the arithmetic and the scope.
-
-These are the rules that are easy to state and easy to get wrong — a
-relative percentage applied as percentage points, a bonus that stacks when
-it should not, one that survives the officer leaving the ship, one that
-quietly heals a ship when a captain steps aboard. Each of them is checked
-here against the stated behaviour rather than against what the code
-happens to do.
-"""
+"""Officer traits and command styles: the arithmetic and the scope."""
 import unittest
 
 import geography
@@ -41,15 +33,11 @@ class TraitArithmeticTests(unittest.TestCase):
         self.assertIn(trait_book.GUN_RANGE, trait_book.resolve({'Cruiser Specialist'}, 'CA'))
 
     def test_the_same_trait_twice_is_worth_once(self):
-        # The resolver is handed a set, which is how the no-stack rule is
-        # enforced: two officers with the same trait contribute one name.
         once = trait_book.resolve({'Accurate Gunner'}, 'CA')
         twice = trait_book.resolve({'Accurate Gunner', 'Accurate Gunner'}, 'CA')
         self.assertEqual(once, twice)
 
     def test_different_traits_on_one_statistic_are_capped_at_ten_per_cent(self):
-        # Destroyer Specialist and Transport Specialist both move speed;
-        # on a class where both applied they would sum past the cap.
         stacked = {t.name for t in trait_book.TRAITS
                    if t.stat == trait_book.SPEED}
         got = trait_book.resolve(stacked, 'DD')
@@ -181,8 +169,6 @@ class TraitsInTheWorldTests(unittest.TestCase):
         admiral = w.formation_admiral(force.id)
         for o in w.officers:
             o.traits = []
-        # Two speed traits that both reach a destroyer would sum to 8%;
-        # push past the cap with a contrived third from the same stat.
         admiral.traits = ['Destroyer Specialist']
         self.captain_of(ship).traits = ['Destroyer Specialist', 'Transport Specialist']
         w.roster_changed()
@@ -275,11 +261,6 @@ class TraitsInTheWorldTests(unittest.TestCase):
         self.assertEqual(ship.order, 'Hold')
 
     def test_every_bonus_survives_a_save_and_reload_unchanged(self):
-        # Loading builds a fresh world and then overwrites its contents.
-        # Ship ids are handed out in order, so the discarded world's cached
-        # bonuses used to be read back for whichever reloaded ship inherited
-        # the number: a captain's drills silently landing on a stranger's
-        # ship, with nothing in the game to show it had happened.
         import tempfile
         from pathlib import Path
         w = World(44, 13, 15)

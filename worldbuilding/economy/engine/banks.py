@@ -21,7 +21,7 @@ from trade_policy import cool
 from warfighting_reform import on
 
 # Opening share of foreign banking. Approved 23 December 2026.
-CENTERS = {"Suravena": 21, "Oravento": 15, "Vardburg": 12, "Samarvan": 11, "Talumara": 10, "Rakhthai": 9, "Savarene": 8, "Walim": 7, "Dunseol": 7}
+CENTERS = {"Suravena": 21, "Oravento": 15, "Ilaron": 12, "Samarvan": 11, "Talumara": 10, "Rakhthai": 9, "Savarene": 8, "Walim": 7, "Dunseol": 7}
 OPENING_CAPITAL = .65      # part of the old clearing bank's money that becomes the capital of the banking centers
 EMERGENCY = 1.0            # most the emergency fund lends a nation for food and fuel, in months of its service output
 SAFE_RATE, WORST_RATE = .03, .12   # yearly interest for the safest and the riskiest borrower
@@ -136,11 +136,7 @@ def pay(m, month, category, borrower, lender, amount, kind):
 
 
 def serve_loans(m, month, n):
-    """Interest first, then interest missed earlier, then the month's share of the loan.
-
-    Lenders never get more than a set share of what the nation earns abroad: the rest buys food and the materials its
-    factories need, without which it could never pay. Missed interest is still owed, but does not grow.
-    """
+    """Interest first, then interest missed earlier, then the month's share of the loan."""
     income, by = Counter(), {}
     for key, q in m.loans.items():
         if q > 0 and not defaults.in_default(m, key[1]):

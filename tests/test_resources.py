@@ -1,12 +1,4 @@
-"""How the sector's strategic materials are laid out, and what a home island
-works on its own.
-
-The sector is the same in every campaign, so these are assertions about one
-fixed map rather than about a distribution. What they protect is the shape of
-it: that the material in every hull's bill is the one with the most outlets,
-that neither side opens the war without a domestic source of oil, and that no
-deposit sits on ground that could not hold it.
-"""
+"""How the sector's strategic materials are laid out, and what a home island works on its own."""
 import os
 os.environ['SDL_VIDEODRIVER'] = 'dummy'
 os.environ['SDL_AUDIODRIVER'] = 'dummy'
@@ -20,8 +12,6 @@ from operations import MATERIALS
 class ResourceTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        # The landform is shared process-wide and carries the deposits, so a
-        # world built by an earlier module would answer for this one.
         geography._LANDFORM = None
         cls.w = World(77, 13, 15)
         cls.land = geography._LANDFORM
@@ -40,9 +30,6 @@ class ResourceTests(unittest.TestCase):
         return found
 
     def test_iron_has_the_widest_spread_of_any_material_in_the_bill(self):
-        # Iron is 460 of the 1,017 tons in one of each hull — half again what
-        # oil is — so it should be the material with the most places to get
-        # it, not the fewest. It used to have five outlets against oil's six.
         bill = {m: sum(b.get(m, 0) for b in MATERIAL_COST.values()) for m in MATERIALS}
         self.assertEqual(max(bill, key=bill.get), 'Iron')
         iron = self.outlets('Iron', contested=True)
@@ -56,8 +43,6 @@ class ResourceTests(unittest.TestCase):
                                         L.OUTLET_FLOOR)
 
     def test_no_material_is_all_on_one_island(self):
-        # A material a single landing could take the whole of is a material
-        # the war is decided by, not fought over.
         geo = {i.id: i.geo_id for i in self.w.islands}
         for resource in ('Iron', 'Oil', 'Coal', 'Rubber', 'Copper'):
             islands = {geo[p] for p in self.outlets(resource) if p in geo}
@@ -76,9 +61,6 @@ class ResourceTests(unittest.TestCase):
                                 f"{side}'s oil is at the headquarters already")
 
     def test_neither_side_is_handed_iron_at_home(self):
-        # Iron is the thing both sides have to take from somebody. Both home
-        # islands are jungle and marsh throughout, so a range on either would
-        # also be a lie about the ground.
         for side in ('Blue', 'Red'):
             held = [i for i in self.w.islands if i.side == side]
             with self.subTest(side):
@@ -95,19 +77,12 @@ class ResourceTests(unittest.TestCase):
                 self.assertIn(p['biome'], wants)
 
     def test_a_home_island_works_iron_faster_than_wheat(self):
-        # The old floor was a flat 3.17 tons a day of everything alike: as
-        # much wheat, which goes into nothing, as iron, which goes into
-        # everything. It is now weighted the way the bills are.
         self.assertGreater(HOME_OUTPUT['Iron'], 2*HOME_OUTPUT['Wheat'])
         self.assertGreater(HOME_OUTPUT['Oil'], 2*HOME_OUTPUT['Wheat'])
         self.assertLess(sum(HOME_OUTPUT.values()), 10.0)
 
     def test_the_home_floor_cannot_pay_for_a_capital_ship(self):
-        """Losing the sea should stop the yards building anything that matters.
-
-        It must not stop them outright — a side with no outposts left can
-        still replace a destroyer — but a battleship has to come by sea.
-        """
+        """Losing the sea should stop the yards building anything that matters."""
         w = self.w
         before = dict(w.stock['Blue'])
         # The world is shared by the class, so the lanes are put back.
@@ -117,13 +92,6 @@ class ResourceTests(unittest.TestCase):
             for i in w.islands:          # cut every lane: nothing arrives
                 i.resource = ''
                 i.exports = []
-            # And the staffs are stood down for the measurement. This is
-            # a question about the exchequer, not about the war: with the
-            # sector's harbours all held by somebody, the opponent now
-            # comes straight for a side that is not fighting back, takes
-            # its headquarters inside three weeks, and `step` returns the
-            # moment there is a winner — so thirty days of home output
-            # came out as eighteen.
             w.ai_timer = w.ai_purchase_at = w.operation_timer = 1e9
             w.step(30*DAY)
         finally:
@@ -131,9 +99,6 @@ class ResourceTests(unittest.TestCase):
                 i.resource, i.exports = resource, exports
             w.ai_timer, w.ai_purchase_at, w.operation_timer = clocks
         made = {k: w.stock['Blue'][k]-before.get(k, 0) for k in before}
-        # Scaled by the power's own weight, as every rate now is: what a
-        # seat of government works is a question of how much country
-        # stands behind it.
         weight = w.powers['Blue'].scale
         self.assertAlmostEqual(made['Iron'], 30*HOME_OUTPUT['Iron']*weight,
                                delta=1)

@@ -1,48 +1,11 @@
-"""Which officer should have which ship.
-
-A recommendation, not a rule: nothing here appoints anybody, it only sorts
-the list so the obvious candidate is near the top and says why.
-
-The judgement is deliberately spread across six things, because any one of
-them on its own gets a navy wrong. Rate a man on his aptitudes alone and a
-captain with three ships to his name and no particular talent never gets a
-command, which is the opposite of how a real list works — a record *is* an
-aptitude, and the heaviest single component here is what he has actually
-done. Rate him on record alone and a destroyer man who has never been near
-a battle line gets a battleship.
-
-  rank         the rate the class is normally commanded by          20
-  record       ships sunk and actions fought, weighted by the       28
-               size of the action
-  sea time     how long he has held a command at all                10
-  this class   days spent commanding a ship of this very class      16
-  aptitudes    the traits that reach a hull of this class           12
-  style        how his preferences suit the job the class does      14
-
-An officer with no traits and no style is not thereby a bad officer. He
-simply scores nothing from the last twenty-six and everything from the
-other seventy-four, which is why a captain credited with three sinkings
-outranks an untried man with two aptitudes.
-"""
+"""Which officer should have which ship."""
 import styles as style_book
 import traits as trait_book
 from officers import COMMAND_RANK, rank_index
 
-# What each class wants out of the man commanding her, as weights on the
-# style knobs. The knobs are in styles.py; a weight says how much this
-# class cares about a commander whose preference sits above neutral.
-#
-# Signs matter and are easy to get backwards. 'margin' is the superiority
-# he wants before accepting action, so a *low* margin is a bold officer: a
-# battleship wants that and takes a negative weight, a loaded transport
-# wants the opposite and takes a positive one.
 CLASS_WANTS = {
-    # The line of battle: goes for the heavy ships, keeps its divisions
-    # together, and is not looking for a way out.
     'BB': {'capital': 1.0, 'concentrate': .6, 'mutual': .4, 'stand_off': .4,
            'margin': -.5, 'break_off': -.4, 'fast': -.3},
-    # A heavy cruiser is the ship you send out alone: reach, independence,
-    # and an eye for something weaker than herself.
     'CA': {'opportunism': .9, 'endurance': .7, 'fast': .5, 'capital': .3,
            'break_off': .4, 'objective': -.3},
     # A light cruiser leads the screen and covers what cannot take a hit.
@@ -51,17 +14,12 @@ CLASS_WANTS = {
     # Destroyers: speed, torpedoes, and the nerve to go in close.
     'DD': {'fast': 1.0, 'screen_first': .7, 'ambush': .6, 'flank': .4,
            'protect': .4, 'stand_off': -.8, 'margin': -.3},
-    # A loaded transport wants a careful man who finishes the job he was
-    # given and does not go chasing anything.
     'AP': {'protect': 1.0, 'staged': .7, 'objective': .7, 'margin': .8,
            'pursue': -.7, 'opportunism': -.5},
     'AK': {'protect': .8, 'objective': .6, 'margin': .8, 'pursue': -.7,
            'opportunism': -.4},
 }
 
-# The most each part may contribute. They sum to 100, and a recommendation
-# is added on top of that — a man you have marked yourself can score over a
-# hundred, which is the point of marking him.
 WEIGHTS = {'rank': 18, 'record': 30, 'sea': 10, 'class': 14,
            'traits': 12, 'style': 12, 'commendation': 9}
 
@@ -78,12 +36,7 @@ def class_days(world, officer, kind):
 
 
 def battle_weight(world, officer):
-    """Actions fought, each counted for how big an action it was.
-
-    A fleet action with thirty hulls in it and half a dozen sunk is worth
-    more on a record than a two-ship brush with a straggler, and the
-    chronicle knows the difference.
-    """
+    """Actions fought, each counted for how big an action it was."""
     index = {b.name: b for b in world.battles}
     total = 0.0
     for name in officer.battles:
@@ -120,11 +73,7 @@ def style_value(officer, kind):
 
 
 def appraise(world, officer, kind):
-    """(score out of 100, [reasons]) for putting this officer in this class.
-
-    The reasons are what the recommendation is shown with. A number nobody
-    can argue with is a number nobody trusts.
-    """
+    """(score out of 100, [reasons]) for putting this officer in this class."""
     if officer.flag:
         return 0, ['of flag rank — commands a force, not a ship']
     if not officer.available:
@@ -143,11 +92,6 @@ def appraise(world, officer, kind):
         reasons.append(f'junior for the rate by {-gap} step'+('s' if gap < -1 else ''))
 
     actions = battle_weight(world, officer)
-    # A sinking is still the thing worth most, but it is no longer the only
-    # thing that counts. Damage done carries real weight on its own, so the
-    # captain who fought a cruiser to a standstill and lost the kill to
-    # somebody else's last salvo is not recorded as having done nothing —
-    # about four hundred tons of damage is worth as much as one sinking.
     hurt = getattr(officer, 'damage', 0.0)
     record = min(1.0, officer.kills*.22+hurt/1800.0+actions*.08)
     if officer.kills:
@@ -176,11 +120,6 @@ def appraise(world, officer, kind):
     if officer.styles and abs(lean) > .15:
         reasons.append(('suits her' if lean > 0 else 'ill-suited')+' by temperament')
 
-    # Your own judgement, and the only part of this that arithmetic cannot
-    # reach. Three recommendations are worth about as much as a sinking and
-    # a half, they never expire, and they are the reason a man can score
-    # over a hundred: if you have marked him twice, he should be at the top
-    # of the list whatever the figures say.
     marks = len(getattr(officer, 'commendations', ()))
     if marks:
         reasons.insert(0, f'{marks}× mentioned in despatches')

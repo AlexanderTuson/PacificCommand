@@ -1,12 +1,4 @@
-"""The Kelantan Sultanate (root: Acehnese). Palu, a small sultanate on one fine harbour.
-
-Persona A, The Chiefs' Sultanate         (+ Zulu, Swiss)
-Persona B, The Wayfinder Sultanate       (+ Maldivian, Norwegian)
-Persona C, The Sea-Law Sultanate         (+ Omani, Danish)
-
-Acehnese officers come from `officer_names`; its ship names are written below.
-Zulu, Swiss, Maldivian, Norwegian, Omani and Danish are new.
-"""
+"""The Kelantan Sultanate (root: Acehnese)."""
 
 CULTURES = {
 

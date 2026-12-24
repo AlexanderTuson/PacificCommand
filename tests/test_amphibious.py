@@ -1,12 +1,4 @@
-"""Landings: how much force goes ashore, and what happens when it is spent.
-
-The failure these were written against is a measured one. Over twenty
-days the opponent opened three landing operations and abandoned all
-three; it lost every transport it had by the seventh day, rebuilt at
-most two, and took no ground at all for the last thirteen. The landings
-it did make put one regiment on a beach because nothing ever asked how
-much force the place wanted.
-"""
+"""Landings: how much force goes ashore, and what happens when it is spent."""
 import os
 os.environ['SDL_VIDEODRIVER'] = 'dummy'
 os.environ['SDL_AUDIODRIVER'] = 'dummy'
@@ -133,37 +125,13 @@ class ReadinessTests(unittest.TestCase):
         self.concentrate()
 
     def embark(self, regiments=1):
-        """Put a regiment in each hold.
-
-        A transport commissioned at the founding sails empty: the
-        sector's opening army stands in its towns and the staff embarks
-        it when it wants a landing. Every test below is about what the
-        hold holds, so the fixture fills it rather than run a staff that
-        is switched off here.
-
-        One apiece, not two, because a landing squadron is three
-        transports now and `troops_wanted` never asks for more than
-        six: load it two deep and the force is already up to strength
-        against anything, so the tests about waiting for a fuller ship
-        have nothing left to wait for.
-        """
+        """Put a regiment in each hold."""
         for s in self.transports():
             for _ in range(regiments):
                 self.w.add_infantry('Red', s.x, s.y, regiments=1, aboard=s)
 
     def concentrate(self):
-        """Put the force together before asking whether it will sail.
-
-        What these tests are about is the hold: how many regiments it
-        takes to be worth landing and how long the ships wait for
-        them. `operation_ready` also wants two escorts within 25 miles
-        of a transport, which at the opening moorings is a fact about
-        where `berth_point` happened to drop each hull — measured, the
-        First Fleet's transport lies 28 miles out while its escorts
-        cluster between 3 and 17, so the rule failed for reasons that
-        have nothing to do with the men aboard. In play the force
-        gathers before it sails; so it does here.
-        """
+        """Put the force together before asking whether it will sail."""
         ships = self.w.members(self.force)
         lead = ships[0]
         for n, s in enumerate(ships[1:], 1):
@@ -181,8 +149,6 @@ class ReadinessTests(unittest.TestCase):
         self.assertFalse(self.w.operation_ready(self.campaign, [self.force]))
 
     def test_one_regiment_is_never_a_landing(self):
-        # One regiment in the whole squadron, not one in each hull:
-        # the bar is what the force can put on the beach.
         kept = False
         for s in self.transports():
             for unit in self.w.embarked(s):
@@ -192,8 +158,6 @@ class ReadinessTests(unittest.TestCase):
                 unit.aboard = None
                 self.w.infantry.remove(unit)
             s.hold = [u.id for u in self.w.embarked(s)]
-        # Nobody left ashore to make it up, and it still will not sail:
-        # a single regiment put on a defended beach is a regiment lost.
         for u in list(self.w.infantry):
             if u.side == 'Red' and not u.embarked:
                 self.w.infantry.remove(u)
@@ -202,9 +166,6 @@ class ReadinessTests(unittest.TestCase):
         self.assertFalse(self.w.operation_ready(self.campaign, [self.force]))
 
     def test_a_weak_and_lonely_place_wants_only_what_is_aboard(self):
-        # Nothing else on the island to walk down to the beachhead, no
-        # guns and almost no garrison: the two regiments already in the
-        # hold are the whole of what it takes.
         lf = self.w.board.landform
         land = lf.island_at(int(self.place.x), int(self.place.y))
         for i in self.w.islands:
@@ -224,8 +185,6 @@ class ReadinessTests(unittest.TestCase):
         home = home_of(self.w)
         self.w.add_infantry('Red', home.x, home.y)   # somebody left to load
         self.assertGreater(self.w.troops_wanted('Red', self.place), 2)
-        # A spare berth in every hull, and a place that wants more men
-        # than the hulls will hold: fill them before sailing.
         self.assertTrue(any(self.w.lift(s) > 0 for s in self.transports()))
         self.assertFalse(self.w.operation_ready(self.campaign, [self.force]))
 

@@ -7,13 +7,12 @@ from datetime import date, timedelta
 from functools import lru_cache
 from math import ceil, cos, floor, pi, sqrt
 
-from resource_balances import STAGES
 from trade_network import SPEED
 from market_industry import market_recipe, readiness
 from public_procurement import Procurement
 from campaign_economy import CampaignEconomy, ESSENTIAL
 from trade_policy import Diplomacy, cool
-from development import Development, GOODS, FOOD_SPECIAL
+from development import Development, GOODS
 import warfighting_reform as reform
 import modern_economy as modern
 import banks
@@ -34,6 +33,13 @@ import relations
 import dynasties
 import levers
 import rulers
+
+# Goods made from raw materials first, then goods made from those.
+STAGES = (
+    {"aluminum", "cement", "chemicals", "refined", "steel", "food"},
+    {"ceramics", "fertilizer", "machinery", "paper", "textiles"},
+    {"consumer", "luxury", "military"},
+)
 
 
 FOOD = set("wheat rice fish livestock food".split())
@@ -727,8 +733,6 @@ class Market:
         insured = insurance.insured(self, route)     # the premium goes to an insurer abroad, whoever owns the ship
         foreign_carriage = (0 if domestic_carriage else freight) + (premium if insured or not domestic_carriage else 0)
         paid_out = money(quantity * (quote + handling / 2 + foreign_carriage))
-        # Put the import tariff and domestic terminal fees through the local treasury, outside FX.
-        # Tariffs and home carriage are paid in home money.
         local = 1 / self.rate[importer] if self.floating else 1
         dues = money(quantity * local * (duty + handling / 2 + (freight + (0 if insured else premium) if domestic_carriage else 0)))
         local_conversion = money(max(0, dues + .02 - self.cash[importer, "merchants"]))
@@ -1046,8 +1050,6 @@ class Market:
                                           min(self.debt[r] * .20, max(0, self.cash[r, "fx"] - profile["opening_fx"] * .45)))
             self.debt[r] = money(self.debt[r] - principal)
             if self.config.get('recovery_stage',0)>=8:
-                # Disposable household income includes realized labor pay/transfers/dividends, net of taxes;
-                # not withdrawals, bank loans or accounting estimates. GDP remains value added.
                 extra=sum(month.finance[r,k] for k in ('standing_force_payroll_received','war_payroll_received','expanded_force_payroll_received','household_transfers_received','retained_earnings_households_received','commercial_surplus_households_received','commercial_income_households_received','productive_dividend_received'))
                 household_disposable=max(0,wages+rents+extra-levy)
             else:household_disposable=wages+rents

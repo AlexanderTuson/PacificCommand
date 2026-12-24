@@ -1,36 +1,4 @@
-﻿"""Name generator for the persona system.
-
-The data lives in `persona_data`, one module per power. This file holds the
-rules that turn it into officer names and ship names.
-
-Two layers, kept apart on purpose.
-
-A CULTURE holds real material from one people: given names, surnames, and
-real ship names by class. Nothing in a culture is invented or hybrid. A
-culture that already has an officer tradition in `officer_names` can point at
-it with an 'officers' key instead of repeating the names.
-
-A PERSONA is a recipe over three cultures: a root and two extras, one
-destroyer theme, and its own fused officer names. Officers may be fused; ships
-never are.
-
-Ship classes, as designed in PERSONAS.md:
-    BB  the grand things of the culture (mountains, rulers, great battles,
-        sacred places, the realm itself)
-    CA  heavy cruisers: real places (cities, provinces, rivers, ranges)
-    CL  light cruisers: real famous people, taken whole from one culture
-    DD  one uniform theme per persona, real words for it in each culture
-    AP, AK  real harbours, trading posts and landfalls
-
-Officer names are drawn in four kinds, a quarter each:
-    fused   hybrid given name + hybrid surname (persona-specific)
-    short   a short given name or nickname + a plain surname
-    mono    given name and surname from one culture
-    dual    given name from one culture, surname from another
-Surnames are never reused within one navy, as in officer_names.
-
-All text is plain ASCII with no diacritics. '~' inside a name is a space.
-"""
+﻿"""Name generator for the persona system."""
 import random
 
 import officer_names
@@ -121,8 +89,6 @@ def fused_givens(persona, sex):
     """Handwritten fused given names, plus left+right combinations for men."""
     def build():
         names = _words(persona['fused_given_' + sex])
-        # Hand-written hybrids can run long; drop the unwieldy ones if
-        # enough sayable names remain.
         short = [n for n in names if len(n) <= FUSED_GIVEN_LIMIT + 1]
         if len(short) >= 8:
             names = short
@@ -205,9 +171,6 @@ def ship_pool(persona):
         'DD': gather('themes', theme),
         'AP': harbours[0::2], 'AK': harbours[1::2],
     }
-
-
-MINIMUM = {'BB': 12, 'CA': 14, 'CL': 12, 'DD': 8, 'harbours': 10}
 
 
 def audit(persona):

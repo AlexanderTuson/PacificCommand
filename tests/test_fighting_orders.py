@@ -1,18 +1,11 @@
-"""The three fighting orders: Engage, Torpedo attack, Bombard.
-
-Engage used to be the only one, and it meant 'go at him'. A cruiser told
-to engage a battleship would start a torpedo run on her own initiative and
-close to five miles to make it, which is not what the order says and not
-what anybody wanted. The three are now distinct, and each is tested for
-the thing that distinguishes it.
-"""
+"""The three fighting orders: Engage, Torpedo attack, Bombard."""
 import os
 os.environ['SDL_VIDEODRIVER'] = 'dummy'
 os.environ['SDL_AUDIODRIVER'] = 'dummy'
 import math
 import unittest
 from combathelm import COMBAT_ORDERS
-from simulation import World, Island, Ship, gun_fraction
+from simulation import World, gun_fraction
 
 
 def arena(seed=77, mine='CA', theirs='BB', gap=16.0):
@@ -59,13 +52,7 @@ class EngageTests(unittest.TestCase):
         self.assertLess(held/reach, 1.15, 'she never came into range at all')
 
     def test_engage_does_not_start_a_torpedo_run(self):
-        """The complaint that prompted all this.
-
-        A light ship told to engage would reach the third clause of the
-        attack test — no role, light ship, heavy enemy — and charge to
-        torpedo water behind the player's back. Engage sets a role, so it
-        cannot.
-        """
+        """The complaint that prompted all this."""
         for mine in ('CL', 'DD'):
             w, a, b = arena(mine=mine, theirs='BB')
             w.order_ships([a.id], 'Engage', [b.x, b.y], b.id, manual=True,
@@ -91,12 +78,7 @@ class EngageTests(unittest.TestCase):
         self.assertGreater(math.dist(a.station, [b.x, b.y]), 6.0)
 
     def test_she_fights_angled_rather_than_flat_broadside(self):
-        """Full broadside, half the target.
-
-        Lying beam-on brings no more guns to bear than thirty degrees does
-        and hands the enemy the whole length of the ship. The helm used to
-        count guns and nothing else, so every action was fought beam-on.
-        """
+        """Full broadside, half the target."""
         w, a, b = arena(mine='CA', theirs='BB')
         w.order_ships([a.id], 'Engage', [b.x, b.y], b.id, manual=True,
                       intent=w.ORDER_INTENT['Engage'])
@@ -178,11 +160,7 @@ class BombardTests(unittest.TestCase):
         self.assertEqual(gun.order, 'Hold')
 
     def test_she_does_not_steam_onto_the_battery(self):
-        """A bombardment is made from gun range, not from the anchorage.
-
-        Clicking a harbour hands the order its anchor, and steaming to the
-        anchor put a battleship a mile off the guns shooting at her.
-        """
+        """A bombardment is made from gun range, not from the anchorage."""
         w = World(77, 13, 15)
         place = self.shore(w)
         gun = self.gunship(w, place)

@@ -24,8 +24,6 @@ FEATURES = ("levers",)
 GROUPS = {"food": ("wheat", "rice", "fish", "livestock", "food"), "fuel": ("coal", "oil", "refined", "gas"), "arms": ("tanks", "artillery", "ammunition", "small_arms")}
 FOODS = GROUPS["food"]
 
-# Lever: what it needs, smallest, largest and usual size, usual months (0: done at once), and what it does to the support of
-# the people and of the great houses while it lasts, or once if it is done at once.
 LEVERS = {
     # trade
     "tariff": ("target? good?", -.10, .30, .10, 24, -1, 1),                 # points added to the import tariff

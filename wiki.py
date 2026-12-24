@@ -1,8 +1,4 @@
-"""Reference text for the in-game wiki: what each ship class and facility does.
-
-Numbers here are pulled from the live tables where possible, so the wiki cannot
-drift away from the simulation.
-"""
+"""Reference text for the in-game wiki: what each ship class and facility does."""
 from simulation import SPECS, CATALOG, DAY, MOUNTS, gun_fraction, torpedoes_bear
 
 CLASS_ORDER = ['BB', 'CA', 'CL', 'DD', 'AP', 'AK']
@@ -336,8 +332,6 @@ def ship_rows():
     rows = []
     for key in CLASS_ORDER:
         name, speed, hull, reach, salvo, torps, aa = SPECS[key]
-        # The AK sails under charter and is not in the build catalogue: she
-        # still belongs in the reference, priced at nothing you can pay.
         cost, minutes, _ = CATALOG.get(key, (0, 0, ''))
         rows.append({
             'key': key, 'name': name, 'speed': speed, 'hull': hull, 'range': reach,

@@ -2,7 +2,7 @@ import math
 import tempfile
 import unittest
 from pathlib import Path
-from geography import Board, within
+from geography import Board
 from simulation import World
 from nations import ship_names
 
@@ -27,11 +27,6 @@ class OperationsTests(unittest.TestCase):
             if r['position']:
                 self.assertTrue(0<=r['position'][0]<=960 and 0<=r['position'][1]<=640)
                 self.assertGreater(r['spread'],0)
-        # The details should be wrong often enough to be worth doubting.
-        # Counting only the named harbour was too thin a sample to judge on:
-        # two or three reports in a month name one at all, so whether the
-        # test passed came down to a coin toss. Every detail that can be
-        # held against what was really so is counted instead.
         checked=wrong=0
         for r in w.rumours:
             truth=r['truth']
@@ -55,8 +50,6 @@ class OperationsTests(unittest.TestCase):
             self.assertEqual(loaded.rumour_at,w.rumour_at)
 
     def test_fixed_reference_map_and_named_features(self):
-        # The sector is deliberately the same chart in every campaign, whatever
-        # the seed: knowing the ground is worth more than fresh geography.
         a=Board(77);b=Board(77);c=Board(78)
         self.assertEqual(a.data(),b.data())
         self.assertEqual(a.land,c.land)
@@ -112,8 +105,6 @@ class OperationsTests(unittest.TestCase):
         self.assertEqual(f.polygon,polygon)
 
 
-
-
     def test_sighting_does_not_start_battle_but_committed_attack_does(self):
         w=self.w;a=next(s for s in w.ships if s.side=='Blue' and s.kind=='DD')
         b=next(s for s in w.ships if s.side=='Red' and s.kind=='DD')
@@ -140,11 +131,7 @@ class OperationsTests(unittest.TestCase):
             self.assertEqual([f.members for f in restored.formations],[f.members for f in w.formations])
 
     def test_a_lull_does_not_start_a_new_battle(self):
-        """An action that goes quiet and flares up again is the same action.
-
-        Treating every lull as a fresh engagement turned one landing into
-        hundreds of records, each announcing itself to the commander.
-        """
+        """An action that goes quiet and flares up again is the same action."""
         w=self.w;a=w.ships[0];b=next(s for s in w.ships if s.side=='Red')
         first=w.commit(a,b)
         w.finish_battle(first)
@@ -163,7 +150,6 @@ class OperationsTests(unittest.TestCase):
         self.assertIsNot(second,first)
         self.assertNotEqual(first.name,second.name)
         self.assertIn('engagement 2',second.name)
-
 
 
 if __name__=='__main__':unittest.main()

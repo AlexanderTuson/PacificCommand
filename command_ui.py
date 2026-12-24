@@ -4,7 +4,6 @@ import pygame as pg
 from simulation import Ship, Plane, Island, SPECS, span_days
 from operations import CAPABILITIES
 from panels import CommandPanels, BLUE, GOLD, TEXT, MUTED, RED, PANEL, EDGE, stamp
-from simulation import INCOME
 
 FORMATION_NOTES={
  'Screen':'Heavy ships in the middle, transports behind them, escorts ringing the outside. '
@@ -25,8 +24,6 @@ class OperationsUI:
     def init_command_ui(self):
         self.selected_formation=None;self.unit_view=False
         self.geo_labels=True;self.range_overlay=True
-        # Sea areas and land provinces are separate overlays: wanting the
-        # named waters up does not mean wanting every province outlined.
         self.sea_regions=False;self.land_regions=False
         self.patrol_points=[];self.roster_form=None;self.roster_scroll=0
         self.rename_form=None;self.rename_text='';self.modal_buttons=[]
@@ -161,13 +158,7 @@ class OperationsUI:
     # -- entrenchments -----------------------------------------------------
 
     def start_line(self):
-        """Mark out a fortification, corner by corner.
-
-        The same shape as drawing a patrol: click the turns, Enter to
-        commit. Deliberately not the map editor — that writes to the
-        shared ink file every campaign on this map reads, and a trench
-        belongs to this war only.
-        """
+        """Mark out a fortification, corner by corner."""
         self.mode='Draw line';self.patrol_points=[]
         self.message('Click along the ground to mark a line of entrenchments. '
                      'Enter or Finish line completes it. Escape cancels.')
@@ -309,15 +300,9 @@ class OperationsUI:
                       (f'  •  {min(s.speed for s in members):.0f} kn' if members else ''),x,y,14,GOLD);y+=22
             detail=f.shape+(f' x{f.columns}' if f.shape.startswith('Line') and f.columns>1 else '')
             self.text(f'{detail}  •  heavies {f.heavy.lower()}  •  facing {f.facing.lower()}',x,y,12,BLUE);y+=20
-            # The orders below the roster are the whole point of the panel, so
-            # they are budgeted for first: the roster shows however many ships
-            # still fit above them and pages through the rest.
             y=self.draw_force_roster(f,members,flag,x,y,w,
                                      self.roster_rows(y,len(members),160))
             y=min(y,self.panel.bottom-12-160)
-            # Four across rather than three: the three fighting orders have
-            # to fit alongside the rest without pushing the flag and roster
-            # controls off the bottom of the desk.
             for n,(label,mode,fn) in enumerate([
                     ('Move','Move',lambda:self.set_mode('Move')),
                     ('Engage','Engage',lambda:self.set_mode('Engage')),
@@ -350,23 +335,12 @@ class OperationsUI:
             self.button('Capabilities / range',x+w//2+3,y,w//2-3,27,lambda:setattr(self,'capability_open',True))
 
     def roster_rows(self,y,count,tail):
-        """How many roster lines fit between here and the orders below them.
-
-        A maximised window on a machine with a taskbar loses the last inch of
-        the panel, and a dozen-ship task force used to push Set flagship and
-        Flag officer… into it. The buttons are fixed furniture; the list is
-        what gives way.
-        """
+        """How many roster lines fit between here and the orders below them."""
         room=self.panel.bottom-12-tail-(y+8+18+13)
         return max(2,min(count,int(room//23)))
 
     def draw_force_roster(self,f,members,flag,x,y,w,per=6):
-        """The whole task force at a glance: every ship, one line each.
-
-        Picking a ship out of a task force used to mean hunting for it on the
-        chart under four other hulls. Here the force is simply a list, and a
-        row is a click.
-        """
+        """The whole task force at a glance: every ship, one line each."""
         pg.draw.line(self.screen,(34,48,60),(x,y+2),(x+w,y+2));y+=8
         rows=members
         self.force_scroll=max(0,min(self.force_scroll,max(0,len(rows)-per)))
@@ -394,8 +368,6 @@ class OperationsUI:
             self.text(f'{health:.0%}',x+172,y+3,12,shade)
             self.text(self.compact(captain.listing if captain else '-',w-218),x+212,y+4,12,MUTED)
             self.buttons.append((row,lambda i=s.id:self.choose([i])))
-            # The captain's name is his own hit area, so his record — and the
-            # reassignment that goes with it — is one click from the roster.
             if captain is not None:
                 self.buttons.append((pg.Rect(x+206,y,w-206,23),
                                      lambda i=captain.id:self.open_officer(i)))
@@ -447,9 +419,6 @@ class OperationsUI:
         f=next((v for v in self.world.formations if v.id==fid),None)
         o=self.world.officer(oid)
         if f and o:
-            # Say which force he is being taken from. Appointing an admiral
-            # who already has one silently left that force without a flag,
-            # and nothing on this screen said so.
             held=next((v for v in self.world.formations
                        if v.id==o.formation and v.id!=f.id),None)
             ok,note=self.world.assign_admiral(f,o)
@@ -459,12 +428,7 @@ class OperationsUI:
         self.admiral_form=None
 
     def raise_to_flag(self,fid,oid):
-        """Promote a captain to commodore and give him the force, in one act.
-
-        Your list never promotes a man to flag rank on its own, so this is
-        the one door into it. He gives up his ship, as any officer does on
-        hoisting a broad pendant; she gets a new captain off the list.
-        """
+        """Promote a captain to commodore and give him the force, in one act."""
         o=self.world.officer(oid)
         if o is None:
             self.admiral_form=None;return
@@ -480,13 +444,7 @@ class OperationsUI:
         self.admiral_form=None
 
     def post_officer(self,oid,ship_id):
-        """Move an officer to another ship.
-
-        If somebody already has her the two exchange commands, so no ship is
-        left without a captain and no officer is beached for having been in
-        the way. If the mover had no ship, the man he replaces goes back on
-        the list for the next appointment.
-        """
+        """Move an officer to another ship."""
         w=self.world
         o=w.officer(oid);ship=w.entity(ship_id)
         if not o or not ship:
@@ -579,27 +537,13 @@ class OperationsUI:
         return next((r for r in self.world.rumours if r['id']==notice),None) if notice else None
 
     def current_despatch(self):
-        """The offer at the top of the pile, if there is one.
-
-        One at a time. The desk holds up to three, and three cards
-        stacked down the chart would cover the water the player is
-        supposed to be looking at while he decides.
-        """
+        """The offer at the top of the pile, if there is one."""
         for deal in getattr(self.world,'despatches',()):
             if deal.other==self.world.me:return deal
         return None
 
     def draw_despatch_notice(self):
-        """An offer from a foreign government, and the two answers to it.
-
-        Built on the intelligence card rather than on a modal, for the
-        same reason that one is a card: a proposal from a neighbour is
-        not an emergency, and stopping the war to read it would make
-        the chancelleries an interruption instead of a thing going on
-        around the player. It stands for two days and withdraws
-        itself. Returns the room it took, so the intelligence card
-        below it knows where to start.
-        """
+        """An offer from a foreign government, and the two answers to it."""
         if self.setup_open or self.help or self.modal_active():return 0
         deal=self.current_despatch()
         if deal is None:return 0
@@ -672,22 +616,13 @@ class OperationsUI:
                     or self.fleet_open)
 
     def fleet_on_top(self):
-        """True when the fleet screen is the thing being looked at.
-
-        A service record or an officer's dossier opened from it draws over
-        the top and hands back when it closes, so the fleet screen is only
-        in charge when none of those is up.
-        """
+        """True when the fleet screen is the thing being looked at."""
         return bool(self.fleet_open and not (
             self.service_ship or self.officer_record or self.posting_form
             or self.wiki_open or self.journal_form or self.report_battle))
 
     def typing(self,on):
-        """Let a held key repeat while a text field has the keyboard.
-
-        Repeat is switched on only for the fields that want it; the chart's
-        own keys must not fire again because a finger rested on them.
-        """
+        """Let a held key repeat while a text field has the keyboard."""
         if on:pg.key.set_repeat(350,30)
         else:pg.key.set_repeat()
 
@@ -739,8 +674,6 @@ class OperationsUI:
         arcs=pg.Surface((span,span),pg.SRCALPHA)
         ox=oy=span/2
         mounts=list(MOUNTS.get(kind,()))
-        # Nest each mount's arc at its own radius, so overlapping fields of fire
-        # stay legible instead of merging into one wash of colour.
         for index,m in enumerate(mounts):
             reach=reach_out*(.45+.55*(index+1)/max(1,len(mounts)))
             start=math.radians(m['centre']-m['arc']);end=math.radians(m['centre']+m['arc'])
@@ -775,13 +708,7 @@ class OperationsUI:
     # -- the log as a real text field --------------------------------------
 
     def journal_spans(self,width):
-        """Wrap the entry, keeping each display line's source index range.
-
-        Holding the index range per line is what lets the caret be placed by
-        eye: a click resolves to a line and a column, and a column resolves
-        back to a position in the text. Recomputed only when the text or the
-        box width changes, since measuring is not free.
-        """
+        """Wrap the entry, keeping each display line's source index range."""
         key=(self.journal_text,width)
         if getattr(self,'_journal_wrap',(None,))[0]==key:
             return self._journal_wrap[1]
@@ -883,8 +810,6 @@ class OperationsUI:
             ly=box.y+10+(n-top)*19
             self.text(line,box.x+12,ly,14,TEXT)
             if n==row:
-                # A drawn caret, so it sits between characters instead of
-                # being a pipe always stuck on the end of the last line.
                 cx=box.x+12+font.size(self.journal_text[start:self.journal_cursor])[0]
                 if (pg.time.get_ticks()//450)%2==0:
                     pg.draw.line(self.screen,BLUE,(cx,ly+1),(cx,ly+16))
@@ -1090,10 +1015,6 @@ class OperationsUI:
         fought=book['battles'] if book else []
         self.text(f'ENGAGEMENTS — {len(fought)}',x,y,16,GOLD);y+=24
         if not fought:self.text('None recorded.',x,y,14,MUTED);y+=21
-        # What she did in each, not merely that she was there. Reading the
-        # name of an action and then opening its report to work out whether
-        # this ship sank anything in it was the commonest thing anybody had
-        # to do with this screen.
         for title,battle,took in self.ship_actions(self.service_ship,book)[-6:]:
             if y>r.bottom-96:break
             if title is None:
@@ -1113,13 +1034,7 @@ class OperationsUI:
         self.button('Close',x+w-100,by,100,30,self.close_service)
 
     def draw_officer_qualities(self,o,x,y,w):
-        """What he is good at and how he goes about it, exactly.
-
-        Shown the same way for the enemy's officers as for your own: a
-        captured intelligence summary is worth as much as a fitness
-        report, and knowing that the cruiser squadron ahead is led by a
-        Close-action man who shoots at escorts first is the point.
-        """
+        """What he is good at and how he goes about it, exactly."""
         import traits as trait_book
         import styles as style_book
         scope={'BB':f'{o.his} battleships','CL':f'{o.his} cruisers','CA':f'{o.his} cruisers',
@@ -1199,8 +1114,6 @@ class OperationsUI:
         for entry in o.commands[-7:]:
             until='present' if entry['to'] is None else stamp(entry['to'])
             if entry.get('kind')=='Flag':
-                # A seagoing flag command names the force, and the ship behind
-                # it is whichever one the flag was flying in.
                 flew=self.world.entity(entry['ship'])
                 rate=f' (flag in {flew.name})' if flew is not None else ''
                 label=f"{entry['name']}{rate} — {stamp(entry['from'])} to {until}"
@@ -1215,9 +1128,6 @@ class OperationsUI:
         y+=6
         self.text('ACTIONS FOUGHT',x,y,16,GOLD);y+=23
         if not o.battles:self.text('None.',x,y,14,MUTED);y+=21
-        # With the ship he had at the time and what she sank under him, so
-        # the record answers 'what did he actually do' without a trip
-        # through the battle reports.
         for title,battle,took,aboard in self.officer_actions(o)[-4:]:
             if y>r.bottom-130:break
             if battle is None:self.text(self.compact(title,w),x,y,14,TEXT);y+=21;continue
@@ -1250,9 +1160,6 @@ class OperationsUI:
                     f'{admiral.his if admiral else "the"} flag to her, and goes down with '
                     'her if she is lost.',x,y,w,14)+10
         members=sorted(self.world.members(f),key=lambda s:(s.kind!='BB',s.kind,s.name))
-        # A force of a dozen ships used to show the first nine and no way to
-        # reach the rest, so the back half of a big fleet could never be
-        # given the flag at all.
         per=9
         self.flag_scroll=max(0,min(self.flag_scroll,max(0,len(members)-per)))
         if len(members)>per:
@@ -1282,9 +1189,6 @@ class OperationsUI:
                     'one without a flag.',
                     x,y,w,14)+10
         from officers import rank_index, FLAG_RANKS
-        # Your list never promotes a man into flag rank on its own, so the
-        # eligible captains are shown here too: one click makes a commodore
-        # and gives him the force. Senior unemployed admirals come first.
         pool=sorted([o for o in self.world.officers
                      if self.world.mine(o.side) and o.available and o.flag],
                     key=lambda o:(o.formation is not None,-rank_index(o.rank),-o.seniority))
@@ -1355,8 +1259,6 @@ class OperationsUI:
     def draw_command_modal(self):
         shade=pg.Surface((self.w,self.h),pg.SRCALPHA);shade.fill((0,5,10,220));self.screen.blit(shade,(0,0))
         if self.fleet_on_top():
-            # The fleet screen is a reading room, not a form: it wants the
-            # whole window rather than the 720-pixel card the others use.
             fw=min(self.w-60,1200);fh=min(self.h-60,800)
             r=pg.Rect(self.w//2-fw//2,self.h//2-fh//2,fw,fh)
             pg.draw.rect(self.screen,PANEL,r,border_radius=10)

@@ -1,11 +1,4 @@
-"""The Kingdom of Benguet (root: Portuguese). Wet lowland, a devout stiff kingdom.
-
-Persona A, The Terrace-and-Flood Kingdom (+ Khmer, Malagasy)   stars
-Persona C, The Banner Kingdom            (+ Manchu, Bone)        arrows
-
-Portuguese, Khmer and Bone (Bugis) officers come from
-`officer_names`; their ship names are written below. Malagasy and Manchu are new.
-"""
+"""The Kingdom of Benguet (root: Portuguese)."""
 
 CULTURES = {
 

@@ -131,7 +131,7 @@ This section overrides anything older in this file.
 - The four Kairen princes of Taluyr are all bold in different ways, not one bold brother and three quiet ones.
 - The longer character write-ups approved in chat were lost from the export and still need to be added.
 
-**Economy and motives.** The [economy simulation](../worldbuilding/economy/README.md) and its last results are included. **It still counts the old fleets (619 warships, 47 battleships) and must be rerun.** [Realm motives and relations](../worldbuilding/realms/README.md) are included; private aims there are proposals unless marked user-confirmed.
+**Economy and motives.** The [economy simulation](../worldbuilding/economy/README.md) is included and uses the approved fleets (868 warships, 82 battleships). [Realm motives and relations](../worldbuilding/realms/README.md) are included; private aims there are proposals unless marked user-confirmed.
 
 **Outdated.** `PROVINCE_ATLAS_1942.md`, on the unmerged branch `codex/province-atlas-1942`, describes 39 realms. Do not merge or use it as current.
 

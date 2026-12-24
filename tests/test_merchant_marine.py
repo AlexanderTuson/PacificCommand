@@ -81,15 +81,7 @@ class MerchantMarineTests(unittest.TestCase):
     # -- what a cargo is worth -------------------------------------------
 
     def test_a_cargo_is_worth_the_same_to_whoever_landed_it(self):
-        """No country in the sector is paid at a rate of its own.
-
-        Yours used to keep .95 of a cargo's nominal worth against the
-        opponent's 1.0, and .82 of the tonnage against his 1.0 before
-        that — a deliberate handicap, and a fair one while he was the
-        only opponent. With thirteen powers trading there is no honest
-        answer to which of the two rates a confederacy's cargo is paid
-        at, so there is one rate.
-        """
+        """No country in the sector is paid at a rate of its own."""
         w = self.w
         island = next(i for i in w.islands if i.naval and i.level >= 2)
         for side in ('Blue', 'Red', 'Malay', 'Abra'):
@@ -127,17 +119,7 @@ class MerchantMarineTests(unittest.TestCase):
         self.assertEqual(why, 'Insufficient credits.')
 
     def test_a_lost_cargo_is_charged_to_whoever_owned_it(self):
-        """And every exchequer may be overdrawn, not only yours.
-
-        The loss used to fall on the literal 'Red' for anybody who was
-        not the player, on the reasoning that anyone else *was* the
-        opponent. Measured over ten days with thirteen powers on the
-        board, that charged Red for thirteen other countries' sunk
-        cargoes and took its treasury down 1,103 credits while it was
-        winning the war. Flooring everybody but the player at zero was
-        the other half of the same mistake: it made running the balance
-        down to nothing the correct play for twelve of the thirteen.
-        """
+        """And every exchequer may be overdrawn, not only yours."""
         w = self.w
         for side in ('Red', 'Malay', 'Abra'):
             with self.subTest(side):
@@ -150,8 +132,6 @@ class MerchantMarineTests(unittest.TestCase):
                                   if k != side}, others)
 
     def test_a_staff_waits_for_a_replacement_it_cannot_pay_for(self):
-        # Only the commander is billed whatever the balance; everybody
-        # else goes without until the money is in hand.
         w = self.w
         for side in ('Red', 'Kelabit'):
             with self.subTest(side):
@@ -165,7 +145,6 @@ class MerchantMarineTests(unittest.TestCase):
                 self.assertEqual(w.merchant_pool[side], w.merchant_cap(side)-1)
 
     def test_the_register_survives_a_save(self):
-        import json
         import tempfile
         from pathlib import Path
         w = self.w

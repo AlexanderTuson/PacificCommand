@@ -12,8 +12,6 @@ class OfficerTests(unittest.TestCase):
         self.w = World(77, 13, 15)
 
     def test_every_nation_has_five_hundred_surnames(self):
-        # Surnames are issued without replacement and never reused, so the
-        # size of the surname list is the real limit on a nation's officers.
         self.assertEqual(len(NATION_TRADITION), len(NATIONS))
         for n in range(len(NATIONS)):
             self.assertGreaterEqual(surname_count(n), 500,
@@ -93,9 +91,6 @@ class OfficerTests(unittest.TestCase):
         self.assertIsNone(o.ship)
 
     def test_your_own_list_never_promotes_a_man_to_flag_rank(self):
-        # A broad pendant is the player's gift. Sea time carries a man to
-        # captain and stops there, however distinguished he is, and the list
-        # does not conjure a spare admiral when yours are all employed.
         w = self.w
         flags = {o.id for o in w.officers if o.side == 'Blue' and o.flag}
         for o in w.officers:
@@ -139,8 +134,6 @@ class OfficerTests(unittest.TestCase):
                 self.assertIsNotNone(w.ship_officer(s.id))
 
     def test_a_flag_command_goes_on_the_record(self):
-        # Commanding a fleet used to leave no mark at all: an admiral with a
-        # task force and a flagship read 'Commands held: none yet'.
         w = self.w
         force = next(f for f in w.formations if f.side == 'Blue' and w.members(f))
         admiral = w.formation_admiral(force.id)

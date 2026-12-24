@@ -1,25 +1,25 @@
 # Economy simulation
 
-A month-by-month model of trade, industry, money, food, shipbuilding and recruitment for all 38 realms, 1942–1951.
+A month-by-month model of trade, industry, money, food, shipbuilding, rulers and relations for all 38 realms from 1942. It tests the game's rules; its results are not history.
 
-**Status:** the newest work is the warfighting economy, run with the approved 868-warship fleets: see `README - Warfighting.md`. The older results in `outputs/`, named "Military Industrial", used the old fleets (47 battleships, 619 warships). All of it is a test of the game's rules, not history.
-
-- `outputs/` — the last scenario, results, country report and resource changes. Start with `Military Industrial Results.md`.
-- `engine/` — the program and the inputs it needs. Keep `engine` and `outputs` side by side; the program reads from both.
-- The other documents explain trade routes, markets and planned roads and railways.
+- [Build log](README%20-%20Modern%20Economy.md): what is built, how it tested, what is still wrong, and every switch.
+- [Living world plan](Living%20World%20-%20Plan.md): what comes next.
+- [Warfighting economy](README%20-%20Warfighting.md): the earlier stage that set how navies and armies are paid for. Its rules are still in use.
+- The other plans are the approved designs behind each stage. Roads and railways are only a brainstorm.
+- `engine/`: the program and its inputs. The map itself is read from [`worldbuilding/atlas`](../atlas/README.md).
 
 ## Run
 
-Needs Python with NumPy, SciPy, Shapely and Playwright, plus Chrome. From `engine`:
+Needs Python with NumPy, SciPy and Shapely, plus Playwright with Chrome to read the map's terrain. From `engine`, once after a fresh download:
 
 ```powershell
-python run_military_industrial.py revised
+python warfighting_lab.py prepare
 ```
+
+Then run as many versions of the world as you like. Each number gives different luck:
 
 ```powershell
-python military_report.py "Military Industrial Revised Campaign"
+python many_worlds.py run --worlds 1-3 --years 10
 ```
 
-Each full run writes tens of megabytes of yearly records into `engine`. Git ignores those folders.
-
-Some scripts used only to build earlier test versions were left out, along with the large yearly records from past runs.
+Results stay on your computer; Git ignores them.

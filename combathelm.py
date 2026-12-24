@@ -3,10 +3,6 @@ import math
 
 WARSHIPS = ('BB', 'CA', 'CL', 'DD')
 
-# The three fighting orders. They share the station machinery — a point to
-# hold and something to hold it against — and differ in how a ship wants
-# to stand in relation to what she is fighting. Defined here rather than
-# in simulation because the helm is the lower of the two modules.
 COMBAT_ORDERS = ('Engage', 'Torpedo attack', 'Bombard')
 
 
@@ -45,11 +41,7 @@ class CombatHelm:
         return best
 
     def tactical_move(self, ship, dt, enemies, destination=None):
-        """Own this tick's helm when fighting or escaping; return ownership.
-
-        Only supplied sightings and nearby visible wakes are used. A temporary
-        combat leg never replaces the player's or staff's strategic destination.
-        """
+        """Own this tick's helm when fighting or escaping; return ownership."""
         if ship.kind not in WARSHIPS:
             return False
         enemies = [e for e in enemies if e.alive and self.at_war(ship.side, e.side)
@@ -113,13 +105,6 @@ class CombatHelm:
         if point is None:
             point = [ship.x+math.cos(ship.heading)*10, ship.y+math.sin(ship.heading)*10]
         d = math.dist([ship.x, ship.y], point)
-        # A torpedo run is something a ship is *told* to make. It used to
-        # begin on its own whenever a light ship found a heavy one with no
-        # other role set — which is why a cruiser ordered to engage would
-        # charge to five miles and be shot to pieces. The player asked for
-        # a gun action and got a torpedo attack. 'Engage' now sets the
-        # gunline role, so that fallback cannot fire behind the order; it
-        # survives only for a ship with no role at all.
         attack = (not retreat and ship.weapons in ('All weapons', 'Torpedoes only')
                   and ship.torpedoes > 0 and enemy is not None
                   and (ship.tactical_role == 'torpedo' or ship.attack_run == 'in'
@@ -165,28 +150,9 @@ class CombatHelm:
                 threats = [[e.x,e.y] for e in armed] or [point]
                 value = min(math.dist([x,y],p)-math.dist(start,p) for p in threats)*12
             else:
-                # Station is a band, not a line. Holding one exact range
-                # is only possible by steaming in a circle around the
-                # enemy, which means lying beam-on to him for the whole
-                # action — and that is precisely what we are trying not to
-                # do. Given a mile or so of slack she weaves instead:
-                # closing on an angled bearing until she is inside the
-                # band, opening on the opposite one until she is outside
-                # it. Both legs keep the full broadside bearing, and the
-                # average aspect she shows is about half what circling
-                # would show. This is the zig-zag of a real gun action.
                 drift = max(0.0, abs(distance_after-stand)-self.STATION_SLACK)
                 value = -drift*5 + guns*1.5
                 if not attack:
-                    # What we offer them in return, which the helm used to
-                    # ignore entirely: it counted our guns bearing and
-                    # nothing else, so every ship settled flat broadside.
-                    # That brings no more guns to bear than thirty degrees
-                    # does — the arcs are already open — and hands the
-                    # enemy the whole length of the ship to aim at, every
-                    # shell arriving square instead of glancing off. The
-                    # exposure goes with the sine of the bearing, so this
-                    # one term is what makes a ship fight at an angle.
                     value -= abs(math.sin(math.radians(bearing)))*self.ANGLE_WEIGHT
                     value -= sum(max(0,8-math.dist([x,y],[e.x,e.y]))*2
                                  for e in armed if e.kind in ('DD','CL'))

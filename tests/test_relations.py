@@ -1,13 +1,4 @@
-"""The register of powers, and the one test for hostility.
-
-Hostility used to be a bare `x.side != y.side` written out about seventy
-times. The point of these is not that `at_war` returns the right boolean
-— that is two lines of code — but that the *simulation* now asks it, and
-asks nothing else. So most of what follows makes peace between the two
-belligerents and then checks that the shooting actually stops: guns,
-torpedoes, coastal batteries and the fighting ashore. A site that still
-compares side strings will keep firing and will fail here.
-"""
+"""The register of powers, and the one test for hostility."""
 import os
 os.environ['SDL_VIDEODRIVER'] = 'dummy'
 os.environ['SDL_AUDIODRIVER'] = 'dummy'
@@ -40,9 +31,6 @@ class RegisterTests(unittest.TestCase):
         self.assertEqual(self.w.stance('Blue', 'Red'), WAR)
 
     def test_unclaimed_ground_is_at_war_with_nobody(self):
-        # No ground on the board is unclaimed any more, but the string
-        # still has to be inert: it is what a settlement nobody holds
-        # would carry, and nothing can declare war on it.
         self.assertFalse(self.w.at_war('Blue', UNCLAIMED))
         self.assertFalse(self.w.at_war(UNCLAIMED, 'Red'))
         self.assertFalse(self.w.is_power(UNCLAIMED))
@@ -64,8 +52,6 @@ class RegisterTests(unittest.TestCase):
         self.assertTrue(self.w.powers['Blue'].player)
         self.assertFalse(self.w.automatic('Blue'))
         self.assertTrue(self.w.automatic('Red'))
-        # And his staff sits last, which is the order it has always run
-        # in. Everybody else's is driven, so everybody else comes first.
         order = self.w.staff_order()
         self.assertEqual(order[-1], 'Blue')
         self.assertEqual(order[0], 'Red')
@@ -74,8 +60,6 @@ class RegisterTests(unittest.TestCase):
     def test_timers_are_staggered_rather_than_dealt_alike(self):
         """Thirteen clocks expiring together is a spike in one frame."""
         dealt = self.w.by_side(2200.0, 400.0)
-        # The two belligerents keep the values they were given by hand
-        # before the stagger existed, so nothing about them has moved.
         self.assertEqual(dealt['Blue'], 2200.0)
         self.assertEqual(dealt['Red'], 2600.0)
         self.assertEqual(len(set(self.w.by_side(0.0, 7.0).values())),

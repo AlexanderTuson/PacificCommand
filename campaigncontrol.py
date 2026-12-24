@@ -38,15 +38,7 @@ class CampaignControl:
         return [s for f in forces for s in self.members(f) if s.order!='Repair']
 
     def troops_wanted(self,side,island):
-        """Regiments the staff thinks it takes to seize this place.
-
-        Two is the floor — one regiment ashore is a raid, not a landing,
-        and it was what the old pipeline sailed with because nothing ever
-        asked the question. Beyond that it goes with what is there: the
-        garrison, the guns, and above all whether the enemy has an army
-        on the ground, because a defended island is not taken by the
-        force that takes an empty one.
-        """
+        """Regiments the staff thinks it takes to seize this place."""
         want=2.0
         want+=island.garrison/60.0
         want+=island.battery/90.0
@@ -55,10 +47,6 @@ class CampaignControl:
               if u.alive and not u.embarked and self.at_war(side,u.side)
               and math.dist([u.x,u.y],[island.x,island.y])<=12]
         want+=sum(u.strength for u in here)/1200.0
-        # And how much island there is behind the beach. A harbour on a
-        # big landmass with four other settlements on it is not taken by
-        # the force that takes a one-village atoll: everything ashore
-        # there can walk to the lodgement, and will.
         land=self.board.landform.island_at(int(island.x),int(island.y))
         if land is not None:
             neighbours=sum(1 for i in self.islands
@@ -90,35 +78,18 @@ class CampaignControl:
             if not any(sum(math.dist([s.x,s.y],[t.x,t.y])<=25 for s in local)>=2
                        for t in transports):
                 return False
-            # And enough men in them to be worth landing. Sailing with
-            # whatever happened to be in the hold is how an operation
-            # puts one regiment on a defended beach and loses it.
-            #
-            # The bar is what the place wants or what the ships it has
-            # brought will hold, whichever is less — fill the shipping
-            # you came with. It is deliberately *not* measured against
-            # the troops standing about somewhere else: a first attempt
-            # at this asked for men who were three days' march away,
-            # and the operation sat Forming for thirteen days of a
-            # twenty-day war with six regiments already aboard.
             island=self.entity(c.target)
             if island is None:return False
             have=sum(self.regiments_aboard(s) for s in transports)
             berths=have+sum(self.lift(s) for s in transports)
             if have>=max(2,min(self.troops_wanted(c.side,island),berths)):
                 return True
-            # Waiting for a fuller ship is time the objective spends
-            # getting stronger, and waiting for men who do not exist is
-            # waiting for ever. It goes short-handed when there is
-            # nobody ashore left to load, or after two days either way.
             spare=any(u.alive and not u.embarked and u.side==c.side
                       for u in self.infantry)
             return have>=2 and (not spare
                                 or self.time-c.opened>self.LOADING_PATIENCE)
         return True
 
-    # How long an operation will wait at its moorings for the rest of
-    # its landing force before sailing with what it has.
     LOADING_PATIENCE = 2880.0
 
     def stage_operation(self,c,forces):
@@ -155,11 +126,6 @@ class CampaignControl:
     def check_operation_progress(self,c,forces,target):
         ships=self.operation_units(forces)
         transports=[s for s in ships if s.kind=='AP' and s.hold]
-        # An empty hold used to mean the landing force was spent and the
-        # operation had failed. It now means the opposite: the regiments
-        # are off the ship and fighting for the place. So men ashore on
-        # the objective count as the operation continuing, and only
-        # having neither troops aboard nor troops ashore calls it off.
         ashore=self.troops_committed(c.side,target)
         if not transports and not ashore:
             c.state='Abandoned'
@@ -209,16 +175,7 @@ class CampaignControl:
             if not self.members(f):self.delete_formation(f)
 
     def defend_threatened_ports(self,side):
-        """React to recent sightings near headquarters and critical import ports.
-
-        The principal harbour counts as critical whether or not the
-        government sits in it. Three of the thirteen seats of
-        government are inland — Red's moved to Bulukumba when the
-        headquarters flag went — and a realm whose capital is landlocked
-        and whose ports export no iron had nothing on this list at all,
-        so it watched its only slipway be raided without opening a
-        Defend.
-        """
+        """React to recent sightings near headquarters and critical import ports."""
         yard=self.home_port(side)
         critical=[i for i in self.islands if i.side==side and i.naval and
                   (i.capital or i is yard

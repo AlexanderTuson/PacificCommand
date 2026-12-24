@@ -1,8 +1,4 @@
-"""Pre-rendered chart terrain: shelf waters, green lowlands, hill-shaded mountain ranges and rivers.
-
-The picture is drawn once per board (deterministic from the board seed) and then cropped and scaled
-for the current view. It is purely cosmetic; navigation still uses the land polygons.
-"""
+"""Pre-rendered chart terrain: shelf waters, green lowlands, hill-shaded mountain ranges and rivers."""
 import math
 import random
 import pygame as pg
@@ -13,7 +9,6 @@ OCEAN_BOTTOM = (62, 156, 220)
 SHELF = [(92, 176, 228), (112, 188, 234), (136, 202, 240), (164, 220, 246)]
 LAND = (142, 178, 98)
 LAND_LIGHT = (160, 192, 106)
-LAND_DARK = (112, 150, 82)
 SAND = (214, 204, 148)
 OUTLINE = (24, 48, 76)
 PEAK_LIT = (222, 205, 160)
@@ -146,8 +141,6 @@ def _draw_land(main, land, ppn, seed):
         for qy, qx, size in sorted(peaks):
             _peak(detail, rng, *local((qx, qy)), size, ppn)
 
-        # Rivers come from the board itself, so the chart shows the same
-        # watercourses the harbour survey was built on.
         for course in land.get('rivers', []):
             line = [local(p) for p in course]
             if len(line) > 1:
@@ -168,8 +161,6 @@ def _draw_land(main, land, ppn, seed):
     pg.draw.lines(main, OUTLINE, True, [(p[0] * ppn, p[1] * ppn) for p in polygon], max(2, int(ppn * .55)))
 
 
-# What each biome looks like from above. The relief is carried entirely by
-# the shading, so these are flat ground colours with no hills drawn into them.
 BIOME_COLOUR = {
     1: (86, 128, 92),     # mangrove, dark and wet
     2: (116, 150, 104),   # marsh
@@ -189,20 +180,7 @@ BRIDGE = (236, 222, 190)
 
 
 def _terrain_image(board):
-    """One pixel a nautical mile: biome colour under a hill-shaded relief.
-
-    The mountains used to be little drawn triangles stamped on top of a flat
-    wash, which looked like symbols on a tourist map rather than ground. They
-    are gone. What makes a range read as a range here is the light: the slope
-    of the height field is measured in both directions and the ground colour
-    is lifted on the north-west faces and dropped on the south-east ones, the
-    way a shaded relief map does it. The picture is then scaled up, which
-    softens it into something that looks like country.
-
-    Built once and scaled, rather than drawn feature by feature: painting a
-    hundred and fifty thousand cells at chart resolution would take longer
-    than the rest of the board put together.
-    """
+    """One pixel a nautical mile: biome colour under a hill-shaded relief."""
     land = getattr(board, 'landform', None)
     image = pg.Surface((WIDTH, HEIGHT), pg.SRCALPHA)
     if land is None:
@@ -223,9 +201,6 @@ def _terrain_image(board):
         # Gradient, then the component facing the light in the north-west.
         gx = (east - west) / (2.0 * SPAN * 255.0)
         gy = (south - north) / (2.0 * SPAN * 255.0)
-        # The shadows are held back harder than the highlights: a chart that
-        # is readable matters more than one that is correctly lit, and deep
-        # shadow on a hillside hides whatever is drawn over it.
         lit = 1.0 + max(-.24, min(.30, -(gx + gy) * .7071 * GAIN))
         # High ground loses its green and goes to rock, gradually.
         bare = max(0.0, (here / 255.0 - .62)) * 1.6
@@ -247,9 +222,6 @@ def _draw_water_and_ways(surface, board, ppn):
         path = [(p[0] * ppn, p[1] * ppn) for p in river['path']]
         if len(path) < 2:
             continue
-        # Width follows how much country drains through here, so a headwater
-        # stream is a thread and the main valley is a river. The courses are
-        # already cut back to the shoreline, so none of this reaches the sea.
         volume = river['flow']
         wide = max(1, int(ppn * (.22 + min(1.1, (volume / 1100.0) ** .55))))
         pg.draw.lines(surface, (64, 112, 152), False, path, wide + max(1, ppn // 3))
@@ -258,8 +230,6 @@ def _draw_water_and_ways(surface, board, ppn):
         path = [(p[0] * ppn, p[1] * ppn) for p in road['path']]
         if len(path) < 2:
             continue
-        # Thin enough to read as a road rather than a ribbon laid over the
-        # island, but with an edge, so it still shows at a distant zoom.
         pg.draw.lines(surface, ROAD_EDGE, False, path, max(2, int(ppn * .80)))
         pg.draw.lines(surface, ROAD, False, path, max(1, int(ppn * .40)))
     for bridge in getattr(board, 'bridges', ()):
@@ -268,24 +238,8 @@ def _draw_water_and_ways(surface, board, ppn):
         pg.draw.rect(surface, BRIDGE, (x - r, y - r // 2, r * 2, r), border_radius=1)
 
 
-def build_terrain(board, ppn=4):
-    """The whole board as a Surface at ``ppn`` pixels per nautical mile."""
-    surface = base_terrain(board, ppn)
-    if getattr(board, 'landform', None) is not None:
-        _draw_water_and_ways(surface, board, ppn)
-        for land in board.land:
-            poly = [(p[0] * ppn, p[1] * ppn) for p in land['polygon']]
-            pg.draw.lines(surface, OUTLINE, True, poly, max(2, int(ppn * .55)))
-    return surface
-
-
 def base_terrain(board, ppn=4):
-    """Everything that a drawn river or road cannot change: sea, shelf, ground.
-
-    Split out from the rest so the map editor can put a stroke on the chart
-    without repainting six hundred thousand cells of hill shading. The base
-    is built once; each edit copies it and draws the waterways over the copy.
-    """
+    """Everything that a drawn river or road cannot change: sea, shelf, ground."""
     w, h = WIDTH * ppn, HEIGHT * ppn
     surface = pg.Surface((w, h)).convert()
     for row in range(0, h, 4):
@@ -307,8 +261,6 @@ def base_terrain(board, ppn=4):
         for colour, width in zip(SHELF, widths):
             _fat_outline(surface, colour, poly, max(2, int(width * (.45 + .55 * size))))
     if getattr(board, 'landform', None) is not None:
-        # The land itself comes from the landform model, so what is drawn is
-        # the same ground the game reasons about.
         image = pg.transform.smoothscale(_terrain_image(board), (w, h))
         surface.blit(image, (0, 0))
         for land in board.land:
@@ -342,14 +294,7 @@ class TerrainView:
         self._compose(board)
 
     def _compose(self, board):
-        """Lay the waterways over the base and start the zoom levels again.
-
-        This is what runs after every stroke in the map editor, so it copies
-        the finished ground rather than painting it again, and it builds only
-        the full-size picture: scaling that down to the smaller zoom levels
-        costs more than everything else put together, so each one waits until
-        something actually asks to be drawn at it.
-        """
+        """Lay the waterways over the base and start the zoom levels again."""
         full = self.base.copy()
         if getattr(board, 'landform', None) is not None:
             _draw_water_and_ways(full, board, 4)

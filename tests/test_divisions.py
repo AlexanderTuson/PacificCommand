@@ -1,10 +1,4 @@
-"""Divisions and the regiments inside them.
-
-A division is one unit on the board that carries its regiments by name.
-`strength` is derived from the roster rather than stored, so the thing to
-pin is that casualties land on the roster in a way that means something,
-and that splitting and recombining conserve men.
-"""
+"""Divisions and the regiments inside them."""
 import os
 os.environ['SDL_VIDEODRIVER'] = 'dummy'
 os.environ['SDL_AUDIODRIVER'] = 'dummy'
@@ -48,12 +42,7 @@ class RosterTests(unittest.TestCase):
         self.assertEqual(u.strength, 100+sum(r['men'] for r in u.regiments[1:]))
 
     def test_casualties_fall_on_one_regiment_at_a_time(self):
-        """Not smeared across the roster.
-
-        Spreading them evenly reads as nonsense — three regiments all
-        exactly sixty per cent tired — and tells you nothing. Taking the
-        weakest first makes the roster a history.
-        """
+        """Not smeared across the roster."""
         u = self.w.add_infantry('Blue', self.home.x, self.home.y)
         self.w.hurt_division(u, 400)
         men = sorted(r['men'] for r in u.regiments)
@@ -80,12 +69,7 @@ class RosterTests(unittest.TestCase):
         self.assertEqual(u.strength, 0)
 
     def test_replacements_fill_the_regiments_that_are_left(self):
-        """And only to their establishment — the rest are turned away.
-
-        1400 casualties strike one regiment off and cut another to 600,
-        so what is left can hold 2000 men and no more. The 400 spare
-        replacements have nowhere to go: you raise a new unit instead.
-        """
+        """And only to their establishment — the rest are turned away."""
         u = self.w.add_infantry('Blue', self.home.x, self.home.y)
         self.w.hurt_division(u, 1400)
         self.assertEqual(u.max_strength, 2000)
@@ -206,14 +190,7 @@ class ArmTests(unittest.TestCase):
 
 
 def load_two(w, side='Blue'):
-    """A transport carrying the two single regiments she used to open with.
-
-    A hull commissioned in the war still arrives with her complement;
-    one dealt in the opening order of battle sails empty, because the
-    realms' armies are now written out and stand ashore rather than
-    being conjured two at a time by whatever transports a country
-    happened to own.
-    """
+    """A transport carrying the two single regiments she used to open with."""
     ship = next(s for s in w.ships if s.kind == 'AP' and s.side == side)
     ship.hold = []
     for _ in range(2):
@@ -240,11 +217,7 @@ class CarriageTests(unittest.TestCase):
             self.assertEqual(unit.formed, 'Regiment')
 
     def test_berths_are_counted_in_regiments_not_in_units(self):
-        """Her three berths are three regiments — one division.
-
-        They used to be two *units*, which with divisions in the game
-        meant one hull could carry six thousand men in two berths.
-        """
+        """Her three berths are three regiments — one division."""
         w = quiet()
         ship = load_two(w)
         self.assertEqual(w.regiments_aboard(ship), 2)

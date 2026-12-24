@@ -1,13 +1,4 @@
-"""The Apayao city-state (root: British). One jetty, one export.
-
-Persona A, The Raider Coast-Watch    (+ Tausug, Burmese)      destroyers: beasts
-Persona B, The Spice Jetty           (+ Ternate, Thai)        destroyers: spices
-Persona C, The Penal Settlement      (+ Formosan, Caribbean)  destroyers: fish
-
-British, Tausug, Burmese, Ternate (Maluku) and Thai officers come from
-`officer_names`; their ship names are written below. Formosan and Caribbean
-are new.
-"""
+"""The Apayao city-state (root: British)."""
 
 CULTURES = {
 

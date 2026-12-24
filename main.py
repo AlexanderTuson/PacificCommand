@@ -5,15 +5,13 @@ import math
 from pathlib import Path
 import sys
 import pygame as pg
-from simulation import (datestamp, calendar, World, Ship, Plane, Island,
-                        Division, SPECS, WIDTH, HEIGHT)
+from simulation import datestamp, calendar, World, Ship, Plane, Island, Division, WIDTH, HEIGHT
 from panels import CommandPanels
 from chart import ChartArtwork
 from audio import Audio
 from command_ui import OperationsUI
 from fleet_screen import FleetScreen
 from mapeditor import MapEditor
-from geography import inside
 from nations import nation
 from diplomacy import UNCLAIMED
 
@@ -23,14 +21,8 @@ BG=(8,12,18); PANEL=(16,24,33); EDGE=(65,84,97); TEXT=(234,240,236)
 MUTED=(132,157,169); BLUE=(88,205,224); RED=(245,127,112); GOLD=(231,192,115)
 GREEN=(133,177,139)
 ZOOM_MAX=40
-# Simulated minutes per real second. A campaign is meant to run for months,
-# so the strategic settings move the calendar in days a second; the clock
-# drops itself back to tactical pace the moment shooting starts, which is
-# what keeps an engagement an afternoon's work rather than a blur.
 SPEEDS=[('Action',1),('Close',12),('Cruise',240),('Transit',1440),('Strategic',4320)]
 TACTICAL_CAP=12
-# The largest slice handed to the world at once. The world subdivides this
-# itself, finely where something is happening and coarsely where nothing is.
 MAX_CHUNK=30.0
 
 def color(side): return BLUE if side=='Blue' else RED if side=='Red' else GOLD
@@ -115,8 +107,6 @@ class App(OperationsUI, FleetScreen, Audio, CommandPanels, ChartArtwork, MapEdit
     def message(self,text):
         self.toast=text;self.toast_until=pg.time.get_ticks()+5500
 
-    # What each order is actually asking the player to click, and what the
-    # ships will do once they get there.
     MODE_HINT={
         'Engage':'Engage: click an enemy ship or harbour. They will fight at the '
                  'top of their gun range, angled so the broadside bears without '
@@ -139,11 +129,7 @@ class App(OperationsUI, FleetScreen, Audio, CommandPanels, ChartArtwork, MapEdit
             mode,f'{mode}: click a destination or target on the chart.'))
 
     def pick_province(self,pos):
-        """Click bare land to select the district under the pointer.
-
-        Only fires when nothing else was hit, so it never gets in the way
-        of picking up a ship or a base; clicking open water clears it.
-        """
+        """Click bare land to select the district under the pointer."""
         land=getattr(self.world.board,'landform',None)
         if land is None:return False
         point=self.screen_to_world(pos)
@@ -229,8 +215,6 @@ class App(OperationsUI, FleetScreen, Audio, CommandPanels, ChartArtwork, MapEdit
             if self.mode=='Engage' and (not target or self.world.mine(target.side) or isinstance(target,Plane)
                                         or (target.side=='Neutral' and not isinstance(target,Island))):
                 self.message('Choose an enemy ship contact, or a harbour you mean to take.');return
-            # A torpedo attack is made on a ship. There is nothing to aim a
-            # torpedo at ashore, and a bombardment is made on a place.
             if self.mode=='Torpedo attack' and (not isinstance(target,Ship) or self.world.mine(target.side)):
                 self.message('Choose an enemy ship contact. Torpedoes are no use against a harbour.');return
             if self.mode=='Bombard':
@@ -277,12 +261,7 @@ class App(OperationsUI, FleetScreen, Audio, CommandPanels, ChartArtwork, MapEdit
         self.mode='Select'
 
     def order_troops_at(self,troops,point,target=None):
-        """A click on the chart with regiments selected.
-
-        Troops have their own small vocabulary and their own dispatch,
-        because `order_ships` walks the ship list and its landlocked
-        guard gives up on the whole call rather than on one unit.
-        """
+        """A click on the chart with regiments selected."""
         ids=[u.id for u in troops]
         if self.mode=='Fortify':
             from simulation import DIGGERS
@@ -373,12 +352,7 @@ class App(OperationsUI, FleetScreen, Audio, CommandPanels, ChartArtwork, MapEdit
         return [e for _,_,e in stack]
 
     def pick_from_stack(self,pos):
-        """Click a pile of ships repeatedly to step down through it.
-
-        Moored squadrons overlap badly at close range, and the ship you want is
-        often the one underneath. Clicking the same spot again takes the next
-        one down rather than reselecting the top of the heap.
-        """
+        """Click a pile of ships repeatedly to step down through it."""
         stack=self.hit_stack(pos)
         if not stack:
             self.stack_at=None;self.stack_index=0;return None
@@ -568,11 +542,6 @@ class App(OperationsUI, FleetScreen, Audio, CommandPanels, ChartArtwork, MapEdit
         if e.type==pg.QUIT:self.running=False
         elif self.editor_event(e):return
         elif e.type==pg.VIDEORESIZE:
-            # The window is never forced taller than the window manager gave
-            # us. Maximised on a display with a taskbar — and more so under
-            # display scaling — the work area can be shorter than the old
-            # 850-pixel floor, and the floor then pushed the bottom of the
-            # command desk, the flag controls included, off the monitor.
             self.screen=pg.display.set_mode((max(1180,e.w),max(800,e.h)),pg.RESIZABLE)
         elif e.type==pg.KEYDOWN:
             if e.key==pg.K_ESCAPE:
@@ -666,19 +635,10 @@ class App(OperationsUI, FleetScreen, Audio, CommandPanels, ChartArtwork, MapEdit
             for e in pg.event.get():self.event(e)
             if not self.paused and not self.help and not self.setup_open and not self.roster_form and not self.rename_form:
                 self.accumulator+=elapsed*self.effective_speed()
-                # Hand the world as much time as it has earned and let it
-                # choose its own resolution. Feeding it quarter-minutes threw
-                # away the adaptive clock entirely: every minute of an empty
-                # ocean cost four full ticks, which is what made the strategic
-                # settings crawl.
                 budget=pg.time.get_ticks()+22
                 while self.accumulator>=.25 and not self.paused:
                     chunk=min(self.accumulator,MAX_CHUNK)
                     self.world.step(chunk);self.accumulator-=chunk
-                    # Never let the simulation eat the frame. If the clock is
-                    # set faster than the machine can run, time is dropped
-                    # rather than banked, so the window stays answerable
-                    # instead of freezing and then lurching.
                     if pg.time.get_ticks()>budget:
                         self.accumulator=min(self.accumulator,MAX_CHUNK)
                         break
@@ -687,8 +647,6 @@ class App(OperationsUI, FleetScreen, Audio, CommandPanels, ChartArtwork, MapEdit
                             self.paused=True;self.message(self.world.alert+' — paused for orders.')
                         self.world.alert=''
                     if self.world.winner:self.paused=True
-            # Guns are heard once a frame, after the world has moved and
-            # before it is drawn, so a salvo and its flash arrive together.
             self.hear_the_war()
             self.update_music()
             self.render()

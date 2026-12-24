@@ -1,10 +1,4 @@
-"""Ships are named for their class.
-
-A nation's names used to be one pool rotated by a class offset, so every
-class could reach every name and a destroyer came out called Indiana. The
-pool is partitioned now, and these are the properties that partition has to
-keep: nothing invented, nothing dropped, and no name on two classes.
-"""
+"""Ships are named for their class."""
 import os
 os.environ['SDL_VIDEODRIVER'] = 'dummy'
 os.environ['SDL_AUDIODRIVER'] = 'dummy'
@@ -44,8 +38,6 @@ class ShipNameTests(unittest.TestCase):
                     self.assertEqual(class_names(index, kind)[:len(mine)], mine)
 
     def test_a_battleship_name_does_not_go_to_a_destroyer(self):
-        # The case that started it: the United States fielding a destroyer
-        # called Indiana while Fletcher went spare.
         us = next(i for i in range(len(nations.NATIONS))
                   if nations.nation(i)['name'] == 'United States')
         for _ in range(12):

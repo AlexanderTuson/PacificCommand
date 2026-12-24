@@ -1,10 +1,4 @@
-"""Culture banks and personas, one module per power.
-
-Each module defines CULTURES (real material from one people) and PERSONAS
-(recipes over three cultures). A root culture shared by several powers is
-defined once, in the first power that needs it; the registry below merges
-them all.
-"""
+"""Culture banks and personas, one module per power."""
 from . import (calayan, banyumas, abra, malay, tayabas, marudu, kelabit,
                benguet, kelantan, ponorogo, kenyah, apayao, besuki)
 

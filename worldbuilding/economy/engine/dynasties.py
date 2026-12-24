@@ -10,7 +10,6 @@ successions and time change them. For now they decide marriages and quarrels onl
 Members of great houses have no names unless canon gives one. A royal child is named after an older relative.
 """
 import re
-from collections import Counter
 
 from warfighting_reform import on
 from world_1942 import CHARACTER, FAMILIES, HOPES, HOUSES, MATCHES, TRAITS

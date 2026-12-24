@@ -1,11 +1,4 @@
-"""Entrenchments: marking them out, digging them, and what they buy.
-
-A line is not a wall. It is a price: slower to cross, costly in men, and
-worth a great deal to the side standing behind it. These tests pin the
-three halves of that — the digging, the crossing and the holding — and
-the save round trip, because a fortification is per-campaign state and
-has to survive being written down.
-"""
+"""Entrenchments: marking them out, digging them, and what they buy."""
 import os
 os.environ['SDL_VIDEODRIVER'] = 'dummy'
 os.environ['SDL_AUDIODRIVER'] = 'dummy'
@@ -25,11 +18,7 @@ def quiet(seed=77):
 
 
 def open_ground(w, want=3, gap=4.0):
-    """A handful of well-inland points on Blue's home island.
-
-    Inland, because a line wants dry land under every corner of it, and
-    spaced out, so the line has a length worth measuring.
-    """
+    """A handful of well-inland points on Blue's home island."""
     lf = w.board.landform
     home = next(i for i in w.islands if i.side == 'Blue' and i.main)
     land = lf.island_at(int(home.x), int(home.y))

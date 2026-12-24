@@ -48,12 +48,12 @@ SMALL_INPUTS = {
 WORLD = {"tanks": 82_000, "artillery": 105_000, "ammunition": 255_000, "small_arms": 185_000}  # tonnes a year the works can make in 1942
 # Opening makers, in percent. Approved in the real uses plan.
 MAKERS = {
-    "tanks": {"Navarisse": 24, "Samarvan": 17, "Nurakai": 14, "Chavaran": 13, "Varmeya": 10, "Aravela": 8, "Zhaoren": 8, "Vardburg": 6},
-    "artillery": {"Chavaran": 20, "Navarisse": 17, "Varmeya": 12, "Nurakai": 11, "Aravela": 10, "Zhaoren": 10, "Vardburg": 8, "Seyakara": 6,
+    "tanks": {"Navarisse": 24, "Samarvan": 17, "Nurakai": 14, "Chavaran": 13, "Varmeya": 10, "Aravela": 8, "Zhaoren": 8, "Ilaron": 6},
+    "artillery": {"Chavaran": 20, "Navarisse": 17, "Varmeya": 12, "Nurakai": 11, "Aravela": 10, "Zhaoren": 10, "Ilaron": 8, "Seyakara": 6,
                   "Koralen": 6},
     "ammunition": {"Navarisse": 19, "Chavaran": 14, "Varmeya": 11, "Merekhet": 11, "Nurakai": 10, "Zhaoren": 8, "Samarvan": 8, "Mazheran": 7,
                    "Koralen": 7, "Talumara": 5},
-    "small_arms": {"Navarisse": 20, "Varmeya": 13, "Chavaran": 10, "Samarvan": 9, "Zhaoren": 8, "Nurakai": 8, "Koralen": 8, "Vardburg": 7,
+    "small_arms": {"Navarisse": 20, "Varmeya": 13, "Chavaran": 10, "Samarvan": 9, "Zhaoren": 8, "Nurakai": 8, "Koralen": 8, "Ilaron": 7,
                    "Aravela": 6, "Seyakara": 5, "Isandlmarke": 4, "Dunseol": 2},
 }
 SPENT = {"tanks": .18, "artillery": .22, "ammunition": .25, "small_arms": .35}   # share of peacetime arms money in the whole world
@@ -61,7 +61,7 @@ SPENT = {"tanks": .18, "artillery": .22, "ammunition": .25, "small_arms": .35}  
 DIVISIONS = {
     "Suravena": (8, 1, 1, 3), "Naviraya": (5, 1, 1, 2), "Mazheran": (14, 1, 3, 5), "Farvik": (3, 1, 0, 1), "Zhaoren": (15, 1, 3, 4),
     "Ner": (6, 1, 1, 2), "Isandlmarke": (7, 0, 1, 3), "Veyland": (5, 2, 1, 2), "Omarvik": (4, 2, 0, 1), "Nurakai": (19, 3, 4, 7),
-    "Samarvan": (16, 2, 3, 5), "Merekhet": (14, 1, 2, 5), "Oravento": (10, 1, 3, 3), "Doramet": (10, 0, 1, 3), "Vardburg": (9, 1, 3, 4),
+    "Samarvan": (16, 2, 3, 5), "Merekhet": (14, 1, 2, 5), "Oravento": (10, 1, 3, 3), "Doramet": (10, 0, 1, 3), "Ilaron": (9, 1, 3, 4),
     "Seyakara": (8, 2, 2, 3), "Dunseol": (7, 1, 1, 3), "Taluyr": (7, 0, 1, 3), "Nalaru": (5, 2, 1, 1), "Yaxara": (5, 1, 0, 1),
     "Varmeya": (22, 3, 5, 8), "Talumara": (12, 4, 3, 5), "Chavaran": (16, 4, 3, 6), "Rakhthai": (7, 1, 1, 3), "Aruhanga": (2, 1, 0, 0),
     "Vairao": (2, 1, 0, 0), "Navarisse": (25, 3, 7, 9), "Indravai": (11, 3, 3, 4), "Walim": (9, 1, 2, 3), "Koralen": (16, 0, 5, 7),

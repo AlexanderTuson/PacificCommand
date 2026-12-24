@@ -127,12 +127,6 @@ class RecoveryTests(unittest.TestCase):
         reserve = self.w.formation_for(ap.id)
         self.assertIsNot(reserve, f)
         self.assertEqual(reserve.mission, 'Assemble')
-        # She may be *told off* to a landing — a loaded transport is
-        # most of what a landing is made of, and the screen comes from
-        # another squadron, because the sector's forces are organised
-        # by class. What she may not do is go in alone, and that is
-        # checked where it belongs: at the beach, and at the moment
-        # the operation asks leave to sail.
         self.assertFalse(self.w.landing_ready(reserve))
         seize = Campaign(12002, 'Red', 'Seize', 'Test', forces=[reserve.id],
                          priority=2.8)
@@ -173,14 +167,7 @@ class RecoveryTests(unittest.TestCase):
         self.assertEqual(waiting['start'], self.w.time)
 
     def test_one_yard_rule_and_one_building_rate_for_everybody(self):
-        """The auxiliary yard and the quick yard were both the handicap.
-
-        The opponent could lay a hull down at a level-2 harbour nobody
-        else could build at, and turned it round in .7 of the time. A
-        slipway big enough for a warship is PORT_MIN_BUILD now, for all
-        thirteen, and every yard works at one rate; what a country
-        opens with instead is a capital that is never below that level.
-        """
+        """The auxiliary yard and the quick yard were both the handicap."""
         from simulation import PORT_MIN_BUILD
         self.fund('Red')
         base = next(i for i in self.w.islands
@@ -204,9 +191,6 @@ class RecoveryTests(unittest.TestCase):
         self.w.ships = [s for s in self.w.ships if s.side == 'Blue']
         self.w.ai_purchase()
         self.assertTrue(self.w.build_queue)
-        # Red's own yards, not the sector's: twelve other realms order
-        # from the same queue and a transport is the right thing for a
-        # navy that still has a screen to put round it.
         self.assertNotIn('AP', [q['item'] for q in self.w.build_queue
                                 if q['side'] == 'Red'])
 
@@ -217,8 +201,6 @@ class RecoveryTests(unittest.TestCase):
         supplies, money = base.supplies, self.w.money['Blue']
         self.w.resolve_convoy(ship, True)
         self.assertEqual(base.supplies, supplies)
-        # The cargo pays in credits and in nothing else, and it pays what
-        # it is worth: there is no longer a per-side share taken off it.
         self.assertAlmostEqual(self.w.money['Blue'], money + 62)
 
     def test_coastal_shipping_conserves_supply(self):
@@ -247,14 +229,6 @@ class RecoveryTests(unittest.TestCase):
         oil = [i for i in self.w.islands if any(e['resource'] == 'Oil' for e in i.exports)]
         self.assertGreaterEqual(len(oil), 4)
         self.assertGreaterEqual(sum(i.side not in ('Blue', 'Red') for i in oil), 2)
-        # Thirty-seven warships against Blue's twenty-four was the
-        # Veteran reserve, and twelve apiece was the fixed
-        # establishment that replaced it. Neither survives: a realm now
-        # rolls its opening order of battle inside the band its ground
-        # puts it in, so Blue and Red are dealt from the same deck as
-        # everybody else but not dealt the same hand. What can still be
-        # asserted is that the roll stays inside its own band and that
-        # nobody opens with nothing.
         war = ('BB', 'CA', 'CL', 'DD')
         counts = {side: sum(s.side == side and s.kind in war
                             for s in self.w.ships)

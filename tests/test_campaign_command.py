@@ -1,15 +1,4 @@
-"""Campaign allocation: who holds the task forces, and for how long.
-
-Priority decided who got a force and nothing decided who kept one. A
-sweep opened on the second day of a measured campaign held three task
-forces for the remaining eighteen, never found the enemy's main body
-and never ended, while the landing that outranked it sat Forming for
-thirteen days with six regiments already in its transports.
-
-The last case here is the slow one: ten days of a real campaign, to
-show that the opponent raises an army, gets it aboard and puts it
-ashore rather than merely being able to in principle.
-"""
+"""Campaign allocation: who holds the task forces, and for how long."""
 import os
 os.environ['SDL_VIDEODRIVER'] = 'dummy'
 os.environ['SDL_AUDIODRIVER'] = 'dummy'
@@ -62,11 +51,6 @@ class RequisitionTests(unittest.TestCase):
                      if i.side not in ('Blue', 'Red') and i.naval)
         self.seize = self.w.open_campaign('Red', 'Seize', place.id, 2.8,
                                           'landing')
-        # Men in the holds. `force_fitness` scores a force -1 for a
-        # Seize unless it already has regiments aboard, and a transport
-        # commissioned at the founding sails empty — so with nothing
-        # embarked no force in the sector is fit for a landing and
-        # requisition has nothing to take.
         for s in self.w.ships:
             if s.side == 'Red' and s.kind == 'AP' and s.alive:
                 self.w.add_infantry('Red', s.x, s.y, regiments=1, aboard=s)
@@ -137,24 +121,7 @@ class CampaignIntegrationTests(unittest.TestCase):
         self.assertGreater(self.events.count('disembarked'), 0)
 
     def test_ground_changes_hands(self):
-        """Somebody takes something, and a landing reaches the beach.
-
-        This asked Red in particular to be bigger after ten days than
-        it started, which it was while Red was one of two belligerents
-        in a sector of free harbours. It is one of thirteen now, every
-        town keeps a garrison, and whether a given realm gets a
-        conquest inside ten days is a matter of who it borders and what
-        fleet it was dealt. Measured on this seed: four settlements
-        changed hands, two of them to Tayabas and one twice over, and
-        Red's landing on Cebu was called off when its one landing
-        squadron was requisitioned away mid-passage.
-
-        So what is pinned here is the machine, which is what this class
-        is for — ground does change hands, and an operation does get as
-        far as putting men on a defended beach. Whether *Red* prospers
-        is balance, and belongs to a measurement over many seeds rather
-        than to an assertion over one.
-        """
+        """Somebody takes something, and a landing reaches the beach."""
         taken = [p for _t, k, p in self.records if k == 'base_captured']
         self.assertTrue(taken, 'ten days and nobody took anything at all')
         landed = [p for _t, k, p in self.records
@@ -165,15 +132,7 @@ class CampaignIntegrationTests(unittest.TestCase):
         self.assertGreater(self.events.count('line_marked'), 0)
 
     def test_it_does_not_drown_the_log_in_marching_orders(self):
-        """Stable tasking: orders per division per day, not orders.
-
-        What this guards against is a division re-tasked every few
-        ticks — the oscillation that once put twenty-seven thousand
-        march orders in a ten-day log. A flat ceiling measured that
-        badly, because it also counts an army simply being larger: the
-        same per-division rate now trips it, since the sector has
-        thirteen countries raising troops where it had two.
-        """
+        """Stable tasking: orders per division per day, not orders."""
         marched = {p['unit'] for _t, k, p in self.records
                    if k == 'march_order' and 'unit' in p}
         orders = self.events.count('march_order')

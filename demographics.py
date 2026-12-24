@@ -5,8 +5,6 @@ import random
 TARGET_POPULATION = 10_000_000
 URBAN_FRACTION = .22
 
-# These describe the same ground and crops used by province descriptions.
-# Rural density ceilings prevent a large, remote province becoming a metropolis.
 RURAL_WEIGHT = {1: .06, 2: .10, 3: .40, 4: .90, 5: 4.2,
                 6: 1.8, 7: .18, 8: .035, 9: .008}
 RURAL_CEILING = {1: 16, 2: 24, 3: 100, 4: 180, 5: 700,
@@ -60,8 +58,6 @@ def mark_routes(landform):
                     if p is not None and p['land'] == stroke['land']:
                         p[kind] = True
             if kind == 'river':
-                # Drawn courses may run either direction. Only an established
-                # coastal outlet is a mouth; a tributary's junction is not.
                 ends = path[-2:]
                 if stroke.get('drawn'):
                     if stroke.get('mouth') is None:continue
@@ -82,12 +78,7 @@ def settlement_label(people, district_people):
 
 
 def port_levels(bases, landform):
-    """Compare coastal centres globally, using residents and district output.
-
-    Population and export tonnage each contribute half the score. Scaling
-    the combined scores across the whole sector makes the lowest level 1
-    and the highest level 5 without tying any level to a settlement label.
-    """
+    """Compare coastal centres globally, using residents and district output."""
     ports = [b for b in bases if b.naval]
     if not ports:
         return {}
@@ -134,8 +125,6 @@ def take_census(landform, bases=()):
         p['rural_people'] = rural[p['id']]
         p['centre_people'] = 0
         p['people'] = rural[p['id']]
-    # A larger hinterland supports a greater share of concentrated employment.
-    # Grade never feeds back into the count, and no game RNG is consumed.
     country = {b.id: sum(rural[p['id']] for p in landform.provinces_of(b.id))
                for b in bases}
     urban_weights = {bid: max(1, country[bid])*(.10+.14*min(1, country[bid]/200_000))

@@ -1,6 +1,6 @@
 # 1940s economy: build plan
 
-This is how the [approved design](1940s%20Economy%20-%20Plan.md) gets built. **Stages 1 to 4 are built and passed, plus a port upgrade;** see the [build log](README%20-%20Modern%20Economy.md). The rest is not built yet.
+This is how the [approved design](1940s%20Economy%20-%20Plan.md) gets built. **Stages 1 to 4 are built and passed, plus a port upgrade;** see the [build log](README%20-%20Modern%20Economy.md). Later work followed the [New 1942](New%201942%20-%20Plan.md), [real uses](Real%20Uses,%20Arms%20and%20Luxuries%20-%20Plan.md), [banks](Banks%20-%20Plan.md) and [living world](Living%20World%20-%20Plan.md) plans.
 
 - **Today** figures come from the current 1942 simulation, in game dollars per year.
 - **Target** figures are my starting proposals. They will move once we test.
@@ -67,14 +67,14 @@ Target shares of world capacity in 1942:
 
 | Industry | Producers |
 |---|---|
-| **Steel** | Chavaran 15%, Navarisse 14%, Nurakai 14%, Zhaoren 13%, Aravela 11%, Samarvan 7%, Vardburg 5%, others |
+| **Steel** | Chavaran 15%, Navarisse 14%, Nurakai 14%, Zhaoren 13%, Aravela 11%, Samarvan 7%, Ilaron 5%, others |
 | **Machinery** | Varmeya 13%, Navarisse 12%, Aravela 12%, Chavaran 9%, Nurakai 8%, Talumara 8%, Samarvan 7%, Seyakara 7%, Zhaoren 7%, others |
-| **Motor vehicles** | Navarisse 24%, Samarvan 17%, Aravela 12%, Nurakai 12%, Varmeya 10%, Chavaran 8%, Zhaoren 6%, Vardburg 6%, Savarene 5% |
-| **Electrical goods** | Zhaoren 22%, Varmeya 16%, Seyakara 14%, Aravela 12%, Talumara 10%, Vardburg 8%, Nurakai 8%, Navarisse 6%, Dunseol 4% |
-| **Precision engineering** | Vardburg 25%, Seyakara 20%, Zhaoren 12%, Aravela 10%, Dunseol 9%, Varmeya 8%, Talumara 6%, Savarene 5%, Samarvan 5% |
+| **Motor vehicles** | Navarisse 24%, Samarvan 17%, Aravela 12%, Nurakai 12%, Varmeya 10%, Chavaran 8%, Zhaoren 6%, Ilaron 6%, Savarene 5% |
+| **Electrical goods** | Zhaoren 22%, Varmeya 16%, Seyakara 14%, Aravela 12%, Talumara 10%, Ilaron 8%, Nurakai 8%, Navarisse 6%, Dunseol 4% |
+| **Precision engineering** | Ilaron 25%, Seyakara 20%, Zhaoren 12%, Aravela 10%, Dunseol 9%, Varmeya 8%, Talumara 6%, Savarene 5%, Samarvan 5% |
 | **Textiles and clothing** | Indravai 17%, Varmeya 15%, Zhaoren 8%, Talumara 8%, Merekhet 8%, Navarisse 7%, Chavaran 5%, Samarvan 5%, Rakhthai 4%, Nalaru 4%, others |
 | **Consumer goods** | Varmeya 22%, Aravela 17%, Talumara 12%, Zhaoren 10%, Indravai 9%, Navarisse 8%, Savarene 7%, Nurakai 6%, Samarvan 5%, Orunaka 4% |
-| **Medicine** | Talumara 24%, Varmeya 14%, Zhaoren 10%, Seyakara 10%, Mazheran 9%, Aruhanga 9%, Aravela 8%, Vardburg 6%, Indravai 6%, Savarene 4% |
+| **Medicine** | Talumara 24%, Varmeya 14%, Zhaoren 10%, Seyakara 10%, Mazheran 9%, Aruhanga 9%, Aravela 8%, Ilaron 6%, Indravai 6%, Savarene 4% |
 | **Alloy steel** | Chavaran 20%, Dunseol 16%, Nurakai 14%, Farvik 12%, Zhaoren 10%, Navarisse 10%, Aravela 8%, Veyland 5%, Isandlmarke 5% |
 | **Aluminum** | Talumara 19%, Chavaran 18%, Nurakai 17%, Veyland 17%, Walim 14%, Doramet 10%, Farvik 5% |
 | **Explosives** | Merekhet 22%, Chavaran 18%, Navarisse 15%, Mazheran 12%, Talumara 10%, Zhaoren 8%, Seyakara 8%, Koralen 7% |
@@ -86,10 +86,10 @@ Target shares of world capacity in 1942:
 |---|---|
 | **Shipping** | Aravela, Omarvik, Orunaka, Varmeya, Savarene |
 | **Marine insurance** | Suravena, Savarene, Aravela, Rakhthai |
-| **Banking** | Suravena, Oravento, Vardburg, Rakhthai, Dunseol |
+| **Banking** | Suravena, Oravento, Ilaron, Rakhthai, Dunseol |
 | **Ship repair** | Orunaka, Walaroa, Vairao, Aravela, Talumara, Ner |
-| **Universities** | Rakhthai, Vardburg, Aravela, Talumara, Zhaoren |
-| **Engineering** | Ner, Samarvan, Vardburg, Varmeya, Navarisse |
+| **Universities** | Rakhthai, Ilaron, Aravela, Talumara, Zhaoren |
+| **Engineering** | Ner, Samarvan, Ilaron, Varmeya, Navarisse |
 | **Film** | Walim, Indravai, Savarene, Navarisse |
 | **Tourism** | Naviraya, Savarene, Nalaru, Maravia, Walaroa |
 
@@ -107,8 +107,8 @@ Target shares of world capacity in 1942:
 | Talumara | **Medicine and chemicals**, aluminum, tin, consumer goods, rubber | Varmeya, Mazheran |
 | Samarvan | **Railways and trucks**, copper, arms, engineering | Navarisse, Ner |
 | Aravela | **Ships and shipping**, consumer goods, machinery, insurance | Savarene, Varmeya |
-| Vardburg | **Precision engineering**, rice, electrical goods, banking, cement | Seyakara, Zhaoren |
-| Seyakara | **Radio, optics and instruments**, sulfur, ceramics, ships, medicine | Vardburg, Zhaoren |
+| Ilaron | **Precision engineering**, rice, electrical goods, banking, cement | Seyakara, Zhaoren |
+| Seyakara | **Radio, optics and instruments**, sulfur, ceramics, ships, medicine | Ilaron, Zhaoren |
 | Indravai | **Textiles**, cotton, consumer goods, sugar, films | Varmeya, Walim |
 | Savarene | **Wine and spirits**, ships, insurance, food, silver | Aravela, Ner |
 | Mazheran | **Fuel**, fertilizer, chemicals, salt, explosives | Oravento, Merekhet |
@@ -130,7 +130,7 @@ Target shares of world capacity in 1942:
 | Ner | **Engineering**, cement, olives, wine, marble, shipyards | Samarvan, Savarene |
 | Omarvik | **Merchant shipping**, fish, meat, smaller ships | Orunaka, Aravela |
 | Orunaka | **Shipping and warship repair**, grain, fish, consumer goods | Omarvik, Walaroa |
-| Rakhthai | **Universities**, silk, tin, food, neutral banking | Vardburg, Suravena |
+| Rakhthai | **Universities**, silk, tin, food, neutral banking | Ilaron, Suravena |
 | Doramet | **Water power**: aluminum, fertilizer, coffee, livestock, tungsten | Merekhet, Walim |
 | Daranow | **Grain and meat**, cement, beer, gems | Merekhet, Walim |
 | Taluyr | **Overland trade and livestock**, sulfur, tungsten, cement | Koralen, Doramet |

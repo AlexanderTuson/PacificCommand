@@ -1,12 +1,4 @@
-"""The opponent's land staff: what it raises, and what it does with it.
-
-Three things are being pinned. That it buys an army at all — which it
-could not do while the yards spent every credit as it arrived. That the
-army it buys is of mixed arms and each arm is used for what it is good
-at. And that the orders it gives are *stable*: the failure that cost
-more than any other was two divisions swapping garrisons for ever, each
-marching past the other, twenty-seven thousand orders in one campaign.
-"""
+"""The opponent's land staff: what it raises, and what it does with it."""
 import os
 os.environ['SDL_VIDEODRIVER'] = 'dummy'
 os.environ['SDL_AUDIODRIVER'] = 'dummy'
@@ -31,15 +23,7 @@ def home_of(w, side='Red'):
 
 
 def disband(w, side='Red'):
-    """Take the realm's opening army off the board.
-
-    Every realm now opens with a division garrisoning each of its
-    settlements and a field force at the seat of government, which is
-    the right opening and the wrong fixture: a test about what the
-    staff does with three divisions wants three divisions, not three
-    on top of the seven the country already has. Clearing them first
-    leaves each test saying exactly what it is about.
-    """
+    """Take the realm's opening army off the board."""
     for u in [u for u in w.infantry if u.side == side]:
         if u.aboard is not None:
             ship = w.entity(u.aboard)
@@ -50,14 +34,7 @@ def disband(w, side='Red'):
 
 
 def transport(w, side='Red', quayside=False):
-    """A transport of this side: the nearest one home, or one alongside.
-
-    Not simply the first in the list. Where each hull moors is decided
-    by `berth_point` from its fleet's roster, so trimming the opening
-    establishment moved every one of them — and a test that wants a
-    ship a division can walk down to wants the near one, not whichever
-    happens to come first.
-    """
+    """A transport of this side: the nearest one home, or one alongside."""
     aps = [s for s in w.ships if s.side == side and s.kind == 'AP' and s.alive]
     if quayside:
         alongside = [s for s in aps if w.quay(s) is not None]
@@ -84,13 +61,7 @@ def ashore_near(w, side, place, kinds):
 
 
 class RaisingPolicyTests(unittest.TestCase):
-    """What the depots raise, now that there is nothing to raise *to*.
-
-    There is no establishment. A realm grows its army for as long as
-    it can pay for one, and what its character decides is the shape
-    it grows into — so the question these ask is no longer "is it
-    short of the target" but "is it raising the arm it is light on".
-    """
+    """What the depots raise, now that there is nothing to raise *to*."""
 
     def setUp(self):
         self.w = quiet()
@@ -139,9 +110,8 @@ class RaisingPolicyTests(unittest.TestCase):
                            sum(hi for _lo, hi in small.values()))
 
     def test_but_the_bands_overlap(self):
-        """A city-state can draw five infantry and Malay can draw
-        five, which is the whole of how a small realm ever gets an
-        opening worth playing."""
+        """A city-state can draw five infantry and Malay can draw five, which is the whole of how a
+        small realm ever gets an opening worth playing."""
         big = self.w.army_band('Malay')['Infantry']
         small = self.w.army_band('Abra')['Infantry']
         self.assertLessEqual(big[0], small[1])
@@ -155,8 +125,7 @@ class RaisingPolicyTests(unittest.TestCase):
         self.assertTrue(all(i in ARMS for i in ordered))
 
     def test_it_keeps_raising_with_nothing_to_stop_it(self):
-        """The establishment used to stop here. Nothing does now but
-        the treasury and the granary."""
+        """The establishment used to stop here."""
         side = 'Red'
         self.w.money[side] = 200_000
         for material in self.w.stock[side]:
@@ -220,10 +189,7 @@ class PurseTests(unittest.TestCase):
         self.assertTrue(ok)
 
     def test_the_share_is_a_share_of_the_purse(self):
-        """It used to be `ARMY_SHARE` per division the army was short
-        of the establishment. With no establishment there is nothing
-        to be short of, so the two services split the treasury and
-        the land staff's claim rises and falls with it."""
+        """It used to be `ARMY_SHARE` per division the army was short of the establishment."""
         self.w.money['Red'] = 400.0
         lean = self.w.army_reserve('Red')
         self.w.money['Red'] = 2000.0
@@ -240,23 +206,7 @@ class PurseTests(unittest.TestCase):
 
 
 class ObjectiveTests(unittest.TestCase):
-    """The town is the objective, not the army standing in it.
-
-    `army_orders` read `if enemy: fight_for; elif hostile: advance_on`,
-    and `advance_on` is the only place a Besiege order is ever issued.
-    That was written when a settlement stood empty, so the only troops
-    on an island were a field army. Giving every settlement a garrison
-    made `enemy` permanently non-empty, and on any contested island the
-    staff spent the whole war chasing the field army while
-    `advance_on` became unreachable code.
-
-    Measured over six days of a land war between two realms sharing
-    Natuna: twelve of thirteen divisions marching every day, six
-    divisions lost between them, and not one of the enemy's towns ever
-    with a division of ours inside reach. With the town as the
-    objective the same war costs Marudu every settlement it holds in
-    nine days.
-    """
+    """The town is the objective, not the army standing in it."""
 
     def setUp(self):
         self.w = quiet()
@@ -302,14 +252,6 @@ class DeploymentTests(unittest.TestCase):
         self.home = home_of(self.w)
 
     def test_a_settlement_gets_a_garrison(self):
-        # The threat is put there rather than hoped for. A garrison is
-        # dealt only to ground somebody is coming for, and this passed
-        # for a while on the accident that a Blue destroyer happened to
-        # lie within `THREATENED` of Red's harbour at the opening — so
-        # redealing the opening squadrons, which moved her, broke a
-        # test about garrisons. An enemy ship offshore and in sight is
-        # the cheapest honest threat: she is not a division, so the
-        # staff does not read her as an incursion to be fought.
         watcher = next(s for s in self.w.ships
                        if s.side == 'Blue' and s.alive and not s.convoy)
         watcher.x, watcher.y = self.home.x+8, self.home.y
@@ -438,14 +380,7 @@ class EmbarkationTests(unittest.TestCase):
         self.home = home_of(self.w)
 
     def part_loaded(self):
-        """A transport with two of her three berths full.
-
-        She used to open that way: a hull commissioned with two
-        regiments aboard, which was also the sector's only source of
-        troops. The opening army is written out now and a starting
-        hull sails empty, so a test about the third berth has to load
-        the first two itself.
-        """
+        """A transport with two of her three berths full."""
         s = next(x for x in self.w.ships if x.side == 'Red' and x.kind == 'AP')
         s.hold = []
         for _ in range(2):
@@ -488,10 +423,6 @@ class EmbarkationTests(unittest.TestCase):
         self.assertEqual(self.w.lift(s), 0)
 
     def test_the_embark_order_walks_a_division_down_to_the_ship(self):
-        # She has to be able to walk to it, so the ship wanted here is
-        # one lying alongside a harbour and the ground wanted is inland
-        # of *that* harbour. The transport nearest the headquarters
-        # moors 28 miles offshore, and no division walks over water.
         s = transport(self.w, quayside=True)
         port = self.w.quay(s)
         for unit in list(self.w.embarked(s)):

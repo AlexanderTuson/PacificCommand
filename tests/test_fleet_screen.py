@@ -9,7 +9,7 @@ from pathlib import Path
 import pygame as pg
 import appraisal
 from main import App
-from simulation import World, DAY
+from simulation import World
 
 
 class AppraisalTests(unittest.TestCase):
@@ -26,11 +26,7 @@ class AppraisalTests(unittest.TestCase):
         return o
 
     def test_a_record_counts_for_more_than_aptitudes(self):
-        """The case the whole thing exists for.
-
-        A captain with three ships to his name and no particular talent
-        must not be beaten by an untried man who happens to have traits.
-        """
+        """The case the whole thing exists for."""
         done = self.plain(); done.kills = 3
         untried = self.plain()
         untried.traits = ['Accurate Gunner', 'Ship Handler']
@@ -120,15 +116,7 @@ class FleetScreenTests(unittest.TestCase):
         a.open_fleet_screen()
 
     def crowd(self, extra=20):
-        """Put enough hulls on the list that it cannot fit the panel.
-
-        The two belligerents used to open with 22 and 27 warships, so
-        the ship list overflowed by itself. They open with 15 now —
-        their own ground supports eleven — and a list that fits wants
-        no scrollbar, which is correct of the screen and useless for
-        testing one. So the tests that are about the bar say how long
-        a list they need instead of inheriting it from the fleet.
-        """
+        """Put enough hulls on the list that it cannot fit the panel."""
         a = self.app
         home = a.world.home_port(a.world.me)
         for n in range(extra):
@@ -212,14 +200,7 @@ class FleetScreenTests(unittest.TestCase):
         a.event(pg.event.Event(pg.MOUSEBUTTONUP, button=1, pos=(thumb.centerx, track.y)))
 
     def muster(self, extra=20):
-        """Enough officers on the list that it cannot fit the panel.
-
-        The same reason `crowd` exists, one list over: a realm's
-        officer corps is sized by the fleet it has to find captains
-        for, and the fleet is rolled now rather than fixed. A navy
-        dealt a short hand musters a list that fits the panel, which
-        wants no scrollbar.
-        """
+        """Enough officers on the list that it cannot fit the panel."""
         a = self.app
         for _ in range(extra):
             a.world.raise_officer(a.world.me)
@@ -284,12 +265,7 @@ class FleetScreenTests(unittest.TestCase):
         self.assertIsNone(a.fleet_appoint)
 
     def test_a_record_says_what_she_did_not_merely_where_she_was(self):
-        """A kill is shown against the action it happened in.
-
-        The record used to list the names of the battles and nothing else,
-        so finding out whether this ship actually sank anything in one
-        meant opening the report and working backwards.
-        """
+        """A kill is shown against the action it happened in."""
         a = self.app
         blue = next(s for s in a.world.ships if s.side == 'Blue' and not s.convoy)
         red = next(s for s in a.world.ships if s.side == 'Red' and not s.convoy)

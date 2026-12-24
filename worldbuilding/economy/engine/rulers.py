@@ -54,7 +54,7 @@ ESSENTIAL = levers.GROUPS["food"] + levers.GROUPS["fuel"]
 
 # What each nation leans toward, from the approved list in the plan. "nothing" is a habit too.
 LEANS = {
-    "Suravena": "visit, treaty, rescue loan, interest rate", "Naviraya": "military budget, give arms", "Mazheran": "nothing", "Vardburg": "treaty, visit, schools",
+    "Suravena": "visit, treaty, rescue loan, interest rate", "Naviraya": "military budget, give arms", "Mazheran": "nothing", "Ilaron": "treaty, visit, schools",
     "Dunseol": "charter, nothing", "Oravento": "nothing, direction, build", "Seyakara": "build, schools", "Doramet": "send food, food subsidy, health",
     "Merekhet": "build, direction, schools", "Farvik": "reserve, taxes", "Zhaoren": "military budget, housing", "Ner": "build, military budget, tariff",
     "Orunaka": "treaty, visit", "Tamaruq": "schools, housing, build", "Koralen": "charter, tariff", "Varmeya": "schools, visit", "Nurakai": "build, military budget",
@@ -282,7 +282,6 @@ def courts(m, s):
     treaties = Counter(q for a in m.acts if a["lever"] == "treaty" and not a["done"] for q in (a["realm"], a["target"]))
     import banks
     import dynasties
-    import war
     for q, score in s.score.items():
         share, near = s.share[q], q in m.network.neighbors.get(r, ())
         if share > .05 or near or s.stance[q] == "rival":

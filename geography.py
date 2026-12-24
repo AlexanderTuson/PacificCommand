@@ -1,23 +1,12 @@
-"""Seeded Inner Passages board inspired by the supplied reference layout.
-
-Polygons are both visible coastlines and navigation obstacles. Names are
-alternate-history geographical labels, not a reconstruction of real borders.
-"""
+"""Seeded Inner Passages board inspired by the supplied reference layout."""
 import heapq
 import math
 import random
-from nations import nation
 
 WIDTH, HEIGHT, CELL = 960, 640, 4
 
-# The sector itself never changes. Campaigns differ in who is fighting over
-# it, not in where the water is: a commander who has learned that the Surigao
-# narrows are the only way north should keep that knowledge from one war to
-# the next.
 MAP_SEED = 19420301
 
-# The computed landform, shared by every Board in the process (see
-# Board.build_landform).
 _LANDFORM = None
 # The player's drawn rivers, roads and hamlets, read once a session.
 _INK = None
@@ -31,10 +20,6 @@ def load_ink():
         _INK = MapInk.load(MAP_SEED)
     return _INK
 
-# Harbours are places, with names of their own. A city on a large island can
-# support a fleet; a village on a small one supports a picket boat; an islet
-# has nothing but a sheltered patch of water. The list is long enough that no
-# two harbours on the board ever share a name.
 SETTLEMENTS = {
  'City': ('Palembang,Makassar,Surabaya,Semarang,Cebu,Iloilo,Zamboanga,Kupang,Manado,Banjarmasin,'
           'Pontianak,Balikpapan,Ambon,Ternate,Bandjar,Pekalongan,Tanjungpandan,Dumai,Tarakan,'
@@ -68,8 +53,6 @@ REGIONAL_ROOTS = {
             'Philippine Visayan Sibuyan Bohol Camotes Halmahera Natuna Tomini Tolo Boni Ceram Alor Sunda Mindanao '
             'Sangihe Leyte Samar Cotabato').split(),
     'passage': 'Boni Madura Sunda Lombok Alas Sape Ombai Wetar Bali Karimata Gaspar Bangka Balabac Mindoro SanBernardino Surigao Verde Guimaras Ticao Basilan Sibutu Vitiaz Dampier StGeorge Bougainville NewGeorgia Slot Kula Vella Blanche Ironbottom Jomard China Astrolabe'.split(),
-    # Surnames and words used for headlands, bays, shoals and channels so every
-    # corner of the board carries a name a battle can be reported against.
     'coast': ('Ashmore Barrow Calvert Dampier Everard Fitzroy Grafton Harlow Ingram Jervis Kendall Lorne Maitland '
               'Northcote Ormsby Pellew Quilty Radford Stanmore Thurston Ulverton Vansittart Wexford Yarrow Ziegler '
               'Aldren Belmont Carrick Dunmore Elgin Fairlie Glenmore Hawkesbury Inverness Jardine Kinloch Lambton '
@@ -85,11 +68,6 @@ REGIONAL_ROOTS = {
               'Tideway Kelp Seagrass Anchorhold Fathom Leadline Compass Sextant Chronometer Meridian').split(),
 }
 
-# A stretch of water named after an island has to be beside that island, and
-# the only way to be sure of that is to name it from the land once the land
-# exists (see Board.link_names). So the pools a water draws on when it is
-# *not* named after its coast must contain no island names at all — otherwise
-# the chart ends up with a Java Sea four hundred miles from Java.
 _ISLAND_ROOTS = frozenset(REGIONAL_ROOTS['island'])
 REGIONAL_ROOTS['sea'] = [r for r in REGIONAL_ROOTS['sea'] if r not in _ISLAND_ROOTS]
 REGIONAL_ROOTS['sea'] += 'Riau Malacca Berhala Palembang Sarawak Brunei Jambi Lampung'.split()
@@ -109,8 +87,6 @@ FEATURE_STYLE={
  'Grounds':(34,'over the'),'Rise':(32,'over the'),
 }
 
-# How far each sort of water reaches when the sea is divided up. A sea spreads
-# across open water; a narrows claims little more than the gap it runs through.
 REGION_CELL = 6
 REGION_WEIGHT = {
  'Sea':1.0,'Shelf':1.0,'Gulf':.55,'Sound':.5,
@@ -124,20 +100,7 @@ def tidy(root):
     return root.replace('SanBernardino','San Bernardino').replace('StGeorge','St George').replace('NewGeorgia','New Georgia')
 
 def shared_rings(rings, rounds=4, settle=None):
-    """Smooth a whole set of grid-traced outlines at once.
-
-    Each region used to round off its own ring. Two neighbours smoothing
-    the same staircase from opposite directions do not arrive at the same
-    curve, so the chart ended up with a sliver of nothing between every
-    pair of them. Doing it here instead — over one graph of lattice
-    corners, shared by whoever touches them — means a boundary is a single
-    line and both sides draw exactly that line.
-
-    Corners where three regions meet, and the ends of a run, stay where
-    they are: those are real junctions and must not drift apart. ``settle``
-    gets the last word on each point, which is how land boundaries are
-    kept out of the water and sea boundaries out of the hills.
-    """
+    """Smooth a whole set of grid-traced outlines at once."""
     pos, adj = {}, {}
     for ring in rings.values():
         for n, c in enumerate(ring):
@@ -160,36 +123,6 @@ def shared_rings(rings, rounds=4, settle=None):
     if settle is not None:
         return {c: settle(p) for c, p in pos.items()}
     return {c: [round(p[0], 1), round(p[1], 1)] for c, p in pos.items()}
-
-
-def round_ring(points, rounds=2, keep=2.0):
-    """Take the corners off a closed ring traced from grid cells.
-
-    A region outlined by whole cells is all right angles, which reads as a
-    staircase however small the cells are. Chaikin's corner cutting, applied
-    cyclically, turns the staircase into a boundary that looks surveyed
-    rather than pixelated, and costs nothing at draw time because it is done
-    once when the region is built.
-    """
-    ring = [(float(x), float(y)) for x, y in points]
-    if len(ring) < 4:
-        return [[x, y] for x, y in ring]
-    for _ in range(rounds):
-        out = []
-        for n in range(len(ring)):
-            ax, ay = ring[n]
-            bx, by = ring[(n+1) % len(ring)]
-            out.append((ax*.75+bx*.25, ay*.75+by*.25))
-            out.append((ax*.25+bx*.75, ay*.25+by*.75))
-        ring = out
-    # Drop points that add nothing, so the polygon stays cheap to draw.
-    thinned = []
-    for p in ring:
-        if not thinned or (p[0]-thinned[-1][0])**2+(p[1]-thinned[-1][1])**2 >= keep*keep:
-            thinned.append(p)
-    if len(thinned) < 4:
-        thinned = ring
-    return [[round(x, 1), round(y, 1)] for x, y in thinned]
 
 
 def inside(point, polygon):
@@ -233,10 +166,6 @@ class Board:
         self.seed=seed;self.land=[];self.features=[];self.regions=[];self.sites=[]
         self.home_land={}
         self._blocked=set();self._buckets={};self._solid=set();self._routes={}
-        # The A* cells, and the smoothed waypoints taken off them. Two
-        # caches rather than one because the search is shared between
-        # every column that walks the same pair of cells and the
-        # smoothing used to be redone for each of them.
         self._land_routes={};self._land_paths={}
         if data is not None:
             self.seed=data['seed'];self.land=data['land'];self.features=data['features'];self.regions=data['regions']
@@ -246,8 +175,6 @@ class Board:
             self.home_land=data.get('home_land') or {}
             if not self.sites and self.land:self.survey_sites()
             if self.sites and not self.sites[0].get('place'):self.name_settlements()
-            # The landform is a pure function of the map, which never changes,
-            # so it is rebuilt rather than carried in the save file.
             self.build_landform()
         else:self.generate(seed,theme)
 
@@ -255,13 +182,9 @@ class Board:
                            'regions':self.regions,'sites':self.sites,'home_land':self.home_land}
 
     def generate(self,seed,theme):
-        # Geography does not depend on who is fighting over it, nor on the
-        # campaign seed: the same islands, straits and harbours every time.
         rng=random.Random(MAP_SEED)
         roots=list(dict.fromkeys(REGIONAL_ROOTS['island']))
         rng.shuffle(roots)
-        # Hand-shaped major coastlines inspired by the Inner Passages reference.
-        # Bays are open indentations, leaving connected channels between islands.
         outlines=[
           [(115,188),(143,151),(185,137),(198,99),(250,111),(267,65),(300,32),(342,38),(370,72),(417,54),(461,86),(486,122),(452,142),(414,118),(382,146),(401,174),(443,190),(423,217),(380,242),(339,255),(317,224),(291,203),(254,198),(222,218),(235,245),(274,263),(246,283),(198,266),(159,240)],
           [(28,224),(58,250),(88,295),(111,354),(149,401),(167,456),(197,491),(181,516),(148,473),(118,446),(97,396),(64,353),(46,306)],
@@ -275,9 +198,6 @@ class Board:
           [(544,108),(566,113),(587,139),(614,153),(629,180),(617,193),(593,170),(568,157),(555,134)],
           [(663,66),(678,43),(701,40),(715,58),(697,78),(677,80)],
         ]
-        # The two home islands are fixed points of the scenario: the westernmost
-        # and easternmost of the large landmasses, always named the same, so a
-        # campaign always opens as Belitung against Negros however the seed falls.
         def extent(outline):
             cx=sum(p[0] for p in outline)/len(outline);cy=sum(p[1] for p in outline)/len(outline)
             return cx,max(math.dist((cx,cy),p) for p in outline)
@@ -313,12 +233,7 @@ class Board:
         self.link_names(random.Random(MAP_SEED^0x51EA))
 
     def name_seas(self,rng):
-        """Name the open sea, seating each one in the water it actually covers.
-
-        Laying the seas out on a regular lattice would give the chart a grid of
-        straight boundaries. Moving each to the middle of the open water near
-        its block makes the divisions follow the islands instead.
-        """
+        """Name the open sea, seating each one in the water it actually covers."""
         roots=REGIONAL_ROOTS['sea'][:];rng.shuffle(roots)
         for row in range(4):
             for col in range(6):
@@ -335,14 +250,7 @@ class Board:
                 self.feature(tidy(roots[n])+' '+kind,round(x,1),round(y,1),kind,0)
 
     def map_sea_regions(self):
-        """Work out how far each named body of water actually extends.
-
-        Every patch of open sea is awarded to the nearest named water, but
-        'nearest' is weighted by what sort of water it is: a sea reaches a long
-        way, a strait claims only the gap it runs through, a cove barely leaves
-        its own bay. The result is a partition of the sea with real boundaries,
-        so you can see where one body of water gives way to the next.
-        """
+        """Work out how far each named body of water actually extends."""
         self.regions=[]
         seeds=[f for f in self.features if f['kind'] in REGION_WEIGHT]
         if not seeds:return
@@ -361,10 +269,6 @@ class Board:
                     if (gx,gy) not in score or value<score[(gx,gy)]:
                         if not self.open_sea((px,py)):continue
                         score[(gx,gy)]=value;owner[(gx,gy)]=index
-        # Every patch of water belongs somewhere. A cell out of reach of all
-        # the named waters used to belong to none of them, which left blank
-        # pockets between the areas and a bare margin round the board; each
-        # one now joins whichever area it can first be reached from.
         edge=[c for c in owner]
         head=0
         while head<len(edge):
@@ -376,9 +280,6 @@ class Board:
                 owner[(nx,ny)]=owner[(gx,gy)];edge.append((nx,ny))
         groups={}
         for cell,index in owner.items():groups.setdefault(index,[]).append(cell)
-        # Trace every area first, then soften all the boundaries together: a
-        # boundary belongs to the water on both sides of it, so it has to be
-        # smoothed once rather than once per area.
         rings={}
         for index,cells in sorted(groups.items()):
             ring=self.trace_cells(cells)
@@ -398,11 +299,6 @@ class Board:
                                  'seed':self.features.index(f),
                                  'polygon':outline})
 
-    # How often a stretch of water is named after the land beside it rather
-    # than out of the independent pool. Water is mostly named for the coast
-    # it washes — but not always, or every name on the chart would be an
-    # echo of an island, and a sector with no Quartermaster Strait in it
-    # would be the poorer.
     LINKED_SHARE={'Sea':.62,'Shelf':.62,'Gulf':.6,'Sound':.6,
                   'Strait':.7,'Passage':.6,'Channel':.65,'Narrows':.6,
                   'Bay':.55,'Bight':.55,'Cove':.45,'Inlet':.45,
@@ -410,18 +306,7 @@ class Board:
                   'Promontory':.45,'Spit':.4}
 
     def link_names(self,rng):
-        """Name the water after the land it touches, where that makes sense.
-
-        A chart on which the Java Sea is nowhere near Java reads as a list
-        of words rather than a place. So once the land is known, each
-        stretch of water is offered the name of whatever it actually
-        borders — an island for the open sea, the district on the shore for
-        a strait or a headland. Some keep their own names: a sector where
-        every name echoes an island is just as wrong the other way.
-
-        Run after the landform, and it only ever changes a name. Every id,
-        boundary, seed position and weight stays exactly as it was.
-        """
+        """Name the water after the land it touches, where that makes sense."""
         landform=getattr(self,'landform',None)
         if landform is None:return
         taken={f['name'] for f in self.features}
@@ -437,8 +322,6 @@ class Board:
             if fresh in taken:continue
             taken.discard(f['name']);taken.add(fresh)
             f['name']=fresh;region['name']=fresh
-        # Headlands and bays are not sea areas, so they are done separately
-        # against whichever district they stand on.
         for f in self.features:
             share=self.LINKED_SHARE.get(f['kind'])
             if share is None or f['kind'] in REGION_WEIGHT and any(
@@ -454,12 +337,7 @@ class Board:
             f['name']=fresh
 
     def shore_root(self,region,feature,landform):
-        """What the land around a stretch of water is called.
-
-        Open sea takes the name of the island that gives it most of its
-        coast; a strait or a bay takes the district on its shore, which is
-        the thing a sailor in it can actually see.
-        """
+        """What the land around a stretch of water is called."""
         if feature['kind'] in ('Sea','Shelf'):
             tally={}
             for v in region['polygon'][::2]:
@@ -492,14 +370,7 @@ class Board:
         return best[1]
 
     def to_water(self,point,reach=22):
-        """The nearest open water to a point, rounded as it will be drawn.
-
-        A sea area is marked out on twelve-mile cells, so its boundary can
-        end up well inland of the coast it is supposed to follow. Pulling
-        each corner back onto water puts the boundary in the sea, where a
-        sea boundary belongs. The search depends on nothing but the point,
-        so two areas meeting along a shore still agree about where it is.
-        """
+        """The nearest open water to a point, rounded as it will be drawn."""
         x,y=point
         px,py=round(x,1),round(y,1)
         if (int(px),int(py)) not in self._solid:return [px,py]
@@ -511,19 +382,11 @@ class Board:
         return [px,py]
 
     def trace_cells(self,cells):
-        """Outline a set of grid cells as a single closed ring of lattice corners.
-
-        The corners come back as whole-mile integer keys, not simplified and
-        not rounded: two areas that share a boundary have to come out
-        holding the *same* keys for it. Smoothing happens afterwards, once,
-        across the whole chart.
-        """
+        """Outline a set of grid cells as a single closed ring of lattice corners."""
         R=REGION_CELL;members=set(cells)
         edges={}
         for gx,gy in members:
             corners=((gx*R,gy*R),((gx+1)*R,gy*R),((gx+1)*R,(gy+1)*R),(gx*R,(gy+1)*R))
-            # Walk each cell clockwise; keep only the sides facing outwards, so
-            # the surviving edges already run the right way round the region.
             for side,(step,corner) in enumerate((((0,-1),0),((1,0),1),((0,1),2),((-1,0),3))):
                 if (gx+step[0],gy+step[1]) in members:continue
                 edges.setdefault(corners[corner],[]).append(corners[(corner+1)%4])
@@ -620,11 +483,7 @@ class Board:
             cursor+=1
 
     def carve_rivers(self,rng):
-        """Run rivers from the high interior to the sea and remember their mouths.
-
-        Rivers are real map data, not decoration: the chart draws these exact
-        courses, and harbours are sited at the deltas they create.
-        """
+        """Run rivers from the high interior to the sea and remember their mouths."""
         for land in self.land:
             land['rivers']=[];land['mouths']=[]
             if land['r']<13:continue
@@ -662,8 +521,6 @@ class Board:
         shelter=[f for f in self.features if f['kind'] in ('Bay','Bight','Cove','Inlet','Sound','Gulf')]
         self.sites=[]
         for land in self.land:
-            # Even a small island can shelter a few boats; only the bare rocks
-            # are left off the chart entirely.
             if land['r']<5:continue
             polygon=land['polygon']
             step=max(1,len(polygon)//48)
@@ -689,16 +546,8 @@ class Board:
         self.sites.sort(key=lambda s:-s['score'])
 
     def build_landform(self):
-        """Height, rainfall, biomes, rivers, provinces, inland places, roads.
-
-        Derived from the coastlines and deterministic from the map seed, so
-        it is the same ground in every campaign and need not be saved.
-        """
+        """Height, rainfall, biomes, rivers, provinces, inland places, roads."""
         from landform import Landform
-        # The ground is the same in every campaign and in every board object,
-        # so it is computed once a session and shared. Loading a save built a
-        # second one from scratch and cost eight seconds for an identical
-        # answer.
         global _LANDFORM
         if _LANDFORM is None:
             _LANDFORM=Landform(self,MAP_SEED)
@@ -706,8 +555,6 @@ class Board:
         self.landform=_LANDFORM
         self.provinces=self.landform.provinces
         self.landform.index_provinces()
-        # The surveyed watercourses are replaced by the computed drainage, so
-        # the chart, the sites and any later land movement agree on one map.
         for land in self.land:land['rivers']=[]
         by_land={}
         for river in self.landform.rivers:
@@ -720,8 +567,6 @@ class Board:
         random.Random(MAP_SEED^0x5115).shuffle(names)
         coastal=[s for s in self.sites if s.get('place')]
         self.inland_sites=self.landform.place_inland(coastal,names)
-        # Hamlets are flavour, not places anyone surveys a road to; leaving
-        # them out is what keeps the interior to one route instead of a mesh.
         placed=[{'place':s['place'],'point':s['point'],'land':s['land'],
                  'inland':bool(s.get('inland'))}
                 for s in self.chartered_places()
@@ -730,13 +575,7 @@ class Board:
         self.apply_ink(load_ink())
 
     def apply_ink(self,ink):
-        """Put the player's drawn rivers and roads on the chart.
-
-        Called once when the board is built and again after every stroke in
-        the map editor, so it has to be quick: nothing here recomputes the
-        ground, only what is drawn on top of it. ``ink_stamp`` goes up each
-        time, which is what tells the chart its picture is out of date.
-        """
+        """Put the player's drawn rivers and roads on the chart."""
         self.ink=ink
         self.landform.apply_ink(ink)
         by_land={}
@@ -746,22 +585,13 @@ class Board:
             land['rivers']=[r['path'] for r in by_land.get(land['id'],[])]
         self.roads=self.landform.roads
         self.bridges=self.landform.bridges
-        # The inland towns stand whatever is drawn over the island. Only
-        # the roads and rivers answer to the pen: blanking an island is
-        # for redrawing them, not for depopulating the interior.
         self.inland_sites=[s for s in self.landform.inland_sites
                            if s.get('settlement')!='Hamlet']
         self.ink_stamp=getattr(self,'ink_stamp',0)+1
         return self
 
     def fresh_place_name(self,also=(),fallback=True):
-        """An unused settlement name, for a harbour that has grown.
-
-        With ``fallback`` off it gives nothing rather than a numbered
-        placeholder: a harbour called 'Siargao Bar' is a worse name than a
-        real one but a better one than 'Settlement 6', so when the pool is
-        spent the survey name stands.
-        """
+        """An unused settlement name, for a harbour that has grown."""
         taken={s.get('place') for s in self.sites}
         taken |= {s.get('place') for s in getattr(self,'inland_sites',())}
         taken |= set(also)
@@ -776,9 +606,6 @@ class Board:
             n+=1
         return f'{stem} {n}'
 
-    # Every surveyed stretch of coast gets a name, but most are bare
-    # anchorages that nobody would build a road to. Only places of some size
-    # are on the road map.
     ROADED={'City','Town','Village'}
 
     def chartered_places(self):
@@ -794,20 +621,9 @@ class Board:
                 seen.add(site['place']);here.append(site)
         return here
 
-    def all_places(self):
-        """Everything with a name on it, including hamlets and anchorages."""
-        return list(self.sites)+list(getattr(self,'inland_sites',()))
 
     def settlement_class(self,land,rank):
-        """What sort of place stands here.
-
-        Size follows the island that feeds it, and the best harbour on an
-        island outranks the others on it. A big island carries a city and
-        towns; a small one a village or two; an islet only an anchorage.
-        """
-        # Beyond the first handful, a stretch of coast is a bare anchorage.
-        # Without a ceiling every surveyed inlet on a large island counted as
-        # a village and the road map tried to join all six hundred of them.
+        """What sort of place stands here."""
         if land['r']>=35:
             return ('City' if rank==0 else 'Town' if rank<3
                     else 'Village' if rank<7 else 'Anchorage')
@@ -817,11 +633,7 @@ class Board:
         return 'Anchorage'
 
     def name_settlements(self):
-        """Give every surveyed harbour a name of its own, fixed with the map.
-
-        Names are assigned once, at generation, so they travel in the save and
-        a place you fought over is the same place in the next campaign.
-        """
+        """Give every surveyed harbour a name of its own, fixed with the map."""
         rng=random.Random(MAP_SEED^0x5EA)
         pools={k:v[:] for k,v in SETTLEMENTS.items()}
         for v in pools.values():rng.shuffle(v)
@@ -880,14 +692,7 @@ class Board:
         return p if inside(p,land['polygon']) else list(vertex)
 
     def index(self):
-        """Raster the coastlines once so every later water test is a set lookup.
-
-        Point-in-polygon was the simulation's hottest path by a wide margin:
-        line-of-sight, gunnery and routing all sample the sea thousands of times
-        a minute. Rasterising the land to a one-mile grid at load time turns all
-        of that into a hash lookup, at a resolution far finer than anything the
-        rules care about.
-        """
+        """Raster the coastlines once so every later water test is a set lookup."""
         self._buckets={};self._blocked=set();self._solid=set();self._routes={}
         self._land_routes={};self._land_paths={}
         for land in self.land:
@@ -912,9 +717,6 @@ class Board:
                 b=p[(n+1)%len(p)];steps=max(1,math.ceil(math.dist(a,b)*3))
                 for k in range(steps+1):
                     self._solid.add((int(a[0]+(b[0]-a[0])*k/steps),int(a[1]+(b[1]-a[1])*k/steps)))
-        # Flood-fill the open sea at one mile, the same resolution ships sail at.
-        # Doing this on the coarse grid used to mark landlocked pools as navigable,
-        # and anything placed in one could never get out again.
         self._ocean_fine=bytearray(WIDTH*HEIGHT)
         solid=self._solid
         start=next(((x,y) for x in range(WIDTH) for y in range(HEIGHT) if (x,y) not in solid),None)
@@ -927,10 +729,6 @@ class Board:
                     index=ny*WIDTH+nx
                     if self._ocean_fine[index] or (nx,ny) in solid:continue
                     self._ocean_fine[index]=1;stack.append((nx,ny))
-        # The grid A* walks on. A cell is navigable when the water around its
-        # centre is open sea, because the centre is where the waypoint goes.
-        # Requiring the whole cell would close the board's narrow channels;
-        # the legs between waypoints are checked mile by mile anyway.
         cols,rows=WIDTH//CELL,HEIGHT//CELL
         fine=self._ocean_fine;half=CELL//2
         self._ocean=set()
@@ -984,11 +782,7 @@ class Board:
         return self.sea_point(point)
 
     def nav_cell(self,point):
-        """The grid cell to search from, snapped outward if the exact one is tight.
-
-        A berth tucked against a headland can sit in a cell the pathfinder will
-        not stand on, even though the berth itself is perfectly good water.
-        """
+        """The grid cell to search from, snapped outward if the exact one is tight."""
         cell=(int(point[0]//CELL),int(point[1]//CELL))
         if cell in self._ocean:return cell
         for radius in range(1,7):
@@ -1045,16 +839,7 @@ class Board:
         return chain
 
     def route(self,start,end,area=None,avoid=()):
-        """A sea route from start to end, or [] if there is none.
-
-        Pathfinding dominates the simulation's cost, so the grid search is
-        weighted — trading a little optimality for a far smaller frontier —
-        and its result is cached. Only the raw grid path is cached, never the
-        smoothed route: the smoothing depends on exactly where the ship sits,
-        so caching it would make the answer depend on who asked first. The
-        cache therefore changes nothing but speed, which is what lets a saved
-        campaign resume on precisely the course it was on.
-        """
+        """A sea route from start to end, or [] if there is none."""
         end=self.sea_point(end)
         if any(math.dist(end,(x,y))<min(radius,math.dist(start,(x,y)))-1e-6
                for x,y,radius in avoid):return []
@@ -1074,10 +859,6 @@ class Board:
             if key is not None:self._remember(key,cells)
         if not cells:return []
         points=[end]+[[c[0]*CELL+2,c[1]*CELL+2] for c in cells]
-        # Smooth the grid path by skipping to the furthest waypoint still in
-        # sight. A ship tucked against a headland may not be able to see any of
-        # them; give it one hop to the middle of its own cell, which is open sea
-        # by construction, so it can always get out into the channel.
         points.reverse();result=[];current=list(start)
         if points and not clear(current,points[0]):
             escape=[a[0]*CELL+CELL/2,a[1]*CELL+CELL/2]
@@ -1097,13 +878,7 @@ class Board:
 
     # -- marching ----------------------------------------------------------
 
-    # How many cells a land search may open before it gives up. Natuna is
-    # 46,751 square miles, so an unbounded search across the worst case is
-    # worth avoiding; in practice a route is found in a fraction of this.
     LAND_LIMIT = 40000
-    # How far ahead the smoother may look for a shortcut, and how much
-    # dearer a shortcut may be than the ground it replaces before it stops
-    # being a shortcut and starts being a worse road.
     SMOOTH_REACH = 32
     SMOOTH_SLACK = 1.06
 
@@ -1119,23 +894,7 @@ class Board:
         return None
 
     def land_route(self,start,end):
-        """A way overland from one point to another, or [] if there is none.
-
-        The sea twin of this is `route`, and the shape is the same: a
-        weighted A* over a grid, cached, then smoothed by skipping to the
-        furthest waypoint still reachable. The differences are all in what
-        a step costs.
-
-        Cost comes from the landform's `going` field — biome, slope, river
-        and road baked into one number per square mile — so the search
-        naturally runs down a road, rounds a mountain, and crosses a river
-        at a bridge, without any of those being special-cased here.
-
-        A column cannot swim. Every cell must be on the same landmass as
-        the one it started on, which is what makes the sea impassable
-        rather than merely expensive, and it is why a unit can never walk
-        to another island however close it looks on the chart.
-        """
+        """A way overland from one point to another, or [] if there is none."""
         lf=getattr(self,'landform',None)
         if lf is None:return []
         a=self.land_step(start);b=self.land_step(end)
@@ -1154,27 +913,6 @@ class Board:
         if not cells:
             self._land_paths[key]=[]
             return []
-        # Smoothing has to respect cost, not merely passability. The sea
-        # version skips to the furthest waypoint still in sight, which is
-        # right when every mile of water costs the same. Ashore it is
-        # exactly wrong: the search finds a road round a mountain and a
-        # sight-line smoother then throws it away and walks over the
-        # mountain, because the straight line is passable. So a shortcut
-        # is only taken when it costs no more than the stretch it
-        # replaces.
-        # Smoothed from the starting *cell*, not from the exact point the
-        # column happens to be standing on, so the answer depends only on
-        # the two cells and can be cached beside the search itself.
-        #
-        # The A* was already cached and the smoothing was not, which made
-        # a cache hit nearly as dear as a miss: the pass walks the path
-        # with a bounded lookahead, and `walkable` and `land_cost`
-        # together came to 276,000 calls in half a simulated day — 27% of
-        # the whole tick once the realms had armies ashore to march.
-        #
-        # What it costs is sub-cell: the column walks to the first
-        # waypoint from wherever it is standing, and `a` is the cell it is
-        # standing in.
         pts=[list(a)]+[list(c) for c in cells]
         acc=[0.0]
         for p,q in zip(pts,pts[1:]):
@@ -1182,8 +920,6 @@ class Board:
         result=[];i=0
         while i<len(pts)-1:
             best=i+1
-            # Bounded lookahead: without it this is cubic in the length of
-            # the path, and a march across Natuna is three hundred cells.
             for n in range(min(len(pts)-1,i+self.SMOOTH_REACH),i,-1):
                 if not self.walkable(pts[i],pts[n],home):continue
                 if self.land_cost([pts[i],pts[n]])<=(acc[n]-acc[i])*self.SMOOTH_SLACK:
@@ -1226,8 +962,6 @@ class Board:
                 c=base+price*(1.41421356 if dx and dy else 1.0)
                 if c<cost.get(v,1e18):
                     cost[v]=c;parent[v]=u
-                    # The heuristic is the cheapest a mile can possibly be,
-                    # so it never over-estimates and the answer stays sound.
                     heapq.heappush(frontier,(c+math.dist(v,b)*0.5,v))
         if not found:return []
         chain=[];u=b
@@ -1252,22 +986,11 @@ class Board:
         return next((r for r in self.regions if inside((x,y),r['polygon'])),min(self.regions,key=lambda r:math.hypot(r['x']-x,r['y']-y),default=None))
 
     def land_place(self,x,y):
-        """Name a land action after the country it was fought over.
-
-        The sea version names an engagement after the nearest cape,
-        strait or shelf, which is right for a fleet action and wrong for
-        a column: an infantry fight two miles inland was coming out as
-        'Battle off Ziegler Point', named for a headland nobody involved
-        could see. The provinces are the names of the ground itself, so
-        a land action takes the one it was fought in — and 'of' rather
-        than 'off', which is a word for things that happen at sea.
-        """
+        """Name a land action after the country it was fought over."""
         lf=getattr(self,'landform',None)
         province=lf.province_at(x,y) if lf is not None else None
         if province and province.get('name'):
             return 'of '+province['name']
-        # Failing a province — a sandbar, or a board with no landform —
-        # fall back on the settlement whose ground this is.
         near=min((s for s in self.sites if s.get('place')),
                  key=lambda s:math.hypot(s['point'][0]-x,s['point'][1]-y),
                  default=None)

@@ -1,27 +1,5 @@
-"""What an officer is good at, and exactly how much good it does.
+"""What an officer is good at, and exactly how much good it does."""
 
-Every trait is a small relative modifier to one named statistic. Nothing
-here is flavour: if a trait says four per cent it multiplies the base
-figure by 1.04, and if the mechanic it would modify does not exist then
-the trait is not in this file.
-
-The rules, in one place because they are easy to get wrong:
-
-  * Percentages are relative. Accurate Gunner takes a 40% chance of a hit
-    to 41.2%, not to 43%.
-  * A captain's traits reach his own ship. A flag officer's reach every
-    eligible ship in his force, his own included.
-  * The same trait never stacks. Two Accurate Gunners in one force is
-    worth exactly one.
-  * Different traits do combine, but the total improvement to any single
-    statistic is capped at ten per cent.
-  * Everything is computed from the base figure when it is needed. No
-    stored value is ever modified, so no bonus can be applied twice, left
-    behind after a reassignment, or compounded by a save and reload.
-"""
-
-# The statistics a trait can touch. Each is read at the point of use and
-# never written back.
 SPEED = 'speed'                  # a ship's maximum speed
 GUN_RANGE = 'gun_range'          # how far her guns reach
 GUN_DAMAGE = 'gun_damage'        # weight of a gun hit
@@ -42,8 +20,6 @@ AMMO_FILL = 'ammo_fill'          # replenishment rate alongside
 REPAIR = 'repair'                # hull repair rate alongside
 TORPEDO_FILL = 'torpedo_fill'    # torpedo replenishment alongside
 
-# Traits whose statistic is better when it goes *down*. The cap applies to
-# the improvement either way, so a 3% reduction counts as 3% towards it.
 LOWER_IS_BETTER = frozenset({GUN_CYCLE, GUN_ARMOUR, ENGINE_GUARD, AMMO_USE})
 
 # Which classes a trait is worth anything to. An empty set means all.
@@ -120,19 +96,11 @@ TRAITS = [
 ]
 BY_NAME = {t.name: t for t in TRAITS}
 
-# No single statistic may be improved by more than this, however many
-# officers contribute to it.
 CAP = .10
 
 
 def resolve(names, kind):
-    """Turn a set of trait names into multipliers for one ship.
-
-    `names` is every trait reaching this ship from every officer who has a
-    say in her — already de-duplicated, because the same trait twice is
-    worth no more than once. Returns {statistic: multiplier}, with the
-    total improvement to each statistic capped.
-    """
+    """Turn a set of trait names into multipliers for one ship."""
     gain = {}
     for name in names:
         trait = BY_NAME.get(name)

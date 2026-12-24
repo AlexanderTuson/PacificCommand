@@ -260,7 +260,6 @@ def set_taxes(m, r):
 
 def new_works(m, r, c):
     """An empty arms works in the city of the nation's largest factory."""
-    import modern_world
     import real_uses
     seat = max((p for p in m.plants[r]), key=lambda p: p["potential_output_tonnes_year"] * m.anchor[p["commodity"]])
     recipe = {x: 1. * q for x, q in m.catalog[c]["inputs_tonnes_per_output_tonne"].items()}

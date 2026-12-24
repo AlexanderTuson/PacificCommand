@@ -1,17 +1,11 @@
-"""How the opponent's staff decides things.
-
-Everything here came out of one real save: three and a half days in which
-the opponent opened eighteen campaigns, abandoned fourteen, proposed the
-same landing thirteen times, took no ground at all, and put a battleship
-on the player's home anchorage before a single hull had been sighted.
-"""
+"""How the opponent's staff decides things."""
 import os
 os.environ['SDL_VIDEODRIVER'] = 'dummy'
 os.environ['SDL_AUDIODRIVER'] = 'dummy'
 import math
 import unittest
-from aicommand import RAIDER_WORTH, WARSHIPS
-from simulation import World, DAY
+from aicommand import RAIDER_WORTH
+from simulation import World
 
 
 class HighCommandTests(unittest.TestCase):
@@ -39,8 +33,6 @@ class HighCommandTests(unittest.TestCase):
                     self.assertLess(near, 60, f'{s.name} starts away from home')
 
     def test_the_first_raid_is_not_aimed_at_the_enemy_capital(self):
-        # With nothing sighted there is nothing to know. The staff used to
-        # fall straight back on the water off the player's headquarters.
         w = self.w
         w.contacts['Red'] = {}
         lane = w.richest_lane('Red')
@@ -105,11 +97,7 @@ class HighCommandTests(unittest.TestCase):
     # -- readiness --------------------------------------------------------
 
     def test_a_tired_ship_does_not_make_the_whole_fleet_ineligible(self):
-        """The deadlock that stopped the opponent taking any ground.
-
-        Allocation demanded every ship above 70%, nothing sent a ship at
-        55% home, so no force was ever eligible and every landing starved.
-        """
+        """The deadlock that stopped the opponent taking any ground."""
         w = self.w
         f = next(v for v in w.formations
                  if v.side == 'Red' and v.kind == 'Task force'

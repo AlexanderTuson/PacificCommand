@@ -1,7 +1,4 @@
-"""Conservative endpoint repairs after the original curve smoothing.
-
-The raw drawing is never changed. An uncertain gap beats an invented join.
-"""
+"""Conservative endpoint repairs after the original curve smoothing."""
 import math
 
 SNAP_PLACE = .5
@@ -143,8 +140,6 @@ def _rivers(land, rivers, tally, audit):
             audit['issues'].append({'kind':'original coastline gap exceeds repair limit', 'stroke':r.get('stroke_id')})
         else:
             pending.append(r)
-    # Grow a directed forest from proven outlets: no cycles or second mouths.
-    # A river reaching the sea never has its headwater snapped to another one.
     while pending:
         accepted = []
         for r in pending:

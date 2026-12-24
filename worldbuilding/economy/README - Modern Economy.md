@@ -69,7 +69,7 @@ No nation makes less of anything than before. New plantations use about 5 millio
 | Material | World capacity, $M | Growers | Leaders | Shortage in 1951, stage 2 -> now |
 |---|---|---|---|---|
 | Rubber | 131 -> 289 | 12 -> 13 | Yaxara 22%, Talumara 18%, Veyland 16% | 31% -> 3% |
-| Tobacco | 46 -> 215 | 3 -> 8 | Oravento 27%, Suravena 14%, Vardburg 12% | 83% -> 45% |
+| Tobacco | 46 -> 215 | 3 -> 8 | Oravento 27%, Suravena 14%, Ilaron 12% | 83% -> 45% |
 | Cocoa | 47 -> 115 | 4 -> 7 | Yaxara 34%, Walaroa 18%, Talumara 13% | 76% -> 57% |
 | Coffee | 157 -> 285 | 8 -> 9 | Aruhanga 24%, Doramet 17%, Talumara 13% | 59% -> 34% |
 | Tea | 109 -> 191 | 10 | Suravena 19%, Naviraya 18%, Seyakara 15% | 53% -> 27% |
@@ -82,7 +82,7 @@ No nation makes less of anything than before. New plantations use about 5 millio
 
 Steel mills grew 11% on top of what folding returned, about 15% above the yardstick.
 
-**New growers:** Navarisse (rubber, coffee), Vardburg, Nalaru, Samarvan, Indravai and Walim (tobacco), Chavaran, Naviraya and Aruhanga (cocoa), Samarvan, Daranow, Mazheran and Varmeya (wine), Savarene, Samarvan, Merekhet and Daranow (olives). Vairao was planned for cocoa but is too cool, so Naviraya took its place.
+**New growers:** Navarisse (rubber, coffee), Ilaron, Nalaru, Samarvan, Indravai and Walim (tobacco), Chavaran, Naviraya and Aruhanga (cocoa), Samarvan, Daranow, Mazheran and Varmeya (wine), Savarene, Samarvan, Merekhet and Daranow (olives). Vairao was planned for cocoa but is too cool, so Naviraya took its place.
 
 ### Results in 1951
 
@@ -202,7 +202,7 @@ Both columns include the new farms and fertilizer works.
 **What it does not fix**
 
 - **Trade is still lopsided.** By 1961 Varmeya, Chavaran, Samarvan and Navarisse still buy $310-640 M a year more than they sell. Oravento sells $860 M more than it buys. Emergency loans cover the gap.
-- **Several rates reach their limits.** Varmeya, Chavaran, Samarvan and Doramet fall to 0.35, the lowest allowed. Oravento, Vardburg, Orunaka, Tamaruq, Aruhanga, Veyland and Daranow reach 2.5, the highest. Step 2 has to make the start more even.
+- **Several rates reach their limits.** Varmeya, Chavaran, Samarvan and Doramet fall to 0.35, the lowest allowed. Oravento, Ilaron, Orunaka, Tamaruq, Aruhanga, Veyland and Daranow reach 2.5, the highest. Step 2 has to make the start more even.
 - **Fuel is about 4% scarcer.** Slightly less oil, coal and refined fuel is produced.
 
 **Settings compared:** rates moving 2% a month gave almost the same result with wilder swings. Passing more of a rate change into export prices left Varmeya's debt climbing and five nations at their credit limit. Both were dropped.
@@ -373,7 +373,7 @@ This is step A of [Real uses, arms and luxuries](Real%20Uses,%20Arms%20and%20Lux
 - **Tamaruq's tax falls to 57% of 1942 in 1946.** Mazheran enlarges its ports too and takes oil customers. Tamaruq sells 8.1 million tonnes of crude in 1961, against 10.1 in step 4. Its large trade surplus is smaller, 11% of GDP instead of 28%.
 - **Isandlmarke's tax falls to 59% in 1948** and is only about level with 1942 by 1961. It has no coast, and rivals with bigger ports undersell it. Wider border railways did not cure it.
 - **Yaxara and Walaroa earn 16–18% of GDP more than they spend.** Full ports used to hold back their exports. Their currencies sit at the upper limit, as Aravela's does by 1961. Isandlmarke's and Taluyr's reach the lower limit.
-- **Vardburg makes 92% of precision instruments and 82% of electrical goods.** Step C brings in rivals.
+- **Ilaron makes 92% of precision instruments and 82% of electrical goods.** Step C brings in rivals.
 - **World tax is 4% lower than in step 4,** and emergency loans are higher. Banks come later.
 
 These are single 20-year runs. With the switches off, a 24-month run matches step 4 exactly. All 94 unit tests pass.
@@ -459,7 +459,7 @@ This is step C of [Real uses, arms and luxuries](Real%20Uses,%20Arms%20and%20Lux
 |---|---|---|---|---|---|
 | Motor vehicles | 1% | 9 | 16 | Navarisse 19% | 882 to 1,593 |
 | Electrical goods | 0% | 9 | 17 | Zhaoren 16% | 669 to 1,135 |
-| Precision instruments | 0.3% | 9 | 14 | Vardburg 23% | 292 to 440 |
+| Precision instruments | 0.3% | 9 | 14 | Ilaron 23% | 292 to 440 |
 | Alloy steel | 2% | 9 | 15 | Chavaran 20% | 974 to 1,616 |
 | Explosives | 11% (1942) | 8 | 14 | Merekhet 20% | 507 to 633 |
 | Medicine | 4% | 10 | 17 | Varmeya 12% | 559 to 914 |
@@ -981,7 +981,7 @@ Every crown now has 38 levers, in `levers.py` (feature `levers`). They are pulle
 | Merekhet, trade treaty with Samarvan | Bought 32% more there |
 | Merekhet, support for fertilizer | Made 21% more for $23M |
 | Merekhet, charter for steel | Made 33% more, and the crown got $27M |
-| Vardburg, taxes up 3 points | Tax income up 18%. The people's support fell from 59 to 53 |
+| Ilaron, taxes up 3 points | Tax income up 18%. The people's support fell from 59 to 53 |
 | Naviraya, cheaper food | The people's support rose from 60 to 66, for $63M |
 | Chavaran, refuse its debts | No loans until a deal a year later. Seven relationships fell by 1.4 to 2.1 |
 | Suravena and Aravela, refuse to insure Talumara | Talumara's output fell 1% |
@@ -1101,13 +1101,21 @@ With the switch off, two years match the world without rulers exactly. All 341 u
 
 ## Still wrong
 
-- **Without `currency`, the economy does not survive twenty years.** See above. The points below were measured before that switch existed.
+- **Maravia and Tamaruq** are the weakest nations: Maravia's people lose faith in the crown, and Tamaruq declines as its oil earnings fall.
+- **The full test has not been run:** 20 worlds of 20 years.
+- **Ships near a war** probably pay too little for insurance on most sea routes. To be fixed with stage 5.
+- **Dues** for crowded straits are built but left off.
+
+### Older notes
+
+Measured before separate national money and the later steps, and not measured again. Some no longer hold.
+
+- **Without `currency`, the economy does not survive twenty years.** See above.
 - **Five nations are at their borrowing limit in 1951:** Naviraya, Seyakara, Samarvan, Talumara and Navarisse each owe about ten months of service output. Tax falls sharply once lending stops. The port upgrade brought this forward for Navarisse, which sold about 10% less over the decade and bought 5% more, and for Samarvan, which sold about 9% less.
 - **Talumara still lives on loans.** It owes about $4.0 bn by 1951 and will reach its limit later. It needs more to sell.
 - **Seven other passages are full for most of 1942:** Tafavai, Ranatuma, Sarn, Tanjare, Vinh Talo, Askeborg and Kamuyotu. All these limits were guessed from the width of the water. Teluk Ramba no longer limits anything, and the others can now be deepened: see the section on crowded harbors and straits.
 - **Fertilizer is concentrated again:** the leader makes 41%.
 - **Tin is still 38% short,** and consumer goods with it.
-
 - **The deficits are financed, not cured.** By 1951 several nations, Navarisse and Talumara among them, are close to the most they may borrow. My prediction is that they would hit their limit a few years later. The new industries have to earn that money.
 - **Food shortages peak in the middle.** The world figure reaches about 0.75% in 1944 and 1946 before falling.
 - **Gold is a small help.** Mines add only about $30 M of new money a year.

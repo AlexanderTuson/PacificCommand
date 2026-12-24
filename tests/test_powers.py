@@ -1,18 +1,10 @@
-"""The sector's eleven countries: who they are and what they hold.
-
-The political map is drawn once, from the chart. These pin the two
-things that makes it worth having — that it is the same map in every
-campaign, so which half of Natuna the Sultanate holds is knowledge worth
-keeping; and that a realm is named for itself rather than for a place,
-so a country and the ground it stands on stay different things.
-"""
+"""The sector's eleven countries: who they are and what they hold."""
 import os
 os.environ['SDL_VIDEODRIVER'] = 'dummy'
 os.environ['SDL_AUDIODRIVER'] = 'dummy'
 import unittest
 from simulation import World
-from diplomacy import (found_powers, tier_of, scale_of, REALM_ROOTS,
-                       REALM_FORMS, UNCLAIMED, PEACE, WAR)
+from diplomacy import tier_of, scale_of, REALM_FORMS, UNCLAIMED, PEACE, WAR
 
 
 def quiet(seed=77, player=13, enemy=15):
@@ -69,20 +61,7 @@ class FoundingTests(unittest.TestCase):
                 self.assertEqual(seat.side, p.key)
 
     def test_a_belligerent_seat_is_chosen_the_same_way_as_anybody_else(self):
-        """`main` buys nothing. It is a fact about the map and no more.
-
-        Blue and Red were founded before there was ground to count, so
-        they carried no capital at all while every realm had one, and
-        the harbour the map generator flagged was their seat by fiat —
-        along with being the only capture that ended the campaign, and
-        carrying port 5, battery 65, garrison 130 and a hundred feet of
-        runway when every other capital in the sector got 3, 34 and 70.
-
-        Their seat is now whichever settlement `seat_of_government`
-        picks, which is standing first and then people: the same test
-        `found_powers` makes for the other eleven. On this board that
-        moves both of them off the flagged harbour.
-        """
+        """`main` buys nothing."""
         for key in self.w.belligerents:
             with self.subTest(key):
                 seat = self.w.seat_of_government(key)
@@ -97,8 +76,6 @@ class FoundingTests(unittest.TestCase):
             with self.subTest(i.name):
                 if i.capital:
                     continue
-                # An ordinary harbour: none of the capital's defences,
-                # and none of the hundred-foot runway it used to carry.
                 self.assertLess(i.battery, self.w.CAPITAL_BATTERY)
                 self.assertLess(i.garrison, self.w.CAPITAL_GARRISON)
                 self.assertEqual(i.runway, 60)
@@ -162,11 +139,7 @@ class NamingTests(unittest.TestCase):
                        if k not in ('Blue', 'Red')]
 
     def test_no_realm_is_named_after_a_place_on_the_map(self):
-        """A country and the ground it stands on are different things.
-
-        The one exception is deliberate and is tested below: a
-        principality is named for the island it rules.
-        """
+        """A country and the ground it stands on are different things."""
         places = {i.name for i in self.w.islands}
         places |= {p['name'] for p in self.w.board.landform.provinces}
         places |= {i.district for i in self.w.islands if i.district}
@@ -238,12 +211,7 @@ class StabilityTests(unittest.TestCase):
             self.assertEqual(self.summary(other), first)
 
     def test_the_frontier_does_not_move_between_campaigns(self):
-        """Settlement sites shift a little; which realm holds them must not.
-
-        Compared by position, because the settlement *names* are rolled
-        per campaign — the same harbour is called something else in the
-        next war, so comparing by name proves nothing.
-        """
+        """Settlement sites shift a little; which realm holds them must not."""
         maps = []
         for w in self.worlds:
             maps.append({(round(i.x), round(i.y)): i.side
@@ -335,8 +303,6 @@ class ProvocationTests(unittest.TestCase):
     def test_a_landing_declares_war_even_where_nobody_fires(self):
         port = next(i for i in self.w.islands
                     if i.side == self.realm and i.naval)
-        # Opening transports sail empty — the sector's army starts
-        # ashore — so the troops go aboard before she can land any.
         ship = next(s for s in self.w.ships
                     if s.side == 'Blue' and s.kind == 'AP')
         unit = next(u for u in self.w.infantry if u.side == 'Blue')
@@ -378,7 +344,6 @@ class ProvocationTests(unittest.TestCase):
 
 class PersistenceTests(unittest.TestCase):
     def test_the_whole_register_survives_a_save(self):
-        import json
         import tempfile
         from pathlib import Path
         w = quiet()

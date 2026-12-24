@@ -1,19 +1,4 @@
-"""Foreign policy: what the sector thinks of you, and what it will sign.
-
-Two halves, matching the two modules. `diplomacy.py` keeps the
-standing between governments and moves it on conduct — a war
-declared, a settlement taken, a hull sunk, a peace made — and lets it
-cool as the campaign goes on. `chancellery.py` prices deals in each
-country's own terms and decides what to propose and what to accept.
-
-The rule the whole evaluator has to satisfy is the one these tests
-spend most of their time on: **a deal only happens when both
-governments are better off signing it.** Everything else — the
-asking price that rises with ill-will, the loss aversion that stops
-two staffs trading the same harbour back and forth, the floor under
-what is worth signing at all — exists to keep that true when the
-terms get complicated.
-"""
+"""Foreign policy: what the sector thinks of you, and what it will sign."""
 import os
 os.environ['SDL_VIDEODRIVER'] = 'dummy'
 os.environ['SDL_AUDIODRIVER'] = 'dummy'
@@ -77,12 +62,7 @@ class OpinionTests(unittest.TestCase):
                         self.w.CONDUCT['ship_sunk'])
 
     def test_the_victims_neighbours_take_it_personally(self):
-        """An act of war is noticed by more governments than one.
-
-        This is most of what keeps a conquering power from also being
-        a popular one: taking the ground spends one relationship, and
-        being seen to take it spends several more.
-        """
+        """An act of war is noticed by more governments than one."""
         victim = 'Tayabas'
         watchers = [o for o, _s in self.w.neighbours_of(victim)
                     if o != 'Blue']
@@ -108,14 +88,7 @@ class OpinionTests(unittest.TestCase):
                     self.assertEqual(share, self.w.ISLAND_SHARE)
 
     def test_sinking_a_ship_does_not_spread(self):
-        """A hull going down at sea is between the two navies.
-
-        Landing on somebody's beach is a matter for the sector; a
-        convoy sunk a hundred miles out is not, and having every
-        neighbour mind would make a raiding campaign cost more
-        standing than a conquest. Which acts are public is a property
-        of the act, so this holds wherever it is called from.
-        """
+        """A hull going down at sea is between the two navies."""
         self.assertNotIn('ship_sunk', self.w.PUBLIC)
         self.w.conduct('Blue', 'Tayabas', 'ship_sunk')
         for other, _share in self.w.neighbours_of('Tayabas'):
@@ -205,17 +178,7 @@ class WorthTests(unittest.TestCase):
         self.assertEqual(self.w.peace_worth('Blue', 'Malay'), 0.0)
 
     def test_an_even_war_is_not_worth_paying_to_stop(self):
-        """Measured: the knee used to be low enough that it was.
-
-        Every war in the sector drew a peace offer within hours of
-        starting, including the one the campaign opens with.
-
-        Not worth *paying* for, which is what this pins — the figure
-        is at or below nothing. It is no longer exactly zero, because
-        the curve runs on through zero into what a winner gives up by
-        stopping, and a side matched hull for hull is a shade ahead of
-        the knee rather than on it.
-        """
+        """Measured: the knee used to be low enough that it was."""
         a, b = 'Blue', 'Malay'
         self.w.set_stance(a, b, WAR, 'test')
         for u in self.w.infantry:
@@ -242,20 +205,7 @@ class WorthTests(unittest.TestCase):
         self.assertGreater(self.w.peace_worth(a, b), self.w.peace_worth(b, a))
 
     def test_a_neighbours_own_country_is_not_ground_overrun(self):
-        """The bug that stopped the sector fighting at all.
-
-        `plight_of` adds a penalty for ground of ours the enemy is
-        standing on. It read "any settlement they hold on our home
-        island", which is a different thing — and wrong for exactly
-        the four realms the map was drawn to make interesting, because
-        Natuna carries Malay and Marudu and Siargao carries Tayabas
-        and Benguet. Each pair counted its neighbour's ordinary
-        territory, held since the founding, as territory overrun:
-        both sides read a plight near 1.0 the moment war was declared,
-        both valued peace in the thousands, and every war in the
-        sector was settled before a shot was fired. Measured over ten
-        days: **not one settlement changed hands**.
-        """
+        """The bug that stopped the sector fighting at all."""
         a, b = 'Malay', 'Marudu'
         self.assertEqual(self.w.powers[a].home_land,
                          self.w.powers[b].home_land,
@@ -281,9 +231,8 @@ class WorthTests(unittest.TestCase):
         self.assertTrue(self.w.at_war(a, b))
 
     def test_the_winner_is_not_paid_in_nothing_to_stop(self):
-        """Peace cost a winning power exactly zero, so any bribe at
-        all cleared the bar — Marudu bought out of the Malay war for
-        six hundred and thirty-one credits on the first morning."""
+        """Peace cost a winning power exactly zero, so any bribe at all cleared the bar — Marudu
+        bought out of the Malay war for six hundred and thirty-one credits on the first morning."""
         a, b = 'Malay', 'Marudu'
         self.w.set_stance(a, b, WAR, 'test')
         self.w.ships = [s for s in self.w.ships if s.side != b]
@@ -321,23 +270,13 @@ class ValuationTests(unittest.TestCase):
         self.assertEqual(self.w.value_to('Malay', deal), 500)
 
     def test_the_giver_feels_it_more_than_the_taker(self):
-        """Loss aversion, and it is what stops a swap of equals.
-
-        Without it two staffs would trade the same harbour back and
-        forth forever, each valuing it identically in both directions
-        and each finding the exchange exactly break-even.
-        """
+        """Loss aversion, and it is what stops a swap of equals."""
         deal = self.credits_deal(500)
         self.assertLess(self.w.value_to('Blue', deal),
                         -self.w.value_to('Malay', deal))
 
     def test_a_swap_of_the_very_same_thing_is_refused_by_both(self):
-        """Which is why two staffs cannot trade one harbour forever.
-
-        Priced without the aversion, handing a place over and taking
-        it back is exactly break-even for each of them, so both sign,
-        and the pair spend the campaign passing it between them.
-        """
+        """Which is why two staffs cannot trade one harbour forever."""
         place = next(i for i in holdings(self.w, 'Malay') if not i.capital)
         deal = Deal(proposer='Blue', other='Malay',
                     give=[Clause('cede', base=place.id)],
@@ -346,15 +285,7 @@ class ValuationTests(unittest.TestCase):
         self.assertLess(self.w.value_to('Malay', deal), 0)
 
     def test_a_mutual_clause_is_counted_on_both_sides_books(self):
-        """Which is how one clause can be worth signing to each of them.
-
-        A clause one government performs is a cost to him and a gain
-        to the other; a mutual clause sits in the same column for
-        both. Peace used to be the example here and no longer is —
-        the curve runs on through zero, so peace is a *cost* to
-        whichever of them is winning, which is the whole reason a war
-        is no longer bought out on the morning it starts.
-        """
+        """Which is how one clause can be worth signing to each of them."""
         deal = Deal(proposer='Blue', other='Malay',
                     give=[Clause('trade_pact', .5)])
         self.assertGreater(self.w.value_to('Blue', deal), 0)
@@ -453,12 +384,7 @@ class EnactmentTests(unittest.TestCase):
         self.assertEqual(place.side, 'Blue')
 
     def test_ground_handed_over_is_not_ground_taken(self):
-        """A cession is bookkept like a capture and resented like neither.
-
-        `take_settlement` stays the only writer of `island.side`,
-        because a second one would be a second set of books to keep in
-        step — but nothing was done to anybody, so the standing holds.
-        """
+        """A cession is bookkept like a capture and resented like neither."""
         place = next(i for i in holdings(self.w, 'Malay') if not i.capital)
         self.w.enact(Deal(proposer='Malay', other='Blue',
                           give=[Clause('cede', base=place.id)]))
@@ -544,9 +470,8 @@ class DraftingTests(unittest.TestCase):
         self.assertNotIn('cede', [c.kind for c in deal.clauses()])
 
     def test_a_broke_country_offers_ground_instead(self):
-        """Measured: without this, no war in the sector ever ended at
-        a table — a country losing badly is also a country that is
-        broke, so the only offer it could make was one it could not
+        """Measured: without this, no war in the sector ever ended at a table — a country losing
+        badly is also a country that is broke, so the only offer it could make was one it could not
         afford."""
         self.w.set_stance('Blue', 'Malay', WAR, 'test')
         self.w.money['Blue'] = 0.0
@@ -621,9 +546,8 @@ class DraftingTests(unittest.TestCase):
                            self.w.pacts_wanted('Abra'))
 
     def test_the_partner_is_chosen_for_the_lane_and_not_the_register(self):
-        """Measured: ranked on the standing alone, every power in the
-        sector proposed to the same country on the first morning,
-        because opinion opens at zero and the tie fell to whoever was
+        """Measured: ranked on the standing alone, every power in the sector proposed to the same
+        country on the first morning, because opinion opens at zero and the tie fell to whoever was
         first in the register — which is the player."""
         deal = self.w.draft_pact('Malay')
         self.assertIsNotNone(deal)
@@ -720,25 +644,15 @@ class ConferenceTests(unittest.TestCase):
 
 
 class OrderOfBattleTests(unittest.TestCase):
-    """What a realm opens with, and the fact that nothing caps it.
-
-    This replaces the laying-up tests. **There is no establishment
-    any more.** It existed so a staff had a number to build up to and
-    pay off down to, and it meant every campaign dealt the same
-    thirteen fleets and then held them there — a realm that rolled
-    high would have discharged the difference by the end of day one.
-    A realm now opens on a roll and grows for as long as its trade
-    will carry it.
-    """
+    """What a realm opens with, and the fact that nothing caps it."""
 
     def setUp(self):
         self.w = quiet()
         self.side = 'Malay'
 
     def test_every_realm_puts_one_battleship_to_sea(self):
-        """A capital ship decides an action against anything without
-        one, so a realm that has none is not weaker — it is out of
-        the fight entirely."""
+        """A capital ship decides an action against anything without one, so a realm that has none
+        is not weaker — it is out of the fight entirely."""
         for side in self.w.powers:
             with self.subTest(side):
                 self.assertEqual(
@@ -746,9 +660,7 @@ class OrderOfBattleTests(unittest.TestCase):
                         if s.side == side and s.kind == 'BB'), 1)
 
     def test_every_realm_puts_three_transports_to_sea(self):
-        """Lift is what turns a navy into something that can take
-        ground. Measured when it was one for the small realms: eight
-        of the thirteen could reach no objective in the sector."""
+        """Lift is what turns a navy into something that can take ground."""
         for side in self.w.powers:
             with self.subTest(side):
                 self.assertEqual(
@@ -777,8 +689,7 @@ class OrderOfBattleTests(unittest.TestCase):
                     self.assertLessEqual(have, hi)
 
     def test_two_campaigns_deal_different_sectors(self):
-        """The whole point of rolling. The chart is the same sector
-        every time — the thirteen countries on it are not."""
+        """The whole point of rolling."""
         other = quiet(seed=4)
         mine = {s: sum(1 for x in self.w.ships if x.side == s and not x.convoy)
                 for s in self.w.powers}
@@ -801,9 +712,8 @@ class OrderOfBattleTests(unittest.TestCase):
                 self.assertIn(power.army, self.w.ARMY_CHARACTER)
 
     def test_the_bands_overlap_so_a_small_realm_can_match_a_great_one(self):
-        """`Malay` on eight settlements at the bottom of its band and
-        a city-state at the top of its is the fight the whole scheme
-        exists for."""
+        """`Malay` on eight settlements at the bottom of its band and a city-state at the top of its
+        is the fight the whole scheme exists for."""
         big = self.w.naval_band('Malay')
         small = self.w.naval_band('Abra')
         self.assertLessEqual(sum(lo for lo, _hi in big.values()),
@@ -821,8 +731,7 @@ class OrderOfBattleTests(unittest.TestCase):
             self.w.NAVAL_CHARACTER['Flotilla']['BB'])
 
     def test_the_yards_have_nothing_to_build_up_to(self):
-        """There is no ceiling: a realm wants a bigger fleet for as
-        long as it can pay for one."""
+        """There is no ceiling: a realm wants a bigger fleet for as long as it can pay for one."""
         self.assertFalse(hasattr(self.w, 'fleet_establishment'))
         self.assertFalse(hasattr(self.w, 'lay_up_fleet'))
         self.assertFalse(hasattr(self.w, 'army_wanted'))
@@ -831,17 +740,13 @@ class OrderOfBattleTests(unittest.TestCase):
     def test_it_buys_toward_the_shape_its_character_wants(self):
         shape = self.w.fleet_shape(self.side)
         self.assertAlmostEqual(sum(shape.values()), 1.0)
-        # With nothing afloat it reaches for the heaviest thing it
-        # has a taste for, which is how a staff saves for a capital
-        # ship instead of filling the yard with escorts.
         want = self.w.next_hull(self.side, {k: 0 for k in shape})
         self.assertEqual(want, max(shape, key=shape.get))
 
     def test_a_class_it_has_none_of_is_the_one_it_reaches_for(self):
-        """The shares are of the fleet, not absolute counts, so a
-        glut has to be measured against the shape rather than against
-        a number: forty of everything is not a surplus when the
-        target is a proportion of a hundred and sixty."""
+        """The shares are of the fleet, not absolute counts, so a glut has to be measured against
+        the shape rather than against a number: forty of everything is not a surplus when the target
+        is a proportion of a hundred and sixty."""
         shape = self.w.fleet_shape(self.side)
         for missing in shape:
             even = {k: max(1, round(shape[k]*20)) for k in shape}
@@ -884,15 +789,7 @@ class PersistenceTests(unittest.TestCase):
 
 
 class TradePactTests(unittest.TestCase):
-    """Phase 5: what a pact is actually for.
-
-    Eight of them were signed in a ten-day campaign and every one was
-    worth nothing to either signatory, because two side-equality
-    guards shut the lane: a cargo that crossed a border was recalled
-    on the tick it crossed. This is the half of the economy the
-    project opened with — convoys between two realms, paying both on
-    terms they agreed.
-    """
+    """Phase 5: what a pact is actually for."""
 
     def setUp(self):
         self.w = quiet()
@@ -974,13 +871,7 @@ class TradePactTests(unittest.TestCase):
 
 
 class MaterialClauseTests(unittest.TestCase):
-    """Buying a cargo of iron, which the design says you cannot do.
-
-    The reconciliation is that there is still no market: you negotiate
-    a *shipment* out of ground somebody else holds, it costs you a
-    relationship as well as credits, and it has to cross water. Bought
-    iron can be sunk.
-    """
+    """Buying a cargo of iron, which the design says you cannot do."""
 
     def setUp(self):
         self.w = quiet()
@@ -1048,12 +939,7 @@ class MaterialClauseTests(unittest.TestCase):
 
 
 class ReadingTests(unittest.TestCase):
-    """What the player is told, without drawing anything.
-
-    The project keeps no rendering tests, so these exercise the two
-    pieces of the interface that are judgement rather than drawing:
-    which standing a number reads as, and which offer is on top.
-    """
+    """What the player is told, without drawing anything."""
 
     class Desk:
         """Only what the two methods under test touch."""
@@ -1104,12 +990,6 @@ class ScopeTests(unittest.TestCase):
 
     def test_the_clauses_that_nothing_would_read_are_not_offered(self):
         from chancellery import CLAUSES
-        # `material` was out in Phase 4 for want of a way to deliver
-        # it; Phase 5 gave it one and it is in. These two stay out
-        # because nothing in the simulation would read either: there
-        # is no rule against sailing through somebody's water, and an
-        # embargo has nothing to forbid that a pact does not already
-        # govern.
         for absent in ('passage', 'embargo'):
             self.assertNotIn(absent, CLAUSES)
         self.assertIn('material', CLAUSES)

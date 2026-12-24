@@ -4,7 +4,7 @@ os.environ['SDL_AUDIODRIVER']='dummy'
 import unittest
 import pygame as pg
 from main import App
-from simulation import WIDTH, HEIGHT, World, Plane, Ship
+from simulation import WIDTH, HEIGHT, World
 
 
 class InterfaceTests(unittest.TestCase):
@@ -70,8 +70,6 @@ class InterfaceTests(unittest.TestCase):
         self.assertEqual(a.selected,[s.id])
 
 
-
-
     def test_box_tool_selects_without_shift_and_without_panning(self):
         a=self.app;s=a.world.ships[0];a.tab='Fleet';a.drag_tool='Box'
         x,y=a.world_to_screen(s.x,s.y);pg.key.set_mods(0)
@@ -125,12 +123,7 @@ class InterfaceTests(unittest.TestCase):
                         self.assertLessEqual(rect.right,a.w)
 
     def test_a_big_task_force_keeps_its_orders_on_screen(self):
-        """Set flagship and Flag officer… must stay inside the panel.
-
-        A dozen-ship force used to push the bottom two rows of buttons off
-        the end of the desk — under the taskbar on a maximised window — so
-        a new fleet could not be given a flagship or an admiral at all.
-        """
+        """Set flagship and Flag officer… must stay inside the panel."""
         a=self.app;w=a.world
         f=next(v for v in w.formations if v.side=='Blue' and v.kind=='Task force')
         for s in w.ships:
@@ -144,8 +137,6 @@ class InterfaceTests(unittest.TestCase):
                 if rect.left>=a.panel.left:
                     self.assertLessEqual(rect.bottom,a.panel.bottom,
                                          f'a control runs off the desk at {size}')
-            # And both forms are still reachable from the panel. The handler
-            # is read rather than called: the same row holds Delete force.
             reached={name for rect,fn in a.buttons if rect.left>=a.panel.left
                      for name in fn.__code__.co_names
                      if name in ('open_flag_form','open_admiral_form')}
@@ -153,12 +144,7 @@ class InterfaceTests(unittest.TestCase):
                              f'the flag controls are unreachable at {size}')
 
     def test_a_harbour_in_a_multiple_selection_does_not_crash_the_panel(self):
-        """Shift-clicking one of your own harbours used to kill the game.
-
-        The inspector's summary line asked every selected unit for its
-        spec, which a harbour has not got, and it ran on the next frame —
-        so the exception came out of render() and took the process down.
-        """
+        """Shift-clicking one of your own harbours used to kill the game."""
         a=self.app;w=a.world
         base=next(i for i in w.islands if i.side=='Blue' and not i.landlocked)
         other=next(i for i in w.islands if i.side=='Blue' and i is not base)

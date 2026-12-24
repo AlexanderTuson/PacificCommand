@@ -1,12 +1,4 @@
-"""The Kenyah League (root: Fijian). A city-state league with one harbour.
-
-Persona A, The Convoy League              (+ Swahili, Spanish)
-Persona B, The Clan Diet                  (+ Somali, Polish)
-Persona C, The Ridge-Drum Highlands       (+ Andean, Yemeni)
-
-Fijian officers come from `officer_names`; its ship names are written below.
-Swahili, Spanish, Somali, Polish, Andean and Yemeni are new.
-"""
+"""The Kenyah League (root: Fijian)."""
 
 CULTURES = {
 

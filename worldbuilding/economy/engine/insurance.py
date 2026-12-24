@@ -203,8 +203,7 @@ def trust(m, r):
 
 
 def split(m, client, n):
-    """Which insurers serve a client, as shares of its business. None serves a nation its own is fighting.
-    If all of them refuse on purpose the client has no cover."""
+    """Which insurers serve a client, as shares of its business."""
     open_to = {r: share * trust(m, r) for r, share in m.insurers.items() if r == client or m.diplomacy.stance(r, client, n) != "war"}
     if not open_to:
         open_to = dict(m.insurers)

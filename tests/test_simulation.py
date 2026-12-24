@@ -33,20 +33,9 @@ class SimulationTests(unittest.TestCase):
         self.assertNotEqual((s.x,s.y),before)
 
     def test_neutral_island_capture(self):
-        """A landing puts regiments ashore and they take the place.
-
-        The transport's part is now only getting them there: she carries
-        actual units rather than a quantity of marines, and the fighting
-        ashore is done on foot by the men she lands.
-        """
+        """A landing puts regiments ashore and they take the place."""
         w=self.world();s=next(s for s in w.ships if s.side=='Blue' and s.kind=='AP')
         i=next(i for i in w.islands if i.side not in ('Blue','Red') and i.naval and not i.landlocked)
-        # Two things changed under this test. Transports dealt at the
-        # opening sail empty, because the sector's armies are written
-        # out and stand ashore; and every settlement opens with a
-        # division garrisoning it. This is about the landing machinery,
-        # so she is loaded here and the defenders are drawn off —
-        # whether one division beats another is tested elsewhere.
         for u in [u for u in w.infantry if u.alive and not u.embarked
                   and math.dist([u.x,u.y],[i.x,i.y])<=6.0]:
             u.regiments=[]
@@ -68,16 +57,7 @@ class SimulationTests(unittest.TestCase):
         self.assertLess(min(u.strength for u in ashore),max(carried))
 
     def test_taking_a_capital_ends_that_realm_s_war_and_nothing_else(self):
-        """There is no victory condition, on purpose.
-
-        This used to assert that capturing one harbour out of
-        forty-six ended everybody's campaign — a duel's ending left
-        standing in a sector of thirteen countries, and the last thing
-        that made two of them special. What taking a seat of
-        government does now is break that realm: it sues for peace and
-        moves its government. The only ending left is losing your own
-        last acre, and that is in `strike_off`.
-        """
+        """There is no victory condition, on purpose."""
         w=self.world()
         i=next(i for i in w.islands if i.capital and i.side=='Red')
         i.battery=i.garrison=0;i.capture=99;i.capture_side='Blue'
@@ -87,8 +67,6 @@ class SimulationTests(unittest.TestCase):
         self.assertEqual(i.side,'Blue')
         self.assertIsNone(w.winner)
         self.assertFalse(w.at_war('Blue','Red'))
-
-
 
 
     def test_torpedo_hits_enemy_not_friendly(self):

@@ -1,42 +1,10 @@
-"""A flight recorder: enough detail to rebuild an action shell by shell.
-
-The chronicle next door is deliberately lossy. It aggregates gunnery into
-one row per attacker, victim and weapon, samples positions every twelve
-minutes, and is carried inside the save file — all of which is right for
-a record a player reads and a campaign that runs for months.
-
-This is the other thing. When it is armed it writes down every salvo, every
-torpedo from launch to resolution, every hit and what angle it arrived at,
-and the full state of every ship on a fixed interval. A minute of a fleet
-action is a few thousand rows. You could not ship a campaign with this
-running, and you would not want to: it exists so that a question like 'why
-did that cruiser lose' can be answered from the data instead of guessed at.
-
-Three rules it keeps:
-
-  * **It never touches the simulation.** Nothing here consumes random
-    numbers, mutates a ship, or changes a decision. There is a test that
-    runs the same seed with the recorder on and off and compares the
-    worlds afterwards; if that test ever fails, the recorder is lying
-    about the thing it is supposed to be observing.
-  * **It streams.** Rows go to disk as they happen, so a run that crashes
-    or is killed still leaves everything up to the crash, and memory does
-    not grow with the length of the run.
-  * **It is bounded.** A row cap stops a runaway script filling the disk.
-
-The format is JSON Lines: one self-describing object per line, which can
-be read back by `Replay`, by pandas, or by anything that can read a text
-file. The first line is a header giving the schema version and what the
-run was.
-"""
+"""A flight recorder: enough detail to rebuild an action shell by shell."""
 import json
 import math
 import time as _clock
 
 VERSION = 1
 
-# Every channel, with what it costs and what it is for. Arm only what the
-# question needs: 'state' on a long campaign is far and away the largest.
 CHANNELS = {
     'salvo':     'every gun salvo: who, at what, from where, bearing, hit, damage',
     'torpedo':   'launches, legs of the run, and how each one ended',
@@ -47,19 +15,11 @@ CHANNELS = {
     'order':     'orders issued, by the player and by either staff',
     'event':     'sinkings, captures, battles opening and closing, landings',
 }
-# What you get with no channels named: everything that reconstructs an
-# action, and nothing that explains it. Decisions and state are the two
-# expensive ones and are opt-in.
 DEFAULT = ('salvo', 'torpedo', 'damage', 'shore', 'order', 'event')
 
 
 class Recorder:
-    """Writes rows. Armed by World.start_recording, never created by hand.
-
-    `interval` is how often the 'state' channel samples, in simulated
-    minutes; the default of a quarter-minute is the finest the simulation
-    itself runs at, so nothing between two samples is ever missed.
-    """
+    """Writes rows. Armed by World.start_recording, never created by hand."""
 
     def __init__(self, path=None, channels=DEFAULT, interval=.25,
                  limit=4_000_000, note=''):
@@ -83,12 +43,7 @@ class Recorder:
         return channel in self.channels
 
     def write(self, kind, when, /, **fields):
-        """One row. Cheap enough to call from inside the gunnery loop.
-
-        The two leading parameters are positional-only, because the
-        payload is arbitrary keywords from a dozen call sites and one of
-        them is certain to want a field called 'kind' sooner or later.
-        """
+        """One row. Cheap enough to call from inside the gunnery loop."""
         if self.rows >= self.limit:
             self.dropped += 1
             return
@@ -96,9 +51,6 @@ class Recorder:
         fields['k'] = kind
         self.rows += 1
         if self._file is not None:
-            # default=str so one odd value in a payload can never bring a
-            # run down; a recorder that crashes the thing it is observing
-            # is worse than useless.
             self._file.write(json.dumps(fields, separators=(',', ':'),
                                         default=str)+'\n')
         else:

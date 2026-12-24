@@ -222,7 +222,7 @@ Each ruler gets six traits from 1 to 10. They come from your ruler profiles. A n
 | Suravena | Zainal | 3 | 8 | 9 | 2 | 9 | 7 | Sound finances, mediation, insurance as a trusted service |
 | Naviraya | Vijaya | 5 | 6 | 5 | 8 | 4 | 7 | Arms and guarantees against Mazheran |
 | Mazheran | Rashid | 3 | 5 | 6 | 4 | 6 | 3 | Comfort, and putting decisions off |
-| Vardburg | Lorenzo | 7 | 7 | 7 | 4 | 6 | 9 | Patient regional leadership |
+| Ilaron | Meklosh | 7 | 7 | 7 | 4 | 6 | 9 | Patient regional leadership |
 | Dunseol | Seong-jun | 4 | 8 | 7 | 3 | 6 | 6 | Keeping the great houses content |
 | Oravento | Sonny | 7 | 2 | 5 | 8 | 6 | 3 | Neglect, then one sudden glorious idea |
 | Seyakara | Akihiro | 8 | 5 | 4 | 4 | 6 | 9 | Industry and science, quietly |

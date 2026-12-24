@@ -14,7 +14,7 @@ import modern_world as world
 # Millions of people, approved 22 December 2026.
 PEOPLE = {
     "Navarisse": 76, "Varmeya": 68, "Nurakai": 62, "Talumara": 56, "Samarvan": 56, "Chavaran": 54, "Mazheran": 52,
-    "Indravai": 48, "Merekhet": 43, "Zhaoren": 42, "Aravela": 34, "Suravena": 34, "Oravento": 32, "Vardburg": 28,
+    "Indravai": 48, "Merekhet": 43, "Zhaoren": 42, "Aravela": 34, "Suravena": 34, "Oravento": 32, "Ilaron": 28,
     "Seyakara": 27, "Doramet": 27, "Veyland": 27, "Walim": 27, "Koralen": 26, "Savarene": 24, "Dunseol": 21,
     "Rakhthai": 21, "Daranow": 21, "Ner": 21, "Taluyr": 18, "Nalaru": 18, "Naviraya": 17, "Omarvik": 15,
     "Isandlmarke": 14, "Orunaka": 11, "Farvik": 10, "Tamaruq": 10, "Aruhanga": 10, "Yaxara": 10, "Maravia": 10,
@@ -27,12 +27,12 @@ HOME_WORKS = ("food", "textiles", "consumer", "machinery", "chemicals", "paper",
 # Millions still owed in January 1942: debtor -> lender -> amount. Approved 22 December 2026.
 WAR_DEBTS = {
     "Navarisse": {"Suravena": 200, "Indravai": 180, "Mazheran": 120, "Walim": 60},
-    "Chavaran": {"Oravento": 250, "Vardburg": 150},
+    "Chavaran": {"Oravento": 250, "Ilaron": 150},
     "Merekhet": {"Samarvan": 160, "Nurakai": 100},
-    "Seyakara": {"Vardburg": 100, "Veyland": 60, "Orunaka": 40},
+    "Seyakara": {"Ilaron": 100, "Veyland": 60, "Orunaka": 40},
     "Savarene": {"Nurakai": 80, "Daranow": 60, "Suravena": 40},
     "Aravela": {"Varmeya": 160},
-    "Koralen": {"Tamaruq": 60, "Aravela": 40, "Vardburg": 40},
+    "Koralen": {"Tamaruq": 60, "Aravela": 40, "Ilaron": 40},
     "Omarvik": {"Mazheran": 60, "Suravena": 30},
     "Farvik": {"Veyland": 40, "Suravena": 30},
     "Yaxara": {"Talumara": 25, "Varmeya": 20},
@@ -69,7 +69,7 @@ INDUSTRY = {
     "Mazheran": {"refined": -1700, "steel": 500, "machinery": 140},
     "Oravento": {"refined": -2800, "sugar": -310},
     "Tamaruq": {"refined": 170, "fish": -450},
-    "Vardburg": {"rice": -1000, "coal": -1900, "machinery": 71, "electrical_equipment": 29, "precision_instruments": 16},
+    "Ilaron": {"rice": -1000, "coal": -1900, "machinery": 71, "electrical_equipment": 29, "precision_instruments": 16},
     "Veyland": {"refined": 420, "sugar": -310},
     "Daranow": {"cement": -1600, "livestock": -290, "rice": -1100},
     "Ner": {"cement": -790, "wine": 64},
@@ -84,8 +84,6 @@ INDUSTRY = {
     "Vairao": {"rice": -440, "iron": -500},
     "Walaroa": {"rice": -130, "cocoa": 7.1},
 }
-# Industries for the two nations that otherwise live at the bare basics, in thousand tonnes a year. Approved 23 December 2026.
-# Phosphates were on the list too, but Maravia's present mines already lack buyers, so their money went to canning and medicine.
 NEW_WORKS = {
     "Samarvan": {"canned_food": 240, "refined": 830, "electrical_equipment": 48, "wine": 160, "tobacco": 55},
     "Maravia": {"canned_food": 120, "pharmaceuticals": 31},
@@ -114,7 +112,7 @@ BUYING = {
         "machinery": 210, "cement": 1100},
     "Tamaruq": {"food": 760, "livestock": 240, "fish": 280, "fruit": 300, "chemicals": 180, "textiles": 110,
         "machinery": 100},
-    "Vardburg": {"food": 590, "livestock": 190, "fish": 220, "fruit": 230, "chemicals": 140, "textiles": 88,
+    "Ilaron": {"food": 590, "livestock": 190, "fish": 220, "fruit": 230, "chemicals": 140, "textiles": 88,
         "machinery": 82},
     "Veyland": {"food": 610, "livestock": 200, "fish": 230, "fruit": 240, "chemicals": 140, "textiles": 91,
         "machinery": 84},

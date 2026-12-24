@@ -1,31 +1,4 @@
-"""The army half of the opponent's brain: raising troops and using them.
-
-The fleet has had a staff for several versions. The army had nobody at
-all: divisions appeared in transports' holds for free, were put on a
-beach, besieged whatever they had been landed on and then stood there
-for the rest of the war. Nothing marched, nothing concentrated, nothing
-was ever bought and nothing was ever dug.
-
-This is the staff that does those things, and it is deliberately laid
-out in the same three speeds as `aicommand`:
-
-  Every four hours, with the fleet's conference, it decides what it
-  wants under arms — how many divisions and of which arms — and orders
-  one at a time from the settlements that can raise them.
-
-  Every five minutes it gives every division ashore a job. That is the
-  part that matters: the rule the whole thing is built round is that a
-  division does not attack until the ground it is attacking over is
-  held in strength, because feeding divisions into a fight one at a
-  time is the single thing that loses a land campaign.
-
-  And where it is holding rather than attacking, it digs.
-
-The arms are used for what they are good at rather than counted as
-equal: the guns stand off behind the fighting, armour is kept out of
-jungle and mountain where it is worth less than the infantry it
-displaced, and marines are held back for the transports.
-"""
+"""The army half of the opponent's brain: raising troops and using them."""
 import math
 
 ARMS = ('Infantry', 'Marines', 'Artillery', 'Armour')
@@ -36,26 +9,6 @@ class ArmyCommand:
 
     # -- what the staff wants under arms ----------------------------------
 
-    # The shape of the army used to be four percentage shares applied
-    # to a total — 45% infantry, 20% marines, 20% guns, 15% armour.
-    # It is now two explicit things, a garrison and a field force,
-    # because the shares could not say the one thing that matters:
-    # that the infantry are owed to the towns and the rest are not.
-    # Rounded against a small total they also gave a one-harbour
-    # realm a tank division, which `max(1, …)` per arm then patched.
-    #
-    # **What an army opens with, rolled inside a band**, the same way
-    # the fleet is. The bands overlap hard on purpose: a one-harbour
-    # realm can draw five infantry and an eight-settlement power can
-    # draw five too, so a great power is reliably larger and never
-    # reliably safe. Malay with five divisions on eight settlements
-    # cannot cover its own ground, which is the opening a small power
-    # needs if it is ever to take a city and keep it.
-    #
-    # There is no establishment behind these. They are a starting
-    # position and nothing else: a realm grows its army for as long as
-    # it can pay for one, and what separates a great power from a
-    # small one over a campaign is trade, not what it was handed.
     ARMY_BANDS = (
         (8, {'Infantry': (5, 10), 'Marines': (2, 4),
              'Artillery': (1, 3), 'Armour': (1, 3)}),
@@ -73,9 +26,6 @@ class ArmyCommand:
              'Artillery': (0, 1), 'Armour': (0, 1)}),
     )
 
-    # And the kind of army a realm has a taste for, rolled once at the
-    # founding beside its navy's. It leans the opening draw and then
-    # decides what the depots raise for the rest of the campaign.
     ARMY_CHARACTER = {
         'Line':       {'Infantry': 3.0, 'Marines': 1.0,
                        'Artillery': 1.3, 'Armour': 0.9},
@@ -86,63 +36,26 @@ class ArmyCommand:
         'Mechanised': {'Infantry': 1.6, 'Marines': 0.9,
                        'Artillery': 1.2, 'Armour': 3.0},
     }
-    # Orders placed per conference. Raising the whole establishment in one
-    # afternoon empties the treasury and the granary at a stroke.
     ARMY_PER_CYCLE = 2
-    # What the staff sets aside for the army, per division it is short.
-    #
-    # Measured before this existed: the opponent's treasury sat between
-    # twenty and two hundred and fifty credits for the whole of a
-    # twenty-day war, because the yards bought a destroyer the moment
-    # there was money for one and the land staff — which would not spend
-    # below a floor — therefore never spent at all. Twelve divisions were
-    # ordered in twenty days, and after the opening its army never
-    # attacked anything again. The fleet still has first call; it simply
-    # no longer has every call.
-    # The land staff's share of the treasury, held back from the yards.
-    # A third, and the smaller share of the two, because a hull takes
-    # longer to replace than a regiment and a navy that falls behind
-    # does not catch up.
     ARMY_PURSE = .33
     ARMY_RESERVE_CAP = 1200.0
 
     # -- how it fights ----------------------------------------------------
 
-    # Divisions this far apart are one force for the purpose of counting
-    # whether there is enough of it to attack with.
     CONCENTRATE = 14.0
-    # And how much more of it than the enemy has the staff wants before it
-    # goes forward. Below this it falls back on the rally point and waits
-    # for the rest, which is the whole of the difference between an army
-    # and a queue of divisions.
     ARMY_MARGIN = 1.3
-    # Once it is winning it presses: a force that only ever attacks at
-    # four to three never finishes anything.
     ARMY_PURSUIT = 1.05
-    # How far behind the fighting the guns stand. Inside their own reach,
-    # outside everybody else's.
     GUN_LINE = 6.0
-    # Armour is not sent into country where it is worth less than the foot
-    # it displaced.
     ARMOUR_GROUND = .75
     # How near a settlement counts as garrisoning it.
     GARRISON_REACH = 3.0
 
-    # How far an objective has to have moved before the order is given
-    # again. Without this the staff re-issues every march every five
-    # minutes as the enemy shifts a hundred yards, which throws away the
-    # route each time and costs more than the thinking does.
     ORDER_SLACK = 2.5
 
     # -- reading the land -------------------------------------------------
 
     def send_troops(self, u, order, point, target=None):
-        """Order a division somewhere, unless that is where it is going.
-
-        `order_troops` already declines to re-plan an identical order.
-        This is the looser test it cannot make for itself: an objective
-        that has shuffled a mile is the same objective.
-        """
+        """Order a division somewhere, unless that is where it is going."""
         if (u.order == order and u.target == target and u.destination
                 and math.dist(u.destination, point) <= self.ORDER_SLACK):
             return False
@@ -203,13 +116,7 @@ class ArmyCommand:
                 for arm, (lo, hi) in band.items()}
 
     def army_shape(self, side):
-        """What this army is trying to look like, as shares of itself.
-
-        **No establishment and no ceiling**, exactly as the fleet has
-        none: a realm raises troops for as long as it can feed and pay
-        them. The character decides the shape it grows into; trade and
-        conquest decide the size.
-        """
+        """What this army is trying to look like, as shares of itself."""
         taste = self.army_character(side)
         total = sum(taste.values()) or 1.0
         return {arm: weight/total for arm, weight in taste.items()}
@@ -221,47 +128,16 @@ class ArmyCommand:
         return max(shape, key=lambda arm: shape[arm]*under-counts.get(arm, 0))
 
     def army_reserve(self, side):
-        """Credits the yards may not touch, because the army wants them.
-
-        The fleet's purchasing asks this before every order. Nothing is
-        held back from a side whose army is already at establishment,
-        so a navy fighting for the sea alone is not taxed for an army
-        it does not need.
-        """
+        """Credits the yards may not touch, because the army wants them."""
         if side not in self.army_sides:
             return 0.0
         if not self.recruiting_bases(side):
-            # Nothing to spend it on. Money held against an order that
-            # cannot be placed is money thrown away twice.
             return 0.0
-        # A flat share of the purse, because there is no establishment
-        # left to be short of. This used to be `ARMY_SHARE` per
-        # division the army wanted and did not have, which answered
-        # the question "how far below the target are we" — a question
-        # with no meaning once a realm simply grows for as long as it
-        # can pay. The two services split the treasury instead, and
-        # the land staff's share is the smaller because a hull takes
-        # longer to replace than a regiment.
         return min(self.ARMY_RESERVE_CAP,
                    max(0.0, self.money.get(side, 0.0))*self.ARMY_PURSE)
 
     def lift_reserve(self, side):
-        """Credits the barracks may not touch, because the army needs
-        ships to go anywhere in.
-
-        The mirror of `army_reserve`, and it was missing. The yards ask
-        the land staff's permission before every hull; the land staff
-        asked nobody, so a realm that lost its transports spent
-        everything it earned on divisions and never got another.
-        Measured on seed 1: Red was down to no lift by the third day,
-        went on raising infantry every day for a week on a treasury
-        that never rose above 250, and ended the campaign with
-        twenty-four divisions standing on Hold — every one of them on
-        an island with no enemy on it and no way to reach one.
-
-        Nothing is held back once the realm has its transports, or
-        where it has no yard to build them in.
-        """
+        """Credits the barracks may not touch, because the army needs ships to go anywhere in."""
         from simulation import CATALOG
         afloat = sum(1 for s in self.ships
                      if s.side == side and s.alive and not s.convoy
@@ -276,17 +152,7 @@ class ArmyCommand:
         return float(CATALOG['AP'][0])
 
     def recruiting_bases(self, side, arm=None):
-        """Where it can raise men, best first.
-
-        A town with a short queue and no enemy standing on it. A place
-        actually under attack is no use at all: the division arrives into
-        the middle of a battle it is too small to affect.
-
-        Marines are raised at harbours. Everything else can come from the
-        inland towns, which have no slipway and no other use — but a
-        marine division raised three days' march from the water is a
-        marine division that misses the landing it was bought for.
-        """
+        """Where it can raise men, best first."""
         foes = [u for u in self.infantry
                 if self.at_war(side, u.side) and u.alive and not u.embarked]
         out = []
@@ -307,13 +173,7 @@ class ArmyCommand:
         return [row[3] for row in out]
 
     def army_purchase(self, side):
-        """Raise the arm this army is furthest from the shape it wants.
-
-        Not "shortest of the establishment" — there is no
-        establishment. It raises what its character says it is light
-        on relative to the army it already has, for as long as the
-        treasury and the granary will carry it.
-        """
+        """Raise the arm this army is furthest from the shape it wants."""
         if not self.recruiting_bases(side):
             return 0
         from simulation import CATALOG
@@ -343,22 +203,6 @@ class ArmyCommand:
                 break
         return placed
 
-    # A homecoming used to add men to the garrison of the place the
-    # division went home to, as flavour. Measured: the Malay Sultanate
-    # stood down three divisions on its first conference and its
-    # capital went from a garrison of 50 to 400, which is six times
-    # what any other settlement in the sector carries — because every
-    # transport was lying at the same harbour, so every homecoming
-    # landed in the same place. That is a large balance change arriving
-    # by the back door of a detail, and nothing had measured whether
-    # the sector wants it. The men are discharged and that is all.
-
-    # `where_she_stands`, `dischargeable`, `stand_down` and `army_stand_down` stood here,
-    # and they went with the establishment, as `lay_up_fleet` did on
-    # the naval side. Discharging men only made sense while there was
-    # a target to come back down to. A realm keeps what it has raised,
-    # and what a reverse costs it is the ground and the trade that
-    # were paying for the army.
 
     # -- putting them where they are wanted -------------------------------
 
@@ -367,12 +211,7 @@ class ArmyCommand:
                    if math.dist([u.x, u.y], point) <= reach)
 
     def rally_point(self, side, land, toward):
-        """Where a force that is not yet strong enough gathers.
-
-        The nearest settlement of ours on this ground to the trouble —
-        somewhere with a reason to be defended, which is also where
-        reinforcements are going to arrive.
-        """
+        """Where a force that is not yet strong enough gathers."""
         places = [i for i in self.islands
                   if i.side == side and self.land_of([i.x, i.y]) == land]
         if not places:
@@ -381,23 +220,7 @@ class ArmyCommand:
         return [pick.x, pick.y]
 
     def may_march_on(self, side, island):
-        """Whether the land staff may put this place under siege.
-
-        Ground belonging to somebody we are at war with, and nothing
-        else. This was `i.side != side`, which read correctly while
-        'not mine' and 'the enemy's' were the same thing — and with
-        thirteen countries on the board meant that any army sharing an
-        island with a neighbour marched on its towns, and `provoke`
-        turned each of those into a war nobody had decided to fight.
-        Measured at seven wars by the second day and ten of thirteen
-        countries fighting, which is why a peacetime establishment
-        saved nothing: there was no peacetime.
-
-        Wars still start — but at sea, where `best_objective` weighs
-        `NEW_WAR` before it opens a landing on a country we are not
-        fighting. That makes going to war a decision somebody takes
-        rather than a thing the marching orders do by themselves.
-        """
+        """Whether the land staff may put this place under siege."""
         return island.side != side and self.at_war(side, island.side)
 
     def army_orders(self, side):
@@ -417,28 +240,6 @@ class ArmyCommand:
             hostile = [i for i in self.islands
                        if self.may_march_on(side, i)
                        and self.land_of([i.x, i.y]) == land]
-            # A division standing in a town we are marching on is that
-            # town's garrison, not a field army to be run down: the way
-            # to deal with it is to besiege the place it is holding,
-            # which fights it where it stands and takes the ground when
-            # it breaks. Chasing it instead takes nothing.
-            #
-            # This was `if enemy: fight_for elif hostile: advance_on`,
-            # written when a settlement stood empty and the only troops
-            # on an island were a field army. Giving every settlement a
-            # garrison made `enemy` permanently non-empty, so the staff
-            # never reached `advance_on` — the one place a Besiege order
-            # is ever issued — and it became unreachable code on any
-            # contested island. Measured over six days of a land war
-            # between Malay and Marudu: twelve of thirteen divisions
-            # marching every day, six divisions lost between them, and
-            # not one of his towns ever with a single division of ours
-            # inside reach of it.
-            # Incursions first: enemy troops standing on ground of ours
-            # are a thing to be beaten, and nothing else matters while
-            # they are there. Otherwise the objective is the town, and
-            # whatever is defending it gets fought on the way in —
-            # `field_combat` does not need to be asked.
             ours_here = [i for i in self.islands if i.side == side
                          and self.land_of([i.x, i.y]) == land]
             incursion = [u for u in enemy
@@ -454,12 +255,7 @@ class ArmyCommand:
                 self.hold_the_ground(side, land, ours)
 
     def fight_for(self, side, land, ours, enemy):
-        """There is an enemy army on this ground. Beat it.
-
-        Every division is measured against the odds where it would be
-        fighting rather than against the odds overall, because the whole
-        of a land campaign is whether the men arrive together.
-        """
+        """There is an enemy army on this ground."""
         focus = min(enemy, key=lambda e: min(math.dist([e.x, e.y], [u.x, u.y])
                                              for u in ours))
         spot = [focus.x, focus.y]
@@ -476,8 +272,6 @@ class ArmyCommand:
                 self.post_guns(u, goal, rally)
                 continue
             if u.kind == 'Armour' and not pressing:
-                # Tanks are not a garrison. Out of reach until the
-                # infantry have made somewhere for them to go through.
                 if rally:
                     self.send_troops(u, 'March', rally)
                 continue
@@ -488,10 +282,6 @@ class ArmyCommand:
                     if rally:
                         self.send_troops(u, 'March', rally)
                     continue
-            # A division already in contact is committed. Ordering it to
-            # fall back on the rally point in the middle of an action it
-            # is winning throws the action away and gets it caught on the
-            # march, which is worth a third of its cover.
             engaged = (math.dist([u.x, u.y], goal) <= self.CONTACT*1.5
                        and us >= them*self.ARMY_PURSUIT)
             if pressing or engaged:
@@ -502,12 +292,7 @@ class ArmyCommand:
                 self.dig_or_hold(side, u)
 
     def post_guns(self, u, goal, rally):
-        """Artillery stands off behind the line and shoots over it.
-
-        Inside its own eight miles, outside everything else's three, and
-        on the bearing the rest of the army is coming from — so when the
-        line gives way the guns are behind it rather than in front.
-        """
+        """Artillery stands off behind the line and shoots over it."""
         back = rally or [u.x, u.y]
         dx, dy = back[0]-goal[0], back[1]-goal[1]
         span = math.hypot(dx, dy) or 1.0
@@ -522,12 +307,7 @@ class ArmyCommand:
         self.send_troops(u, 'March', ashore)
 
     def advance_on(self, side, land, ours, hostile):
-        """No enemy army here, but ground that is not ours yet. Take it.
-
-        One objective at a time, and the nearest weak one first. A staff
-        that sends one division at each of four settlements takes none
-        of them.
-        """
+        """No enemy army here, but ground that is not ours yet."""
         garrison = self.garrison_duty(side, land, ours)
         field = [u for u in ours if u not in garrison]
         if not field:
@@ -546,21 +326,11 @@ class ArmyCommand:
                 continue
             self.send_troops(u, 'Besiege', [prize.x, prize.y], prize.id)
 
-    # How near a settlement an enemy has to be before it is worth
-    # keeping a division standing on it. Inside this, a place is
-    # threatened; outside, it is behind the lines and holding it with
-    # troops that could be somewhere else is a division wasted.
     THREATENED = 26.0
-    # And the most of its army a realm will ever tie down to garrisons
-    # at once, however many of its towns look exposed.
     GARRISON_CAP = .4
 
     def threatened(self, side, place):
-        """Is anything of the enemy's within reach of this settlement?
-
-        Troops on the same ground, or his shipping sighted off the
-        coast. A place nobody is near does not need holding.
-        """
+        """Is anything of the enemy's within reach of this settlement?"""
         for u in self.infantry:
             if (u.alive and not u.embarked and self.at_war(side, u.side)
                     and math.dist([u.x, u.y],
@@ -576,21 +346,7 @@ class ArmyCommand:
         return False
 
     def garrison_duty(self, side, land, ours):
-        """A division standing on each place that is actually threatened.
-
-        **Not on every place, and not half the army.** This used to
-        keep one division on each settlement, up to half of everything
-        the realm had, whether or not anybody was within a hundred
-        miles of it — so the Malay Sultanate fought its wars with six
-        divisions out of thirteen while the other seven dug in behind
-        the lines against nothing at all. A division pinned to a quiet
-        town is a division that cannot answer a landing, reinforce a
-        siege, or board a transport, which is most of what an army is
-        for.
-
-        What holds a quiet settlement now is its own garrison and
-        battery. Troops are for ground somebody is coming for.
-        """
+        """A division standing on each place that is actually threatened."""
         places = sorted((i for i in self.islands
                          if i.side == side
                          and self.land_of([i.x, i.y]) == land
@@ -604,11 +360,6 @@ class ArmyCommand:
                     and u.kind in ('Infantry', 'Marines')]
             if not free:
                 break
-            # Whoever is already there, or already on the way, keeps it.
-            # Re-dealing the garrisons by distance every five minutes had
-            # two divisions swapping towns for the rest of the war, each
-            # marching past the other: twenty-seven thousand marching
-            # orders in a twenty-day campaign, and nothing held.
             bound = [u for u in free if self.bound_to(u, place)]
             pick = (min(bound, key=lambda u: u.id) if bound else
                     min(free, key=lambda u: math.dist([u.x, u.y],
@@ -632,12 +383,7 @@ class ArmyCommand:
                                   [place.x, place.y]) <= self.GARRISON_REACH)
 
     def embarkation_port(self, side, land):
-        """The harbour on this ground that troops wait at for shipping.
-
-        Where the transports actually are, first. Men staged at the
-        best harbour on the island and shipping assembling at a
-        different one is two halves of a landing that never meet.
-        """
+        """The harbour on this ground that troops wait at for shipping."""
         ports = [i for i in self.islands
                  if i.side == side and i.naval and i.supplies > 0
                  and self.land_of([i.x, i.y]) == land]
@@ -653,14 +399,7 @@ class ArmyCommand:
         return max(ports, key=worth)
 
     def hold_the_ground(self, side, land, ours):
-        """Nothing to fight here. Garrison it, and stage the rest.
-
-        The surplus goes down to the water and waits there. An army that
-        stands where it was raised is an army that is three days from
-        every ship it owns, and the opponent spent thirteen days of a
-        measured campaign with ten divisions holding ground nobody was
-        attacking while its transports sailed empty.
-        """
+        """Nothing to fight here."""
         kept = self.garrison_duty(side, land, ours)
         port = self.embarkation_port(side, land)
         berths = self.berths(side)
@@ -688,11 +427,7 @@ class ArmyCommand:
     LINE_STAND = 3.2
 
     def dig_or_hold(self, side, u):
-        """A division with nothing else to do digs, if there is a line.
-
-        Marking the line is the staff's job and happens in `army_fortify`;
-        this is the part that puts the men on it.
-        """
+        """A division with nothing else to do digs, if there is a line."""
         if u.kind not in ('Infantry', 'Marines'):
             if u.order != 'Hold':
                 self.order_troops([u.id], 'Hold')
@@ -710,13 +445,7 @@ class ArmyCommand:
             self.order_troops([u.id], 'Fortify', work.path[0], work.id)
 
     def army_fortify(self, side):
-        """Mark out a line in front of a place worth holding.
-
-        One at a time, and only where there is a reason: a settlement on
-        ground the enemy is also on, or the headquarters. An arc across
-        the approach, far enough out that the guns of a ship lying off
-        the harbour are shooting at the line rather than over it.
-        """
+        """Mark out a line in front of a place worth holding."""
         unfinished = [f for f in self.fortifications
                       if f.side == side and not f.finished]
         if len(unfinished) >= 2:
@@ -753,13 +482,7 @@ class ArmyCommand:
         return None
 
     def invasion_axis(self, side, place):
-        """Which way trouble will come from, with none in sight yet.
-
-        The headquarters digs before it is attacked or it does not dig
-        at all — a line takes a week and an invasion gives a day's
-        notice. With no enemy ashore anywhere the bearing to face is
-        the one his fleet would come down: from his own harbours.
-        """
+        """Which way trouble will come from, with none in sight yet."""
         enemies = self.enemies_of(side)
         theirs = [i for i in self.islands if i.side in enemies]
         if not theirs:
@@ -787,13 +510,7 @@ class ArmyCommand:
     # -- getting them to sea ----------------------------------------------
 
     def army_embark(self, side):
-        """Fill the transports from the troops ashore.
-
-        A landing campaign asks whether there is a transport with men in
-        it before it will open at all, so a staff whose transports are
-        always empty never lands anywhere. The marines walk down to the
-        ship; the ship does not invent them.
-        """
+        """Fill the transports from the troops ashore."""
         ships = [s for s in self.ships
                  if s.side == side and s.alive and s.kind == 'AP'
                  and self.lift(s) > 0 and s.order in ('Hold', 'Move', 'Repair')]
@@ -812,10 +529,6 @@ class ArmyCommand:
         sent = 0
         for ship in ships:
             room = self.lift(ship)
-            # Where she is loading from. A transport lying at her
-            # anchorage has no dry ground under her, so asking for the
-            # land at her position gave nothing and no troops were ever
-            # ordered aboard anything.
             quay = self.quay(ship)
             shore = ([quay.x, quay.y] if quay is not None
                      else self.nearest_shore([ship.x, ship.y]))
@@ -827,9 +540,6 @@ class ArmyCommand:
                     and counts.get(land, 0) > 1]
             able.sort(key=lambda u: (u.kind != 'Marines',
                                      math.dist([u.x, u.y], [ship.x, ship.y])))
-            # Berths are counted in regiments, so a full division wants
-            # a whole transport and a lone regiment will fill the gap a
-            # division left.
             for u in able:
                 if len(u.regiments) > room:
                     continue

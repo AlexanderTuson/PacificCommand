@@ -34,7 +34,6 @@ GOODS = {
 }
 STAGE = {"perfume": 2, "carpets": 2, "porcelain": 2}     # when in the month they are made
 CROPS = {"chili", "pepper", "cloves", "cinnamon", "vanilla", "saffron", "cardamom", "star_anise", "truffles"}
-MINED = ("diamonds", "colored_gems", "jade", "amber")
 PARCELS = {"diamonds", "colored_gems"}
 LIGHT = 10_000            # dollars a tonne above which goods travel by courier and never wait for a train or a berth
 CROWDED = {"Land corridor capacity", "Port handling capacity", "Specialized berth capacity", "Passage capacity", "Merchant fleet capacity"}
@@ -58,7 +57,7 @@ NEW = {
     "pepper": {"Talumara": 4., "Indravai": 3., "Nalaru": 2.5}, "cinnamon": {"Varmeya": 5., "Indravai": 3.}, "diamonds": {"Daranow": 3.5, "Yaxara": 2.5},
     "saffron": {"Samarvan": 4., "Mazheran": 3.5, "Merekhet": 3.}, "cardamom": {"Oravento": 5., "Chavaran": 4.}, "star_anise": {"Dunseol": 3., "Vairao": 2.5},
     "truffles": {"Savarene": 1.6, "Ner": 1.4, "Daranow": 1.2, "Taluyr": .8}, "caviar": {"Omarvik": 2., "Tamaruq": 1.6, "Farvik": 1.4, "Nurakai": 1.},
-    "sandalwood": {"Walaroa": 2., "Indravai": 2., "Merekhet": 2., "Vardburg": 2.}, "jade": {"Dunseol": 1.2}, "amber": {"Farvik": 1., "Omarvik": .8},
+    "sandalwood": {"Walaroa": 2., "Indravai": 2., "Merekhet": 2., "Ilaron": 2.}, "jade": {"Dunseol": 1.2}, "amber": {"Farvik": 1., "Omarvik": .8},
     "perfume": {"Savarene": 5., "Mazheran": 3.5, "Ner": 3., "Aravela": 2.5}, "carpets": {"Samarvan": 9., "Taluyr": 6., "Merekhet": 5.},
     "porcelain": {"Zhaoren": 10., "Seyakara": 9., "Varmeya": 6.},
 }

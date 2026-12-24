@@ -2,7 +2,7 @@
 
 Private scenario design reference. The 38 briefs put official policy, internal aims, supply needs and political restraints beside each other. The user-confirmed Isandlmarke claim is identified explicitly. Other private objectives are opening proposals grounded in the setting and available for revision.
 
-The [public relations scenario](../economy/engine/1942%20Public%20Relations.scenario.json) contains all 703 bilateral pairs and 14 directed commercial rules. The [spreadsheet matrix](1942%20Public%20Relations%20Matrix.csv) gives a quick comparison. The private files are kept separate from the public Atlas.
+The [spreadsheet matrix](1942%20Public%20Relations%20Matrix.csv) gives the public stance of all 703 pairs. The private files are kept separate from the public Atlas.
 
 The scenario uses ordinary civilian trade as the default. Trade alignments offer commercial preference, the explicit Varmeya–Aravela alliance receives allied terms, and rival or hostile pairs restrict military equipment and uranium while keeping civilian trading possible. The opening contains zero declared wars. The setting history establishes the foundations, and the rates, licensing and undocumented diplomatic positions are authored scenario decisions.
 
@@ -13,7 +13,7 @@ Material priorities are ordered by strategic importance. Quantities are the full
 - [01A Suravena](#01a)
 - [01B Naviraya](#01b)
 - [01C Mazheran](#01c)
-- [02A Vardburg](#02a)
+- [02A Ilaron](#02a)
 - [02B Dunseol](#02b)
 - [02C Oravento](#02c)
 - [03A Seyakara](#03a)
@@ -146,17 +146,17 @@ Material priorities are ordered by strategic importance. Quantities are the full
 [World history](https://github.com/AlexanderTuson/PacificCommand/blob/13d6bdeaa01e548fb1c9359c456c216e61644f6a/WORLD_HISTORY_TIMELINE.md#L95-L118) · [Opening political continuity](https://github.com/AlexanderTuson/PacificCommand/blob/13d6bdeaa01e548fb1c9359c456c216e61644f6a/WORLD_HISTORY_TIMELINE.md#L480-L485) · [Ruler and court](https://github.com/AlexanderTuson/PacificCommand/blob/13d6bdeaa01e548fb1c9359c456c216e61644f6a/canon/rulers.md#L91-L96)
 
 <a id="02a"></a>
-## 02A Vardburg
+## 02A Ilaron
 
 **Opening priority** — Build the region's dependable bulk and engineering market
 
-**Historical memory** — Lorenzo's unification-era industrial houses support administrative consolidation. The recovered history leaves Vardburg's modern unification timeline open and records the Two Straits belligerents independently.
+**Historical memory** — Meklosh's unification-era industrial houses support administrative consolidation. The recovered history leaves Ilaron's modern unification timeline open and records the Two Straits belligerents independently.
 
 **Domestic continuity** — Industrial and electrical houses want predictable standards. Adjacent Dorameti and Nalaruan markets keep their own sovereign law.
 
 **Public position** — Export coal, cement and staples. Contract fuel, machinery, sugar and steel where domestic industry still falls short.
 
-**Private motivation** — Lorenzo wants neighboring budgets to be written around Vardburger engineering and clearing standards. He will take a long service franchise over a border claim if it gives his financiers durable influence.
+**Private motivation** — Meklosh wants neighboring budgets to be written around Ilaronic engineering and clearing standards. He will take a long service franchise over a border claim if it gives his financiers durable influence.
 
 **Resource security** — Oravento is a demonstrated petroleum supplier. Use Nurakai and other industrial sellers for a second supply line. Sell cement and civilian freight to Doramet and Nalaru with transparent rate schedules.
 
@@ -171,7 +171,7 @@ Material priorities are ordered by strategic importance. Quantities are the full
 
 **Territorial stakes · Institutional or commercial objective** — Improve domestic Dangalon capacity and negotiate deliveries to Doramet's Thesara. An exclusive customs sphere would risk making the neighbors seek substitutes.
 
-**Referenced areas** — Dangalon (Vardburg), Thesara (Doramet).
+**Referenced areas** — Dangalon (Ilaron), Thesara (Doramet).
 
 **What could change the policy** — A region-wide fuel squeeze prompts purchase guarantees and standardization. Firms insist on payment security before underwriting large external obligations.
 
@@ -254,16 +254,16 @@ Material priorities are ordered by strategic importance. Quantities are the full
 
 **Private motivation** — Akihiro wants the foothold normalized as durable sovereign leverage. Hardliners covet the rest of the peninsula and Westermark's petroleum economy. He values the right to shape the settlement even where supply gains would be small.
 
-**Resource security** — Use Vardburg for coal, access to multiple crude suppliers, and current civilian food exchange with Merekhet. Purchase options from Mazheran, Veyland or Oravento help reduce exposure to a single inspection regime.
+**Resource security** — Use Ilaron for coal, access to multiple crude suppliers, and current civilian food exchange with Merekhet. Purchase options from Mazheran, Veyland or Oravento help reduce exposure to a single inspection regime.
 
 | Priority material | Unmet need | Imports received | Leading receipt sources |
 | --- | ---: | ---: | --- |
-| Coal | 1,449,483 t | 140,948 t | Vardburg (88,254 t), Veyland (52,694 t) |
+| Coal | 1,449,483 t | 140,948 t | Ilaron (88,254 t), Veyland (52,694 t) |
 | Crude oil | 550,935 t | 804,780 t | Mazheran (511,409 t), Veyland (149,195 t) |
 | Iron ore | 551,352 t | 171,838 t | Veyland (85,678 t), Vairao (40,975 t) |
 | Steel | 336,875 t | 185,603 t | Chavaran (95,217 t), Samarvan (47,955 t) |
 
-**Commercial position** — 4,460,541 t of imports received and 1,823,736 t of exports dispatched. The largest partners by cargo value are Doramet, Aruhanga, Vardburg. Year-end foreign reserves are 6.8m CU and credit outstanding is 79.9m CU.
+**Commercial position** — 4,460,541 t of imports received and 1,823,736 t of exports dispatched. The largest partners by cargo value are Doramet, Aruhanga, Ilaron. Year-end foreign reserves are 6.8m CU and credit outstanding is 79.9m CU.
 
 **Territorial stakes · Contingent territorial ambition** — The mapped Ras Menkar position offers phosphate and landing access. Westermark contains oil and a refinery. New control would leave coal supply and commercial isolation unresolved.
 
@@ -286,16 +286,16 @@ Material priorities are ordered by strategic importance. Quantities are the full
 
 **Private motivation** — Tenzin wants binding upstream consent before any toll or common works. Valley elites want exports. Highland leaders fear foreign revenue officers more than shared engineering.
 
-**Resource security** — Use Oraventine fuel and Vardburger bulk goods while cultivating Samarvani markets for food. Use Nalaruan observation and neutral settlement to separate civil freight rights from Merekheti authority.
+**Resource security** — Use Oraventine fuel and Ilaronic bulk goods while cultivating Samarvani markets for food. Use Nalaruan observation and neutral settlement to separate civil freight rights from Merekheti authority.
 
 | Priority material | Unmet need | Imports received | Leading receipt sources |
 | --- | ---: | ---: | --- |
-| Coal | 1,586,990 t | 1,586,123 t | Vardburg (1,357,631 t), Zhaoren (82,291 t) |
+| Coal | 1,586,990 t | 1,586,123 t | Ilaron (1,357,631 t), Zhaoren (82,291 t) |
 | Timber | 817,669 t | 283,931 t | Aruhanga (112,165 t), Tharawa (62,673 t) |
-| Cement | 200,196 t | 196,667 t | Vardburg (123,083 t), Merekhet (73,584 t) |
-| Steel | 123,615 t | 282,626 t | Vardburg (273,364 t), Samarvan (6,259 t) |
+| Cement | 200,196 t | 196,667 t | Ilaron (123,083 t), Merekhet (73,584 t) |
+| Steel | 123,615 t | 282,626 t | Ilaron (273,364 t), Samarvan (6,259 t) |
 
-**Commercial position** — 4,535,542 t of imports received and 2,013,317 t of exports dispatched. The largest partners by cargo value are Oravento, Samarvan, Vardburg. Year-end foreign reserves are 687,151 CU and credit outstanding is 22.0m CU.
+**Commercial position** — 4,535,542 t of imports received and 2,013,317 t of exports dispatched. The largest partners by cargo value are Oravento, Samarvan, Ilaron. Year-end foreign reserves are 687,151 CU and credit outstanding is 22.0m CU.
 
 **Territorial stakes · Protect existing sovereignty or holdings** — Thesara's food surplus, textiles and cement are the crown's security base. A lower-river outlet under agreement could give the same economic benefit as direct possession without breaking the provincial settlement.
 
@@ -747,7 +747,7 @@ Material priorities are ordered by strategic importance. Quantities are the full
 | Timber | 337,114 t | 0 t | — |
 | Coal | 188,302 t | 388,460 t | Chavaran (388,460 t) |
 | Refined fuel | 66,160 t | 121,644 t | Oravento (102,240 t), Chavaran (19,404 t) |
-| Cement | 121,586 t | 19,745 t | Vardburg (19,745 t) |
+| Cement | 121,586 t | 19,745 t | Ilaron (19,745 t) |
 
 **Commercial position** — 971,640 t of imports received and 3,419,875 t of exports dispatched. The largest partners by cargo value are Varmeya, Seyakara, Chavaran. Year-end foreign reserves are 162.0m CU and credit outstanding is 0 CU.
 
@@ -772,17 +772,17 @@ Material priorities are ordered by strategic importance. Quantities are the full
 
 **Private motivation** — Pieter wants the old strait position restored. Hon Xan is the strongest symbolic and access stake. He also wants Chavari merchant or cultural rights in Kautharan and Vijaraya. Recovering every lost possession appeals to the court hardliners. Current commitments center on commercial access.
 
-**Resource security** — Use Mazherani, Oraventine and Tamaruqi crude. Use Vardburger and other bulk supplies for rebuilding. Finance necessary imports through civilian coal and steel sales to the very powers Chavaran resents.
+**Resource security** — Use Mazherani, Oraventine and Tamaruqi crude. Use Ilaronic and other bulk supplies for rebuilding. Finance necessary imports through civilian coal and steel sales to the very powers Chavaran resents.
 
 | Priority material | Unmet need | Imports received | Leading receipt sources |
 | --- | ---: | ---: | --- |
 | Crude oil | 1,102,621 t | 2,226,416 t | Oravento (1,349,330 t), Mazheran (420,277 t) |
 | Cotton | 366,291 t | 51,452 t | Indravai (34,897 t), Merekhet (16,556 t) |
-| Cement | 1,959,049 t | 269,610 t | Maravia (162,011 t), Vardburg (66,921 t) |
+| Cement | 1,959,049 t | 269,610 t | Maravia (162,011 t), Ilaron (66,921 t) |
 | Timber | 830,770 t | 0 t | — |
 | Iron ore | 705,522 t | 294,464 t | Samarvan (252,510 t), Mazheran (41,954 t) |
 
-**Commercial position** — 7,615,102 t of imports received and 7,895,102 t of exports dispatched. The largest partners by cargo value are Talumara, Oravento, Vardburg. Year-end foreign reserves are 0 CU and credit outstanding is 163.4m CU.
+**Commercial position** — 7,615,102 t of imports received and 7,895,102 t of exports dispatched. The largest partners by cargo value are Talumara, Oravento, Ilaron. Year-end foreign reserves are 0 CU and credit outstanding is 163.4m CU.
 
 **Territorial stakes · Historical claim or grievance** — Hon Xan changes port leverage more than resource output. Vijaraya yields rice and a little rubber, and Kautharan brings fishing and spice income. Vinh Saran's bauxite is attractive but Yaxaran. None solves the crude shortage.
 
@@ -964,21 +964,21 @@ Material priorities are ordered by strategic importance. Quantities are the full
 
 **Domestic continuity** — Tiraseni houses, other lesser lords and Itzam's dynasty can all claim a role in restoration. Port policy must protect their local authority without returning foreign control.
 
-**Public position** — Diversify with Nalaru, Vardburg and multiple established suppliers. Maintain civilian business with former aggressors and protect the right to set domestic rates.
+**Public position** — Diversify with Nalaru, Ilaron and multiple established suppliers. Maintain civilian business with former aggressors and protect the right to set domestic rates.
 
 **Private motivation** — Itzam wants neither Varmeyan protection nor historical Chavari commerce to become a local veto. He seeks a dependable say in traffic around Hon Xan and reassurance for Vinh Saran without making the island's immediate return a public condition.
 
-**Resource security** — Use Vardburger bulk goods, Nalaruan food and multiple fuel sellers. Protect the Vinh Saran bauxite and yard link and offer audited civilian cargo terms to Oravento where necessary.
+**Resource security** — Use Ilaronic bulk goods, Nalaruan food and multiple fuel sellers. Protect the Vinh Saran bauxite and yard link and offer audited civilian cargo terms to Oravento where necessary.
 
 | Priority material | Unmet need | Imports received | Leading receipt sources |
 | --- | ---: | ---: | --- |
 | Coal | 324,719 t | 352,893 t | Dunseol (130,727 t), Nurakai (95,357 t) |
 | Fish | 349,381 t | 91,157 t | Seyakara (35,546 t), Talumara (19,806 t) |
 | Timber | 283,818 t | 1,782 t | Aruhanga (1,782 t) |
-| Cement | 163,905 t | 17,508 t | Vardburg (17,508 t) |
+| Cement | 163,905 t | 17,508 t | Ilaron (17,508 t) |
 | Refined fuel | 87,012 t | 186,913 t | Nurakai (146,800 t), Oravento (40,113 t) |
 
-**Commercial position** — 2,356,260 t of imports received and 639,494 t of exports dispatched. The largest partners by cargo value are Vardburg, Varmeya, Nurakai. Year-end foreign reserves are 5.2m CU and credit outstanding is 31.3m CU.
+**Commercial position** — 2,356,260 t of imports received and 639,494 t of exports dispatched. The largest partners by cargo value are Ilaron, Varmeya, Nurakai. Year-end foreign reserves are 5.2m CU and credit outstanding is 31.3m CU.
 
 **Territorial stakes · Conditional access ambition** — Bac Canh food and hardwood, Vinh Saran bauxite and harbor industry, and Tiraseni standing are stakes in current sovereignty. Hon Xan is Varmeyen. Inspection and civilian passage assurances give Yaxara practical benefits.
 
@@ -1136,7 +1136,7 @@ Material priorities are ordered by strategic importance. Quantities are the full
 | --- | ---: | ---: | --- |
 | Coal | 1,339,503 t | 1,043,511 t | Nurakai (396,061 t), Chavaran (381,605 t) |
 | Timber | 760,832 t | 0 t | — |
-| Cement | 356,852 t | 301,156 t | Maravia (240,550 t), Vardburg (42,642 t) |
+| Cement | 356,852 t | 301,156 t | Maravia (240,550 t), Ilaron (42,642 t) |
 | Cotton | 191,433 t | 27,089 t | Merekhet (26,814 t), Indravai (275 t) |
 
 **Commercial position** — 2,735,255 t of imports received and 3,140,272 t of exports dispatched. The largest partners by cargo value are Talumara, Varmeya, Aravela. Year-end foreign reserves are 81.8m CU and credit outstanding is 0 CU.
@@ -1259,17 +1259,17 @@ Material priorities are ordered by strategic importance. Quantities are the full
 
 **Private motivation** — Nahla wants Halumai's elites and the mainland to accept a visible reciprocal investment package before the succession. She seeks regional cultural influence and freedom from customs tutelage. Control of another coastline would sharpen the very division she is trying to manage.
 
-**Resource security** — Buy from Vardburg and Oravento and preserve Dorameti land exchange. Sell food, specialty Halumai products and services without pledging all island customs revenue to new foreign loans.
+**Resource security** — Buy from Ilaron and Oravento and preserve Dorameti land exchange. Sell food, specialty Halumai products and services without pledging all island customs revenue to new foreign loans.
 
 | Priority material | Unmet need | Imports received | Leading receipt sources |
 | --- | ---: | ---: | --- |
-| Coal | 417,674 t | 1,357,914 t | Vardburg (1,296,714 t), Chavaran (61,200 t) |
+| Coal | 417,674 t | 1,357,914 t | Ilaron (1,296,714 t), Chavaran (61,200 t) |
 | Timber | 369,817 t | 254,304 t | Tharawa (143,037 t), Oravento (43,083 t) |
-| Cement | 85,988 t | 358,476 t | Vardburg (339,682 t), Doramet (18,794 t) |
+| Cement | 85,988 t | 358,476 t | Ilaron (339,682 t), Doramet (18,794 t) |
 | Fertilizer | 76,551 t | 8,177 t | Merekhet (8,177 t) |
-| Steel | 61,169 t | 151,905 t | Vardburg (151,905 t) |
+| Steel | 61,169 t | 151,905 t | Ilaron (151,905 t) |
 
-**Commercial position** — 3,114,495 t of imports received and 3,741,455 t of exports dispatched. The largest partners by cargo value are Vardburg, Oravento, Doramet. Year-end foreign reserves are 97.6m CU and credit outstanding is 0 CU.
+**Commercial position** — 3,114,495 t of imports received and 3,741,455 t of exports dispatched. The largest partners by cargo value are Ilaron, Oravento, Doramet. Year-end foreign reserves are 97.6m CU and credit outstanding is 0 CU.
 
 **Territorial stakes · Protect existing sovereignty or holdings** — Halumai's workshops, fisheries and customs and mainland Wadi Meret's irrigation interests are parts of the same sovereign settlement. Reciprocal investment has more value to the union than territorial acquisition.
 

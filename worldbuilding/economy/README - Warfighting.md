@@ -1,8 +1,10 @@
 # Warfighting economy, 1942–1951
 
+**This is an earlier stage.** Its rules are still in use, but the later [build log](README%20-%20Modern%20Economy.md) replaces these results.
+
 This continues ChatGPT's fiscal and electricity reforms. The aim is nations that stay able to build fleets and keep armies, without free money or goods.
 
-All figures below are **tested results**: ten simulated years with the approved 868-ship fleets, unless marked otherwise. They test the rules; they are not history. Yearly figures are in `outputs/Warfighting Results - World.csv` and `outputs/Warfighting Results - Nations.csv`.
+All figures below are **tested results**: ten simulated years with the approved 868-ship fleets, unless marked otherwise. They test the rules; they are not history.
 
 ## Results in 1951
 

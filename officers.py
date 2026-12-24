@@ -1,24 +1,7 @@
-"""The officer corps: who commands each ship, and how careers run.
-
-Every warship has a commanding officer whose rank suits her rate — a
-lieutenant commander in a destroyer, a captain in a battleship — and every
-task force may have a flag officer, who lives aboard its flagship. Officers
-are promoted, relieved and moved between commands, and they are killed when
-their ships are hit. What each of them did is kept so the war has people in
-it and not only hulls.
-
-Names are drawn per nation, from the lists in officer_names. A name is taken
-out of the pool when it is issued and never comes back, so no two officers
-ever share a surname. Nine in ten officers are men.
-"""
+"""The officer corps: who commands each ship, and how careers run."""
 from dataclasses import dataclass, field
-from officer_names import (NATION_TRADITION, TRADITIONS, given_names, name_count,
-                           surname_bank, surname_count, surname_tiers,
-                           tradition_for, tradition_key)
+from officer_names import NATION_TRADITION, given_names, surname_count, surname_tiers, tradition_key
 
-# Shore ranks are not modelled: everyone here is at sea or waiting for a sea
-# appointment. The list runs from most junior to most senior and promotion
-# simply steps along it.
 RANKS = ['Lieutenant Commander', 'Commander', 'Captain',
          'Commodore', 'Rear Admiral', 'Vice Admiral', 'Admiral']
 FLAG_RANKS = RANKS[3:]
@@ -26,14 +9,9 @@ ABBREVIATION = {'Lieutenant Commander': 'Lt Cdr', 'Commander': 'Cdr', 'Captain':
                 'Commodore': 'Cdre', 'Rear Admiral': 'R Adm',
                 'Vice Admiral': 'V Adm', 'Admiral': 'Adm'}
 
-# The rank a class is normally commanded by, and the lowest rank that may hold
-# the command at all. A destroyer under a full captain is an over-promotion,
-# not an impossibility.
 COMMAND_RANK = {'BB': 'Captain', 'CA': 'Captain', 'CL': 'Commander',
                 'DD': 'Lieutenant Commander', 'AP': 'Commander', 'AK': 'Lieutenant Commander'}
 
-# How much sea time in a command counts towards the next step up. A destroyer
-# command is a proving ground; a battleship is already a senior appointment.
 COMMAND_WEIGHT = {'BB': 1.25, 'CA': 1.15, 'CL': 1.0, 'DD': 1.0, 'AP': .8, 'AK': .7}
 
 
@@ -44,7 +22,6 @@ def rank_index(rank):
 def short(officer):
     """'Capt Hasanuddin' — the form used in lists and on the chart."""
     return f'{ABBREVIATION.get(officer.rank, officer.rank)} {officer.surname}'
-
 
 
 @dataclass
@@ -63,22 +40,10 @@ class Officer:
     commands: list = field(default_factory=list)   # [{ship, name, from, to}]
     battles: list = field(default_factory=list)    # battle names fought in
     kills: int = 0                   # ships sunk by vessels under his command
-    # Damage done by the ships he has had, while he had them. A sinking is
-    # credited to whoever fired last, which leaves the ship that fought the
-    # thing to a standstill with nothing on her captain's record; this is
-    # how he gets the credit for the work.
     damage: float = 0.0
-    # What you have personally marked him for. A recommendation is the only
-    # judgement in the game that is not arithmetic: it is there for the
-    # handling that won an action and left no trace in the figures. It is
-    # kept for good, through promotion, reassignment and the loss of his
-    # ship, the way a decoration is.
     commendations: list = field(default_factory=list)  # [{time, note, rank}]
     history: list = field(default_factory=list)    # [{time, text}] promotions, wounds, fate
     note: str = ''                   # how his fate is recorded
-    # What he is good at, and how he prefers to go about it. Traits move
-    # numbers; styles move decisions. Both default to empty, so an officer
-    # out of an older save is simply an average one.
     traits: list = field(default_factory=list)
     styles: list = field(default_factory=list)
 
@@ -94,9 +59,6 @@ class Officer:
     def listing(self):
         return f'{ABBREVIATION.get(self.rank, self.rank)} {self.given} {self.surname}'
 
-    # Nine in ten officers are men, so the prose used to be written for men
-    # and read wrong for the rest. Anything said about an officer takes his
-    # pronouns from him.
     @property
     def he(self):
         return 'he' if self.male else 'she'
@@ -133,23 +95,12 @@ class OfficerCorps:
         self.officers = []
         self._roster = 0
         self._trait_cache = {}
-        # Surnames remaining to be issued, keyed by naming tradition. A name
-        # is taken out when it is used and never returns, so no two officers
-        # can end up sharing one. Two nations on the same tradition share the
-        # pool, so the enemy cannot field your surnames either.
         self.name_pool = {}
         self.promotion_at = 4320.0     # the first list is reviewed after three days
 
     def fresh_name_pool(self, key):
-        """The tradition's surnames in the order they will be handed out.
-
-        Handwritten names come first and composed ones behind them, each tier
-        shuffled, so every campaign gets a different cast while still using
-        the written-out names before it reaches for the made-up ones.
-        """
+        """The tradition's surnames in the order they will be handed out."""
         core, tail = surname_tiers(key)
-        # A pool built partway through a campaign — an old save, or a nation
-        # that has only just appeared — must not re-issue a name in use.
         taken = {o.surname for o in self.officers}
         core = [n for n in core if n not in taken]
         tail = [n for n in tail if n not in taken]
@@ -178,37 +129,16 @@ class OfficerCorps:
     # -- what the officers are worth to the ships ------------------------
 
     def roster_changed(self):
-        """Every appointment, relief, promotion and death comes through here.
-
-        Bonuses are worked out on demand and cached; bumping this number
-        throws the cache away, which is how a trait stops applying the
-        instant the officer who brought it leaves the ship or is killed.
-        """
+        """Every appointment, relief, promotion and death comes through here."""
         self._roster = getattr(self, '_roster', 0)+1
         self._trait_cache = {}
         self._style_cache = {}
 
     def ship_traits(self, ship):
-        """The multipliers in force aboard this ship, by statistic.
-
-        Her captain's traits reach her. Her force commander's reach her
-        too, because a flag officer's drills are the whole squadron's
-        drills. The same trait from two officers counts once; different
-        traits add, up to the cap.
-
-        Never writes anything to the ship. Every figure in the game is
-        computed from its base value at the point of use, so a bonus
-        cannot be applied twice, cannot be left behind by a reassignment,
-        and cannot be baked into a save.
-        """
+        """The multipliers in force aboard this ship, by statistic."""
         import traits as trait_book
         if getattr(self, '_trait_cache', None) is None:
             self.roster_changed()
-        # Keyed on the ship alone: the whole cache is thrown away whenever
-        # anything in the officer list moves, so anything still in it is
-        # current by construction. Keying on a roster number instead meant
-        # sweeping the dictionary on every miss, which cost more than the
-        # lookup saved.
         got = self._trait_cache.get(ship.id)
         if got is None:
             names = set()
@@ -226,9 +156,6 @@ class OfficerCorps:
             self._trait_cache[ship.id] = got
         return got
 
-    def trait_bonus(self, ship, stat, base=1.0):
-        """A base figure with whatever the officers aboard are worth to it."""
-        return base*self.ship_traits(ship).get(stat, 1.0)
 
     def command_style(self, formation):
         """The knobs the officer commanding this force runs it by."""
@@ -239,13 +166,7 @@ class OfficerCorps:
         return style_book.profile(admiral.styles)
 
     def ship_style(self, ship):
-        """The style governing a ship: her force's, or her captain's own.
-
-        A flag officer's preferences govern the whole force; a ship on her
-        own answers to her own captain's. Cached against the same roster
-        number as the traits, because this is read inside the gunnery
-        loop and composing it afresh every quarter minute is not free.
-        """
+        """The style governing a ship: her force's, or her captain's own."""
         import styles as style_book
         if getattr(self, '_style_cache', None) is None:
             self._style_cache = {}
@@ -272,10 +193,6 @@ class OfficerCorps:
         if pool is None:
             pool = self.name_pool[key] = self.fresh_name_pool(key)
         if not pool:
-            # A navy that has outlived its whole name list. Begin the list
-            # again with a numeral, so two officers are still never confused.
-            # Built from the raw tiers, not fresh_name_pool, because by now
-            # every bare name is taken and that would filter them all out.
             core, tail = surname_tiers(key)
             generation = 2
             while any(o.surname.endswith(f' {generation}') for o in self.officers):
@@ -283,9 +200,6 @@ class OfficerCorps:
             refill = [f'{name} {generation}' for name in list(core)+list(tail)]
             self.rng.shuffle(refill)
             pool.extend(refill)
-        # Two traditions can legitimately share a name — Hawaii's list holds
-        # Samoan surnames because Hawaii does — so skip anything already worn
-        # on either side rather than let two navies field the same man's name.
         worn = {o.surname for o in self.officers}
         surname = pool.pop(0)
         while surname in worn and pool:
@@ -301,20 +215,11 @@ class OfficerCorps:
         self.roster_changed()
         return o
 
-    # How many traits and styles an officer turns out to have. Most are
-    # ordinary: a competent man with one thing he is known for. Three
-    # traits is rare and worth noticing on the list.
     TRAIT_SPREAD = ((0, 26), (1, 40), (2, 25), (3, 9))
     STYLE_SPREAD = ((0, 24), (1, 44), (2, 32))
 
     def qualify(self, officer):
-        """Decide what this officer is good at and how he goes about it.
-
-        Drawn so that the corps is varied rather than optimal: the pick is
-        weighted *against* traits that are already common on this side, so
-        a navy does not end up with thirty Accurate Gunners and no
-        quartermasters.
-        """
+        """Decide what this officer is good at and how he goes about it."""
         import traits as trait_book
         import styles as style_book
         common = {}
@@ -370,8 +275,6 @@ class OfficerCorps:
     def staff_ship(self, ship):
         """Give a newly commissioned ship a commanding officer of the right rate."""
         wanted = COMMAND_RANK.get(ship.kind, 'Commander')
-        # Prefer an officer already of the right rank and without a ship; the
-        # list is worked from the most senior unemployed man downwards.
         spare = [o for o in self.officers
                  if o.side == ship.side and o.available and not o.flag
                  and o.ship is None and o.formation is None]
@@ -460,8 +363,6 @@ class OfficerCorps:
         if officer.side != f.side:
             return False, 'That officer serves the other side.'
         if officer.formation == f.id:
-            # Already has her. Reappointing would close the command on the
-            # record and open a second one for the same billet.
             return False, f'{officer.listing} already commands {f.name}.'
         for other in self.officers:
             if other.formation == f.id and other is not officer:
@@ -477,9 +378,6 @@ class OfficerCorps:
         flag = self.flagship_of(f)
         officer.ship = flag.id if flag else None
         self.roster_changed()
-        # A seagoing flag command is a command, and belongs on the record
-        # beside the ships he has had. The ship it points at is the flagship
-        # of the moment, so the entry follows his flag if he shifts it.
         officer.commands.append({'ship': officer.ship, 'name': f.name,
                                  'kind': 'Flag', 'force': f.id,
                                  'from': self.time, 'to': None})
@@ -507,12 +405,7 @@ class OfficerCorps:
     # -- casualties ---------------------------------------------------------
 
     def officer_casualty(self, ship, amount, weapon):
-        """A hit may kill the men on the bridge.
-
-        A shell into the superstructure or a torpedo under it is how most
-        senior officers died, so the chance tracks the weight of the blow
-        against the size of the ship rather than being a flat roll.
-        """
+        """A hit may kill the men on the bridge."""
         aboard = self.officers_aboard(ship.id)
         if not aboard:
             return
@@ -570,19 +463,12 @@ class OfficerCorps:
         o = self.ship_officer(ship_id)
         if o:
             o.kills += 1
-        # A flag officer answers for what his force does, so what it sinks is
-        # on his record too, whichever of his ships fired.
         admiral = self.force_admiral(ship_id)
         if admiral is not None and admiral is not o:
             admiral.kills += 1
 
     def credit_damage(self, ship_id, amount):
-        """Hits landed go on the record of whoever has her, as they land.
-
-        Kept on the officer rather than read off the ship's dossier,
-        because a dossier is the hull's whole life and this has to be the
-        part of it he was aboard for.
-        """
+        """Hits landed go on the record of whoever has her, as they land."""
         if amount <= 0:
             return
         o = self.ship_officer(ship_id)
@@ -608,12 +494,7 @@ class OfficerCorps:
         return self.formation_admiral(f.id) if f else None
 
     def credit_battle(self, ship_id, title):
-        """Everyone who fought this action gets it on their record.
-
-        That means the men aboard the ship engaged, and the admiral whose
-        force she belongs to — he fought the battle his fleet fought, whether
-        or not the enemy ever came within range of the flagship herself.
-        """
+        """Everyone who fought this action gets it on their record."""
         people = list(self.officers_aboard(ship_id))
         admiral = self.force_admiral(ship_id)
         if admiral is not None and admiral not in people:
@@ -643,7 +524,6 @@ class OfficerCorps:
             self.review_list(side)
 
     def fill_vacancies(self, side):
-        from simulation import Ship
         for s in self.ships:
             if s.side != side or not s.alive or s.convoy:
                 continue
@@ -659,20 +539,8 @@ class OfficerCorps:
                 admiral.ship = flag.id
 
     def review_list(self, side):
-        """Promote the deserving. Red does this for itself; Blue is advised.
-
-        Sea time alone does not make a captain: a man is moved up when he has
-        held his command long enough and has something to show for it.
-
-        Flag rank is where the two lists part. Your own officers are moved up
-        to captain and no further: a broad pendant is yours to hoist, from
-        Records → Officers, and the list will not hoist one behind your back
-        or conjure a spare admiral when your own are all employed. The
-        opponent's staff promotes its own flag officers as it always did.
-        """
+        """Promote the deserving."""
         ours = self.mine(side)
-        # The lowest flag rank — commodore. Nobody on your list is carried
-        # into it or past it by seniority.
         flag_floor = rank_index(FLAG_RANKS[0])
         for o in self.officers:
             if o.side != side or o.status != 'Active' or o.flag:
@@ -692,8 +560,6 @@ class OfficerCorps:
                 self.promote(o, 'for service in the sector')
         if ours:
             return
-        # Keep a couple of flag officers on the opponent's list so a new task
-        # force always has somebody to give it to.
         flags = [o for o in self.officers if o.side == side and o.available and o.flag]
         if len(flags) < 3:
             pool = [o for o in self.officers

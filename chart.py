@@ -1,8 +1,7 @@
 """Procedural chart artwork; rendering never changes simulation state."""
 import math
-import random
 import pygame as pg
-from simulation import Ship, Island, WIDTH, HEIGHT
+from simulation import Island
 from terrain import TerrainView
 from simulation import MOUNTS, MATERIALS
 from geography import REGION_WEIGHT
@@ -23,13 +22,9 @@ def shade(colour,factor):
 
 # (length, beam) in pixels at 1x for each ship class.
 SHIP_DIMS={'BB':(40,9.5),'CA':(34,8),'CL':(30,7),'DD':(25,5.4),'AP':(30,8.4),'AK':(28,8.4)}
-BASE_FILL={'Blue':(30,86,196),'Red':(206,50,44),'Neutral':(150,156,150)}
 UNHELD=(150,156,150)
 
 class ChartArtwork:
-    # Every colour the chart gives a side comes out of the register, so
-    # a sector of thirteen countries draws from one table rather than
-    # from five scattered pairs of literals. Unheld ground stays grey.
     def base_fill(self,side):
         """The colour a power's settlements and its hulls are drawn in."""
         held=self.world.powers.get(side)
@@ -42,20 +37,6 @@ class ChartArtwork:
         held=self.world.powers.get(side)
         return shade(held.colour,.78) if held is not None else MAP_NEUTRAL
 
-    # Friend or foe, with thirteen countries on the chart.
-    #
-    # Blue-for-friendly and red-for-enemy carried the whole question
-    # while there were two sides, and it cannot carry it now: a realm's
-    # colour has to say which realm it is, because that is the thing
-    # there are thirteen of. So colour says who they are and the ring
-    # says where you stand with them — and the ring moves the moment a
-    # war begins, which is exactly when the player needs to see it.
-    #
-    # The two are told apart by shape as well as by colour, because
-    # several of the thirteen national colours are reddish and a chart
-    # that needs the player to judge a hue against a hue at a glance is
-    # a chart that will be misread: a friend wears a closed ring and an
-    # enemy a broken one.
     FRIEND_RING=(238,250,242)
     FOE_RING=(238,62,46)
     FOE_ARCS=4
@@ -93,14 +74,7 @@ class ChartArtwork:
         return shade(held.colour,1.45) if held is not None else MUTED
 
     def holder(self,side,short=False):
-        """Who holds this, said the way the player would say it.
-
-        His own keeps the word it always had, and so does anybody he is
-        actually fighting; everybody else is named, because 'unclaimed'
-        stopped being true the moment the sector had countries in it.
-        The enemy used to be whoever was called Red, which was the
-        opponent's name rather than his standing.
-        """
+        """Who holds this, said the way the player would say it."""
         if self.world.mine(side):return 'yours'
         held=self.world.powers.get(side)
         if held is None:return 'unclaimed'
@@ -134,10 +108,6 @@ class ChartArtwork:
     def base_art(self,i):
         """Round base marker, sized by the standing of the place."""
         x,y=self.world_to_screen(i.x,i.y)
-        # The marker says how much the place is worth, so a fishing
-        # anchorage does not sit on the chart looking like a fleet base.
-        # An inland town is drawn smaller again: nothing you can do from a
-        # ship happens there.
         base=16 if i.capital else self.PLACE_SIZE.get(i.place,11)
         if i.landlocked:base-=3
         r=int(base+min(5,self.zoom*.5))
@@ -147,18 +117,12 @@ class ChartArtwork:
         pg.draw.circle(self.screen,fill,(x,y),r)
         pg.draw.circle(self.screen,tuple(min(255,v+55) for v in fill),(x,y),r-3,1)
         if i.capital:
-            # A star on every seat of government, not on two of them.
-            # Thirteen stars is what the sector actually looks like, and
-            # the ring drawn over the top says which of them you are at
-            # war with.
             pts=[]
             for n in range(10):
                 a=-math.pi/2+n*math.pi/5;rr=(r-4) if n%2==0 else (r-4)*.42
                 pts.append((x+math.cos(a)*rr,y+math.sin(a)*rr))
             pg.draw.polygon(self.screen,(255,244,200),pts)
         elif i.landlocked:
-            # A roof and a chimney rather than an anchor: there is no water
-            # here and an anchor on an inland town reads as a harbour.
             c=(250,252,255);u=r/12
             pg.draw.polygon(self.screen,c,[(x,y-5*u),(x+5*u,y),(x-5*u,y)])
             pg.draw.rect(self.screen,c,(x-4*u,y,8*u,5*u))
@@ -176,12 +140,7 @@ class ChartArtwork:
         return x,y,r
 
     def troop_art(self,u,x,y):
-        """A counter, not a ship.
-
-        Land units read as blocks on a map rather than as silhouettes;
-        drawing a regiment as a little hull would make the chart lie
-        about what it is looking at.
-        """
+        """A counter, not a ship."""
         w,h=15,11
         box=pg.Rect(int(x-w/2),int(y-h/2),w,h)
         pg.draw.rect(self.screen,(10,22,32),box.inflate(2,2),border_radius=2)
@@ -249,12 +208,7 @@ class ChartArtwork:
             rect(.0,.11,.2 if heavy else .16,mid);rect(.02,.09,.12,(150,156,160))
             funnel(-.07,.14 if kind!='DD' else .1);funnel(-.18,.14 if kind!='DD' else .1)
             if kind in ('DD','CA'):rect(-.12,-.1,.2,(70,76,82))
-            # Turrets and tubes are drawn from the same table the gunnery rules
-            # use, so what you see on the chart is what can actually fire.
             size={'BB':.2,'CA':.17,'CL':.14,'DD':.13}.get(kind,.13)
-            # Bearing 90 is starboard, which with the sprite facing east and
-            # screen y running downwards is +y. Keeping that straight here is
-            # what makes a muzzle flash appear on the side that is shooting.
             for m in MOUNTS.get(kind,()):
                 side_sign=1 if m['centre']==90 else -1
                 if m['weapon']=='gun':
@@ -298,9 +252,6 @@ class ChartArtwork:
         sprite=self.ship_sprite(s.kind,s.side,zf,s.heading)
         shadow=sprite.copy();shadow.fill((0,30,70,90),special_flags=pg.BLEND_RGBA_MULT)
         self.screen.blit(shadow,shadow.get_rect(center=(x+2,y+3)))
-        # Under the hull rather than around it: a ring drawn over the
-        # sprite hides the thing it is annotating, and the standing is
-        # context for the ship, not a part of her.
         self.mark_standing(s.side,x,y,length*.62)
         self.screen.blit(sprite,sprite.get_rect(center=(x,y)))
 
@@ -350,9 +301,6 @@ class ChartArtwork:
                 pg.draw.rect(self.screen,(70,84,92),(x-bar//2,top,bar,3))
                 pg.draw.rect(self.screen,(70,200,90) if s.hp>s.max_hp*.5 else (240,190,50) if s.hp>s.max_hp*.25 else (230,60,50),(x-bar//2,top,max(0,int(bar*s.hp/s.max_hp)),3))
             pending.append((chosen,s,x,y))
-        # Names are only worth the clutter for ships you are working with: the
-        # ones you have selected and the one under the cursor. Everything else
-        # is identified by its hull and by the Fleet list.
         hover=getattr(self,'hover',None)
         crowd=len(pending)>3
         for chosen,s,x,y in sorted(pending,key=lambda v:not v[0]):
@@ -408,8 +356,6 @@ class ChartArtwork:
                 continue
             mount=effect[6] if len(effect)>6 else None
             if mount:
-                # Start the tracer at the gun that fired it rather than at the
-                # middle of the ship, so you can see which turrets are bearing.
                 station,centre,heading,kind_of=mount
                 length,beam=SHIP_DIMS.get(kind_of,SHIP_DIMS['CL'])
                 f=self.ship_zoom()
@@ -479,20 +425,11 @@ class ChartArtwork:
         self.draw_held_provinces()
         self.draw_hamlets()
         self.draw_resource_marks()
-        # One collision map for every label on the chart, so base, geography and
-        # ship names never stack on top of one another.
         used=self.label_rects=[]
-        # Lesser places first, so a city is never hidden behind an anchorage,
-        # and each place earns its label at the zoom its standing deserves:
-        # the cities read on the overview, the anchorages only close in.
         for i in sorted(self.world.islands,key=lambda b:self.PLACE_SIZE.get(b.place,8)):
             x,y,r=self.base_art(i)
             shows=self.LABEL_ZOOM.get(i.place,3.6)
             if self.geo_labels and (self.zoom>=shows or i.capital or i.id in self.selected):
-                # 'HQ' is for your own seat of government and nowhere
-                # else. It used to mark the two belligerents' harbours,
-                # which read as though the sector had two headquarters
-                # and eleven provinces.
                 text=('HQ / ' if i.capital and self.world.mine(i.side) else '')+i.name
                 size=14 if i.capital or i.place=='City' else 12
                 box=pg.Rect(x+r+5,y-6,self.fonts[size].size(text)[0],size+4)
@@ -519,18 +456,11 @@ class ChartArtwork:
                     self.map_label(title,rect.x,rect.y,size,(30,92,152))
                 else:self.map_label(title,rect.x,rect.y,size,(52,46,28))
 
-    # A quick glyph per resource: a derrick for oil, an ingot for iron, a
-    # tapped tree for rubber. Drawn small, so the chart reads at a glance.
     RESOURCE_TINT={'Oil':(28,28,34),'Iron':(126,96,82),'Coal':(48,48,54),
                    'Copper':(182,112,66),'Rubber':(78,116,64)}
 
     def draw_resource_marks(self):
-        """Where the sector's produce actually comes out of the ground.
-
-        Only what is on screen and only once the chart is close enough to
-        read; the loop is over deposits, of which there are a few dozen, so
-        it costs nothing per frame.
-        """
+        """Where the sector's produce actually comes out of the ground."""
         board=self.world.board
         land=getattr(board,'landform',None)
         if land is None or self.zoom<1.3:return
@@ -552,12 +482,8 @@ class ChartArtwork:
                 pg.draw.rect(self.screen,(250,248,240),(x-r+2,y-2,2*r-4,4))
             else:
                 pg.draw.circle(self.screen,(250,248,240),(x,y),max(1,r-3))
-            # The token always shows; its name obeys the declutter toggle,
-            # because a dozen field names at once is a lot to read through.
             if self.geo_labels and self.zoom>=2.6:
                 self.map_label(feature['name'],x+r+4,y-7,12,(52,44,26))
-            # Clicking the token says which harbour ships it, which is the
-            # question worth asking: it tells you what taking that port buys.
             self.buttons.append((pg.Rect(x-r-3,y-r-3,2*r+6,2*r+6),
                                  lambda f=feature:self.explain_deposit(f)))
 
@@ -571,13 +497,7 @@ class ChartArtwork:
                      f"{port.name if port else 'no harbour'} ({held}).")
 
     def draw_hamlets(self):
-        """The inland towns and villages that are not themselves bases.
-
-        They are there so an island reads as inhabited country rather than
-        empty green, and so there is somewhere for a road to go. Hamlets
-        used to be scattered among them; they were never places anything
-        happened at and they are gone.
-        """
+        """The inland towns and villages that are not themselves bases."""
         board=self.world.board
         if self.zoom<1.8:return
         for site in getattr(board,'inland_sites',()):
@@ -597,12 +517,7 @@ class ChartArtwork:
                 self.map_label(site['place'],x+7,y-7,12,(58,48,30))
 
     def draw_held_provinces(self):
-        """Outline the country belonging to whichever base is selected.
-
-        Shown whether or not the land-region overlay is on: the question
-        'what does this place actually control?' is worth being able to ask
-        without turning the whole province map on.
-        """
+        """Outline the country belonging to whichever base is selected."""
         board=self.world.board
         land=getattr(board,'landform',None)
         if land is None:return
@@ -660,9 +575,6 @@ class ChartArtwork:
             for province in land.provinces:
                 x,y=self.world_to_screen(province['x'],province['y'])
                 if not self.map.collidepoint(x,y):continue
-                # A district with a field in it has a token sitting on its
-                # middle, and the name used to be printed straight over the
-                # top of it. Lift the name clear.
                 drop=-24 if province['resource'] else -7
                 width=self.fonts[12].size(province['name'])[0]
                 self.map_label(province['name'],x-width//2,y+drop,12,(60,50,30))
@@ -694,12 +606,7 @@ class ChartArtwork:
                 self.map_label(label or 'reported',x+radius+4,y-8,12,(58,62,70))
 
     def draw_fortifications(self):
-        """Entrenchments: dashed while they are being dug, solid when done.
-
-        Drawn every frame rather than baked into the terrain, because
-        progress moves continuously and re-baking the ground for it
-        would thrash the terrain cache.
-        """
+        """Entrenchments: dashed while they are being dug, solid when done."""
         for work in self.world.fortifications:
             if len(work.path)<2:continue
             mine=self.world.mine(work.side)

@@ -31,7 +31,7 @@ def one(name, number, years, level, cache, out, script=None):
     """One world, in its own process."""
     import warfighting_lab as lab
     scenario = lab.scenario
-    lab.scenario = lambda stage, usual: scenario(stage, max(usual, years))
+    lab.scenario = lambda: scenario(max(10, years))
     features = ECONOMY + (LIVING if level != "off" else [])
     acts = json.loads(script.read_text(encoding="utf-8-sig")) if script and level != "off" else []
     lab.run(name, cache, out, 2, features, years * 12, "approved", {"world_number": number, "luck_level": level, "levers": acts}, world=STEPS)

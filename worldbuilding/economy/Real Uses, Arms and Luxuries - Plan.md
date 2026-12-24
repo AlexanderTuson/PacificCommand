@@ -114,11 +114,11 @@ No one leads by more than about a quarter. These follow today's arms makers and 
 
 | Industry | Producers |
 |---|---|
-| **Tanks** | Navarisse 24%, Samarvan 17%, Nurakai 14%, Chavaran 13%, Varmeya 10%, Aravela 8%, Zhaoren 8%, Vardburg 6% |
-| **Artillery and naval guns** | Chavaran 20%, Navarisse 17%, Varmeya 12%, Nurakai 11%, Aravela 10%, Zhaoren 10%, Vardburg 8%, Seyakara 6%, Koralen 6% |
+| **Tanks** | Navarisse 24%, Samarvan 17%, Nurakai 14%, Chavaran 13%, Varmeya 10%, Aravela 8%, Zhaoren 8%, Ilaron 6% |
+| **Artillery and naval guns** | Chavaran 20%, Navarisse 17%, Varmeya 12%, Nurakai 11%, Aravela 10%, Zhaoren 10%, Ilaron 8%, Seyakara 6%, Koralen 6% |
 | **Ammunition** | Navarisse 19%, Chavaran 14%, Varmeya 11%, Merekhet 11%, Nurakai 10%, Zhaoren 8%, Samarvan 8%, Mazheran 7%, Koralen 7%, Talumara 5% |
-| **Small arms and equipment** | Navarisse 20%, Varmeya 13%, Chavaran 10%, Samarvan 9%, Zhaoren 8%, Nurakai 8%, Koralen 8%, Vardburg 7%, Aravela 6%, Seyakara 5%, Isandlmarke 4%, Dunseol 2% |
-| **Marine engines** | Aravela 18%, Varmeya 16%, Chavaran 14%, Nurakai 14%, Talumara 11%, Savarene 10%, Seyakara 9%, Vardburg 8% |
+| **Small arms and equipment** | Navarisse 20%, Varmeya 13%, Chavaran 10%, Samarvan 9%, Zhaoren 8%, Nurakai 8%, Koralen 8%, Ilaron 7%, Aravela 6%, Seyakara 5%, Isandlmarke 4%, Dunseol 2% |
+| **Marine engines** | Aravela 18%, Varmeya 16%, Chavaran 14%, Nurakai 14%, Talumara 11%, Savarene 10%, Seyakara 9%, Ilaron 8% |
 | **Tires and rubber goods** | Talumara 20%, Navarisse 18%, Varmeya 15%, Samarvan 12%, Veyland 10%, Nurakai 10%, Aravela 8%, Yaxara 7% |
 | **Canned food** | Koralen 14%, Omarvik 12%, Navarisse 12%, Seyakara 10%, Naviraya 8%, Farvik 8%, Merekhet 8%, Doramet 8%, Talumara 8%, Isandlmarke 6%, Taluyr 6% |
 
@@ -172,7 +172,7 @@ Battles are not simulated in the economy yet. I'd use a simple "how hard is the 
 | | Carpets | Samarvan, Taluyr, Merekhet |
 | | Porcelain | Zhaoren, Seyakara, Varmeya |
 | **Scent** | Incense | As before |
-| | Sandalwood | Walaroa, Vardburg, Merekhet, Indravai |
+| | Sandalwood | Walaroa, Ilaron, Merekhet, Indravai |
 | | Perfume | Savarene, Mazheran, Ner, Aravela |
 
 Gold, silver, marble and finished luxury goods stay as they are.

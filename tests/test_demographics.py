@@ -120,12 +120,6 @@ class CensusTests(unittest.TestCase):
                     and b.side not in ('Blue', 'Red')), key=lambda b: b.port)
         fields = sum(bool(p['resource']) for p in w.board.landform.provinces_of(base.id))
         old = min(5, fields+1)
-        # A legacy save is being reconstructed here, and in one the
-        # harbour is unclaimed: every settlement belonging to somebody
-        # is new. It matters because `grade_ports` rebuilds the old
-        # baseline as max(3 if held else 1, fields+1), so leaving it
-        # owned invents a floor of three the legacy scheme never gave
-        # it and swallows the purchased works this is checking for.
         base.side = UNCLAIMED
         base.port_census_level = 0
         base.port_census_bonus = 0

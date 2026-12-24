@@ -1,15 +1,4 @@
-"""The fleet at a glance: every ship, every officer, and who should have what.
-
-The command desk is a column 430 pixels wide. It is the right shape for
-giving one force an order and the wrong shape for every question that
-begins 'which' — which of my destroyers is short a captain, which of these
-men has actually sunk anything, which ship was it that fought at Panay.
-Answering those meant clicking through a force at a time.
-
-This is the other view: the whole navy laid out at once, a list on the left
-and the thing you picked on the right. It gives no orders. It appoints
-officers, and it tells you what everybody has done.
-"""
+"""The fleet at a glance: every ship, every officer, and who should have what."""
 import pygame as pg
 
 import appraisal
@@ -118,13 +107,7 @@ class FleetScreen:
     # -- what a ship did, in words ----------------------------------------
 
     def ship_actions(self, ship_id, book):
-        """Each engagement with what she actually did in it.
-
-        'Battle in the Kalaotoa Passage' on its own tells you nothing you
-        did not already know. What you want to read is that she sank the
-        heavy cruiser Chitose in it, and the only way to get that before
-        was to open the battle report and work backwards.
-        """
+        """Each engagement with what she actually did in it."""
         rows = []
         kills = (book or {}).get('kills', [])
         for title in (book or {}).get('battles', []):
@@ -225,11 +208,7 @@ class FleetScreen:
     BAR_WIDTH = 9
 
     def draw_scrollbar(self, x, y, height, total, shown):
-        """A real bar beside the list: it shows how much more there is.
-
-        A wheel alone tells you nothing about where you are or how much is
-        below you, and on a list of forty hulls that matters.
-        """
+        """A real bar beside the list: it shows how much more there is."""
         self.fleet_bar = None
         if total <= shown or height < 40:
             return
@@ -269,13 +248,7 @@ class FleetScreen:
         self.fleet_scroll = max(0, min(span, int(round(span*at))))
 
     def fleet_lines(self):
-        """The list as drawn: every task force, then the ships in each.
-
-        Driven off the formation list rather than off the ships, so a force
-        that has lost everything still appears — it is a command that
-        exists and can be given ships again, and a list that hid it was a
-        list you could not use to put it back together.
-        """
+        """The list as drawn: every task force, then the ships in each."""
         held = {}
         for s in self.fleet_ships():
             f = self.world.formation_for(s.id)
@@ -299,9 +272,6 @@ class FleetScreen:
         return lines
 
     def draw_fleet_list(self, r, x, y, w):
-        # Laid out against the bottom of the panel rather than to a row
-        # count: the force headings are part of the list, and counting only
-        # the ships ran the last two off the end of the card.
         lines = self.fleet_lines()
         ships = [s for kind, s in lines if kind == 'ship']
         floor = r.bottom-26
@@ -347,8 +317,6 @@ class FleetScreen:
                              zone, border_radius=4)
                 pg.draw.rect(self.screen, GREEN if live else EDGE, zone, 1,
                              border_radius=4)
-                # A plain '+', not the fullwidth one: the interface font has
-                # no glyph for that and draws it as an empty box.
                 self.text('+   raise a new task force'
                           + ('' if live else ' — drag a ship here, or use the button'),
                           x+10, y+11, 12, GREEN if live else MUTED)
@@ -463,12 +431,7 @@ class FleetScreen:
         self.fleet_scroll = 0
 
     def draw_transfer_list(self, r, x, y, w):
-        """Move a ship by picking her new force off a list.
-
-        The same job as dragging her, for when dragging is not what you
-        want — it names every force, says what is in each, and marks the
-        one she is in now.
-        """
+        """Move a ship by picking her new force off a list."""
         s = self.world.entity(self.fleet_transfer)
         if not isinstance(s, Ship):
             self.fleet_transfer = None
@@ -767,12 +730,7 @@ class FleetScreen:
         self.fleet_scroll = max(0, self.fleet_scroll-amount*2)
 
     def fleet_event(self, e):
-        """The scrollbar, and dragging a ship from one force to another.
-
-        A press on a ship still falls through to the ordinary button
-        handling, so picking her up also selects her; only letting go
-        somewhere else actually moves her.
-        """
+        """The scrollbar, and dragging a ship from one force to another."""
         # The bar works in every view, and takes precedence over the list.
         if e.type == pg.MOUSEBUTTONDOWN and e.button == 1:
             if self.scrollbar_press(e.pos):

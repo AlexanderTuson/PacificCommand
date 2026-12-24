@@ -1,21 +1,10 @@
-"""The ground, made passable.
-
-Everything a marching column needs to know about the land is baked into
-one number per square mile: what the biome costs, what the slope adds,
-whether there is a road down it and whether there is a river across it.
-These tests pin that field and the search that reads it.
-
-The sector is 34% jungle, 19% forest, 11% marsh, 11% mangrove — and only
-4.6% plains. Off-road is slow almost everywhere, which is the whole
-reason a road is worth taking.
-"""
+"""The ground, made passable."""
 import os
 os.environ['SDL_VIDEODRIVER'] = 'dummy'
 os.environ['SDL_AUDIODRIVER'] = 'dummy'
 import math
 import unittest
-from landform import (BIOMES, GOING, ROAD_GOING, RIVER_GOING, B_PEAK,
-                      B_PLAINS, B_JUNGLE, B_MOUNTAIN)
+from landform import BIOMES, GOING, ROAD_GOING, RIVER_GOING, B_PEAK, B_PLAINS, B_JUNGLE
 from simulation import World
 
 MARCH = 4.0        # knots in open country, divided by the going
@@ -85,13 +74,7 @@ class CostFieldTests(unittest.TestCase):
             self.assertFalse(lf.punishing(*plains))
 
     def test_a_river_is_hard_to_cross_except_at_a_bridge(self):
-        """And a road over or beside one is still a road.
-
-        The river index is dilated three cells wide so that a crossing
-        actually costs something, which means a road running along a bank
-        falls inside it. Charging that as a ford made a made road the
-        slowest going on the map.
-        """
+        """And a road over or beside one is still a road."""
         lf = self.lf
         wet = [(x, y) for (x, y) in lf.cells
                if (x, y) in lf.river_cells and (x, y) not in lf.bridge_cells
@@ -137,13 +120,7 @@ class RoadNetworkTests(unittest.TestCase):
         cls.lf = cls.w.board.landform
 
     def test_each_island_has_one_road_network_not_several(self):
-        """A stretch of road that goes nowhere is not a road system.
-
-        The generator lays a ring round the coast and a saddle or two
-        inland and leaves them disjoint on paper; rasterising them a cell
-        wide joins the ones that touch, and `link_roads` welds whatever is
-        left.
-        """
+        """A stretch of road that goes nowhere is not a road system."""
         split = {land: len(pieces)
                  for land, pieces in self.lf.road_components().items()
                  if land is not None and len(pieces) > 1}
@@ -222,13 +199,7 @@ class LandRouteTests(unittest.TestCase):
         self.assertEqual(self.route(here, away), [])
 
     def test_the_search_takes_the_road_rather_than_the_short_way(self):
-        """The thing a sight-line smoother gets wrong.
-
-        A straight line between two towns is passable — it is all land —
-        so a smoother that only asks 'can I walk this' throws the road
-        away and marches over the mountain. The route has to be compared
-        on cost, not on whether it is possible.
-        """
+        """The thing a sight-line smoother gets wrong."""
         a, c = self.group[0], self.group[1]
         path = self.route(a, c)
         self.assertTrue(path)

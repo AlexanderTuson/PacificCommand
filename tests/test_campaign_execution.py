@@ -1,5 +1,4 @@
 import copy
-import math
 import tempfile
 import unittest
 from pathlib import Path
@@ -23,8 +22,6 @@ class CampaignExecutionTests(unittest.TestCase):
         home=w.home_port('Red');home.ax,home.ay=500,300;target.ax,target.ay=550,300
         target.battery=50;target.garrison=10
         w.islands=[home,target]
-        # A transport carries regiments now, not a quantity of marines, so
-        # the force has to be given troops to put ashore.
         transport=Ship(10003,'Transport','AP','Red','Test',500,301,85)
         w.ships=[Ship(10001,'Heavy','CA','Red','Test',500,300,115),
                  Ship(10002,'Screen','DD','Red','Test',501,300,55),
@@ -160,10 +157,6 @@ class CampaignExecutionTests(unittest.TestCase):
 
     def limited_iron_navy(self):
         w=self.w;chosen=[]
-        # Three transports, not one. Lift is a floor in `buy_hulls` —
-        # a navy under `TRANSPORTS` orders a troopship before it
-        # considers anything else — so a fixture left short of lift
-        # never reaches the iron reservation this is about.
         for kind,count in [('CL',2),('DD',2),('AP',3)]:
             chosen.extend([s for s in w.ships if s.side=='Red' and s.kind==kind][:count])
         w.ships=chosen;w.build_queue=[];w._entity_count=-1
@@ -173,11 +166,6 @@ class CampaignExecutionTests(unittest.TestCase):
         base=w.home_port('Red');base.exports=[{'resource':'Iron'}]
         return w
 
-    # One staff's programme is the subject here, so it is run on its own.
-    # `ai_purchase` now walks all thirteen, and `limited_iron_navy` has
-    # emptied the sector of every hull but Red's five — so every other
-    # country reads as a navy that has lost everything and queues a
-    # cruiser, which is correct of it and nothing to do with this test.
     def test_iron_reservation_produces_cruiser_instead_of_endless_destroyers(self):
         w=self.limited_iron_navy();before=w.stock['Red']['Iron']
         w.buy_hulls('Red')

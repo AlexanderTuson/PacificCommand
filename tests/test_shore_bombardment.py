@@ -1,12 +1,4 @@
-"""Naval gunfire against troops ashore.
-
-The shape being pinned is the one that makes a battleship terrible and
-not decisive: she takes hours rather than minutes, she takes longer and
-longer the thinner the division gets, and she never finishes it. The
-numbers are measured rather than asserted by eye — the yardstick is that
-one battleship breaks a fresh division in about half a day on open
-ground, and in two days if it has dug in.
-"""
+"""Naval gunfire against troops ashore."""
 import os
 os.environ['SDL_VIDEODRIVER'] = 'dummy'
 os.environ['SDL_AUDIODRIVER'] = 'dummy'
@@ -25,16 +17,7 @@ def quiet(seed=77):
 
 
 def clear_ground(w, land, reach=40.0):
-    """Take everybody else's troops off the beach we are measuring on.
-
-    These tests are about what a ship's guns do to a division, and the
-    beach `beach()` finds lies 1.1 miles from Honolulu Anchorage — which
-    now keeps a garrison standing in it, where before the realms were
-    given an opening army there was not a soldier ashore anywhere in the
-    sector. Measured, that garrison took 567 men off the mark in an
-    hour on its own, so a battleship ordered to Hold looked as deadly as
-    one ordered to Engage and the yardsticks read a third too fast.
-    """
+    """Take everybody else's troops off the beach we are measuring on."""
     for unit in list(w.infantry):
         if not unit.embarked and math.dist([unit.x, unit.y], land) <= reach:
             w.infantry.remove(unit)
@@ -128,17 +111,7 @@ class ShellingTests(unittest.TestCase):
         self.assertLess(u.strength, before)
 
     def test_the_heavier_gun_does_the_more_harm(self):
-        """Men taken off, counted as they fall.
-
-        Not `max_strength-strength`, which is a measure of how battered
-        the division looks rather than of what the guns did: a regiment
-        shelled out of existence leaves the roster altogether, taking
-        its thousand off *both* sides of that subtraction. Measured, a
-        battleship that took 1,134 men off in two hours — destroying
-        the first regiment outright — read as 134 by that yardstick and
-        so appeared to do less harm than a cruiser that took 640 off
-        three regiments and killed none of them.
-        """
+        """Men taken off, counted as they fall."""
         tolls = {}
         for kind in ('BB', 'CA', 'DD'):
             self.setUp()
@@ -163,8 +136,6 @@ class FalloffTests(unittest.TestCase):
         clear_ground(self.w, self.land)
 
     def toll_at(self, share):
-        # One ship for every measurement: gunnery quality is drawn per
-        # hull, so two battleships are not the same battleship.
         if not hasattr(self, 'ship'):
             self.ship = self.w.add_ship('Hammer', 'BB', 'Blue', None,
                                         *self.sea)
@@ -248,12 +219,7 @@ class YardstickTests(unittest.TestCase):
         self.assertTrue(u.alive, 'gunfire destroyed a division outright')
 
     def test_three_battleships_take_a_third_as_long(self):
-        """Weight of shell adds; it does not compound.
-
-        Three times the fire is three times the rate at every strength,
-        so it is exactly a third of the time and not a ninth — the
-        falloff does not reward concentration beyond the arithmetic.
-        """
+        """Weight of shell adds; it does not compound."""
         _u, one = self.siege()
         self.setUp()
         _u, three = self.siege(ships=3)
