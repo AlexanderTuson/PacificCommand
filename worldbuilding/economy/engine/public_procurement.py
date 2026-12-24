@@ -3,6 +3,9 @@
 from collections import Counter, defaultdict
 from math import floor, isfinite
 
+import arms
+import new_industries
+
 
 # Program units represent aggregate yard work and public procurement. The
 # scenario can institute a budget or redefine quantities without altering the map.
@@ -68,13 +71,13 @@ class Procurement:
                 if spec:
                     if not any(y[0]>=spec['tier'] for y in self.yards[r]):continue
                     if on(market,'contracts') and o['yard'] is None and sum(y[0]>=spec['tier'] for y in berths(market,r))<=sum(bool(q['yard']) for q in orders):continue
-                    goods={**spec['monthly_goods']}
-                    goods.update(marine_engines=goods['machinery']*.35,fabricated_steel=goods['steel']*.20)
-                    if budget>=spec['monthly_cost']+sum(n*market.prices[r,c] for c,n in goods.items()):
+                    goods,other=arms.hull(market,spec)
+                    if budget>=other+sum(n*market.prices[r,c] for c,n in goods.items()):
                         demand.update({(r,c):n for c,n in goods.items()})
                 elif kind=='army':
-                    qty=min(2000,o['quantity']-o['funded'],int(budget/(RECRUIT_COST+sum(n*market.prices[r,c] for c,n in RECRUIT_GOODS.items()))))
-                    demand.update({(r,c):qty*n for c,n in RECRUIT_GOODS.items()})
+                    kit=arms.swap(market,RECRUIT_GOODS,arms.RECRUIT)
+                    qty=min(2000,o['quantity']-o['funded'],int(budget/(RECRUIT_COST+sum(n*market.prices[r,c] for c,n in kit.items()))))
+                    demand.update({(r,c):qty*n for c,n in kit.items()})
         if on(market,'contracts'):
             for r in market.realms:demand.update({(r,c):q for c,q in arsenal_wants(market,r).items()})
         month.procurement_orders.update(demand)
@@ -133,7 +136,7 @@ class Procurement:
                         if target <= 0:
                             reason = "Training in progress" if order["training"] else "Training capacity"
                         else:
-                            goods = RECRUIT_GOODS
+                            goods = arms.swap(market, RECRUIT_GOODS, arms.RECRUIT)
                             price = RECRUIT_COST + sum(n * market.prices[realm, c] for c, n in goods.items())
                             limits = [(target, None), (floor(budget / price), "Treasury or appropriation")]
                             for c, n in goods.items():
@@ -157,17 +160,19 @@ class Procurement:
                             reason = "Eligible yard capacity"
                         else:
                             used_yards.add(order["yard"])
-                            goods = dict(spec["monthly_goods"])
-                            if market.config.get('military_industrial_stage',0)>=8:goods.update(marine_engines=goods['machinery']*.35,fabricated_steel=goods['steel']*.20)
-                            price = round(spec["monthly_cost"] + sum(n * market.prices[realm, c] for c, n in goods.items()), 2)
+                            goods, other = dict(spec["monthly_goods"]), spec["monthly_cost"]
+                            if market.config.get('military_industrial_stage',0)>=8:goods,other=arms.hull(market,spec)
+                            wanted, pace = goods, 1
+                            if new_industries.active(market):goods,pace=new_industries.make_do(market,goods,lambda c:self._stock(market,realm,c))
+                            price = round(other + sum(n * market.prices[realm, c] for c, n in goods.items()), 2)
                             if price > budget:
                                 reason = "Treasury or appropriation"
                             else:
-                                for c,n in goods.items():month.procurement_orders[realm,c]=max(month.procurement_orders[realm,c],n)
+                                for c,n in wanted.items():month.procurement_orders[realm,c]=max(month.procurement_orders[realm,c],n)
                                 reason = next((c for c, n in goods.items() if self._stock(market, realm, c) < n), None)
                                 if reason is None:
                                     paid = self._fund(market, month, realm, goods, price)
-                                    order["work_months"] = round(order["work_months"] + self.yard_productivity.get(order["yard"].split("#")[0], 1), 4)
+                                    order["work_months"] = round(order["work_months"] + pace * self.yard_productivity.get(order["yard"].split("#")[0], 1), 4)
                                     if order["work_months"] >= spec["months"]:
                                         order["completed"] += 1
                                         self.commissioned[realm] += 1

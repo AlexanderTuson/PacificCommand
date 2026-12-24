@@ -3,6 +3,11 @@
 from collections import Counter, defaultdict
 from math import isfinite
 
+import banks
+import market_response
+import war
+import modern_economy as modern
+
 
 IMPORT_MODES = {"essentials", "industry", "open"}
 REPAYMENT_RATES = {"reserves": 0, "steady": .045, "accelerated": .085, "restructured": .018}
@@ -168,11 +173,11 @@ class CampaignEconomy:
                                                                  "required_work_months": spec["months"]})
 
     def is_essential(self,commodity):
-        return commodity in ESSENTIAL or (self.market.config.get("stabilization_stage",0)>=4 and commodity in {"flour","milled_rice","canned_fish","meat_dairy"})
+        return commodity in ESSENTIAL or (self.market.config.get("stabilization_stage",0)>=4 and commodity in {"flour","milled_rice","canned_fish","meat_dairy","canned_food"})
 
     def is_industrial(self,month,realm,commodity):
         m=self.market
-        return commodity in INDUSTRIAL or bool(month.procurement_orders[realm,commodity]) or (m.config.get("stabilization_stage",0)>=2 and (m.recipes[realm,commodity]>0 or commodity in {"fabricated_steel","industrial_chemicals","rubber_products","electrical_equipment","refined_copper","machine_tools","petrochemicals","rail_equipment","farm_equipment","marine_engines","lubricants","cement","lumber","pulp","packaging"}))
+        return commodity in INDUSTRIAL or bool(month.procurement_orders[realm,commodity]) or (m.config.get("stabilization_stage",0)>=2 and (m.recipes[realm,commodity]>0 or commodity in {"fabricated_steel","industrial_chemicals","rubber_products","electrical_equipment","refined_copper","machine_tools","petrochemicals","rail_equipment","farm_equipment","marine_engines","lubricants","cement","lumber","pulp","packaging","motor_vehicles","explosives","pharmaceuticals","alloy_steel"}))
 
     def priority(self, month, realm, commodity, order):
         if self.is_essential(commodity):
@@ -270,7 +275,7 @@ class CampaignEconomy:
             # All wallets use the same unit of account. Fund conversion from actual merchant and firm cash.
             # Preserve payroll/working balances and never convert household deposits or tax receipts automatically.
             base=p['services_value_month'];
-            for actor,floor,rate in (('merchants',.20,.45),('estates_firms',.65,.16)):
+            for actor,floor,rate in () if m.floating else (('merchants',.20,.45),('estates_firms',.65,.16)):
                 amount=min(max(0,gap),max(0,m.cash[r,actor]-floor*base)*rate)
                 q=m.transfer(month,'funded_trade_conversion',(r,actor),(r,'fx'),amount);gap-=q
             # Surplus hard-currency balance is still deposited only through the existing funded pool.
@@ -296,12 +301,12 @@ class CampaignEconomy:
         if reform and not essential:target+=min(m.cash[realm,'fx']*.40,max(0,plan['essential_budget']-plan['essential_spending']))
         # Orders are quoted against available suppliers; conversion creates no currency or claim.
         gap=max(0,target-m.cash[realm,'fx'])
-        for actor,floor in (('merchants',.22),('estates_firms',.55)):
+        for actor,floor in () if m.floating else (('merchants',.22),('estates_firms',.55)):
             q=m.transfer(month,'order_cash_conversion',(realm,actor),(realm,'fx'),min(gap,max(0,m.cash[realm,actor]-base*floor)));gap-=q
         if gap:
             liquid=max(0,self.clearing_deposits[realm]-self.bank_clearing_claims[realm]);q=m.transfer(month,'order_claim_redemption',bank,(realm,'fx'),min(gap,liquid,max(0,m.cash[bank]-.12*sum(self.clearing_deposits.values()))));self.clearing_deposits[realm]-=q;gap-=q
         # Domestic deposits support working capital, not foreign borrowing; the real firm repays.
-        if gap and dev:
+        if gap and dev and not m.floating:
             local=(realm,'bank'); firm=(realm,'estates_firms');limit=max(base*1.25, self.earnings_history[realm]*1.5)
             reserve=max(.25*dev.deposits[realm],base*.10)
             if reform and self.bank_clearing_claims[realm] and m.cash[local]<reserve+gap:
@@ -319,6 +324,7 @@ class CampaignEconomy:
 
     def trade_credit_available(self,realm,bank):
         m=self.market
+        if banks.active(m):return 0  # banks lend before the month's trade, not order by order
         cash=m.cash[bank]
         if m.config.get('recovery_stage',0)>=1:
             cash=max(0,cash-.16*sum(self.clearing_deposits.values()))
@@ -327,6 +333,8 @@ class CampaignEconomy:
     def domestic_distributions(self, month, realm, gross, services):
         m = self.market
         firms = realm, "estates_firms"
+        if modern.on(m, "payrolls"):
+            modern.release_payrolls(m, month, realm)
         # Firms maintain a working balance, then pay out part of retained income.
         excess = max(0, m.cash[firms] - (1.25 * services + .34 * gross)) * .48
         for actor, fraction in (("households", .56), ("merchants", .29), ("crown", .15)):
@@ -341,7 +349,7 @@ class CampaignEconomy:
         if m.config.get('military_industrial_revision',0)>=2:
             d=m.development;local=(realm,'bank');base=p['services_value_month']
             # Finance real one-month payroll against earned output, not a fictitious demand for loans.
-            wages_due=va*(.63-p['estate_share']*.24)
+            wages_due=va*market_response.wage_share(m,realm)
             gap=max(0,wages_due*.55-m.cash[firm])
             reserve=max(.30*d.deposits[realm],base*.08)
             limit=min(base*.65,max(wages_due*2,base*.15))
@@ -350,7 +358,7 @@ class CampaignEconomy:
                 d.working_loans[realm]+=amount
         obligations=[]
         def add(label,src,dst,due):obligations.append([label,src,dst,max(0,due),max(0,due)])
-        add('production_wages',firm,hh,va*(.63-p['estate_share']*.24))
+        add('production_wages',firm,hh,va*market_response.wage_share(m,realm))
         add('commercial_wages',mer,hh,services*.47)
         add('estate_and_private_income',firm,hh,va*(.09+p['estate_share']*.20))
         for i,label in ((0,'local_household_goods'),(1,'government_procurement'),(2,'forces_procurement')):
@@ -358,6 +366,7 @@ class CampaignEconomy:
             add(label,hh if i==0 else crown,firm,cost)
         add('household_services',hh,mer,services*.62);add('public_services',crown,mer,services*.29)
         add('standing_force_payroll',crown,hh,p['army']*2.4+p['warships']*42000)
+        if m.war and m.called[realm]:add('war_payroll',crown,hh,war.pay(m,realm))
         if m.config.get('warfighting_reform_stage',0):
             from warfighting_reform import settle
             return settle(m,month,realm,va,services,obligations)
@@ -398,6 +407,8 @@ class CampaignEconomy:
         plan = month.economic[realm]
         cash = m.cash[realm, "fx"]
         if self.is_essential(commodity):
+            if modern.on(m, "lifeline"):
+                credit += modern.lifeline(m, realm, credit)
             return cash + credit, "Foreign exchange or credit"
         if m.config.get('recovery_stage',0)>=8 and commodity in ('fertilizer','chemicals','farm_equipment','phosphates','industrial_chemicals') and plan['imports']!='essentials':
             protected=max(0,plan['essential_budget']-plan['essential_spending']);protected=min(protected,cash*.40) if m.config.get('recovery_stage',0)>=10 else protected;return max(0,cash+credit-protected)*.90,'Agricultural working capital'
@@ -420,6 +431,8 @@ class CampaignEconomy:
             return min(cash + credit, allowed), "Industrial import budget"
         # Optional orders cannot draw trade credit or consume the essential reserve.
         allowance = max(0, plan["optional_limit"] - plan["discretionary_spending"])
+        if modern.on(m, "licensing"):
+            allowance = max(0, plan["optional_limit"] * modern.optional_imports(m, realm) - plan["discretionary_spending"])
         return min(room * (1 if mode == "open" else .80), allowance), "Discretionary import budget"
 
     def close(self, month, realm, bank):
@@ -441,7 +454,7 @@ class CampaignEconomy:
         principal = m.transfer(month, "credit_repayment", (realm, "fx"), bank, payment)
         plan.update(principal=principal, protected_fx=round(floor, 2), closing_fx=m.cash[realm, "fx"],
                     closing_credit=round(debt - principal, 2))
-        actual = month.finance[realm, "cargo_received"] + month.finance[realm, "freight_received"] * .65
+        actual = month.finance[realm, "cargo_received"] + month.finance[realm, "freight_received"] * .65 + month.finance[realm, "insurance_profit_received"]
         self.receipts[realm] = .75 * self.receipts[realm] + .25 * actual
         self.import_history[realm]=.75*self.import_history[realm]+.25*(plan["essential_spending"]+plan["industrial_spending"]+plan["discretionary_spending"])
         self.earnings_history[realm]=.92*self.earnings_history[realm]+.08*actual

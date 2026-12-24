@@ -3,6 +3,7 @@
 from collections import Counter
 from math import floor
 
+import arms
 from public_procurement import NAVAL
 
 
@@ -39,7 +40,8 @@ def readiness(economy, profiles, months):
         totals = Counter()
         factors = {}
         balanced = "final_shortage" in series[0]["steel"]
-        for c in ("steel", "machinery", "refined", "military", "textiles", "food"):
+        weapons = ("military",) if "military" in series[0] else tuple(arms.GOODS)
+        for c in ("steel", "machinery", "refined", *weapons, "textiles", "food"):
             rows = [m[c] for m in series]
             if balanced:
                 need = sum(sum(row["needs"]) for row in rows)
@@ -65,11 +67,12 @@ def readiness(economy, profiles, months):
         light = yard_index * .34 * (0.45 + .55 * funding_factor) * supply
         min_years = NAVAL["capital"]["months"] / 12 if balanced else 2.8
         capital_years = round(min_years / ((.60 + .40 * funding_factor) * supply), 2) if heavy_slips and supply >= .25 and funding_factor >= .15 else None
-        army_factors = {k: factors[k] for k in ("military", "textiles", "food", "refined")}
+        army_factors = {k: factors.get(k, 1) for k in ("military", "textiles", "food", "refined")}
         if balanced:
-            for c in ("military", "textiles", "refined"):
-                force_need = sum(m[c]["needs"][2] for m in series)
-                army_factors[c] = round(sum(m[c]["use"][2] for m in series) / force_need, 3) if force_need else 1
+            for name, goods in (("military", weapons), ("textiles", ("textiles",)), ("refined", ("refined",))):
+                worth = {c: arms.GOODS[c][1] if c in arms.GOODS else 1 for c in goods}
+                force_need = sum(m[c]["needs"][2] * worth[c] for m in series for c in goods)
+                army_factors[name] = round(sum(m[c]["use"][2] * worth[c] for m in series for c in goods) / force_need, 3) if force_need else 1
         actor = 2 if balanced else 0
         food = [(row[k]["use"][actor] + row[k].get("substituted", [0, 0, 0])[actor], row[k]["needs"][actor])
                 for row in series for k in ("wheat", "rice", "fish", "livestock", "food")]

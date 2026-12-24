@@ -5,6 +5,14 @@ import csv, json, math
 from collections import Counter, defaultdict
 from copy import deepcopy
 from pathlib import Path
+import currency
+import market_response
+import war
+import careful_growth
+import real_uses
+import modern_world
+import new_industries
+import levers
 
 # output: label, parent sector, price multiplier, input tonnes per output tonne, stage
 GOODS = {
@@ -106,7 +114,7 @@ def prepare(project, config, directory):
     e['industries']+=additions; e['development_services']=SERVICES; e['development_specialties']=SPECIALTIES
     return project,config
 
-POLICY_SECTORS={'naval':{'yard','yard_expansion','heavy_slip','repair_yard','merchant','marine_engines','fabricated_steel','steel','machinery'},'continental':{'military','motor_vehicles','rail','rail_equipment','steel'},'agriculture':{'farm','irrigation','fertilizer','farm_equipment','storage','food'},'heavy_industry':{'steel','machine_tools','power','machinery','fabricated_steel'},'commerce':{'port','bulk_terminal','oil_terminal','merchant','storage','service_cap'},'resources':{'extraction','oil_terminal','bulk_terminal','refined','petrochemicals','chemicals','fertilizer'},'technology':{'research','precision_instruments','machine_tools','education'},'self_sufficiency':set()}
+POLICY_SECTORS={'naval':{'yard','yard_expansion','heavy_slip','repair_yard','merchant','marine_engines','fabricated_steel','steel','machinery'},'continental':{'military','tanks','artillery','ammunition','small_arms','motor_vehicles','rail','rail_equipment','steel'},'agriculture':{'farm','irrigation','fertilizer','farm_equipment','storage','food'},'heavy_industry':{'steel','machine_tools','power','machinery','fabricated_steel'},'commerce':{'port','bulk_terminal','oil_terminal','merchant','storage','service_cap'},'resources':{'extraction','oil_terminal','bulk_terminal','refined','petrochemicals','chemicals','fertilizer'},'technology':{'research','precision_instruments','machine_tools','education'},'self_sufficiency':set()}
 
 class Development:
     def __init__(self,m):
@@ -157,7 +165,8 @@ class Development:
             p=m.profiles[r]; pop=d['population']; p['population']=pop; p['urban_share']=d['urban']; p['rural_population']=round(pop*(1-d['urban'])); p['development']=min(.99,(d['education']+d['health']+d['sanitation']+d['power']+d['research'])/4.5)
             labor=.48*pop; p['labor_force']=round(labor); p['skilled_workers']=round(labor*(.12+.43*d['education'])); p['urban_workers']=round(labor*d['urban']); p['development_stats']={k:round(v,5) for k,v in d.items()}
             # Local electricity provision and industrial labor constrain operations; calibrated to opening industry.
-            workforce=.48*pop; industry_workers=workforce*(.12+.17*d['urban']); skilled=workforce*(.12+.43*d['education']); labor_need=self.initial_capital[r]/max(1,self.base_services[r]*12)*self.base[r]*.10 + max(0,d['capital']-self.initial_capital[r])/max(1,self.base_services[r]*12)*self.base[r]*.10; electricity_need=max(1,d['capital']*.00008); power_supply=max(1,self.initial_capital[r]*.00008*(.87+.25*d['power'])*d['productivity']); p['electricity_mwh_month']={'capacity':power_supply,'demand':electricity_need}; p['employment']={'agriculture':round(workforce*(1-d['urban'])*.68),'industry':round(min(industry_workers,labor_need)),'skilled':round(skilled),'military':p['army']+m.procurement.recruited[r]}; p['industrial_operating_factor']=min(1,industry_workers/max(1,labor_need),power_supply/electricity_need)
+            workforce=.48*pop; industry_workers=workforce*(.12+.17*d['urban'])*d.get('joined',1)*war.factory_hands(m,r); skilled=workforce*(.12+.43*d['education']); labor_need=self.initial_capital[r]/max(1,self.base_services[r]*12)*self.base[r]*.10 + max(0,d['capital']-self.initial_capital[r])/max(1,self.base_services[r]*12)*self.base[r]*.10; electricity_need=max(1,d['capital']*.00008); power_supply=max(1,self.initial_capital[r]*.00008*(.87+.25*d['power'])*d['productivity']); p['electricity_mwh_month']={'capacity':power_supply,'demand':electricity_need}; p['employment']={'agriculture':round(workforce*(1-d['urban'])*.68),'industry':round(min(industry_workers,labor_need)),'skilled':round(skilled),'military':p['army']+m.procurement.recruited[r]}; p['industrial_operating_factor']=min(1,industry_workers/max(1,labor_need),power_supply/electricity_need)
+            p['factory_jobs'],p['factory_workers']=labor_need,industry_workers
             if m.config.get('stabilization_stage',0)>=4:p['industrial_efficiency']=1+min(.04,max(0,d['productivity']-1)*.25)
             if m.config.get('recovery_stage',0)>=5:
                 p['industrial_efficiency']=1+min(.18,max(0,d['productivity']-1)*.75)
@@ -166,11 +175,15 @@ class Development:
                 if m.config.get('warfighting_reform_stage',0)>=2:power_supply+=d.get('installed_power_mwh',0)
                 p['electricity_mwh_month']['capacity']=power_supply
                 p['industrial_operating_factor']=min(1,industry_workers/max(1,labor_need),power_supply/electricity_need)
+            p['industrial_operating_factor']*=real_uses.effect(m,r,'power')*war.fed(m,r)
             for c in m.commodities:
                 growth=max(0,d['productivity']-1)*(.25 if c in ('wheat','rice','fish','food','livestock') else .65)
                 if m.config.get('recovery_stage',0)>=5 and r in self.last_real_income and c not in ('wheat','rice','fish','food','livestock','coal','oil','refined','gas'):
                     growth=max(0,min(.35,.65*(self.last_real_income[r][1]/max(1,self.last_real_income[r][0])-1)))
                 m.demand[r,c]=self.base_demand.get((r,c),0)*pop/self.base[r]*(1+growth)
+                if m.floating and not market_response.on(m,'families'):m.demand[r,c]*=currency.appetite(m,r,c)
+            if new_industries.active(m):
+                m.plain_growth.pop(r,None); m.plain_growth[r]=real_uses.growth(m,r); new_industries.richer(m,r,m.plain_growth[r]*self.base[r]/pop-1)
             if m.config.get('recovery_stage',0)>=4:
                 staple=sum(self.base_demand.get((r,c),0) for c in ('wheat','rice','fish','livestock','food'))
                 raw=sum(q for c in ('wheat','rice','fish','livestock','food') for q,_ in self.base_raw.get((r,c),[]))
@@ -180,6 +193,7 @@ class Development:
                     policy=m.config.get('food_policy',{}).get(r,'market');p['reserve_months']['food']={'market':1.3,'strategic_reserve':3.,'self_sufficiency':2.0,'export':1.25,'rationing':2.5}[policy]*d['storage_factor']
                     if policy=='rationing':
                         for c in ('wheat','rice','fish','livestock','food'):m.demand[r,c]*=.95
+            if market_response.on(m,'families'):market_response.family_demand(m,r,n)
             # Model output of each service from labor, productive capacity and institutions.
             scale=(pop/self.base[r])*((.20+.80*d['productivity']) if m.config.get('recovery_stage',0)>=5 else (.65+.35*d['productivity']))*d['service_cap']; vals={s:self.base_services[r]*v*scale for s,v in self.weights[r].items()};
             for s,key in [('education','education'),('healthcare','health'),('professional','education'),('telecom','power'),('freight','rail'),('port_services','rail'),('banking','education'),('insurance','research'),('clearing','education')]:
@@ -188,6 +202,8 @@ class Development:
                 activity=self.last_output[r]; ratio=min(1.3,max(.25,activity))
                 for sector in ('retail','freight','port_services','banking','clearing','insurance','professional','construction','hospitality'):
                     vals[sector]*=(.67+.33*ratio) if m.config.get('recovery_stage',0)>=5 else (.55+.45*ratio)
+            if real_uses.active(m):real_uses.services(m,r,vals)
+            if m.war:vals={s:v*war.at_work(m,r) for s,v in vals.items()}
             p['service_sectors']={s:round(v,2) for s,v in vals.items()}; p['services_value_month']=round(sum(vals.values()),2)
             self.finance(month,r)
         if (n-1)%(3 if m.config.get('recovery_stage',0)>=3 else 12)==0: self.plan(month,n)
@@ -198,7 +214,7 @@ class Development:
         if on(m,'yards'):plan_yards(m,n)
         for r,d in self.data.items():
             reform=m.config.get('stabilization_stage',0)>=3
-            active=[o for o in self.projects[r] if o['remaining']>0 and o['start']<=n and o.get('state')!='cancelled']
+            active=[o for o in self.projects[r] if o['remaining']>0 and o['start']<=n and o.get('state')!='cancelled' and not o.get('private')]
             if reform:
                 # Stop indefinitely stalled appropriations; allow fresh investment while preserving completed work and expenditure.
                 for o in active:
@@ -206,14 +222,14 @@ class Development:
                 active=[o for o in active if o['state']!='cancelled']
                 if len(active)>=3:continue
             elif active:continue
-            p=m.profiles[r]; available=max(0,m.cash[r,'crown']-.4*p['services_value_month'])+max(0,m.cash[r,'estates_firms']-p['services_value_month']); pref=SPECIALTIES.get(r,'').split(); last=self.last.get(r,{})
+            p=m.profiles[r]; available=max(0,m.cash[r,'crown']-.4*p['services_value_month'])+max(0,m.cash[r,'estates_firms']-p['services_value_month']); pref=modern_world.goods_names(m,SPECIALTIES.get(r,'').split()); last=self.last.get(r,{})
             # Recurring appropriations sized by productive income; public and private priorities compete for a limited purse.
             annual_budget=max(.004*self.base_services[r]*12,min(.045*self.base_services[r]*12,available*.27)); candidates=[]
             if reform:annual_budget=max(.005*self.base_services[r]*12,min(.085*self.base_services[r]*12,available*.55+p['services_value_month']*.20))
             if m.config.get('recovery_stage',0)>=3:
                 # Quarterly, smaller modular projects; no commitment without a plausible cash balance.
                 annual_budget=min(.025*self.base_services[r]*12,available*.32+p['services_value_month']*.12)
-            stage=m.config.get('military_industrial_stage',0); policy=m.config.get('industrial_policy',{}).get(r,'self_sufficiency'); favored=POLICY_SECTORS.get(policy,set()) if stage>=7 else set()
+            stage=m.config.get('military_industrial_stage',0); policy=m.config.get('industrial_policy',{}).get(r,'self_sufficiency'); favored=set(modern_world.goods_names(m,POLICY_SECTORS.get(policy,set()))) if stage>=7 else set()
             kinds=['education','health','sanitation','research','power','rail','housing','farm','service_cap','port','storage','merchant','yard']
             if stage>=3:kinds+=['irrigation']
             if stage>=5:kinds+=['extraction']
@@ -253,7 +269,7 @@ class Development:
                     if k=='service_cap' and any(x in SERVICES for x in pref):need+=.20
                     if k=='farm' and last.get('food_gap',0)>.03:need+=.22
                 if reform:
-                    mats=PROJECT_MATERIALS[k]; cover=sum(1-min(1,last.get('gaps',{}).get(c,.15)) for c in mats)/len(mats)
+                    mats=modern_world.shares(m,PROJECT_MATERIALS[k]); cover=sum(1-min(1,last.get('gaps',{}).get(c,.15)) for c in mats)/len(mats)
                     need=.8*need+.2*cover if need>0 else 0
                 if m.config.get('military_industrial_revision',0)>=2 and k in ('farm','irrigation','storage') and need>0:need+=min(.85,last.get('food_gap',0)*12)
                 if stage>=5:
@@ -263,12 +279,12 @@ class Development:
                 if on(m,'yards') and k in YARD_MINIMUM:
                     need=0  # shipyards have their own programme in warfighting_reform.plan_yards
                 candidates.append((need*1.15,k,None))
-            for c in sorted(set(pref)|set(k for k,v in last.get('gaps',{}).items() if v>.15)|favored):
+            for c in market_response.arsenals(m,r) if market_response.on(m,'investors') else sorted(set(pref)|set(k for k,v in last.get('gaps',{}).items() if v>.15)|favored):
                 if c not in m.anchor or c not in GOODS and c not in {x['commodity'] for x in m.plants[r]} and not (stage>=5 and m.catalog[c].get('inputs_tonnes_per_output_tonne')): continue
                 # Assess shortage, existing exports and an adjacent sector, not just raw prices.
                 gap=last.get('gaps',{}).get(c,.1); exported=last.get('exports',{}).get(c,0); demand=m.demand.get((r,c),0)*12
                 if c in GOODS:
-                    inputs=GOODS[c][3]; input_security=sum(1-last.get('gaps',{}).get(k,.15) for k in inputs)/max(1,len(inputs))
+                    inputs=modern_world.recipe(m,c,GOODS[c][3]); input_security=sum(1-last.get('gaps',{}).get(k,.15) for k in inputs)/max(1,len(inputs))
                 else: input_security=.78
                 score=(.44+min(.6,gap)+min(.22,exported/max(1,demand)) + (.18 if c in pref else 0))*input_security
                 if reform:
@@ -282,9 +298,9 @@ class Development:
                     score*=1.42 if existing else 1.10
                     if c in ('steel','machinery','chemicals','fertilizer','cement','textiles','fabricated_steel','machine_tools'):score+=.18*input_security
                     if m.config.get('recovery_stage',0)>=8 and existing and c in ('fertilizer','chemicals','machinery','steel','cement','rail_equipment','farm_equipment'):score+=.22*input_security
-                if stage>=5 and c in ('military','marine_engines','machine_tools','fabricated_steel','steel','machinery','fertilizer','chemicals','refined_copper'):score+=.28*input_security
+                if stage>=5 and c in ('military','tanks','artillery','ammunition','small_arms','marine_engines','machine_tools','fabricated_steel','steel','machinery','fertilizer','chemicals','refined_copper'):score+=.28*input_security
                 if c in favored:score*=1.45
-                if m.config.get('military_industrial_revision',0)>=2 and c in ('fertilizer','chemicals','farm_equipment','marine_engines','military','machine_tools'):score+=.15*input_security
+                if m.config.get('military_industrial_revision',0)>=2 and c in ('fertilizer','chemicals','farm_equipment','marine_engines','military','tanks','artillery','ammunition','small_arms','machine_tools'):score+=.15*input_security
                 candidates.append((investment_case(m,r,c,score),'factory',c))
             # Two to three coexisting projects, with different sectors and so no one-time scripted finish.
             candidates.sort(reverse=True,key=lambda q:(q[0],q[1],q[2] or '')); chosen=[]
@@ -318,14 +334,14 @@ class Development:
                         paid=m.transfer(month,'development_loan',(k,'fx'),(r,'fx'),amount); self.foreign_loans[k,r]+=paid
 
     def project_bill(self,o):
-        cost=o['budget']/o['months'];return {c:cost*w/max(1,self.m.anchor[c]) for c,w in PROJECT_MATERIALS[o['kind']].items()}
+        cost=o['budget']/o['months'];return {c:cost*w/max(1,self.m.anchor[c]) for c,w in modern_world.shares(self.m,PROJECT_MATERIALS[o['kind']]).items()}
 
     def reserve_materials(self,month,n):
         m=self.m;target=Counter()
         for r,orders in self.projects.items():
             for o in orders:
                 if o['remaining']<=0 or o['start']>n or o.get('state')=='cancelled':continue
-                payer=(r,'estates_firms' if o['kind'] in ('factory','service_cap','merchant','extraction') else 'crown')
+                payer=(r,'estates_firms' if o['kind'] in ('factory','service_cap','merchant','extraction') or o.get('dock') else 'crown')
                 # Only reserve amounts for projects whose next stage is funded or close to funded.
                 if m.cash[payer]<o['budget']/o['months']*.55:continue
                 for c,q in self.project_bill(o).items():target[r,c]+=q
@@ -344,7 +360,7 @@ class Development:
             d=self.data[r];p=m.profiles[r];bank=(r,'bank')
             for o in orders:
                 if o['remaining']<=0 or o['start']>n or o.get('state')=='cancelled':continue
-                kind=o['kind'];private=kind in ('factory','service_cap','merchant','extraction');payer=(r,'estates_firms' if private else 'crown');cost=o['budget']/o['months'];goods=self.project_bill(o)
+                kind=o['kind'];private=kind in ('factory','service_cap','merchant','extraction') or bool(o.get('dock'));payer=(r,'estates_firms' if private else 'crown');cost=o['budget']/o['months'];goods=self.project_bill(o)
                 due=cost+sum(q*(m.prices[r,c]-m.anchor[c]) for c,q in goods.items());due=max(cost*.55,due)
                 if any(self.reserved[r,c]+1e-6<q for c,q in goods.items()):
                     o['state']='materials';o['stalled']=o.get('stalled',0)+1;continue
@@ -382,7 +398,7 @@ class Development:
                 material_share=.16 if kind in ('education','health','sanitation','research','service_cap') else .42
                 weights={'steel':.35,'cement':.40,'machinery':.25}; goods={c:cost*material_share*w/max(1,m.prices[r,c]) for c,w in weights.items()}
                 reform=m.config.get('stabilization_stage',0)>=3
-                if reform:goods={c:cost*w/max(1,m.prices[r,c]) for c,w in PROJECT_MATERIALS[kind].items()}
+                if reform:goods={c:cost*w/max(1,m.prices[r,c]) for c,w in modern_world.shares(m,PROJECT_MATERIALS[kind]).items()}
                 # A funded development program may procure a small part of current non-household civilian purchases.
                 redirects={}
                 if reform:
@@ -418,13 +434,16 @@ class Development:
                     for a,q in base.get(group,{}).items():base[group][a]+=q*ratio; m.recipes[r,a]+=q*ratio/12
                 o['site']=base['city']; o['capacity_added']=delta
             elif (c in GOODS or (m.config.get('military_industrial_stage',0)>=5 and m.catalog[c].get('inputs_tonnes_per_output_tonne'))) and m.plants[r]:
-                template=max(m.plants[r],key=lambda x:x['potential_output_tonnes_year']*m.anchor[x['commodity']]); delta=real_spent*.6/max(1,m.anchor[c]); recipe={a:delta*v for a,v in (GOODS[c][3] if c in GOODS else m.catalog[c]['inputs_tonnes_per_output_tonne']).items()}; base={**template,'id':'NEW-'+o['id'],'commodity':c,'potential_output_tonnes_year':delta,'output_tonnes_year':delta,'potential_inputs_tonnes_year':recipe,'inputs_tonnes_year':recipe,'optional_market_inputs':{},'rubber_sensitive_output':0}; m.plants[r].append(base); m.economy['industries'].append(base); o['site']=base['city'];o['capacity_added']=delta
+                template=max(m.plants[r],key=lambda x:x['potential_output_tonnes_year']*m.anchor[x['commodity']]); delta=real_spent*.6/max(1,m.anchor[c]); recipe={a:delta*v for a,v in (modern_world.recipe(m,c,GOODS[c][3]) if c in GOODS else m.catalog[c]['inputs_tonnes_per_output_tonne']).items()}; base={**template,'id':'NEW-'+o['id'],'commodity':c,'potential_output_tonnes_year':delta,'output_tonnes_year':delta,'potential_inputs_tonnes_year':recipe,'inputs_tonnes_year':recipe,'optional_market_inputs':{},'rubber_sensitive_output':0}; m.plants[r].append(base); m.economy['industries'].append(base); o['site']=base['city'];o['capacity_added']=delta
+                if real_uses.active(m):real_uses.add_small_inputs(m,base)
                 for a,q in recipe.items():m.recipes[r,a]+=q/12
                 # Domestic production can now be connected to real terrain-checked routes.
                 point=(base['x'],base['y']); m.network.origins[r,c].append((delta,base['city'],point))
                 for a,q in recipe.items():m.network.destinations[r,a].append((q,base['city'],point))
                 m.options.cache_clear();m.network.feeder.cache_clear();m.network.overland.cache_clear()
             d['capital']+=real_spent
+            if o.get('private'):market_response.installed(m,r,o,base)
+        elif o.get('dock'):careful_growth.open_dock(m,r,o)
         elif k=='port' and m.network.port_ids[r]:
             q=max(m.network.port_ids[r],key=lambda q:self.last.get(r,{}).get('ports',{}).get(q,0)); port=m.network.ports[q]; factor=1+gain; port['monthly_tonnes']=round(port['monthly_tonnes']*factor);port['capacity']={a:round(v*factor) for a,v in port['capacity'].items()};o['site']=port['name'];o['capacity_added']=gain
         elif k=='merchant': p['merchant_payload']={a:round(v*(1+gain)) for a,v in p['merchant_payload'].items()};o['capacity_added']=gain
@@ -474,14 +493,14 @@ class Development:
         for r,d in self.data.items():
             p=m.profiles[r]; g={c:month.goods[r,c] for c in m.commodities}; food=['wheat','rice','fish','livestock','food']; need=sum(g[c]['needs'][0] for c in food); short=sum(max(0,g[c]['needs'][0]-g[c]['use'][0]-g[c]['substituted'][0]) for c in food)/max(1,need); fuel=sum(g[c]['final_shortage'] for c in ('coal','oil','refined','gas'))/max(1,sum(sum(g[c]['needs']) for c in ('coal','oil','refined','gas'))); living[r]=d['health']*.35+d['education']*.25+min(.60,summaries[r]['household_income']*12/max(1,d['population'])/120)-short
             birth=max(.012,.036-.016*d['education']-.006*d['urban']); death=max(.005,.025-.017*d['health']-.006*d['sanitation']+short*.06); births=round(d['population']*birth/12); deaths=round(d['population']*death/12); d['population']+=births-deaths;d['births']+=births;d['deaths']+=deaths
-            d['urban']=min(.83,d['urban']+max(0,.0011*(d['education']+d['power'])*d['housing'])); d['productivity']*=1+max(-.002,(.003+.011*d['education']+.009*d['research']+.006*d['power']-.014*short-.008*fuel)/12)
+            d['urban']=min(.83,d['urban']+max(0,.0011*(d['education']+d['power'])*d['housing'])*(max(.3,min(2,m.wage[r]**3)) if market_response.on(m,'wages') else 1)); d['productivity']*=1+max(-.002,(.003+.011*d['education']+.009*d['research']+.006*d['power']-.014*short-.008*fuel)/12)
             # Farm and industrial productivity improve with physical investment, bounded by workforce/material availability.
             if m.config.get('recovery_stage',0)>=4:
                 # Existing knowledge diffusion and actual fertilizer consumption increase attainable yields; no guaranteed GDP growth.
                 fertilizer=g['fertilizer'];access=min(1,sum(fertilizer['use'])/max(1,sum(fertilizer['needs'])))
                 annual_yield=(.003+.010*d['education']+.009*d['research'])*(.35+.65*access)
                 if m.config.get('military_industrial_stage',0)>=3:
-                    machine=g['farm_equipment'];fuel=g['refined'];cover=lambda x:min(1,sum(x['use'])/max(1,sum(x['needs'])));annual_yield=min(.015,(.005+.010*d['education']+.007*d['research'])*(.40+.35*access+.15*cover(machine)+.10*cover(fuel)))
+                    machine=g['farm_equipment' if 'farm_equipment' in g else 'machinery'];fuel=g['refined'];cover=lambda x:min(1,sum(x['use'])/max(1,sum(x['needs'])));annual_yield=min(.015,(.005+.010*d['education']+.007*d['research'])*(.40+.35*access+.15*cover(machine)+.10*cover(fuel)))
                 d['agronomy']*=1+annual_yield/12
                 d['agronomy']=min(1.30,d['agronomy'])
             if m.config.get('recovery_stage',0)>=5:
@@ -490,7 +509,7 @@ class Development:
                 real_income=summaries[r].get('household_disposable_income',summaries[r]['household_income'])*12/max(1,d['population'])/max(.25,nominal/max(1,real))
                 old=self.last_real_income.get(r,(max(1,real_income),real_income));smoothed=.8*old[1]+.2*real_income;self.last_real_income[r]=(old[0],smoothed)
                 d['real_household_income_per_capita']=real_income
-                d['living_standard']=max(0,min(1,.35*min(1,real_income/120)+.25*(1-short)+.15*(d['health']+d['sanitation'])/2+.10*d['education']+.10*d['housing']+.05*(1-min(1,sum(g[c]['final_shortage'] for c in ('textiles','clothing','consumer','furniture'))/max(1,sum(sum(g[c]['needs']) for c in ('textiles','clothing','consumer','furniture')))))))
+                d['living_standard']=max(0,min(1,.35*min(1,real_income/120)+.25*(1-short)+.15*(d['health']+d['sanitation'])/2+.10*d['education']+.10*d['housing']+.05*(1-min(1,sum(g[c]['final_shortage'] for c in ('textiles','clothing','consumer','furniture') if c in g)/max(1,sum(sum(g[c]['needs']) for c in ('textiles','clothing','consumer','furniture') if c in g))))))
                 living[r]=d['living_standard']
             for key,rows in self.base_raw.items():
                 if key[0]==r:
@@ -500,7 +519,8 @@ class Development:
                         factor*=1+min(.15,max(0,d['productivity']-1)*(.35+.45*m.prior_farm_access[r]))
                         if m.config.get('recovery_stage',0)>=4:factor*=d['agronomy']
                         if m.config.get('military_industrial_stage',0)>=3 and key[1] not in ('fish','livestock'):factor*=d['irrigation']
-                    elif m.config.get('military_industrial_stage',0)>=5 and key[1] in ('oil','gas','coal','iron','copper','tin','nickel','bauxite','sulfur','phosphates','salt','uranium','gold','silver','gems','marble','tungsten'):factor*=d['extraction_factor']
+                    elif m.config.get('military_industrial_stage',0)>=5 and key[1] in ('oil','gas','coal','iron','copper','tin','nickel','bauxite','sulfur','phosphates','salt','uranium','gold','silver','gems','diamonds','colored_gems','jade','amber','marble','tungsten'):factor*=d['extraction_factor']
+                    if real_uses.active(m):factor*=real_uses.output_effect(m,r,key[1])
                     m.raw[key]=[(q*factor,lat) for q,lat in rows]
             goods_va=sum((month.production[r,c]-month.intermediate[r,c])*m.anchor[c] for c in m.commodities)
             if not hasattr(self,'opening_goods_va'):self.opening_goods_va={}
@@ -526,7 +546,7 @@ class Development:
             for buyer,p in m.profiles.items():
                 room=max(0,m.cash[buyer,'fx']-month.economic[buyer]['essential_budget']-.45*p['opening_fx']); budget=min(room*.008,p['service_sectors'][sector]*.025)
                 if budget<1:continue
-                eligible=[r for r in m.realms if r!=buyer and remaining[r]>1 and m.diplomacy.stance(buyer,r,n)!='war']
+                eligible=[r for r in m.realms if r!=buyer and remaining[r]>1 and m.diplomacy.stance(buyer,r,n)!='war' and not levers.shut(m,buyer,r)]
                 if not eligible:continue
                 seller=max(eligible,key=lambda r:(m.profiles[r]['development']+.045*m.diplomacy.score(buyer,r,n)+(.18 if sector in SPECIALTIES.get(r,'').split() else 0),r)); paid=m.transfer(month,'service_'+sector,(buyer,'fx'),(seller,'fx'),min(budget,remaining[seller]));remaining[seller]-=paid
 

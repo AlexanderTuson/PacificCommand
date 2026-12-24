@@ -1384,7 +1384,7 @@ Final kingdom name, royal house and person; exact Vietnamese/Maya/Balinese cultu
 
 **Culture and government:** Hereditary highland monarchy with ancient provincial estates, local councils, stone fortifications and dynastic court traditions. Vanuan kinship, language and chiefly institutions remain distinct, with different levels of integration into Maravian society.
 
-**Geography and economy:** Mountainous, difficult to conquer and weaker than its major neighbors. The 1942 establishment is 7 million inhabitants, 60,000 standing army personnel, four opening map divisions and a small fleet of one light cruiser and five destroyers; no major naval force. Mountain geography, diplomatic balancing and domestic cohesion remain vital to its sovereignty.
+**Geography and economy:** Mountainous, difficult to conquer and weaker than its major neighbors. The 1942 establishment is 10 million inhabitants, 60,000 standing army personnel, four opening map divisions and a small fleet of one light cruiser and five destroyers; no major naval force. Mountain geography, diplomatic balancing and domestic cohesion remain vital to its sovereignty.
 
 **History:** Maravia remains independent through foreign intervention in the 1696–1704 succession crisis; provincial councils gain taxation and infrastructure rights. An earlier 1392–1401 succession dispute remains a separate working proposal. Industrialization and centralization in the nineteenth century create competing interests in provincial privileges, industry and political reform. During the War of the Eastern Crowns (1927–1932), Maravia reluctantly joins Savarene, Daranow and Tharawa against Aravela, committing relatively little military strength. It retains sovereignty without territorial change in the settlement.
 

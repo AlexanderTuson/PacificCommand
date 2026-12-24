@@ -3,7 +3,7 @@
 These user-established corrections supersede conflicting passages in rulers.md and the older atlas. Proposed scenes, relationships and literary rankings from discussion are not canon.
 
 ## Walim — Samira Lacoste
-Samira is an upjumped commoner who married into royalty, killed her husband and now rules. Glamorous and fashion-forward rather than conventionally queenly, she has the appearance and public magnetism of a film star. She is exceptionally cunning, persuasive, intelligent and diplomatic. The elite royal guard is fiercely loyal to her and her young son. Olympias is the character inspiration; her son has the potential for an Alexander-like trajectory, but his future is not predetermined. Motives and circumstances of the murder remain to be established.
+Samira is an upjumped commoner who married into royalty, killed her husband and now rules. Glamorous and fashion-forward rather than conventionally queenly, she has the appearance and public magnetism of a film star. She was an actress (user confirmed, 22 December 2026); her films and career dates remain open. She is exceptionally cunning, persuasive, intelligent and diplomatic. The elite royal guard is fiercely loyal to her and her young son. Olympias is the character inspiration; her son has the potential for an Alexander-like trajectory, but his future is not predetermined. Motives and circumstances of the murder remain to be established.
 
 ## Yaxara — Itzam Kaan Traan
 Inspired by the Maya Snake Kings. A thin, wiry, deeply isolated divine monarch, obsessed with his kingship and convinced of his godhood. Tyrannical, detached from political reality and not especially intelligent; powerful court figures manipulate him, although his symbolic authority remains immense. Yaxara is an ancient, highly isolationist jungle civilization with Vietnamese, Mayan and Balinese influences. Its strategic straits make isolation difficult. Oravento and Chavaran invaded in the historical struggle for the straits; Itzam did not understand the situation adequately. Exact chronology requires the missing historical timeline.
@@ -13,6 +13,10 @@ Arslan is the crown prince, not the reigning king. His elderly father remains so
 
 ## Aravela and Savarene
 A serious naval and geopolitical rivalry is established between Aravela and Savarene. Edward Thiridhamma embodies a British-influenced maritime aristocratic identity; his portrait includes his wife. Further marital characterization and the specific origins and balance of the naval rivalry remain open for development.
+
+## 1942 populations and old war debts (approved 22 December 2026)
+- The populations in FORCE_ESTABLISHMENTS_1942.md are the approved New 1942 figures and replace every earlier number. The world total is 1,085,200,000. Armies and fleets are unchanged.
+- Eleven nations begin 1942 owing war debts to other crowns, $2.145bn in all. The approved list of debtors, lenders and reasons is in [Old War Debts](../worldbuilding/economy/Old%20War%20Debts%20-%20Draft.md).
 
 ## Source precedence
 - This file overrides conflicting character descriptions in the imported December ruler roster.

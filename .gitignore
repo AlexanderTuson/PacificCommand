@@ -10,4 +10,6 @@ output/
 # Economy simulation run output
 worldbuilding/economy/engine/* Campaign/
 worldbuilding/economy/engine/* Test/
+worldbuilding/economy/engine/Many Worlds/
+worldbuilding/economy/Run Data/
 worldbuilding/economy/engine/Military Industrial Stage *

@@ -1,7 +1,13 @@
 """Bilateral relations and directed commercial terms for Atlas scenarios."""
 
 STANCES = {"neutral", "trade", "allied", "rival", "hostile", "war"}
-CONTROLLED = {"military", "uranium"}
+ARMS = {"military", "tanks", "artillery", "ammunition", "small_arms"}
+CONTROLLED = {*ARMS, "uranium"}
+
+
+def cool(diplomacy, a, b, month):
+    """Whether two nations are too cool for loans and investment."""
+    return diplomacy.score(a, b, month) < getattr(diplomacy, "COOL", 0)
 
 
 class Diplomacy:
@@ -56,12 +62,14 @@ class Diplomacy:
     def score(self,a,b,month):
         return self.scores[month].get(tuple(sorted((a,b))),0)
 
+    felt = score      # how much of the score traders mind; relations.py changes this
+
     def terms(self, exporter, importer, commodity, month, profiles):
         stance = self.stance(exporter, importer, month)
         bias, risk, tariff = {"allied": (-.07, .008, .65), "trade": (-.035, .010, .78),
                               "rival": (.09, .022, 1.30), "hostile": (.18, .034, 1.60)}.get(stance, (0, .012, 1))
-        score=self.score(exporter,importer,month)
-        strategic=commodity in {"wheat","rice","fish","livestock","food","coal","oil","refined","gas","iron","steel","military","machinery","fertilizer"}
+        score=self.felt(exporter,importer,month)
+        strategic=commodity in ARMS or commodity in {"wheat","rice","fish","livestock","food","coal","oil","refined","gas","iron","steel","military","machinery","fertilizer"}
         bias += (-score*(.028 if strategic else .016)) if score>0 else -score*(.085 if strategic else .032)
         if self.stage>=5 and score<0 and commodity in {"wheat","rice","fish","livestock","food","flour","milled_rice","canned_fish","meat_dairy","coal","oil","refined","gas","fertilizer"}:
             # Civilian necessity remains commercially possible even in hostile peacetime relations.

@@ -13,13 +13,19 @@ from pathlib import Path
 from market_industry import readiness
 from trade_economy import Market
 from warfighting_reform import FEATURES
+from modern_economy import MODERN_FEATURES
+import banks
+import free_market
+import market_response
+import modern_world
+import new_1942
 from trade_network import rounded
 from run_military_industrial import source, scenario
 from run_recovery import network_setup
 from build_trade_atlas import read_json
 
 HERE = Path(__file__).resolve().parent
-OUTPUT = ("steel fabricated_steel machinery machine_tools marine_engines military oil refined coal "
+OUTPUT = ("steel fabricated_steel machinery machine_tools marine_engines military tanks artillery ammunition small_arms oil refined coal "
           "electrical_equipment chemicals explosives textiles food").split()
 FUEL = ("coal", "oil", "refined", "gas")
 FOODS = ("wheat", "rice", "fish", "livestock", "food")
@@ -82,11 +88,21 @@ def yearly(m, months):
         t["arsenal"] = sum(q * m.anchor[c] for (k, c), q in m.arsenal.items() if k == r)
         t["foreign_bonds"] = sum(q for (_, b), q in m.development.foreign_bonds.items() if b == r)
         for plant in m.plants[r]:
-            if plant["commodity"] in ("machine_tools", "marine_engines", "military", "fabricated_steel", "steel", "refined"):
+            if plant["commodity"] in ("machine_tools", "marine_engines", "military", "tanks", "artillery", "ammunition", "small_arms", "fabricated_steel", "steel", "refined"):
                 t["cap_" + plant["commodity"]] += plant["potential_output_tonnes_year"]
         t["cash_bank"] = m.cash[r, "bank"]
         t["fx"] = end["foreign_reserves"]
+        if "currency" in end:
+            t["rate"] = end["currency"]["rate"]
+            t["balance"] = sum(mo["realms"][r]["currency"]["balance"] for mo in months)
         t["debt"] = end["debt"]
+        t["stability_loans"] = m.stability_loans[r]
+        if banks.active(m):
+            t["bank_loans"] = sum(q for (_, b, _), q in m.loans.items() if b == r)
+            t["lent_abroad"] = sum(q for (a, _, _), q in m.loans.items() if a == r) + sum(q for (a, _), q in m.deposits.items() if a == r)
+        if hasattr(m, "war_debts"):
+            t["war_debt"] = new_1942.owed(m, r)
+            t["war_debt_late"] = sum(q for (_, b), q in m.war_debt_arrears.items() if b == r)
         t["public_loans"] = m.development.public_loans[r]
         t["stressed"] = end["debt"] >= .95 * end.get("credit_limit", m.profiles[r]["credit_limit"])
         t["naval_budget"] = q["naval_budget_estimate"]
@@ -97,13 +113,28 @@ def yearly(m, months):
         t["capital_ready"] = q["capital_years"] is not None
         t["yard_index"] = sum(y["index"] for y in q["yards"])
         t["population"] = m.profiles[r]["population"]
-        t["army"] = m.profiles[r]["army"] + m.procurement.recruited[r]
+        t["army"] = m.profiles[r]["army"] + m.procurement.recruited[r] + (m.called[r] if m.war else 0)
         t["warships"] = m.profiles[r]["warships"] + m.procurement.commissioned[r]
         t["operating"] = m.profiles[r].get("industrial_operating_factor", 1)
         for o in m.development.completed[r]:
             t["done_" + o["kind"] + (":" + o["commodity"] if o["kind"] == "factory" else "")] += 1
         rows[r] = {k: round(float(v), 3) for k, v in t.items()}
     return rows
+
+
+def by_good(m, months):
+    """Tonnes made, needed, short and exported in a year: {good: {realm: [made, need, short, exported]}}."""
+    table = {}
+    for c in m.commodities:
+        rows = {}
+        for r in m.realms:
+            g = [mo["goods"][r][c] for mo in months]
+            row = [sum(x["produced"] for x in g), sum(sum(x["needs"]) + x["input_need"] for x in g),
+                   sum(x["final_shortage"] for x in g), sum(x["departed"] for x in g)]
+            if any(row):
+                rows[r] = [round(v, 4) for v in row]
+        table[c] = rows
+    return table
 
 
 def remember_geometry(net, seed, cache):
@@ -151,6 +182,7 @@ def load(cache, conf, fleets):
     slim(net)
     remember_geometry(net, seed, Path(cache))
     world = read_json(HERE / "Military Industrial Stage 8.atlas.json")["frames"][0]["world"]
+    modern_world.apply(world, conf)
     if fleets == "approved":
         approved = read_json(HERE / "Approved Fleets 1942.json")["warships"]
         for row in world["economy"]["nations"]:
@@ -160,7 +192,10 @@ def load(cache, conf, fleets):
     net._build_endpoints()
     net.ports = copy.deepcopy(net.opening_ports)
     net.port_ids = copy.deepcopy(net.opening_port_ids)
-    return Market(world, net, conf)
+    m = Market(world, net, conf)
+    modern_world.enlarge_ports(m, read_json(HERE / "Harbour Upgrades 1942.json")["ports"])
+    modern_world.widen_straits(m)
+    return m
 
 
 def add_war(conf, sides, first, last):
@@ -174,23 +209,30 @@ def add_war(conf, sides, first, last):
         conf["realms"][r] = {**conf["realms"].get(r, {}), "mobilization": 1, "mobilization_month": first, "mobilization_end": last}
 
 
-def run(name, cache, out, stage, features, months, fleets, changes=None, war=None):
-    unknown = set(features) - set(FEATURES)
+def run(name, cache, out, stage, features, months, fleets, changes=None, war=None, world=()):
+    unknown = set(features) - set(FEATURES) - set(MODERN_FEATURES)
     if unknown or (features and not stage):
         raise ValueError(f"Unknown features {unknown}, or features used without stage 1 or 2")
     conf = scenario(8, 10)
-    conf.update(military_industrial_revision=2, warfighting_reform_stage=stage,
-                warfighting_features=list(features), name=name, **(changes or {}))
+    conf.update(military_industrial_revision=2, warfighting_reform_stage=stage, warfighting_features=list(features),
+                world_steps=list(world), name=name, **(changes or {}))
     if war:
         add_war(conf, war[:2], int(war[2]), int(war[3]))
     m = load(cache, conf, fleets)
     began = time.time()
-    result = {"name": name, "stage": stage, "features": list(features), "fleets": fleets, "changes": changes or {}, "war": war,
-              "names": {r: row["name"] for r, row in m.realms.items()}, "years": {}}
+    result = {"name": name, "stage": stage, "features": list(features), "world": list(world), "fleets": fleets, "changes": changes or {}, "war": war,
+              "names": {r: row["name"] for r, row in m.realms.items()}, "years": {}, "goods": {}, "money": {},
+              "prices": {c: m.anchor[c] for c in m.commodities}}
     path = Path(out) / f"{name}.json"
 
     def keep(market, number):
         result["years"][market.year + number // 12 - 1] = yearly(market, market.all_months)
+        result["goods"][market.year + number // 12 - 1] = by_good(market, market.all_months)
+        if market.free:
+            result.setdefault("home_prices", {})[market.year + number // 12 - 1] = free_market.yearly_prices(market)
+        if market.react:
+            result.setdefault("business", {})[market.year + number // 12 - 1] = market_response.yearly(market)
+        result["money"][market.year + number // 12 - 1] = round(sum(market.cash.values()), 2)
         result["seconds"] = round(time.time() - began)
         path.write_text(json.dumps(result, ensure_ascii=False), encoding="utf8")
         # Delivered shipment records are only needed by the map; drop them to save memory.
@@ -218,6 +260,7 @@ def main():
     a.add_argument("--prior", type=Path)
     a.add_argument("--stage", type=int, default=0)
     a.add_argument("--features", nargs="*", default=[])
+    a.add_argument("--world", nargs="*", default=[], choices=modern_world.WORLD_STEPS)
     a.add_argument("--months", type=int, default=120)
     a.add_argument("--fleets", choices=("original", "approved"), default="approved")
     a.add_argument("--changes", type=json.loads, default={})
@@ -228,7 +271,7 @@ def main():
     if a.action == "prepare":
         prepare(a.cache, a.prior)
     else:
-        run(a.name, a.cache, a.out, a.stage, a.features, a.months, a.fleets, a.changes, a.war)
+        run(a.name, a.cache, a.out, a.stage, a.features, a.months, a.fleets, a.changes, a.war, a.world)
 
 
 if __name__ == "__main__":

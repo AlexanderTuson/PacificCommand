@@ -13,6 +13,11 @@ All money moves through Market.transfer, so nothing here can create cash. Goods 
 from collections import Counter
 from math import floor
 
+import arms
+import levers
+from modern_world import shares
+from trade_policy import cool
+
 FEATURES = ("circulation", "foreign_bonds", "contracts", "industry", "yards", "exports")
 # Share of tax income each strategy commits to new ships, recruits and arsenals.
 PROGRAM_SHARE = {"naval": .20, "continental": .18, "heavy_industry": .13, "technology": .13}
@@ -22,7 +27,7 @@ PROGRAM_MIX = {"naval": (.72, .06, .22), "continental": (.30, .30, .40)}
 OTHER_MIX = (.50, .15, .35)
 ARSENAL = {"military": .60, "explosives": .15, "refined": .15, "marine_engines": .10}
 STRATEGIC = ("machine_tools", "marine_engines", "fabricated_steel", "military", "explosives", "electrical_equipment",
-             "precision_instruments", "refined_copper", "motor_vehicles", "rail_equipment")
+             "precision_instruments", "refined_copper", "motor_vehicles", "rail_equipment", *arms.GOODS)
 YARD_MINIMUM = {"heavy_slip": 20_000_000, "yard_expansion": 8_000_000, "repair_yard": 4_000_000}
 YARD_MONTHS = {"heavy_slip": 12, "yard_expansion": 8, "repair_yard": 8}
 BERTH_INDEX = 5  # capacity index worked by one building berth
@@ -60,12 +65,14 @@ def foreign_bonds(m, month, number):
 
     A treasury may owe foreigners at most seven months of its national service output (under half of GDP). Every loan is recorded lender by lender, pays interest and is repaid from spare treasury cash.
     """
+    import modern_economy as modern
     d = m.development
+    wary = {r: modern.strain(m, r) for r in m.realms}
     for (lender, borrower), owed in list(d.foreign_bonds.items()):
         crown, homes = (borrower, "crown"), (lender, "households")
         if owed <= 0 or m.diplomacy.stance(lender, borrower, number) == "war":
             continue
-        m.transfer(month, "foreign_bond_interest", crown, homes, owed * .003)
+        m.transfer(month, "foreign_bond_interest", crown, homes, owed * .003 * (1 + .5 * wary[borrower]))
         spare = max(0, m.cash[crown] - outlay_reserve(m, borrower) - appropriation(m, borrower))
         d.foreign_bonds[lender, borrower] -= m.transfer(month, "foreign_bond_repayment", crown, homes, min(owed * .012, spare * .25))
     owed = {r: sum(q for (_, b), q in d.foreign_bonds.items() if b == r) for r in m.realms}
@@ -73,9 +80,13 @@ def foreign_bonds(m, month, number):
     room = {}
     for r in m.realms:
         thin = max(0, 1 - m.cash[r, "households"] / (.35 * base[r]))
+        if modern.currency.active(m):
+            # Borrow abroad when the foreign reserve runs low, and less as falling money makes the debt heavier.
+            thin = max(0, 1 - modern.currency.reserve_cover(m, r))
+            base[r] *= min(1, m.rate[r])
         # Lenders look at the size of the economy, not at this month's taxes; otherwise one bad year
         # would close the market exactly when a nation needs it.
-        room[r] = min(max(0, 7 * base[r] - owed[r]), thin * .12 * base[r])
+        room[r] = min(max(0, 7 * base[r] - owed[r]), thin * .12 * base[r]) * (1 - modern.dial(m, "BRAKE_LOANS") * wary[r])
     for lender in m.realms:
         idle = max(0, m.cash[lender, "households"] - .6 * base[lender]) * .12
         if idle < 1000:
@@ -83,7 +94,7 @@ def foreign_bonds(m, month, number):
         weight = {}
         for r, q in room.items():
             score = m.diplomacy.score(lender, r, number)
-            if q > 1 and r != lender and score >= 0 and m.diplomacy.stance(lender, r, number) not in ("war", "hostile", "rival"):
+            if q > 1 and r != lender and not cool(m.diplomacy, lender, r, number) and m.diplomacy.stance(lender, r, number) not in ("war", "hostile", "rival"):
                 weight[r] = q * (1 + .15 * score)
         total = sum(weight.values())
         for r, w in weight.items():
@@ -105,9 +116,8 @@ def berths(m, r):
 
 
 def hull_cost(m, r, spec):
-    goods = dict(spec["monthly_goods"])
-    goods.update(marine_engines=goods["machinery"] * .35, fabricated_steel=goods["steel"] * .20)
-    return spec["monthly_cost"] + sum(q * m.prices[r, c] for c, q in goods.items())
+    goods, other = arms.hull(m, spec)
+    return other + sum(q * m.prices[r, c] for c, q in goods.items())
 
 
 def plan_programs(m, number, naval):
@@ -116,7 +126,7 @@ def plan_programs(m, number, naval):
         return
     for r, p in m.profiles.items():
         income, strategy = monthly_revenue(m, r), policy(m, r)
-        budget = income * PROGRAM_SHARE.get(strategy, OTHER_SHARE)
+        budget = income * PROGRAM_SHARE.get(strategy, OTHER_SHARE) * levers.forces(m, r)
         ships, recruits, _ = PROGRAM_MIX.get(strategy, OTHER_MIX)
         orders = m.procurement.orders[r]
         active = [o for o in orders if o["completed"] < o["quantity"]]
@@ -151,14 +161,17 @@ def plan_programs(m, number, naval):
 
 def arsenal_wants(m, r):
     """Tonnes ordered this month for the national war reserve; stops at a year of peacetime use."""
+    import war
+    if war.first(m, r):
+        return {}   # everything goes to the troops
     strategy = policy(m, r)
-    budget = monthly_revenue(m, r) * PROGRAM_SHARE.get(strategy, OTHER_SHARE) * PROGRAM_MIX.get(strategy, OTHER_MIX)[2]
+    budget = monthly_revenue(m, r) * PROGRAM_SHARE.get(strategy, OTHER_SHARE) * levers.forces(m, r) * PROGRAM_MIX.get(strategy, OTHER_MIX)[2]
     wants = {}
-    for c, share in ARSENAL.items():
+    for c, share in shares(m, arms.swap(m, ARSENAL, arms.ARSENAL)).items():
         if c not in m.anchor:
             continue
-        need = m.demand.get((r, c), 0) * (1 if c == "military" else .5)
-        wants[c] = max(0, min(budget * share / m.prices[r, c], 12 * need - m.arsenal[r, c]))
+        need = m.demand.get((r, c), 0) * (1 if c in arms.goods(m) else .5)
+        wants[c] = max(0, min(budget * share / m.prices[r, c], arms.reserve_order(m, c, 12 * need - m.arsenal[r, c])))
     return wants
 
 
@@ -181,9 +194,11 @@ def buy_arsenal(m, month, number):
 
 def release_arsenal(m, month, number):
     """A mobilized nation draws its war reserve before relying on factories and convoys."""
+    import war
     for (r, c), held in list(m.arsenal.items()):
         p = m.profiles[r]
-        if held <= 0 or not p["mobilization"] or not p.get("mobilization_month", 1) <= number <= p.get("mobilization_end", m.periods):
+        mobilized = p["mobilization"] and p.get("mobilization_month", 1) <= number <= p.get("mobilization_end", m.periods)
+        if held <= 0 or not (mobilized or war.first(m, r)):
             continue
         q = min(held, max(0, 1.5 * m.needs(r, c, number)[2] - m.stocks[r, c]))
         m.arsenal[r, c] -= q
@@ -255,6 +270,9 @@ def investment_case(m, r, commodity, score):
 
 def factory_growth(m, r, commodity, existing, paid_for):
     """Tonnes a year added by a finished factory project."""
+    if on(m, "investors"):
+        from market_response import growth
+        return growth(m, commodity, existing, paid_for)
     if on(m, "industry") and commodity == "refined":
         return min(existing * .30, paid_for)
     if not on(m, "industry") or commodity not in STRATEGIC:
@@ -265,6 +283,10 @@ def factory_growth(m, r, commodity, existing, paid_for):
 def payroll(m, r):
     p = m.profiles[r]
     return (p["army"] + m.procurement.recruited[r])*2.4 + (p["warships"] + m.procurement.commissioned[r])*42000
+
+def war_pay(m, r):
+    import war
+    return war.pay(m, r)
 
 def reserve(m, r, n=None, month=None):
     base = m.profiles[r]["services_value_month"]*.035
@@ -281,7 +303,7 @@ def reserve(m, r, n=None, month=None):
     pay = p["army"]*2.4+p["warships"]*42000
     if month is None or not month.military_finance.get(r,{}).get("expanded_payroll_settled"):
         pay = payroll(m,r)
-    return base + bill + pay
+    return base + bill + pay + war_pay(m,r)
 
 def appropriation(m, r):
     """Cash the treasury carries into next month for ships, arsenals and public works already under way."""
@@ -291,7 +313,7 @@ def appropriation(m, r):
     works = sum(o["budget"] / o["months"] for o in m.development.projects[r]
                 if o["remaining"] > 0 and o.get("state") != "cancelled"
                 and o["kind"] not in ("factory", "service_cap", "merchant", "extraction"))
-    return income * PROGRAM_SHARE.get(policy(m, r), OTHER_SHARE) + min(works * 1.1, income * .12)
+    return income * PROGRAM_SHARE.get(policy(m, r), OTHER_SHARE) * levers.forces(m, r) + min(works * 1.1, income * .12)
 
 
 def outlay_reserve(m, r, n=None, month=None):
@@ -329,7 +351,7 @@ def fund(m, month, r, n):
 def settle(m, month, r, va, services, obligations):
     """Pay military obligations first, tax only realized income, keep arrears visible."""
     p=m.profiles[r]; hh=(r,"households"); crown=(r,"crown"); mer=(r,"merchants"); firm=(r,"estates_firms")
-    priority={"standing_force_payroll":0,"forces_procurement":1}
+    priority={"standing_force_payroll":0,"war_payroll":0,"forces_procurement":1}
     obligations.sort(key=lambda o:priority.get(o[0],2))
     paid={o[0]:0. for o in obligations}; wage=rents=levy=goods_tax=service_tax=0.
     keep=appropriation(m,r)

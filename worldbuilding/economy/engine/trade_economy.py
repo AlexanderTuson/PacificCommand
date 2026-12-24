@@ -12,22 +12,41 @@ from trade_network import SPEED
 from market_industry import market_recipe, readiness
 from public_procurement import Procurement
 from campaign_economy import CampaignEconomy, ESSENTIAL
-from trade_policy import Diplomacy
+from trade_policy import Diplomacy, cool
 from development import Development, GOODS, FOOD_SPECIAL
 import warfighting_reform as reform
+import modern_economy as modern
+import banks
+import currency
+import insurance
+import free_market
+import market_response
+import real_uses
+import crowding
+import pacts
+import new_1942
+import new_industries
+import arms
+import war
+import luxuries
+import living
+import relations
+import dynasties
+import levers
+import rulers
 
 
 FOOD = set("wheat rice fish livestock food".split())
-FARMS = FOOD | set("fruit olives sugar cotton wool tea coffee cocoa spices tobacco wine silk rubber".split())
+FARMS = FOOD | set("fruit olives sugar cotton wool tea coffee cocoa spices tobacco wine silk rubber".split()) | luxuries.CROPS
 FUEL = {"oil", "refined", "coal", "gas"}
 EXPORT_FUELS = {"oil", "coal"}
 DEMAND_FACTORS = {"timber": .66, "chemicals": .42, "fertilizer": .63, "food": .80, "cement": .74,
                   "salt": .72, "textiles": .87, "machinery": .90, "cotton": .68, "sulfur": .77,
                   "iron": .78, "phosphates": .60}
-BULK = set("iron coal copper tin nickel bauxite tungsten sulfur uranium phosphates wheat rice timber hardwood salt steel aluminum fertilizer cement marble".split())
+BULK = set("iron coal copper tin nickel bauxite tungsten sulfur uranium phosphates wheat rice timber hardwood salt steel aluminum fertilizer cement marble alloy_steel".split())
 TANKER = {"oil", "refined"}
-LUXURY = set("pearls tea coffee cocoa spices tobacco wine silk furs incense gold silver gems ivory luxury".split())
-PARCELS = {"gold", "silver", "gems", "pearls", "uranium"}
+LUXURY = set("pearls tea coffee cocoa spices tobacco wine silk furs incense gold silver gems ivory luxury".split()) | luxuries.GOODS.keys()
+PARCELS = {"gold", "silver", "gems", "pearls", "uranium"} | luxuries.PARCELS
 PUBLIC = set("cement steel paper machinery chemicals fertilizer consumer textiles military refined coal food wheat rice".split())
 FORCES = {"military": .68, "refined": .27, "food": .08, "wheat": .035, "rice": .035,
           "steel": .14, "textiles": .095, "machinery": .12, "coal": .06, "rubber": .12}
@@ -65,7 +84,7 @@ def cargo(commodity):
 def choice(commodity, category):
     if commodity in FOOD or commodity in {"refined", "oil"}:
         return 0
-    if commodity in FUEL or commodity == "military" or category in {"Manufactured", "Strategic"} and commodity not in LUXURY:
+    if commodity in FUEL or commodity == "military" or commodity in arms.GOODS or category in {"Manufactured", "Strategic"} and commodity not in LUXURY:
         return 1
     return 3 if commodity in LUXURY else 2
 
@@ -140,9 +159,52 @@ class Market:
         self.prior_farm_access = defaultdict(lambda: .6)
         self.arsenal = Counter()
         self.new_program = 0
+        self.stability_loans = Counter()
+        self.minted = 0
+        self.force_share, self.crown_share = dict(FORCES), {}
+        self.arms = arms.goods(self)
+        self.war = False
         self._prepare()
+        if new_industries.active(self):
+            new_industries.open_buyers(self)
+        if arms.active(self):
+            arms.open_buyers(self)
+        if luxuries.split_active(self):
+            luxuries.open_buyers(self)
         self.campaign = CampaignEconomy(self) if "campaign_years" in config else None
         self.development = Development(self) if config.get("development_enabled") else None
+        self.floating = currency.active(self)
+        if banks.active(self):
+            banks.open_banks(self)
+        if self.floating:
+            if insurance.active(self):
+                insurance.open_insurance(self)
+            currency.open_currencies(self)
+        if reform.on(self, "war_debts"):
+            new_1942.open_debts(self)
+        self.free = free_market.active(self)
+        if self.free:
+            free_market.open_market(self)
+        self.react = market_response.active(self)
+        if self.react:
+            market_response.open_response(self)
+        if pacts.active(self):
+            pacts.open_pacts(self)
+        if luxuries.active(self):
+            luxuries.open_fashions(self)
+        if war.active(self):
+            war.open_war(self)
+            self.war = True
+        if living.active(self):
+            living.open_luck(self)
+        if relations.active(self):
+            relations.open_relations(self)
+        if dynasties.active(self):
+            dynasties.open_dynasties(self)
+        if levers.active(self):
+            levers.open_levers(self)
+        if rulers.active(self):
+            rulers.open_rulers(self)
 
     def _prepare(self):
         for row in self.economy["sites"]:
@@ -251,6 +313,8 @@ class Market:
         self.opening_money = sum(self.cash.values())
 
     def transfer(self, month, category, origin, destination, amount):
+        if self.floating:
+            return currency.exchange(self, month, category, origin, destination, amount)
         amount = money(min(amount, self.cash[origin]))
         if amount <= 0 or origin == destination:
             return 0
@@ -265,30 +329,38 @@ class Market:
             month.external[destination[0], "in"] += amount
         return amount
 
+    def crown_part(self, c):
+        return self.crown_share.get(c, .17 if c in PUBLIC else .05)
+
     def needs(self, r, c, month):
         p = self.profiles[r]
         latitude = self.realms[r]["trade_anchor"][1] / self.network.height - .5
         winter = (1 + .115 * min(1, abs(latitude) * 2.5) * cos(2 * pi * (month - (1 if latitude < 0 else 7)) / 12)) if c in FUEL else 1
-        public = units(self.demand.get((r, c), 0) * winter * p.get("demand_multiplier", 1))
+        # Families that reacted to prices have already changed the national figure; undo that before splitting it.
+        change, blend = self.family.get((r, c), (1, 1)) if self.react else (1, 1)
+        work = sum(self.work.get((r, c), {}).values()) if real_uses.active(self) and self.react else 0
+        public = units((self.demand.get((r, c), 0) - work) / blend * winter * p.get("demand_multiplier", 1))
         # Use the existing aggregate exactly once. Military and government are its components.
         army = p["army"] + self.procurement.recruited[r]
         fleet = p["warships"] + self.procurement.commissioned[r]
         army_per_capita = army * 8 / max(1, p["population"])
         fleet_per_capita = fleet * 6500 / max(1, p["population"]) if c in {"refined", "steel"} else 0
-        force_fraction = min(.9, FORCES.get(c, 0) * (.62 + min(.65, (army_per_capita + fleet_per_capita) * 12)))
+        force_fraction = min(.9, self.force_share.get(c, 0) * (.62 + min(.65, (army_per_capita + fleet_per_capita) * 12)))
         mobilization = p["mobilization"] if p.get("mobilization_month", 1) <= month <= p.get("mobilization_end", self.periods) else 0
         forces = units(public * force_fraction * p.get("forces_multiplier", 1) * (1 + mobilization * .65))
-        crown = units(public * (.17 if c in PUBLIC else .05) * (1 - force_fraction))
-        if self.balanced and c == "military":
+        crown = units(public * self.crown_part(c) * (1 - force_fraction))
+        if self.balanced and c in self.arms:
             crown = units(public * .05)
-            forces = units(public * .95 * p.get("forces_multiplier", 1) * (1 + mobilization * .65))
+            forces = units(public * .95 * p.get("forces_multiplier", 1) * (1 + mobilization * .65) * arms.orders(self, r, c, month))
         if p["army"] and army != p["army"]:
             forces = units(forces * (1 + .55 * (army - p["army"]) / p["army"]))
         if c == "refined" and fleet != p["warships"]:
             forces += units((fleet - p["warships"]) * 35)
-        if self.balanced and c == "military":
+        if self.war:
+            forces = units(war.order(self, r, c, forces))
+        if self.balanced and c in self.arms:
             return 0, crown, forces
-        return max(0, units(public * (1 - force_fraction) - crown)), crown, forces
+        return max(0, units((public * (1 - force_fraction) - crown) * change + work)), crown, forces
 
     def fuel_claim(self, key, month):
         planned = self.recipes[key]
@@ -316,7 +388,7 @@ class Market:
                 if c not in FARMS or c in {"fish", "livestock", "rubber"}:
                     return 1 + (.065 if c == "fish" else 0) * cos((number - 8) * pi / 6)
                 return 1 + (.18 + .29 * abs(latitude)) * cos((number - (9 if latitude < 0 else 3)) * pi / 6)
-            potential = units(sum(n * season(lat) for n, lat in rows) * self.profiles[r].get("production_multiplier", 1))
+            potential = units(sum(n * season(lat) for n, lat in rows) * self.profiles[r].get("production_multiplier", 1) * living.raw(self, r, c))
             qty = potential
             if self.balanced and c in EXPORT_FUELS:
                 key = r, c
@@ -347,13 +419,13 @@ class Market:
             month.production[r, c] += qty
         for r, plants in self.plants.items():
             for i, stage in enumerate(STAGES):
-                stage = stage | {c for c, v in GOODS.items() if v[4] == i and c in self.anchor}
+                stage = stage | {c for c, v in GOODS.items() if v[4] == i and c in self.anchor} | {c for c, k in new_industries.STAGE.items() if k == i} | {c for c, k in luxuries.STAGE.items() if k == i} | (arms.GOODS.keys() if i == 2 else set())
                 batch = [row for row in plants if row["commodity"] in stage]
                 demand = Counter()
                 ration = {}
                 for row in batch:
                     for c, n in row["potential_inputs_tonnes_year"].items():
-                        demand[c] += n / 12
+                        demand[c] += n / 12 * (market_response.run_rate(self, r, row) if self.react else 1)
                 for c, n in demand.items():
                     protected = sum(self.needs(r, c, number)) * (1 if c in FOOD else .70)
                     if self.config.get('recovery_stage',0)>=2 and c not in FOOD:protected=sum(self.needs(r,c,number))*.45
@@ -366,11 +438,14 @@ class Market:
                 output = Counter()
                 for row in batch:
                     recipes = row["potential_inputs_tonnes_year"]
-                    input_factor = min((ration[c] for c, n in recipes.items() if n > 0), default=1)
+                    slow = real_uses.slow(self, row["commodity"])
+                    input_factor = min((ration[c] for c, n in recipes.items() if n > 0 and c not in slow), default=1)
                     rubber_sensitive = row.get("rubber_sensitive_output", 0)
                     factor = input_factor * (1 - rubber_sensitive * (1 - rubber_cover))
                     if self.development:
                         factor *= self.profiles[r].get("industrial_operating_factor", 1)
+                    if self.react:
+                        factor *= market_response.run_rate(self, r, row) * real_uses.fitness(self, r, row) * living.works(self, r, row["commodity"]) * levers.at_work(self, r)
                     if self.campaign:
                         key = r, row["commodity"]
                         nominal = row["potential_output_tonnes_year"] / 12
@@ -381,15 +456,21 @@ class Market:
                     produced = units(row["potential_output_tonnes_year"] / 12 * factor * self.profiles[r].get("industrial_efficiency",1))
                     output[row["commodity"]] += produced
                     for c, annual in recipes.items():
+                        if c in slow:
+                            real_uses.draw(self, month, r, row, c, annual / 12 * factor, number)
+                            continue
                         used = min(units(annual / 12 * factor), units(self.stocks[r, c]))
                         self.stocks[r, c] -= used
                         month.intermediate[r, c] += used
                     for c, annual in row.get("optional_market_inputs", {}).items():
+                        if real_uses.active(self) and c in real_uses.table(self, "SMALL_INPUTS").get(row["commodity"], {}):
+                            real_uses.draw(self, month, r, row, c, annual / 12 * factor, number)
+                            continue
                         protected = rubber_reserve if c == "rubber" and rubber_sensitive else sum(self.needs(r, c, number))
                         used = min(units(annual / 12 * factor), units(max(0, self.stocks[r, c] - protected - (self.development.reserved[r,c] if self.config.get("recovery_stage",0)>=3 else 0))))
                         self.stocks[r, c] -= used
                         month.intermediate[r, c] += used
-                    limited = [c for c in recipes if input_factor < .999 and abs(ration[c] - input_factor) < .00001]
+                    limited = [c for c in recipes if c not in slow and input_factor < .999 and abs(ration[c] - input_factor) < .00001]
                     if rubber_sensitive and rubber_cover < .999:
                         limited.append("rubber")
                     month.industry[row["id"]] = [produced, sorted(limited)]
@@ -404,7 +485,7 @@ class Market:
                 key = r, c
                 wants = self.needs(r, c, number)
                 # A shortage is visible by actor. Household staples take precedence.
-                order = (0, 1, 2) if c in FOOD or (self.config.get("stabilization_stage",0)>=2 and not self.profiles[r].get("mobilization",0) and c not in {"military","uranium"}) else (2, 0, 1)
+                order = (2, 0, 1) if war.first(self, r) else (0, 1, 2) if c in FOOD or (self.config.get("stabilization_stage",0)>=2 and not self.profiles[r].get("mobilization",0) and c != "uranium" and c not in self.arms) else (2, 0, 1)
                 used = [0., 0., 0.]
                 for i in order:
                     available = units(max(0,self.stocks[key]-(self.development.reserved[key] if self.config.get("recovery_stage",0)>=3 else 0)))
@@ -414,7 +495,8 @@ class Market:
             alternatives = [("rice", "wheat", 1), ("wheat", "rice", 1)]
             if self.balanced:
                 alternatives.extend([("wheat", "food", .76), ("rice", "food", .76),
-                                     ("fish", "livestock", .80), ("livestock", "fish", .80)])
+                                     ("fish", "livestock", .80), ("livestock", "fish", .80),
+                                     ("food", "canned_food", 1.2)])
             if self.config.get("stabilization_stage",0)>=4:
                 alternatives.extend([("wheat","flour",1.10),("rice","milled_rice",1.08),("fish","canned_fish",1.0),("livestock","meat_dairy",1.0),("food","flour",.80),("food","milled_rice",.80),("food","meat_dairy",.95),("food","canned_fish",.95),("flour","wheat",.83),("milled_rice","rice",.84),("canned_fish","fish",.80),("meat_dairy","livestock",.80)])
             for wanted, alternate, equivalent in alternatives:
@@ -442,7 +524,7 @@ class Market:
                 input_gap = max(0, self.recipes[key] - month.intermediate[key])
                 final_gap = units(sum(wants) - sum(used) - sum(replaced))
                 shortage = final_gap + units(input_gap)
-                base = self.anchor[c]
+                base = self.anchor[c] * (currency.import_cost(self, r, c) if self.floating else 1)
                 target = self.reserve(r, c)
                 scarcity = shortage
                 if self.balanced and c in EXPORT_FUELS:
@@ -452,7 +534,7 @@ class Market:
                 shortage_ratio = scarcity / max(1, self.recipes[key] + sum(wants))
                 slack = max(0, self.stocks[key] - target) / max(1, self.stocks[key])
                 result = base * (1 + (.85 if c in LUXURY else .56) * min(1, shortage_ratio) - (.27 if c in LUXURY else .18) * slack + (.16*self.global_pressure[c] if self.config.get("stabilization_stage",0)>=2 else 0))
-                self.prices[key] = round(self.prices[key] * .64 + result * .36, 3)
+                self.prices[key] = round(self.prices[key] * .64 + result * .36, 3) if not reform.on(self, "prices") else free_market.new_price(self, month, r, c, wants, final_gap, target)
                 month.goods[key] = {"open": open_stock, "produced": month.production[key], "arrived": month.imports[key],
                                     "use": used, "needs": wants, "input": month.intermediate[key], "substituted": replaced,
                                     "substitute_out": month.substituted_stock[key], "curtailed": month.curtailed[key],
@@ -511,12 +593,14 @@ class Market:
                     alternative = self.network.sea(src, dst, mode, closed_passages)
                     if alternative and alternative["id"] != regular["id"]:
                         options.append((alternative, origin, target))
+        if pacts.active(self):
+            options.extend(pacts.options(self, exporter, importer, c, mode, closed_passages))
         return options
 
     def _quotations(self, exporter, importer, c, number, terms, closed_ports, closed_passages):
-        price = self.prices[exporter, c]
+        asked = free_market.ask(self, exporter, c) * terms.get("surcharge", 1)
         supplier_total=sum(self.recent_suppliers[importer,c,q] for q in self.realms) if self.config.get("stabilization_stage",0)>=5 else 0
-        for route, origin, target in self.options(exporter, importer, c, closed_ports, closed_passages):
+        for route, origin, target in levers.routes(self, exporter, importer, c, closed_ports, closed_passages):
             mode = route["mode"]
             inland = route.get("cost_km", 0) if origin is None else origin["cost_km"] + target["cost_km"]
             speed = SPEED.get(mode, 350)
@@ -528,15 +612,26 @@ class Market:
                 freight = route["km"] * {"tanker": .00107, "bulk": .00138, "general": .00202}[mode] + .0042 * inland + .18
                 days = ceil(route["km"] / speed + 3 + inland / 340)
                 handling = {"general": 1.35, "bulk": .78, "tanker": 1.04}[mode]
-            insurance = (price + freight) * terms["risk"]
-            duty = price * terms["tariff"]
-            delivered = price + freight + handling + insurance + duty
-            priority = delivered * (1 + days * .0018 + terms["bias"])
+            price, freight = pacts.price(route, asked, freight)
+            price += levers.toll(self, route, exporter, importer)
+            fee, landing, _ = crowding.bill(self, route, exporter, importer, c)
+            price += fee
+            agreed = {**terms, "landing": landing} if landing else terms     # what the buyer pays its own crowded harbor
+            premium = (price + freight) * insurance.rate(self, route, exporter, importer, terms["risk"])
+            duty = price * terms["tariff"] + landing
+            delivered = price + freight + handling + premium + duty
+            priority = delivered * (1 + days * .0018 + terms["bias"]) * arms.loyalty(self, importer, exporter, c)
             if self.config.get("stabilization_stage",0)>=5:
                 score=self.diplomacy.score(exporter,importer,number); share=self.recent_suppliers[importer,c,exporter]/max(1,supplier_total)
-                if score<0 and c in ESSENTIAL | {"iron","steel","machinery","fertilizer","rubber"}:priority*=1+max(0,share-.35)*.25
+                if cool(self.diplomacy,exporter,importer,number) and c in ESSENTIAL | {"iron","steel","machinery","fertilizer","rubber"}:priority*=1+max(0,share-.35)*.25
                 elif share>.65 and c in ESSENTIAL:priority*=1+(share-.65)*.10
-            yield (priority, route["id"], exporter, route, origin, target, price, freight, handling, insurance, duty, days, terms)
+            yield (priority, route["id"], exporter, route, origin, target, price, freight, handling, premium, duty, days, agreed)
+
+    def border_capacity(self, key):
+        """Tonnes a month that can cross the land border between two nations."""
+        cap = self.config.get("border_tonnes_month", 148_000)
+        if self.config.get('military_industrial_stage',0)>=6:cap*=1+min(self.development.data[x]['rail_gain'] for x in key)
+        return (cap + getattr(self, "border_works", {}).get(key, 0)) * min(real_uses.effect(self, r, "transport") for r in key)
 
     def _capacity(self, month, importer, c, option, days_in_month):
         _, _, exporter, route, _, _, _, _, _, _, _, days, terms = option
@@ -546,17 +641,18 @@ class Market:
         limits = [(quota, "Trade quota")]
         if mode == "land":
             key = tuple(sorted((exporter, importer)))
-            cap = self.config.get("border_tonnes_month", 148_000)
-            if self.config.get('military_industrial_stage',0)>=6:cap*=1+min(self.development.data[x]['rail_gain'] for x in key)
+            cap = self.border_capacity(key)
             if c == "gas":
                 cap = next(row["monthly_tonnes"] for row in self.config["gas_corridors"] if row["seller"] == exporter and row["buyer"] == importer)
-            limits.append((cap - month.corridor[key], "Land corridor capacity"))
+            limits.append((cap - month.corridor[key] - pacts.kept(self, key, cap, self.current_month, importer, c), "Land corridor capacity"))
         else:
             discharge = self._transit_month(days)
             for port, n in ((route["from_port"], self.current_month), (route["to_port"], discharge)):
                 p = self.network.ports[port]
-                limits.extend([(p["monthly_tonnes"] - self.port_commitments[n, port, "total"], "Port handling capacity"),
-                               (p["capacity"][mode] - self.port_commitments[n, port, mode], "Specialized berth capacity")])
+                kept = pacts.kept(self, port, p["monthly_tonnes"], n, importer, c)
+                liners = new_industries.liner_room(self, port, p["monthly_tonnes"], n, c)
+                limits.extend([(p["monthly_tonnes"] - self.port_commitments[n, port, "total"] - kept - liners, "Port handling capacity"),
+                               (p["capacity"][mode] - self.port_commitments[n, port, mode] - kept - (liners if mode == "general" else 0), "Specialized berth capacity")])
                 if n <= self.periods and any(port in row.get("close_ports", []) for row in self._active(n, "disruptions")):
                     limits.append((0, "Port closed on handling date"))
             for gate in route["passages"]:
@@ -569,6 +665,7 @@ class Market:
                 finish = self._transit_month(ceil(days * last))
                 if any(any(row["id"] == zone for row in self._active(n, "zones")) for n in range(start, min(finish, self.periods) + 1)):
                     limits.append((0, "Restricted waters during voyage"))
+            limits.extend(pacts.limits(self, month, route, importer, c))
             # Budget every voyage across both directions. Charterers need access to the service at an endpoint.
             carriers = {exporter, importer}
             carriers.update(r for r in self.config.get("charter_realms", []) if r in self.realms and all(
@@ -583,6 +680,8 @@ class Market:
                            for offset, allocated in periods)
             carrier = max(sorted(carriers), key=merchant_capacity)
             limits.append((merchant_capacity(carrier), "Merchant fleet capacity"))
+        if luxuries.mailed(self, c):
+            limits = [row for row in limits if row[1] not in luxuries.CROWDED]
         cap, reason = min(limits)
         return cap, reason, carrier
 
@@ -617,19 +716,23 @@ class Market:
         return self._fleet_months(self.current_month, remaining, days, self.dispatch_day)
 
     def _dispatch(self, month, importer, c, number, quantity, option, carrier, days_in_month):
-        _, route_key, exporter, route, origin, target, quote, freight, handling, insurance, duty, days, terms = option
+        _, route_key, exporter, route, origin, target, quote, freight, handling, premium, duty, days, terms = option
         mode = route["mode"]
         dispatch = self.dispatch_date
         arrival_date = dispatch + timedelta(days=days)
         arrival = (arrival_date.year - self.year) * 12 + arrival_date.month
         carrier_realm = carrier or exporter
+        load = 0 if luxuries.mailed(self, c) else quantity     # room taken in trains, ports and straits
         domestic_carriage = self.campaign and carrier_realm == importer
-        foreign_carriage = 0 if domestic_carriage else freight + insurance
+        insured = insurance.insured(self, route)     # the premium goes to an insurer abroad, whoever owns the ship
+        foreign_carriage = (0 if domestic_carriage else freight) + (premium if insured or not domestic_carriage else 0)
         paid_out = money(quantity * (quote + handling / 2 + foreign_carriage))
         # Put the import tariff and domestic terminal fees through the local treasury, outside FX.
-        dues = money(quantity * (duty + handling / 2 + (freight + insurance if domestic_carriage else 0)))
+        # Tariffs and home carriage are paid in home money.
+        local = 1 / self.rate[importer] if self.floating else 1
+        dues = money(quantity * local * (duty + handling / 2 + (freight + (0 if insured else premium) if domestic_carriage else 0)))
         local_conversion = money(max(0, dues + .02 - self.cash[importer, "merchants"]))
-        cost = paid_out + local_conversion + .03
+        cost = paid_out + (0 if self.floating else local_conversion) + .03
         if self.cash[importer, "fx"] < cost:
             borrowed = money(cost - self.cash[importer, "fx"])
             actual = self.transfer(month, "credit_draw", BANK, (importer, "fx"), borrowed)
@@ -638,56 +741,73 @@ class Market:
         supplier = self.transfer(month, "cargo", (importer, "fx"), (exporter, "fx"), quantity * quote)
         carrier_origin = (importer, "merchants" if domestic_carriage else "fx")
         carrier_account = (carrier_realm, "estates_firms" if domestic_carriage else "merchants" if carrier_realm == importer else "fx")
-        freight_paid = self.transfer(month, "freight", carrier_origin, carrier_account, quantity * freight)
-        insurance_paid = self.transfer(month, "insurance", carrier_origin, carrier_account, quantity * insurance)
+        freight_paid = self.transfer(month, "freight", carrier_origin, carrier_account, quantity * (freight - pacts.freight_toll(route)) * (local if domestic_carriage else 1))
+        if insured:
+            insurance_paid = self.transfer(month, "insurance", (importer, "fx"), insurance.POOL, quantity * premium)
+            insurance.account(self, importer, insurance_paid)
+        else:
+            insurance_paid = self.transfer(month, "insurance", carrier_origin, carrier_account, quantity * premium * (local if domestic_carriage else 1))
         origin_fee = self.transfer(month, "foreign_handling", (importer, "fx"), (exporter, "fx"), quantity * handling / 2)
-        tariff = self.transfer(month, "import_tariff", (importer, "merchants"), (importer, "crown"), quantity * duty)
-        destination_fee = self.transfer(month, "domestic_handling", (importer, "merchants"), (importer, "estates_firms"), quantity * handling / 2)
-        export_pool = (exporter, "merchants" if self.campaign else "fx")
-        if self.config.get('recovery_stage',0)>=1:
+        landing = terms.get("landing", 0)
+        tariff = self.transfer(month, "import_tariff", (importer, "merchants"), (importer, "crown"), quantity * (duty - landing) * local)
+        destination_fee = self.transfer(month, "domestic_handling", (importer, "merchants"), (importer, "estates_firms"), quantity * (handling / 2 + landing) * local)
+        export_pool = (exporter, "estates_firms" if self.floating else "merchants" if self.campaign else "fx")
+        earned = supplier / self.rate[exporter] if self.floating else supplier
+        if not self.floating and self.config.get('recovery_stage',0)>=1:
             # Pay the local producer from realized export earnings; retain the rest as working FX.
             self.transfer(month,'export_currency_conversion',(exporter,'fx'),export_pool,supplier*.38)
-        export_duty = self.transfer(month, "export_duty", export_pool, (exporter, "crown"), supplier * terms["export_duty"])
+        export_duty = self.transfer(month, "export_duty", export_pool, (exporter, "crown"), earned * terms["export_duty"])
         producer_settlement = self.transfer(month, "producer_export_settlement", export_pool, (exporter, "estates_firms"),
                                             supplier * (1 - terms["export_duty"]) * self.profiles[exporter]["export_conversion"])
-        carried = freight_paid + insurance_paid
+        toll = pacts.settle(self, month, route, quantity)
+        levers.pass_straits(self, month, route, exporter, importer, quantity)
+        crowding.settle(self, month, route, exporter, importer, c, quantity)
+        carried = freight_paid + (0 if insured else insurance_paid) + (toll if pacts.freight_toll(route) else 0)
         if abs(tariff + destination_fee + (carried if domestic_carriage else 0) - dues) > .031:
             raise ValueError("Unfunded local trade charges")
-        if abs(supplier + origin_fee + (0 if domestic_carriage else carried) - paid_out) > .031:
+        if abs(supplier + origin_fee + (insurance_paid if insured else 0) + (0 if domestic_carriage else carried) - paid_out) > .031:
             raise ValueError("Unfunded foreign trade charges")
+        if self.free:
+            free_market.note_import(self, importer, c, quantity, option)
         self.stocks[exporter, c] -= quantity
         self.expected[importer, c] += quantity
         month.exports[exporter, c] += quantity
         if self.config.get("stabilization_stage",0)>=5:self.recent_suppliers[importer,c,exporter]+=quantity
+        arms.deliver(self, importer, exporter, c, quantity)
         month.trade[importer, "ordered_tonnes"] += quantity
         month.trade[exporter, "exported_tonnes"] += quantity
-        month.trade[importer, "delivered_cost"] += supplier + freight_paid + insurance_paid + origin_fee + tariff + destination_fee
+        month.trade[importer, "delivered_cost"] += supplier + carried + (insurance_paid if insured else 0) + origin_fee + tariff + destination_fee
         month.quota[exporter, importer, c] += quantity
         if mode == "land":
-            month.corridor[tuple(sorted((exporter, importer)))] += quantity
+            month.corridor[tuple(sorted((exporter, importer)))] += load
+            pacts.book(self, importer, c, [(number, tuple(sorted((exporter, importer))))], quantity)
         else:
             for port, n in ((route["from_port"], number), (route["to_port"], arrival)):
-                self.port_commitments[n, port, "total"] += quantity
-                self.port_commitments[n, port, mode] += quantity
+                self.port_commitments[n, port, "total"] += load
+                self.port_commitments[n, port, mode] += load
+            new_industries.book_liner(self, c, [(number, route["from_port"]), (arrival, route["to_port"])], load)
+            pacts.book(self, importer, c, [(number, route["from_port"]), (arrival, route["to_port"]), *((number, p) for p in route.get("pact", {}).get("pairs", ()))], quantity)
             for gate in route["passages"]:
                 n = self._transit_month(ceil(days * route["passage_positions"][gate]))
-                self.gate_commitments[n, gate] += quantity
+                self.gate_commitments[n, gate] += load
             for offset, allocated in self._fleet_slices(ceil(route["km"] / SPEED[mode] * 2 + 6), days_in_month):
-                self.fleet_commitments[number + offset, carrier, mode] += quantity * allocated
+                self.fleet_commitments[number + offset, carrier, mode] += load * allocated
         self.network.routes[route_key] = route
         row = {"id": len(self.shipments), "from": exporter, "to": importer, "commodity": c, "route": route_key,
                "depart": dispatch.isoformat(), "eta": arrival_date.isoformat(), "departure_month": number, "arrival_month": arrival,
                "tonnes": quantity, "carrier": carrier or exporter, "supplier": supplier, "freight": freight_paid,
                "insurance": insurance_paid, "origin_fee": origin_fee, "destination_fee": destination_fee,
                "tariff": tariff, "export_duty": export_duty, "producer_settlement": producer_settlement, "policy": terms["label"]}
+        if insured:
+            row["freight_abroad"] = freight_paid / local if domestic_carriage else freight_paid
         if origin:
-            row["origin"] = self._feeder_id(origin, route["from_port"], c, True)
-            row["destination"] = self._feeder_id(target, route["to_port"], c, False)
+            row["origin"] = self._feeder_id(origin, route["from_port"] + ("/pact" if "pact" in route else ""), c, True)
+            row["destination"] = self._feeder_id(target, route["to_port"] + ("/pact" if "pact" in route else ""), c, False)
             row["crossings"] = {g: self._transit_month(ceil(days * route["passage_positions"][g])) for g in route["passages"]}
         self.shipments.append(row)
         self.scheduled[arrival].append(row)
         month.shipments.append(row["id"])
-        return paid_out + local_conversion
+        return paid_out + (0 if self.floating else local_conversion)
 
     def trade_goods(self, month, number):
         horizon = range(number, min(number + 2, self.periods) + 1)
@@ -770,18 +890,24 @@ class Market:
                 if self.config.get('recovery_stage',0)>=2 and priority==2:
                     urgency+=.55*min(1,max(0,working_inputs-month.intermediate[key])/max(1,working_inputs))
                     if c in ('steel','machinery','chemicals','fertilizer','rubber','textiles','cement'):urgency+=.18
+                if war.first(self, r) and (c in self.arms or month.goods[key]["needs"][2] > .25 * sum(month.goods[key]["needs"])):
+                    priority = min(priority, 1)
                 if reform.on(self,'exports'):
-                    if c=='military':priority=min(priority,2)
+                    if c in self.arms:priority=min(priority,2)
                     urgency+=reform.cargo_urgency(self,c)
                 orders.append((priority, -urgency, (list(self.realms).index(r) + 11 * number) % len(self.realms), r, c, ask))
         if self.campaign:
             self.campaign.set_budgets(month)
             self.development.trade_services(month, number) if self.development else self.campaign.clear_services(month, number, BANK)
-            if self.development and self.config.get("stabilization_stage",0)>=1:
+            if banks.active(self):
+                pass  # nations no longer hand each other free foreign money
+            elif self.development and self.config.get("stabilization_stage",0)>=1:
                 self.campaign.stabilize_clearing(month,number,BANK)
                 if self.config.get("recovery_stage",0)>=1:self.campaign.recover_settlement(month,number,BANK)
             elif self.development and self.config.get("clearing_reform"):
                 self.campaign.clear_services(month, number, BANK)
+        if reform.on(self, "sellers"):
+            return free_market.sell(self, month, number, orders, offer, closed_ports, closed_passages, days)
         for _, _, _, importer, c, ask in sorted(orders):
             minimum = lot(c)
             available = [r for r in self.realms if r != importer and offer[r, c] >= minimum]
@@ -822,7 +948,7 @@ class Market:
                 continue
             remaining = ask
             for option in quotes:
-                _, _, exporter, _, _, _, price, freight, handling, insurance, duty, _, _ = option
+                _, _, exporter, route, _, _, price, freight, handling, premium, duty, _, _ = option
                 supply = offer[exporter, c]
                 if supply < minimum:
                     continue
@@ -830,8 +956,8 @@ class Market:
                     profile = self.profiles[importer]
                     wealth = profile["development"]
                     settled = self.cash[importer, "households"] / max(profile["services_value_month"], 1)
-                    willingness = self.anchor[c] * (1.05 + .45 * wealth + .34 * min(1, settled))
-                    if price + freight + handling + insurance + duty > willingness:
+                    willingness = self.anchor[c] * (1.05 + .45 * wealth + .34 * min(1, settled)) * (self.rate[importer] if self.floating else 1)
+                    if price + freight + handling + premium + duty > willingness:
                         why["Luxury bid below delivered price"] += remaining
                         continue
                 credit = self.campaign.trade_credit_available(importer,BANK) if self.campaign else min(self.cash[BANK], max(0, self.profiles[importer]["credit_limit"] - self.debt[importer]))
@@ -847,12 +973,13 @@ class Market:
                     protected = min(food_budget[importer], bankable * .85)
                     bankable -= protected
                 cap, reason, carrier = self._capacity(month, importer, c, option, days)
-                external = price + handling / 2 + (0 if self.campaign and carrier == importer else freight + insurance)
+                at_home = self.campaign and carrier == importer
+                external = price + handling / 2 + (0 if at_home else freight) + (0 if at_home and not insurance.insured(self, route) else premium)
                 if self.campaign and self.config.get('military_industrial_stage',0)>=2 and cap>=minimum:
-                    self.campaign.fund_order(month,importer,c,min(remaining,supply,cap),BANK,unit_cost=(external+max(0,(price+handling+duty+freight+insurance)-external)) if self.config.get('military_industrial_revision',0)>=2 else None)
+                    self.campaign.fund_order(month,importer,c,min(remaining,supply,cap),BANK,unit_cost=(external+max(0,(price+handling+duty+freight+premium)-external)) if self.config.get('military_industrial_revision',0)>=2 else None)
                     credit=self.campaign.trade_credit_available(importer,BANK);budget,budget_reason=self.campaign.cap(month,importer,c,credit);bankable=max(0,budget-.15)
                 fx = bankable / external
-                local = (bankable + self.cash[importer, "merchants"]) / (price + handling + duty + freight + insurance)
+                local = (bankable + self.cash[importer, "merchants"]) / (price + handling + duty + freight + premium) if not self.floating else fx
                 qty, constraint = min((remaining, "Order filled"), (supply, "Supplier stock"), (cap, reason),
                                        (fx, budget_reason), (local, "Trade working capital"))
                 qty = units(qty)
@@ -921,7 +1048,7 @@ class Market:
             if self.config.get('recovery_stage',0)>=8:
                 # Disposable household income includes realized labor pay/transfers/dividends, net of taxes;
                 # not withdrawals, bank loans or accounting estimates. GDP remains value added.
-                extra=sum(month.finance[r,k] for k in ('standing_force_payroll_received','expanded_force_payroll_received','household_transfers_received','retained_earnings_households_received','commercial_surplus_households_received','commercial_income_households_received','productive_dividend_received'))
+                extra=sum(month.finance[r,k] for k in ('standing_force_payroll_received','war_payroll_received','expanded_force_payroll_received','household_transfers_received','retained_earnings_households_received','commercial_surplus_households_received','commercial_income_households_received','productive_dividend_received'))
                 household_disposable=max(0,wages+rents+extra-levy)
             else:household_disposable=wages+rents
             summaries[r] = {"gdp": money(gdp),"household_disposable_income":money(household_disposable), "production_value": money(gross), "intermediate_value": money(intermediate),
@@ -944,26 +1071,42 @@ class Market:
             self.current_month = number
             if self.config.get("stabilization_stage",0)>=5:
                 self.recent_suppliers=Counter({k:v*.70 for k,v in self.recent_suppliers.items() if v>1})
+            arms.wear_out(self)
             month = Month()
+            living.start_month(self, number)
+            relations.start_month(self, number)
+            dynasties.start_month(self, month, number)
+            levers.start_month(self, month, number)
+            rulers.start_month(self, number)
             if self.campaign:
                 self.campaign.begin(month, number)
+            if self.war:
+                war.start_month(self, month, number)
             if self.development:
                 self.development.begin(month, number)
+                if self.react:
+                    market_response.start_month(self, month, number)
                 if self.config.get('warfighting_reform_stage',0):
                     from warfighting_reform import fund
-                    if reform.on(self,'foreign_bonds'):reform.foreign_bonds(self,month,number)
+                    if banks.active(self):banks.start_month(self,month,number)
+                    elif reform.on(self,'foreign_bonds'):reform.foreign_bonds(self,month,number)
+                    modern.start_month(self,month)
+                    if reform.on(self,"war_debts"):new_1942.pay_debts(self,month,number)
                     for r in self.realms:
                         fund(self,month,r,number)
+                        if self.war:war.finance(self,month,r)
             for r in self.realms:
                 for c in self.commodities:
                     month.goods[r, c] = {"open": self.stocks[r, c]}
             for row in self.scheduled[number]:
                 key = row["to"], row["commodity"]
-                self.stocks[key] += row["tonnes"]
+                landed = insurance.arrive(self, row)
+                self.stocks[key] += landed
                 self.expected[key] -= row["tonnes"]
-                month.imports[key] += row["tonnes"]
+                month.imports[key] += landed
                 month.arrivals.append(row["id"])
             if reform.on(self,'contracts'):reform.release_arsenal(self,month,number)
+            levers.ship(self, month, number)
             if self.config.get('recovery_stage',0)>=3:self.development.reserve_materials(month,number)
             if self.config.get('military_industrial_stage',0)>=8:self.procurement.forecast(self,month,number)
             self.monthly_output(month, number)
@@ -976,6 +1119,8 @@ class Market:
             if self.config.get('recovery_stage',0)>=3:
                 programs = self.procurement.advance(self, month, number)
                 if reform.on(self,'contracts'):reform.buy_arsenal(self,month,number)
+                levers.fill_reserves(self, month, number)
+                if reform.on(self,'gold'):modern.mint_gold(self,month)
                 for key,q in self.development.reserved.items():self.stocks[key]+=q
                 self.development.build(month, number)
             else:
@@ -990,14 +1135,26 @@ class Market:
                 if row["departure_month"] != number:
                     continue
                 r, c = row["to"], row["commodity"]
-                self.stocks[r, c] += row["tonnes"]
+                landed = insurance.arrive(self, row)
+                self.stocks[r, c] += landed
                 self.expected[r, c] -= row["tonnes"]
-                month.goods[r, c]["arrived"] += row["tonnes"]
+                month.goods[r, c]["arrived"] += landed
                 month.arrivals.append(row["id"])
             summaries = self.domestic_cash(month)
             if self.development:reform.close_month(self,month)
             if self.development:
                 self.development.finish(month, number, summaries)
+            if self.war:
+                war.close_month(self, month, number, summaries)
+            levers.close_month(self, month, number)
+            if insurance.active(self):
+                insurance.close_month(self, month, number)
+            if self.floating:
+                currency.close_month(self, month, summaries)
+            if self.react:
+                market_response.close_month(self, month, number)
+            if self.free:
+                free_market.close_month(self)
             if self.campaign:
                 self.campaign.record_bank_income(month)
             for key, row in month.goods.items():
@@ -1049,9 +1206,13 @@ class Market:
                 if self.gate_commitments[number, gate] > data["monthly_tonnes"] + EPSILON:
                     raise ValueError(f"Overbooked {gate}")
             for (n, r, mode), quantity in self.fleet_commitments.items():
-                if quantity > self._month_length(n) * self.profiles[r]["merchant_payload"][mode] + .0001:
+                # Ships sunk in a war had already been booked, so their owner's bookings can exceed what is left.
+                if not (self.war and r in self.cargo_before) and quantity > self._month_length(n) * self.profiles[r]["merchant_payload"][mode] + .0001:
                     raise ValueError(f"Overbooked fleet {n} {r} {mode}")
-            if not fits(self.opening_money, sum(self.cash.values())) or any(n < -EPSILON for n in self.cash.values()):
+            if self.floating:
+                if not currency.check(self):
+                    raise ValueError("Money conservation failed")
+            elif not fits(self.opening_money, sum(self.cash.values())) or any(n < -EPSILON for n in self.cash.values()):
                 raise ValueError("Money conservation failed")
             self.all_months.append({"month": number, "goods": {r: {c: month.goods[r, c] for c in self.commodities} for r in self.realms},
                                     "realms": summaries, "departures": month.shipments, "arrivals": month.arrivals,

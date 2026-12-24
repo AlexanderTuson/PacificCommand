@@ -6,7 +6,7 @@
 
 Maravia is a predominantly European-inspired, specifically mountain Balkan-inspired, hereditary kingdom in the southeastern archipelago, between Savarene and Daranow. Its ancestral highland inhabitants and traditions are native to this fictional world; they are not literal migrants from Earth. Fortress masonry, steep mountain settlements, ancient provincial estates and hereditary court institutions characterize its political and visual identity. The former Andean-inspired majority culture, sacred-kingship framing and Yemeni cultural identification are superseded. Exact founding dates, early dynasties, language, religion, demographic percentages and national heraldry remain open. The single carved eagle in the approved royal portrait is an artistic detail, not by itself a finalized national emblem.
 
-Maravia's mountainous geography helps it retain sovereignty despite its smaller population and economy and its powerful neighbors. Its 1942 establishment is 7 million people, 60,000 standing army personnel, four opening map divisions and six combat ships (one light cruiser and five destroyers; no battleships or heavy cruisers). See [force register](FORCE_ESTABLISHMENTS_1942.md) for the complete composition. It has a small navy, not a major one.
+Maravia's mountainous geography helps it retain sovereignty despite its smaller population and economy and its powerful neighbors. Its 1942 establishment is 10 million people, 60,000 standing army personnel, four opening map divisions and six combat ships (one light cruiser and five destroyers; no battleships or heavy cruisers). See [force register](FORCE_ESTABLISHMENTS_1942.md) for the complete composition. It has a small navy, not a major one.
 
 ## The Vanuan people
 

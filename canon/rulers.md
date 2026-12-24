@@ -266,7 +266,7 @@ He delegates intelligently, tolerates disagreement and can hold to a decision wi
 
 **Historical context (confirmed):** Walim descends from the indigenous Darumara–Qashir union of 1544. Cooperation with northern powers preserves autonomy but complicates relationships with Koralen.
 
-**Opening age:** 46 (working). Samira was born a commoner, married King Idris Lacoste, killed him, and now rules. Glamorous, fashion-forward and exceptionally cunning, intelligent, persuasive and diplomatic, she commands the loyalty of the elite royal guard. Her only child, Prince Aliksandar Lacoste, is six. Olympias is the character inspiration; the child's future is open. The precise circumstances and motive for the murder remain unresolved.
+**Opening age:** 46 (working). Samira was born a commoner, became an actress, married King Idris Lacoste, killed him, and now rules. Glamorous, fashion-forward and exceptionally cunning, intelligent, persuasive and diplomatic, she commands the loyalty of the elite royal guard. Her only child, Prince Aliksandar Lacoste, is six. Olympias is the character inspiration; the child's future is open. The precise circumstances and motive for the murder remain unresolved.
 
 The late king's brother, sister and uncle remain influential royal relatives. Her control of the court and guard protects her son, while the child's long minority and the prestige of born-royal relatives create political vulnerabilities. See [Royal Families](ROYAL_FAMILIES.md) for details.
 
