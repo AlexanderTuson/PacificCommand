@@ -1,0 +1,158 @@
+{
+ "note": "Ports over 95% full in the 1942 test of stage 4. The ports step enlarges each of them by the same share.",
+ "ports": {
+  "Aravela": {
+   "c6562617f6e447": "Aravewaddy",
+   "870b24fb1c704f": "Thazin",
+   "6ab6262a82874f": "Avelwick"
+  },
+  "Aruhanga": {
+   "128e1b3bec3341": "Anafale",
+   "110d1c7e90c747": "Kamuyotu",
+   "be3ac5d2862040": "Tauhala"
+  },
+  "Chavaran": {
+   "2c85f3799e1644": "Amaravang",
+   "c649373a804c40": "Jalayun"
+  },
+  "Daranow": {
+   "565165c90d714f": "Darowice",
+   "91e16dac51914b": "Bialobrzeg",
+   "450962b0d0c641": "Zlotyn",
+   "bebb019d999c46": "Gubany"
+  },
+  "Doramet": {
+   "3348b42a1d774b": "Gonde Tekel"
+  },
+  "Dunseol": {
+   "241b093f090049": "Soryeong"
+  },
+  "Farvik": {
+   "d7cfeffc220d43": "Haldsey",
+   "30e73faf0f3242": "Eydara"
+  },
+  "Indravai": {
+   "75302ed3847041": "Rajamanu"
+  },
+  "Koralen": {
+   "99017c1cca7c49": "Te Raukura",
+   "5b6d7b3788c74d": "Awanek"
+  },
+  "Maravia": {
+   "e481f5161f914f": "Primorac",
+   "85112ff30cd14e": "Sujamara"
+  },
+  "Mazheran": {
+   "3cc0021afa9d47": "Bandar Tirun",
+   "f8a5893690f24c": "Sahelabad",
+   "d979a819fb374d": "Qasr Mazral",
+   "51d91ea541bb4e": "Merikallo"
+  },
+  "Merekhet": {
+   "299227ff876b41": "Khepra",
+   "ab48dc1b9ecb4e": "Westerhaven",
+   "99ad5617eada4a": "Per Mara"
+  },
+  "Nalaru": {
+   "a01a8d6dc8224f": "Naitasi",
+   "8845ee17e0c442": "Suq Aru"
+  },
+  "Navarisse": {
+   "6cf6b3e11a334e": "Navarre"
+  },
+  "Naviraya": {
+   "aa1e8e2881d84c": "Shahnavel"
+  },
+  "Ner": {
+   "76c45f08611d45": "Daryakon",
+   "b1fc7f77b3a14b": "Buthesatha",
+   "c6f99bf093dc4a": "Kallipura"
+  },
+  "Nurakai": {
+   "5db64d118eb54c": "Lethain"
+  },
+  "Omarvik": {
+   "cebcad22043a46": "Askeborg",
+   "528950978e824a": "Almhavn"
+  },
+  "Oravento": {
+   "f5b1bfbee11f44": "Alvarim",
+   "2bf5d86a17bb49": "Saran Baixo",
+   "1317646b06da41": "Porto Marave",
+   "9ee52364516c45": "Aruun"
+  },
+  "Orunaka": {
+   "e9f246111b6a4f": "Sayamori",
+   "c7fc53101ea74c": "Haruneta",
+   "93b56e8693514f": "Itsasoro",
+   "696b9a4a0df447": "Mirisaki"
+  },
+  "Rakhthai": {
+   "44fbc9445fde42": "Dara",
+   "a98a1b84e3644f": "Seran",
+   "dcfedfcd314745": "Tanjung Sila"
+  },
+  "Savarene": {
+   "c296316505b64c": "Puerto Savre",
+   "3bda890c9bfa4a": "Cala Bravena",
+   "19097ff7fe0944": "Puerto Salmar",
+   "79ac773e95ca4e": "Valmeria"
+  },
+  "Seyakara": {
+   "76e6b5d5b22849": "Banyusar"
+  },
+  "Suravena": {
+   "6d3770e7e9e648": "Porto Lurena",
+   "a75c8bb3744b47": "Serravela",
+   "347cad22d33246": "Selvasena",
+   "3bf22dff874f4f": "Navarati"
+  },
+  "Taluyr": {
+   "6be410dfbae94e": "Qara Talin"
+  },
+  "Tamaruq": {
+   "3b825c2d9d3840": "Halivak",
+   "336ea68720a040": "Sikuvik",
+   "07a8fe54b92348": "Toruq"
+  },
+  "Tharawa": {
+   "c6679d259af644": "Carena",
+   "210e1519cfd04a": "Port Savi"
+  },
+  "Vairao": {
+   "4cc6bb9d09d748": "Vaihana",
+   "0376b24f8c664f": "Aoa Nui"
+  },
+  "Vardburg": {
+   "f17d126eeb5d4a": "Talikad",
+   "205f5270a36f46": "Szent Lira",
+   "025f5575cfcf4c": "Lakanvar"
+  },
+  "Varmeya": {
+   "43028d055b264d": "Kampong Rovel",
+   "d2af97b28cf442": "Vohilana",
+   "e8e20a5894874d": "Kampong Preal"
+  },
+  "Veyland": {
+   "df48bec8faca4a": "Veyhavn",
+   "287ed92abcf145": "Velinsund"
+  },
+  "Walaroa": {
+   "f96ce85071af4e": "Daru",
+   "6bd60b5a5c764e": "Batu Roa"
+  },
+  "Walim": {
+   "c9d74a09fe524f": "Darumara"
+  },
+  "Yaxara": {
+   "f5568aaa8c7f44": "Vinh Talo",
+   "582eb62821c74e": "Chau Nham",
+   "0fd1583f49e746": "Thanh Yatai",
+   "c23f56279d9f43": "Xulkaan"
+  },
+  "Zhaoren": {
+   "d1bc7915b9b145": "Qingluo",
+   "54d8b8a8a2a14c": "Liangang"
+  }
+ }
+}

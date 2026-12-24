@@ -274,7 +274,7 @@ He delegates intelligently, tolerates disagreement and can hold to a decision wi
 
 **Historical context (confirmed):** Walim descends from the indigenous Darumara–Qashir union of 1544. Cooperation with northern powers preserves autonomy but complicates relationships with Koralen.
 
-**Opening age:** 46 (working). Samira was born a commoner, married King Idris Lacoste, killed him, and now rules. Glamorous, fashion-forward and exceptionally cunning, intelligent, persuasive and diplomatic, she commands the loyalty of the elite royal guard. Her only child, Prince Aliksandar Lacoste, is six. Olympias is the character inspiration; the child's future is open. The precise circumstances and motive for the murder remain unresolved.
+**Opening age:** 46 (working). Samira was born a commoner, became an actress, married King Idris Lacoste, killed him, and now rules. Glamorous, fashion-forward and exceptionally cunning, intelligent, persuasive and diplomatic, she commands the loyalty of the elite royal guard. Her only child, Prince Aliksandar Lacoste, is six. Olympias is the character inspiration; the child's future is open. The precise circumstances and motive for the murder remain unresolved.
 
 The late king's brother, sister and uncle remain influential royal relatives. Her control of the court and guard protects her son, while the child's long minority and the prestige of born-royal relatives create political vulnerabilities. See [Royal Families](ROYAL_FAMILIES.md) for details.
 
@@ -298,7 +298,7 @@ She can recognize a disastrous bargain concealed beneath flattering language. Ye
 
 ### 08C — Chavaran: King Pieter Kila
 
-**Opening age:** 25. Born in 1915, two years after the 1913 settlement of the War of the Two Straits (1906–1913). His generation grew up with the loss of Vijaraya, Kautharan, Hon Xan and Chavaran's former control of the straits; his restorationist ambitions draw on this history. A graduate of the Chavaran Naval Academy. **Provenance:** User retains his character and proposes a recent more hospitable strait policy contrasted with Pieter's desire to return to older maritime leverage. The resulting political design is provisional.
+**Opening age:** 25. Born c. 1917, about four years after the 1913 settlement of the War of the Two Straits (1906–1913). His generation grew up with the loss of Vijaraya, Kautharan, Hon Xan and Chavaran's former control of the straits; his restorationist ambitions draw on this history. A graduate of the Chavaran Naval Academy. **Provenance:** User retains his character and proposes a recent more hospitable strait policy contrasted with Pieter's desire to return to older maritime leverage. The resulting political design is provisional.
 
 Pieter remains reserved, stubborn, attentive to neglected petitioners and difficult to bribe. His upland upbringing makes him skeptical that port prosperity reaches the whole kingdom. He wants the strait to finance an independent national life, rather than make Chavaran merely a convenient service station for richer powers.
 

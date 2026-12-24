@@ -2,7 +2,7 @@
 Reconstructed 17 December 2026 from the repository. This is a living chronology, not a newly invented history.
 
 ## Dating and status
-The modern setting is approximately 1940. For conversion of relative dates and ruler ages only, use 1940 as a working reference year, not a fixed opening date. C = established in current sources; W = working design or provisional biography; D = derived approximate date; U = undated or unresolved. Relative order is preferred to invented years. Modern names follow canon/NATIONAL_ADJECTIVES.md. CANON_UPDATES.md takes precedence over older biographies. Historical analogies are not fictional events.
+The game opens in **1942**. Relative dates and ruler ages are converted from 1942. C = established in current sources; W = working design or provisional biography; D = derived approximate date; U = undated or unresolved. Relative order is preferred to invented years. Modern names follow canon/NATIONAL_ADJECTIVES.md. CANON_UPDATES.md takes precedence over older biographies. Historical analogies are not fictional events.
 
 ## I. Deep antiquity — dates unknown
 - C/U — Aruhanga becomes an ancestral homeland of Ainu-associated oceanic wayfinders. Their descendants disperse toward Japanese-associated and Ryukyuan-associated populations, southern Veyland and Kadalavai; modern Orunaka retains close ancestral and maritime links. No common political sovereignty is implied.
@@ -38,10 +38,10 @@ The modern setting is approximately 1940. For conversion of relative dates and r
 - C — 1657: southern Lian unites with Ner; 1672: Beiyang reunifies Zhaoren but inherits only northern Lian. The mixed heritage of Lian's Gate persists.
 - C — 1450–1630: independent Navarisse and Indravai begin expansion into southern indigenous states, initiating the Southern Frontier Wars (indigenous alternative: Wars of the Lost Crowns).
 - C — 1531–1544: Crisis of the Two Harvests; 1543 Darumara–Qashir royal marriage and 1544 Pact of Wells and Harbors establish Walim.
-- C — 1586–1604: Eshavaran Succession and dynastic union with Indravai.
+- C — 1586–1604: War of the Eshavaran Succession and dynastic union with Indravai.
 - C — 1635: League of Seven Standards forms: Kezh-Orda, Belavanne, Torghan, Devakora, Te Awanek, Zoryava and Raukai. 1684–1696: coalition successfully resists Navarissian expansion toward Belavanne.
 - C — 1768–1781: Kezh-Ordan War and annexation; 1818–1867: surviving five League crowns unite as Koralen.
-- C — 1822–1837: Belavannian Succession and Conquest; Navarisse annexes Belavanne, followed by the 1864 rebellion and provincial compromise.
+- C — 1822–1837: War of the Belavannian Crown; Navarisse annexes Belavanne, followed by the 1864 rebellion and provincial compromise.
 - C — 1856–1862: Mazherani Civil War; Nahravani dynasty flees to Naviraya in 1862, establishing a sovereign exile-led kingdom. Modern Mazheran's Moroccan-associated dynasty takes power; 1865 marriage into island aristocracy.
 - C — 1860s: final Nerian national unification, including the old independent city-states.
 - C — 1915: Ner–Zhaoren frontier crisis; 1917–1929: Koralen War continues the long history of conflict between independent colonial-descendant crowns and indigenous southern kingdoms.
@@ -91,7 +91,7 @@ See [the transoceanic chronicle](TRANSOCEANIC_HISTORY.md) for the detailed chron
 - W/D c.1540 — Bad Seasons and Pact of Wells and Harbors: coastal nobles and dryland chiefs form a durable dynastic union under one crown.
 - W/D c.1590–1790 — Kingdom of the Long Coasts: successive monarchs extend jurisdiction through marriage, charters and frontier campaigns; maritime patrols and inland security institutions develop.
 - W/D c.1790–1900 — Royal Code and Ministerial Century: consolidation of royal administration and shared institutions.
-- W c.1940 — Modernizing peninsula; shared monarchy retains distinct forest and dryland communities. These era labels and relative dates originate in the atlas, not a recovered independent timeline.
+- W c.1942 — Modernizing peninsula; shared monarchy retains distinct forest and dryland communities. These era labels and relative dates originate in the atlas, not a recovered independent timeline.
 
 ## IIIa. Sivane (Qingluo) and Isandlmarke — accepted historical outline
 
@@ -107,57 +107,58 @@ See [the integrated world chronicle](../WORLD_HISTORY_TIMELINE.md). Isandlmarke 
 
 ## IV. Modern wars and transformations
 - C 1906–1913 — **War of the Two Straits / Seven Years' War.** Industrializing Chavaran attacks from its Yaxaran outposts at Tirasen and Vinh Saran, allied Oravento invades Bac Canh. Varmeya enters first to preserve open passage; Talumara joins about a month later, fighting the bloodiest front in eastern Velasora without capturing Talungri or the capital. Varmeya defeats the Chavari armies in Yaxara, captures Hon Xan and invades southern Oravento with limited Aravelan naval help. Nurakai enters late on a limited scale for Oravento and threatens larger intervention; a brief Tash Daire railway-access skirmish with Taluyr does not become a separate war. Savarene provides material/economic aid to Chavaran without belligerency; Rakhthai mediates. Peace: Yaxara regains mainland outposts; Talumara receives Vijaraya and Kautharan Archipelago; Varmeya retains Hon Xan and Vitoria (Sanavay enclave west of the Yara) and becomes Custodian of the Straits. Ilha Brava remains Nurakai. All crowns survive. See [the full accepted history](../WORLD_HISTORY_TIMELINE.md#war-of-the-two-straits-19061913--the-seven-years-war).
-- C/U before opening — War of the Eastern Crowns. Jan Warsame serves as a Darnic army officer and allied naval liaison, initially advocates coalition participation and later recommends returning Daranow's ships to defend its coast. Tharawa remembers facing Aravela without those ships; Savarene remembers Jan's original advocacy. Wartime promises to Darnic veterans remain contested. Dates and full belligerent list unknown.
+- C 1927–1932 — War of the Eastern Crowns. Aravela, supported by Varmeya, defeats Savarene, Daranow, Maravia and Tharawa; it takes Fortareza from Savarene and the Ramang Islands from Tharawa. Jan Warsame serves as a Darnic army officer and allied naval liaison, initially advocates coalition participation and later recommends returning Daranow's ships to defend its coast. Tharawa remembers facing Aravela without those ships; Savarene remembers Jan's original advocacy. Wartime promises to Darnic veterans remain contested. See [the world history](../WORLD_HISTORY_TIMELINE.md) and [battle register](BATTLE_REGISTER.md).
 - C/U — Seyakara undertakes rapid industrial and institutional modernization, inherited by Akihiro. Merekhet struggles to reform its entrenched institutions.
 - W/U — Chavaran adopts a more accommodating passage policy with lower tolls; Pieter seeks to reverse the trend.
 - C/U — Mazheran declines relative to former stature; Rashid VI is a naval veteran and is succeeded by Rashid VII. Exact chronology unknown.
-- C/U — Aravela and Savarene develop a serious naval rivalry. Its origins, fleet balance and treaties remain open.
+- C/U — Aravela and Savarene develop a serious naval rivalry. It peaks in the War of the Eastern Crowns; fleets are in the [naval register](NAVAL_REGISTER_1942.md).
 - W/U — Tamaruq petroleum discovery is a proposed future/current development, not an established historical event.
 
 ## V. Ruler generation — birth chronology
-Except where expressly stated, years below are arithmetic estimates from opening ages in canon/rulers.md, using the working 1940 reference. They are not independently established birthdays. Proposed ages remain proposed. Arslan's older age is excluded pending reconciliation with his corrected biography.
+Except where expressly stated, years below are arithmetic estimates from opening ages in [royal families](ROYAL_FAMILIES.md), counted back from 1942. They are not independently established birthdays. Proposed ages remain proposed.
 
 | Approximate birth | Realm | Character | Status |
 |---|---|---|---|
-| 1873 | Naviraya | Vijaya Farrokhzad | D/W |
-| 1877 | Aruhanga | Mele Kamui | D/W |
-| 1878 | Omarvik | Mansur Syah | D/W |
-| 1883 | Rakhthai | Nuku Siraya | D/W |
-| c.1881–1885 | Samarvan | Timur Hakkobian | D/W |
 | c. 1862 (1942 age 80) | Tamaruq | Tu Anuk | U |
-| 1886 | Vairao | Mareva Nuku | D/W |
-| 1887 | Dunseol | Kang Seong-jun | D/W |
-| 1888 | Koralen | Tamati Gurung | D/W |
-| 1889 | Suravena | Zainal Abidin Hang Rakai | D/W |
-| 1889 | Walaroa | Daeng Mabo | D/W |
-| 1891 | Indravai | Auguste Rao | D/W |
-| 1891 | Daranow | Jan Warsame | D |
-| 1892 | Farvik | Hamzah Keita | D/W |
-| 1892 | Savarene | Marisol de Valmontoya | D/W |
-| Unknown | Nurakai | Mappalarang Aisingkara (earlier draft age not reconfirmed) | U |
-| 1894 | Tharawa | Jian Pan | D/W |
-| 1894 | Walim | Samira Lacoste | D/W |
-| 1895 | Isandlmarke | Iskandar Dlamini | D/W |
-| 1896 | Aravela | Edward Thiridhamma | D/W |
-| 1897 | Maravia | Seru Inti | D/W |
-| 1898 | Ner | Hassan Kyriakos | D/W |
+| c. 1869 | Samarvan | Timur Hakobyan | D/W |
+| c. 1870 | Taluyr | King Arslan I Kairen | D/W (approximate age) |
+| 1875 | Naviraya | Vijaya Farrokhzad | D/W |
+| 1879 | Aruhanga | Mele Kamui | D/W |
+| 1880 | Omarvik | Mansur Syah | D/W |
+| c. 1882 | Ilaron | Meklosh Arabayo | D/W (approximate age) |
+| c. 1884 | Orunaka | Rama Oyang | D/W (approximate age) |
+| 1885 | Rakhthai | Nuku Siraya | D/W |
+| 1888 | Vairao | Mareva Nuku | D/W |
+| 1889 | Dunseol | Kang Seong-jun | D/W |
+| 1890 | Koralen | Tamati Gurung | D/W |
+| c. 1890 | Talumara | Willem Sailendra | D/W (approximate age) |
+| 1891 | Suravena | Zainal Abidin Hang Rakai | D/W |
+| 1891 | Walaroa | Daeng Mabo | D/W |
+| 1893 | Indravai | Auguste Rao | D/W |
+| 1893 | Daranow | Jan Warsame | D |
+| 1894 | Farvik | Hamzah Keita | D/W |
+| 1894 | Savarene | Marisol de Valmontoya | D/W |
+| 1896 | Tharawa | Jian Pan | D/W |
+| 1896 | Walim | Samira Lacoste | D/W |
+| 1897 | Isandlmarke | Iskandar Dlamini | D/W |
+| c. 1897 | Mazheran | Rashid Makinen VII | D/W (approximate age) |
+| 1898 | Aravela | Edward Thiridhamma | D/W |
+| c. 1899 | Maravia | Seru Inti | D/W |
+| 1900 | Ner | Hassan Kyriakos | D/W |
+| 1902 | Oravento | Sonny Batbold-Alcantara | D/W |
+| c. 1903 | Navarisse | Natalia Naporov | D/W (approximate age) |
+| 1904 | Yaxara | Itzam Kaan Traan | D/W |
+| 1908 | Doramet | Tenzin Sekar | D/W |
+| c. 1912 | Nalaru | Nahla Taitano | D |
+| c. 1912 | Taluyr | Crown Prince Arslan II Kairen | D |
+| 1913 | Veyland | Safiyya Didi | D/W |
+| 1917 | Seyakara | Akihiro Kurozade | D (established opening age 25) |
+| c. 1917 | Chavaran | Pieter Kila | D (established opening age 25) |
 | c. 1918 (1942 age 24) | Merekhet | Arya Daniel Hassan-Sukarta | U |
-| 1900 | Oravento | Sonny Batbold-Alcantara | D/W |
-| 1902 | Yaxara | Itzam Kaan Traan | D/W |
-| c. 1910 | Nalaru | Nahla Taitano | D |
-| 1906 | Doramet | Tenzin Sekar | D/W |
-| 1911 | Veyland | Safiyya Didi | D/W |
-| 1915 | Seyakara | Akihiro Kurozade | D (established opening age 25) |
-| 1915 | Chavaran | Pieter Kila | C (explicit birth year) |
-| 1919 | Varmeya | Isabela Varman | D (established opening age 21) |
-| 1921 | Zhaoren | Yao Weitian | D (established opening age 19) |
-| 1939 | Zhaoren | Infant sultan, unnamed | D (opening age one) |
-| Unknown | Mazheran | Rashid Makinen VII | U |
-| Unknown | Ilaron | Meklosh Arabayo | U |
-| Unknown | Orunaka | Rama Oyang | U |
-| Unknown | Navarisse | Natalia Naporov | U |
-| Unknown | Talumara | Willem | U |
-| Unknown; age 30 in 1942 | Taluyr | Crown Prince Arslan II Kairen; father King Arslan I remains sovereign | U |
+| 1921 | Varmeya | Isabela Varman | D (established opening age 21) |
+| 1923 | Zhaoren | Yao Weitian | D (established opening age 19) |
+| 1941 | Zhaoren | Li Weiren, infant sultan | D (opening age one) |
+| Unknown | Nurakai | Mappalarang Aisingkara (exact age open) | U |
 
 ## VI. Character life events and present-day historical consequences
 Events are undated unless noted. Present ambitions are not completed historical events. Proposed biographies retain W status.
@@ -180,15 +181,15 @@ Events are undated unless noted. Present ambitions are not completed historical 
 | Tamaruq | W: Tu loses sight as young adult before inheriting | Accessible governance and distant communities |
 | Koralen | W: Tamati's military professionalism and family obligations shape him | Independence versus foreign investment |
 | Varmeya | C/W: Isabela inherits as late father's only child | Young queen learning independent judgment |
-| Nurakai | U: Rodrigo's formative milestones undated | Discipline, anticorruption and intolerance of dissent |
+| Nurakai | U: Mappalarang's formative milestones undated | Discipline, anticorruption and intolerance of dissent |
 | Navarisse | U: Natalia's upbringing and accession need dating | Privileged imperial sovereign governs major power |
 | Indravai | U: Auguste's formative milestones undated | Cultural patronage and independence from Navarisse |
 | Walim | C: Samira rises from commoner origins, marries into dynasty, kills husband and rules; young son and guard loyalty established | Dynastic ambitions; son's future not fixed |
 | Talumara | W: Willem's engineering orientation established in design | Crown-directed commercial and engineering development |
 | Aruhanga | U: Mele's formative milestones undated | Protecting ancestral maritime heritage amid development |
-| Chavaran | C: Pieter born 1915 after strait war; graduates naval academy; upland upbringing | Seeks renewed maritime leverage |
+| Chavaran | C: Pieter born c. 1917 after strait war; graduates naval academy; upland upbringing | Seeks renewed maritime leverage |
 | Isandlmarke | C/W: Iskandar educated at Swiss-inspired aristocratic court | Military discipline and transformative ambition |
-| Malvik | W: Safiyya undertakes real maritime service | Technical confidence and limits of personal experience |
+| Veyland | W: Safiyya undertakes real maritime service | Technical confidence and limits of personal experience |
 | Omarvik | U: Mansur's formative milestones undated | Consistent sea-law diplomacy |
 | Taluyr | C: Arslan serves in ordinary infantry, approximately age 16; father remains king | Crown prince's defiance, competence and troop loyalty |
 | Samarvan | U: Timur's formative milestones undated | Cultural patronage and imperial nostalgia |
@@ -196,12 +197,12 @@ Events are undated unless noted. Present ambitions are not completed historical 
 | Savarene | U: Marisol's formative milestones undated | Naval rivalry and coalition legacy |
 | Daranow | C: Jan serves in Eastern Crowns war; recommends fleet withdrawal | Disputed loyalty and veterans' claims |
 | Maravia | C/W: royal uncle founds intelligence service during father's reign; Seru expands it; precise dates open | Dynastically led intelligence, institutional autonomy, constitutional tensions and royal insecurity |
-| Aravela | C: Edward is married; wife's name and marriage date unknown | Naval rivalry with Savarene |
+| Aravela | C: Edward is married to Queen May Thida Vayathiri; marriage date unknown | Naval rivalry with Savarene |
 | Rakhthai | U: Nuku's formative milestones undated | Diplomacy and defensive independence |
 | Tharawa | U: Jian's personal wartime role not established | Grievances over Eastern Crowns coalition and Aravelan privilege |
 | Vairao | U: Mareva's formative milestones undated | Personal diplomacy and costly generosity |
 | Walaroa | W: Daeng's royal education and maritime expertise | Operational safety versus local autonomy |
-| Nalaru | c. 1925: younger brother born; by 1940 Nahla is regent | Unfinished union, cultural patronage and approaching royal majority |
+| Nalaru | c. 1927: younger brother Rafael born; by 1942 Nahla is regent | Unfinished union, cultural patronage and approaching royal majority |
 
 ### Maravian continuity (11C)
 
@@ -219,11 +220,11 @@ See [Maravia](MARAVIA.md) for the consolidated status and exclusions.
 README.md dates the original game campaign from 1 March 1942. AFTER_ACTION.md, CAMPAIGN_REPORT.txt, WAR_IN_THE_INNER_PASSAGES.md and SPIRIT_OF_MOLOKAI_DOCUMENTARY.md document older game scenarios. The documentary places the Hawaiian–Samoan War in March 1942–February 1944, with Spirit of Molokai commissioned 18 May 1943 and the narrative ending in late February 1944 without a winner. These are not automatically events in the modern 38-realm canon. Do not map legacy factions to modern realms without explicit approval. PERSONAS.md contains older dated accessions and careers, many superseded by hereditary-monarchy redesign; none are silently imported here.
 
 ## VIII. Research and reconciliation queue
-1. Recover or establish exact dates of Kurozade founding, Merekhet–Seyakara wars, Taluyr independence and Eastern Crowns War; the Two Straits War is now established as 1906–1913.
+1. Recover or establish exact dates of Kurozade founding, Merekhet–Seyakara wars, and Taluyr independence. The Two Straits War (1906–1913) and Eastern Crowns War (1927–1932) are established.
 2. Establish accession dates, family milestones and formative events for every ruler, especially the currently undated entries.
 3. Determine whether the legacy campaign histories belong to any modern continuity.
-4. Recover latest map and any independent historical timeline; reconcile against this document.
-5. Establish a fixed opening calendar year before converting derived birth years into canon.
+4. Done: the latest map is in [worldbuilding/atlas](../worldbuilding/atlas/README.md).
+5. Done: the opening year is 1942.
 
 ## Sources
 - Root Pacific_Command_Cultural_Atlas.md: deep history, regional development, Walim era sequence.

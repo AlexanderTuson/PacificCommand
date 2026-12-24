@@ -3,7 +3,7 @@
 These user-established corrections supersede conflicting passages in rulers.md and the older atlas. Proposed scenes, relationships and literary rankings from discussion are not canon.
 
 ## Walim — Samira Lacoste
-Samira is an upjumped commoner who married into royalty, killed her husband and now rules. Glamorous and fashion-forward rather than conventionally queenly, she has the appearance and public magnetism of a film star. She is exceptionally cunning, persuasive, intelligent and diplomatic. The elite royal guard is fiercely loyal to her and her young son. Olympias is the character inspiration; her son has the potential for an Alexander-like trajectory, but his future is not predetermined. Motives and circumstances of the murder remain to be established.
+Samira is an upjumped commoner who married into royalty, killed her husband and now rules. Glamorous and fashion-forward rather than conventionally queenly, she has the appearance and public magnetism of a film star. She was an actress (user confirmed, 22 December 2026); her films and career dates remain open. She is exceptionally cunning, persuasive, intelligent and diplomatic. The elite royal guard is fiercely loyal to her and her young son. Olympias is the character inspiration; her son has the potential for an Alexander-like trajectory, but his future is not predetermined. Motives and circumstances of the murder remain to be established.
 
 ## Yaxara — Itzam Kaan Traan
 Inspired by the Maya Snake Kings. A thin, wiry, deeply isolated divine monarch, obsessed with his kingship and convinced of his godhood. Tyrannical, detached from political reality and not especially intelligent; powerful court figures manipulate him, although his symbolic authority remains immense. Yaxara is an ancient, highly isolationist jungle civilization with Vietnamese, Mayan and Balinese influences. Its strategic straits make isolation difficult. Oravento and Chavaran invaded in the historical struggle for the straits; Itzam did not understand the situation adequately. Exact chronology requires the missing historical timeline.
@@ -14,6 +14,10 @@ Arslan is the crown prince, not the reigning king. His elderly father remains so
 ## Aravela and Savarene
 A serious naval and geopolitical rivalry is established between Aravela and Savarene. Edward Thiridhamma embodies a British-influenced maritime aristocratic identity; his portrait includes his wife. Further marital characterization and the specific origins and balance of the naval rivalry remain open for development.
 
+## 1942 populations and old war debts (approved 22 December 2026)
+- The populations in FORCE_ESTABLISHMENTS_1942.md are the approved New 1942 figures and replace every earlier number. The world total is 1,085,200,000. Armies and fleets are unchanged.
+- Eleven nations begin 1942 owing war debts to other crowns, $2.145bn in all. The approved list of debtors, lenders and reasons is in [Old War Debts](../worldbuilding/economy/Old%20War%20Debts%20-%20Draft.md).
+
 ## Source precedence
 - This file overrides conflicting character descriptions in the imported December ruler roster.
 - rulers.md is the latest available roster, retaining its own distinctions between established material and proposals.
@@ -21,7 +25,7 @@ A serious naval and geopolitical rivalry is established between Aravela and Sava
 - rename_history.json records naming history.
 - The root Pacific_Command_Cultural_Atlas.md remains a historical and cultural reference, subject to newer corrections.
 - archive/ contains older snapshots, not competing current canon.
-- The integrated historical timeline has been recovered at `WORLD_HISTORY_TIMELINE.md`; its accepted 18 December Two Straits revision and the latest user-supplied digital map take precedence for that war. Latest map JSON and additional portrait assets are external to this canon update. Do not infer missing historical details.
+- The integrated historical timeline has been recovered at `WORLD_HISTORY_TIMELINE.md`; its accepted 18 December Two Straits revision and the latest user-supplied digital map take precedence for that war. The latest map is in [worldbuilding/atlas](../worldbuilding/atlas/README.md); portraits are in [Portraits](../Portraits). Do not infer missing historical details.
 
 ## Nalaru — Nahla Taitano and the unfinished union
 
@@ -38,7 +42,7 @@ The former industrialist characterization and age 36 are superseded. Nahla is an
 
 The user accepted the seven-year 1906–1913 war and requested its incorporation into the history atlas. The [revised integrated history](../WORLD_HISTORY_TIMELINE.md#war-of-the-two-straits-19061913--the-seven-years-war) supersedes the previous five-year war, abandoned ten-year version and earlier speculative alignments. Chavaran drives the initial 1906 invasion with Oravento as allied aggressor; Varmeya intervenes first, Talumara follows roughly a month later, the Velasoran Front is the bloodiest, and Varmeya liberates Yaxara and invades southern Oravento with limited Aravelan naval assistance. Nurakai supports Oravento in a limited late intervention, after the separate Tash Daire transit skirmish with Taluyr; Savarene assists Chavaran economically but never becomes a formal belligerent. Rakhthai mediates.
 
-The map `Pacific Command - 1942.atlas (5).json` is authoritative for the postwar geography: Talumara owns **Vijaraya** (eastern Velasora) and **Kautharan Archipelago** (formerly Palevau); Varmeya owns **Hon Xan** and **Vitoria**, the small enclave in Sanavay on the west side of the Yara River; Yaxara recovers its mainland outposts; Nurakai retains **Ilha Brava**. Varmeya is Custodian of the Straits; these gains create tensions with Talumara and grievances for Pieter Kila and Oravento. The exact prior history of western Velasora and Ilha Brava, treaty articles, dates of minor campaigns and identity of the Varmeyen commander are not fixed. Vardburg's suggested unification chronology and additional Seyakaran or Dunseoli assistance were not accepted as part of this update.
+The map `Pacific Command - 1942.atlas (5).json` is authoritative for the postwar geography: Talumara owns **Vijaraya** (eastern Velasora) and **Kautharan Archipelago** (formerly Palevau); Varmeya owns **Hon Xan** and **Vitoria**, the small enclave in Sanavay on the west side of the Yara River; Yaxara recovers its mainland outposts; Nurakai retains **Ilha Brava**. Varmeya is Custodian of the Straits; these gains create tensions with Talumara and grievances for Pieter Kila and Oravento. The exact prior history of western Velasora and Ilha Brava, treaty articles, and dates of minor campaigns are not fixed. The Varmeyen land commander is General Channareth Sovannareth (22 December). Vardburg's suggested unification chronology and additional Seyakaran or Dunseoli assistance were not accepted as part of this update.
 
 
 ## Isandlmarke (09A) and Sivane — December 2026
@@ -60,7 +64,7 @@ The approved [integrated world history](../WORLD_HISTORY_TIMELINE.md) and [histo
 
 ## Southern continent — 19 December 2026 (user approved)
 
-The initial organized colonization of Navarisse and Indravai is Kesarine imperial colonization c. 960–1150; earlier Northern contact may be commercial or exploratory, not an independent Nerian/Suravenan colonial phase. Sarukai is a likely early landing region and remains a current province; replace the former indigenous holdout with **Belavanne**, whose history includes the War of the Seven Standards (1684–1696), **Belavannian Succession and Conquest (1822–1837)** and 1864 rebellion. **Darumara**, not Iramu, is the leading historic Walimi city-state that unites with **Qashir** through marriage in 1543 and the Pact of Wells and Harbors in 1544. Iramu remains a modern province. The Seven Standards (1635) are Kezh-Orda, Belavanne, Torghan, Devakora, Te Awanek, Zoryava and Raukai; the last five consolidate as Koralen (1818–1867). Preserve the Eshavaran Succession (1586–1604), Kezh-Ordan War (1768–1781) and Koralen War (1917–1929), collectively within the Southern Frontier Wars (also called Wars of the Lost Crowns in indigenous perspectives). Azel Tazra in Tamaruq flourishes as an inland scholarly and trading center c. 900–1500, followed by relative decline as maritime commerce grows; Tamaruq consolidates c. 1738. No modern province names, borders or ownership change.
+The initial organized colonization of Navarisse and Indravai is Kesarine imperial colonization c. 960–1150; earlier Northern contact may be commercial or exploratory, not an independent Nerian/Suravenan colonial phase. Sarukai is a likely early landing region and remains a current province; replace the former indigenous holdout with **Belavanne**, whose history includes the War of the Seven Standards (1684–1696), the **War of the Belavannian Crown (1822–1837)** and 1864 rebellion. **Darumara**, not Iramu, is the leading historic Walimi city-state that unites with **Qashir** through marriage in 1543 and the Pact of Wells and Harbors in 1544. Iramu remains a modern province. The Seven Standards (1635) are Kezh-Orda, Belavanne, Torghan, Devakora, Te Awanek, Zoryava and Raukai; the last five consolidate as Koralen (1818–1867). Preserve the War of the Eshavaran Succession (1586–1604), Kezh-Ordan War (1768–1781) and Koralen War (1917–1929), collectively within the Southern Frontier Wars (also called Wars of the Lost Crowns in indigenous perspectives). Azel Tazra in Tamaruq flourishes as an inland scholarly and trading center c. 900–1500, followed by relative decline as maritime commerce grows; Tamaruq consolidates c. 1738. No modern province names, borders or ownership change.
 
 
 ## Savarene — Queen Marisol's official portrait (19 December 2026)
@@ -93,8 +97,43 @@ The user-approved sovereign is **King Mappalarang Aisingkara**, replacing the fo
 
 ## 1942 naval naming register — approved (19 December 2026)
 
+**Superseded by the 22 December 2026 section below.** The 47-battleship list, all cruiser names and the Hoshinari question are historical.
+
 The [naval register](NAVAL_REGISTER_1942.md) and [machine-readable roster](NAVAL_REGISTER_1942.csv) establish 47 battleship, 104 heavy cruiser and 175 light cruiser names with commissioning-year estimates. The final user-approved battleship revisions are incorporated; all cruiser names and dates are retained. White Empress's name is accepted, but the significance of White is intentionally open and unrelated to Natalia's complexion. The proposed fourth Seyakaran battleship Hoshinari is outside the official roster pending a force-establishment decision. No force quantities, map ownership, battle honors or live deployments are changed.
 
+## Consolidated 1942 baseline — 22 December 2026
+
+This section overrides anything older in this file.
+
+**Opening year.** The game opens in 1942 everywhere. Ages and birth years are counted from 1942.
+
+**Map.** The [1942 map](../worldbuilding/atlas/README.md) decides borders, ownership and place-name spelling. There are 38 realms.
+
+**Battleships.** The [naval register](NAVAL_REGISTER_1942.md) lists the final 82 battleships. It replaces the 47-ship list.
+- Seyakara: Prince Akihiro and **Prince Osmanobu** (his younger brother) are brother ships of 1933. Kurogane is older; Demirkan came later.
+- Navarisse's ship is spelled **Naporov**, like the dynasty.
+- Farvik keeps one battleship, **Hrafnar**. Her sister **Varjn** was sunk at Sundamar in 1912. These replace the names Sea Raven and Northern Star.
+- Mazheran's **Nahravan** (1938) inherits the name of the ship lost in the 1913 expedition.
+- All cruiser names are withdrawn, to be chosen later. Destroyers are also unnamed.
+- Commissioning years are working estimates.
+- The user approved the larger fleets: 115 heavy cruisers, 192 light cruisers and 479 destroyers, 868 warships in all. See [force establishments](FORCE_ESTABLISHMENTS_1942.md).
+
+**War names.** Velasoran War (1631–1638), War of the Eshavaran Succession (1586–1604) and War of the Belavannian Crown (1822–1837).
+
+**Battles.** Land battles are in the [battle register](BATTLE_REGISTER.md). Modern fleet battles are in the [world history](../WORLD_HISTORY_TIMELINE.md). Aravela took Fortareza from Savarene (c. 1931) and the Ramang Islands from Tharawa (1932).
+
+**People.**
+- General **Channareth Sovannareth** (Varmeya) masterminded the land campaign against Oravento and wanted to push north despite Nurakai.
+- Admiral **Rashid Vinter** (Farvik) died in 1941 at about 71, after years as naval secretary, royal adviser and mentor to King Hamzah.
+- **Pieter Kila** (Chavaran) is 25 in 1942, so he was born c. 1917. This replaces the earlier birth year of 1915.
+- Aruhanga: Princess Malia's children are Kaimana 16, Aina 13, Ren 9 and Leilani 5.
+- Nurakai: La Makkara's sons are La Batu 16 and La Iskandar 12.
+- The four Kairen princes of Taluyr are all bold in different ways, not one bold brother and three quiet ones.
+- The longer character write-ups approved in chat were lost from the export and still need to be added.
+
+**Economy and motives.** The [economy simulation](../worldbuilding/economy/README.md) and its last results are included. **It still counts the old fleets (619 warships, 47 battleships) and must be rerun.** [Realm motives and relations](../worldbuilding/realms/README.md) are included; private aims there are proposals unless marked user-confirmed.
+
+**Outdated.** `PROVINCE_ATLAS_1942.md`, on the unmerged branch `codex/province-atlas-1942`, describes 39 realms. Do not merge or use it as current.
 
 ## 23 December 2026 — Ilaron and the northeastern river and maritime world
 
