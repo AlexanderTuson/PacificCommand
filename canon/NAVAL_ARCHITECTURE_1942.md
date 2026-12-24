@@ -81,6 +81,10 @@ The nation can change its tradition over time. Domestic steel, high-grade armor,
 - Hwanseong commemorates the decisive Great Oceanic War victory. Wetherell honors established Aravelan naval nobility; individual admiral biography open.
 - Working display spellings follow the last approved roster. Bellecour is retained as the island-honor ship spelling from that draft; actual island spelling still needs checking against the latest map. Vescovar is the selected ship spelling, not an instruction to rename a mapped province.
 
+## Visual design, weapon ranges and maneuvering
+
+The expanded [Blender visual-design guide](NAVAL_BLENDER_DESIGN_GUIDE_1942.md) and [class blueprint JSON](BATTLESHIP_VISUAL_BLUEPRINTS_1942.json) define model dimensions, battery mounts, secondary and light surface-defense guns, visual superstructures, range and maneuvering estimates for all 96 classes and 136 individual battleships. Selected cruiser-killing light/pocket BB designs now have higher speed; see the guide. Use the individual design CSV for the authoritative speed and range values. Ranges are game balance values, not engineering predictions. Firing-arc and maneuvering data use nautical miles and knots, consistent with the prototype.
+
 ## Class specifications
 
 Values: standard metric tonnes, main battery turrets × guns per turret and caliber in mm, maximum main belt/deck/turret face in mm, knots, torpedo protection on a 1–5 relative scale. Class name is normally the lead ship; individual commissioning dates in CSV. Same class shares baseline specifications; individual refits remain open.
@@ -101,7 +105,7 @@ Values: standard metric tonnes, main battery turrets × guns per turret and cali
 | Zhaoren | Mandate (1936), Blizzard (1937) | Fast | 35500 | 4x3 356 mm | 2F/2A | 325/125/400 | 29 | 4 |
 | Zhaoren | Beiyang (1940), Lian (1941) | Advanced fast | 37000 | 4x3 356 mm | 2F/2A | 350/145/425 | 30 | 4 |
 | Ner | Elefthera (1922) | Dreadnought | 25500 | 4x2 343 mm | 2F/2A | 285/75/320 | 24 | 2 |
-| Ner | Patria (1934) | Pocket | 21000 | 2x3 305 mm | 1F/1A | 220/85/290 | 28.5 | 3 |
+| Ner | Patria (1934) | Pocket | 21000 | 2x3 305 mm | 1F/1A | 220/85/290 | 31 | 3 |
 | Ner | Thalassa (1938) | Compact | 29000 | 2x3+1x2 356 mm | F3/F3/A2 | 320/120/385 | 27 | 4 |
 | Veyland | Northwind (1912) | Early dreadnought | 23000 | 4x2 305 mm | 1F/1A/2W diamond | 280/60/305 | 22 | 2 |
 | Veyland | Solvara (1936), Veyhavn (1938) | Fast | 32500 | 3x3 356 mm | 2F/1A | 325/120/380 | 29 | 4 |
@@ -114,14 +118,14 @@ Values: standard metric tonnes, main battery turrets × guns per turret and cali
 | Nurakai | Seri Laut (1939) | Heavy | 42000 | 4x3 356 mm | 1F/1A/2E | 365/135/405 | 27.5 | 4 |
 | Nurakai | Aisingkara (1941), Jajiang (1942) | Advanced fast | 40500 | 3x3 406 mm | 2F/1A | 355/145/440 | 30 | 5 |
 | Samarvan | Lawgiver (1926) | Dreadnought | 29000 | 4x2 356 mm | 2F/2A | 300/85/340 | 24 | 3 |
-| Samarvan | Araksar (1931) | Pocket | 19500 | 1x4 356 mm | 1A | 195/80/270 | 30 | 2 |
+| Samarvan | Araksar (1931) | Pocket | 19500 | 1x4 356 mm | 1A | 195/80/270 | 32 | 2 |
 | Samarvan | The Four Roads (1937) | Heavy | 35000 | 3x3 380 mm | 2F/1A | 355/125/410 | 27 | 4 |
 | Samarvan | Samarvan (1940), King Timur (1941) | Fast | 38500 | 3x3 380 mm | 2F/1A | 345/140/420 | 30 | 4 |
 | Merekhet | Meret (1927) | Dreadnought | 31000 | 4x2 356 mm | 2F/2A | 330/90/365 | 24 | 3 |
 | Oravento | Esvaran (1922) | Dreadnought | 27000 | 4x2 343 mm | 2F/2A | 300/80/335 | 24 | 2 |
 | Oravento | Aurora (1935), Oravento (1936) | Fast | 33000 | 3x3 356 mm | 2F/1A | 325/115/375 | 29 | 3 |
 | Oravento | The Seven Princesses (1941) | Heavy | 43500 | 1x4+2x3 406 mm | F4/F3/A3 | 370/150/450 | 28.5 | 4 |
-| Ilaron | Ilawen (1929) | Pocket | 22500 | 3x2 305 mm | 2F/1A | 220/75/290 | 29 | 2 |
+| Ilaron | Ilawen (1929) | Pocket | 22500 | 3x2 305 mm | 2F/1A | 220/75/290 | 31.5 | 2 |
 | Ilaron | Kalivard (1938) | Pocket | 23500 | 1x3+1x2 380 mm | F3/A2 | 320/115/365 | 27.5 | 3 |
 | Ilaron | Olaraya (1941), Vescovar (1942) | Fast | 33000 | 3x3 356 mm | 2F/1A | 335/130/395 | 29.5 | 4 |
 | Seyakara | Kurogane (1923) | Dreadnought | 27500 | 4x2 356 mm | 2F/2A | 295/80/330 | 25 | 2 |
@@ -130,7 +134,7 @@ Values: standard metric tonnes, main battery turrets × guns per turret and cali
 | Seyakara | Demirkan (1941), Faithful (1942) | Fast | 37500 | 3x3 380 mm | 2F/1A | 345/140/415 | 31 | 4 |
 | Dunseol | Aserun (1936) | Compact | 31000 | 2x5 343 mm | 1F/1A | 320/115/380 | 27 | 3 |
 | Dunseol | Seorun (1940) | Heavy | 36000 | 3x4 356 mm | 2F/1A | 355/140/420 | 27.5 | 4 |
-| Nalaru | Panen (1935), Sulanjana (1937) | Pocket | 19500 | 3x2 305 mm | 2F/1A | 235/85/340 | 28 | 3 |
+| Nalaru | Panen (1935), Sulanjana (1937) | Pocket | 19500 | 3x2 305 mm | 2F/1A | 235/85/340 | 30.5 | 3 |
 | Nalaru | Halumai (1940) | Fast | 32000 | 3x3 356 mm | 2F/1A | 320/125/385 | 29 | 4 |
 | Yaxara | Khan (1938) | Light | 14000 | 2x3 280 mm | 1F/1A | 210/65/270 | 26 | 2 |
 | Varmeya | Varmanapura (1909) | Early dreadnought | 20500 | 5x2 305 mm | 2F/1M/2A | 260/55/280 | 21 | 1 |
@@ -149,10 +153,10 @@ Values: standard metric tonnes, main battery turrets × guns per turret and cali
 | Chavaran | Anhai (1936), Sembara (1937) | Heavy | 36500 | 4x2 380 mm | 2F/2A | 355/120/400 | 27 | 4 |
 | Chavaran | Lior (1939), Xapilai (1940) | Fast | 39000 | 3x3 406 mm | 2F/1A | 350/135/430 | 29.5 | 4 |
 | Chavaran | Leviathan (1942) | Leviathan | 61500 | 3x4 420 mm | 2F/1A | 430/185/510 | 27.5 | 5 |
-| Rakhthai | Unbowed (1931) | Pocket | 23000 | 3x2 305 mm | 2F/1A | 240/80/310 | 28 | 2 |
+| Rakhthai | Unbowed (1931) | Pocket | 23000 | 3x2 305 mm | 2F/1A | 240/80/310 | 30 | 2 |
 | Rakhthai | Garuda (1938), Vajra (1939) | Compact heavy | 31000 | 4x2 356 mm | 2F/2A | 355/125/390 | 26 | 4 |
-| Aruhanga | Kamurua (1936), Covenant (1938) | Light | 12000 | 2x2 280 mm | 1F/1A | 180/60/250 | 29 | 2 |
-| Vairao | Independence (1940) | Light | 11500 | 2x2 254 mm | 1F/1A | 160/55/230 | 28 | 2 |
+| Aruhanga | Kamurua (1936), Covenant (1938) | Light | 12000 | 2x2 280 mm | 1F/1A | 180/60/250 | 32 | 2 |
+| Vairao | Independence (1940) | Light | 11500 | 2x2 254 mm | 1F/1A | 160/55/230 | 31.5 | 2 |
 | Navarisse | Inevitable (1914) | Early dreadnought | 29500 | 7x2 305 mm | 2F/3M/2A | 295/65/315 | 21 | 2 |
 | Navarisse | Civilization (1925), Bellecour (1926) | Dreadnought | 30000 | 4x2 356 mm | 2F/2A | 330/95/365 | 23 | 3 |
 | Navarisse | Navarograd (1933), Montessara (1935) | Heavy | 35000 | 3x3 380 mm | 3F | 355/120/410 | 25 | 4 |
@@ -164,7 +168,7 @@ Values: standard metric tonnes, main battery turrets × guns per turret and cali
 | Walim | Al-Mithaq (1939), Qashir (1940) | Compact | 29000 | 4x2 356 mm | 2F/2A | 315/115/365 | 27 | 3 |
 | Walim | Bayani the Great (1941) | Fast | 34500 | 3x3 380 mm | 2F/1A | 335/130/410 | 29 | 4 |
 | Koralen | Seven Standards (1938), Torghan (1940) | Light | 12800 | 1x3 356 mm | 1F | 200/75/300 | 27 | 2 |
-| Orunaka | Kaio (1930) | Pocket | 20500 | 2x3 305 mm | 1F/1A | 210/75/290 | 29 | 2 |
+| Orunaka | Kaio (1930) | Pocket | 20500 | 2x3 305 mm | 1F/1A | 210/75/290 | 31 | 2 |
 | Orunaka | Orunaka (1933) | Compact | 28000 | 3x3 343 mm | 2F/1A | 310/105/350 | 27 | 3 |
 | Orunaka | Ekaiteregina (1938) | Fast | 32500 | 4x2 356 mm | 2F/2A | 320/120/380 | 30 | 4 |
 | Orunaka | Ancestor (1942) | Fast | 36000 | 3x3 380 mm | 2F/1A | 345/140/420 | 30 | 4 |
@@ -182,4 +186,4 @@ Values: standard metric tonnes, main battery turrets × guns per turret and cali
 | Savarene | Reina Marisol (1941) | Heavy | 43000 | 3x3 406 mm | 2F/1A | 390/155/460 | 28 | 5 |
 | Daranow | King Jan II (1924) | Dreadnought | 26500 | 4x2 343 mm | 2F/2A | 310/85/350 | 24 | 2 |
 | Daranow | Daranow (1939) | Compact heavy | 32000 | 4x2 356 mm | 2F/2A | 355/125/395 | 26 | 4 |
-| Tharawa | Liberation (1937), Vigilant (1939) | Pocket | 17500 | 3x2 305 mm | 2F/1A | 220/75/300 | 28 | 3 |
+| Tharawa | Liberation (1937), Vigilant (1939) | Pocket | 17500 | 3x2 305 mm | 2F/1A | 220/75/300 | 30.5 | 3 |

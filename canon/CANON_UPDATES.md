@@ -121,3 +121,8 @@ See [transoceanic chronicle](TRANSOCEANIC_HISTORY.md). Approved: expanded Ainu-a
 ## 24 December 2026 — Modern opening fleets and naval architecture (approved)
 
 The [modern naval architecture baseline](NAVAL_ARCHITECTURE_1942.md) and [capital ship design CSV](BATTLESHIP_CLASSES_1942.csv) supersede the earlier 47-BB register. 136 BBs in 32 realms, 96 design classes, including light and pocket battleships and Chavaran's first Leviathan. [Naval register](NAVAL_REGISTER_1942.md) and [force establishment](FORCE_ESTABLISHMENTS_1942.md) synchronized. Cruiser and destroyer inventories retained, 19 colliding cruiser names provisionally disambiguated pending approval. No change to map ownership, land forces, game code, exact historical battle losses or economic simulation yet.
+
+
+## 24 December 2026 — Expanded battleship specifications and Blender blueprints
+
+[Visual design guide](NAVAL_BLENDER_DESIGN_GUIDE_1942.md), [class blueprint JSON](BATTLESHIP_VISUAL_BLUEPRINTS_1942.json) and expanded [ship specification CSV](BATTLESHIP_CLASSES_1942.csv): all 96 classes and 136 hulls have hull dimensions, main/secondary/close-defense ranges, turning radius, distinct silhouette, mount anchors, superstructure systems and sister appearance cues. Selected light/pocket ships receive faster gameplay design speeds. No changes to hull names, fleet quantities, historical service claims, economic simulation or game code. New statistics and appearance cues are conceptual estimates pending playtesting and Blender blockout review.
